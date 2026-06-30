@@ -679,3 +679,58 @@ function heighLineResp(SetrowCnt, Target) {
     }
   }, 200);
 }
+
+
+
+
+$(function () {
+
+  // ボタンのtop位置を画像エリアの実測高さ中央にセット
+  function adjustButtonTop() {
+    var imageHeight = $('.js-slider .slide-image-wrap').first().outerHeight();
+    if (!imageHeight) return;
+    $('.js-slider .slick-prev, .js-slider .slick-next').css({
+      'top': (imageHeight / 2) + 'px',
+      'transform': 'translate(0, -50%)'
+    });
+  }
+
+  // init イベントは .slick() より前にバインドする必要がある
+  $('.js-slider').on('init', function () {
+    setTimeout(adjustButtonTop, 0);
+  });
+
+  $('.js-slider').slick({
+    slidesToShow: 3,      // 初期表示枚数
+    slidesToScroll: 1,    // 1クリックでずれる枚数
+    infinite: false,      // 端で止まる（true にすると無限ループ）
+    arrows: true,         // 左右ボタンを表示
+    dots: false,          // ドットナビは非表示（必要なら true に）
+    speed: 400,           // スライドアニメーション速度（ms）
+    prevArrow: '<button type="button" class="slick-prev" aria-label="前へ"></button>',
+    nextArrow: '<button type="button" class="slick-next" aria-label="次へ"></button>',
+    // レスポンシブ対応（必要に応じて調整）
+    responsive: [
+      {
+        breakpoint: 768,
+        settings: {
+          slidesToShow: 2
+        }
+      },
+      {
+        breakpoint: 480,
+        settings: {
+          slidesToShow: 1
+        }
+      }
+    ]
+  });
+
+  // リサイズ時に再計算（debounce で負荷軽減）
+  var resizeTimer;
+  $(window).on('resize', function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(adjustButtonTop, 100);
+  });
+
+});
