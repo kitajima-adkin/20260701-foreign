@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>
+主要車站的投幣式置物櫃尺寸、個數 | 近鐵電車
+</title>
+	<meta name="description" content="主要車站的投幣式置物櫃尺寸、個數">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-TW typeBasic -other coinlocker">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">
+						主要車站的投幣式置物櫃尺寸、個數
+					</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-listWrap -dot">
+							<li>
+								截至2026年5月22日的資訊。
+							</li>
+						</ul>
+						<ul class="l-gridWrap -col02 p-linkWrap">
+							<li class="elem"><a href="#coinlocke01" class="link -btn -line">尺寸和使用費用基準</a></li>
+							<li class="elem"><a href="#coinlocke02" class="link -btn -line">投幣式置物櫃設置個數</a></li>
+						</ul>
+					</section>
+					<section id="coinlocke01">
+						<h3 class=" c-title_sM -bgBlue -left">
+							投幣式置物櫃的尺寸和使用費用的基準
+						</h3>
+						<p class="c-text">
+							金額因投幣式置物櫃的大小而異。
+						</p>
+						<ul class="p-listWrap -asterisk">
+							<li>
+							<!--（）內為「智慧置物櫃」的費用。-->
+								（）內為「智慧置物櫃」的費用。
+							</li>
+						</ul>
+						<div class="tableWrap tblScroll01">
+							<table class="tableColumn01 indication">
+								<thead>
+									<tr>
+										<th style="width : 16.5%" class="wSize-S">類別</th>
+										<th style="width : 16.5%">特大</th>
+										<th style="width : 16.5%">大</th>
+										<th style="width : 16.5%">中</th>
+										<th style="width : 16.5%">小</th>
+										<th style="width : 16.5%">
+											冷藏<br>
+											<span style="font-weight:normal;font-size : 90%">
+											*僅限智慧置物櫃
+											</span>
+										</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<th class="middle">尺寸<br>(mm)</th>
+										<td class="size" style="text-align : center;">
+											<p class="size01" style="display : inline-block;text-align : left">
+											<span class="blue">●</span>高度<br>
+											1,020~1,135<br>
+											<span class="green">●</span>寬度<br>
+											246~360<br>
+											<span class="red">●</span>進深<br>
+											575~645<br>
+											</p>
+											<div class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/coinlocker/images/img_index01.png" alt=""></p>
+										</td>
+										<td class="size" style="text-align : center;">
+											<p class="size01" style="display : inline-block;text-align : left">
+											<span class="blue">●</span>高度<br>
+											640~868<br>
+											<span class="green">●</span>寬度<br>
+											330~360<br>
+											<span class="red">●</span>進深<br>
+											425~645<br>
+											</p>
+											<div class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/coinlocker/images/img_index02.png" alt=""></p>
+										</td>
+										<td class="size" style="text-align : center;">
+											<p class="size01" style="display : inline-block;text-align : left">
+											<span class="blue">●</span>高度<br>
+											405~567<br>
+											<span class="green">●</span>寬度<br>
+											246~360<br>
+											<span class="red">●</span>進深<br>
+											425~645<br>
+											</p>
+											<div class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/coinlocker/images/img_index03.png" alt=""></p>
+										</td>
+										<td class="size" style="text-align : center;">
+											<p class="size01" style="display : inline-block;text-align : left">
+											<span class="blue">●</span>高度<br>
+											260~326<br>
+											<span class="green">●</span>寬度<br>
+											335~360<br>
+											<span class="red">●</span>進深<br>
+											425~645<br>
+											</p>
+											<div class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/coinlocker/images/img_index04.png" alt=""></div>
+										</td>
+										<td class="size" style="text-align : center;">
+											<p class="size01" style="display : inline-block;text-align : left">
+											<span class="blue">●</span>高度<br>
+											273<br>
+											<span class="green">●</span>寬度<br>
+											540<br>
+											<span class="red">●</span>進深<br>
+											470<br>
+											</p>
+											<div class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/coinlocker/images/img_index04.png" alt=""></div>
+										</td>
+									</tr>
+									<tr class="price">
+										<th class="middle">費用</th>
+										<td class="center middle">800-1,000日圓</td>
+										<td class="center middle">600-900日圓<br>(2,800日圓)</td>
+										<td class="center middle">400-700日圓<br>(2,300日圓)</td>
+										<td class="center middle">400-600日圓<br>(1,900日圓)</td>
+										<td class="center middle">
+											400日圓<br>但是，每2小時會增加費用<br>（最高：1,200日圓）
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<section>
+							<header>
+								<h4>
+									所謂智慧置物櫃
+								</h4>
+							</header>
+							<div>
+								<p>
+智慧置物櫃是指利用網路通訊，可以非現金支付方式來使用的置物櫃，除了寄存行李外，還可用於配送服務等多種用途。<br>
+您可以在14:00之前寄存行李，在觸控螢幕從大阪市內的約160家飯店中進行選擇，並使用交通類IC卡結帳，行李將於當天傍晚之前送達您指定的住宿地點，是一項非現金支付的服務。（不提供冷藏置物櫃物品配送至飯店的服務）
+								</p>
+							</div>
+						</section>
+					</section>
+					<section id="coinlocke02">
+						<h3 class="c-title_sM -bgBlue -left">
+							主要車站的投幣式置物櫃設置個數
+						</h3>
+						<ul class="p-listWrap -dot c-text">
+							<li>
+								關於下列以外的車站，可在<a href="<?php echo $pathStr; ?>foreign/chinese-han/about/ekikensaku/">各站的車站資訊網頁</a>確認有無投幣式置物櫃。
+							</li>
+							<li>
+								根據投幣式置物櫃的使用情況，有時可能無法使用。
+							</li>
+							<li>
+							<!--使用時需要硬幣，但是有些地方未設置兌幣機。-->
+								除智慧置物櫃外，投幣式置物櫃使用時需要硬幣，但是有些地方未設置兌幣機。
+							</li>
+						</ul>
+						<ul class="p-listWrap -asterisk">
+							<li>（）內為智慧置物櫃的個數。</li>
+							<li>冷藏僅限智慧置物櫃。</li>
+						</ul>
+						<div class="tableWrap tblScroll01">
+							<table class="tableColumn01 number p-linkWrap">
+								<tbody>
+									<tr>
+							<th>站名</th>
+							<th>車站編號</th>
+							<th>站名</th>
+							<th>車站編號</th>
+						</tr>
+						<tr>
+							<td><a href="#a01" class="link -txt -ancer -goAncer">大阪難波</a></td>
+							<td><span class="tag c22">A01</span></td>
+							<td><a href="#a02" class="link -txt -ancer -goAncer">近鐵日本橋</a></td>
+							<td><span class="tag c22">A02</span></td>
+						</tr>
+						<tr>
+							<td><a href="#a03" class="link -txt -ancer -goAncer">大阪上本町</a></td>
+							<td><span class="tag c22">A03</span><span class="tag d43">D03</span></td>
+							<td><a href="#a04" class="link -txt -ancer -goAncer">鶴橋</a></td>
+							<td><span class="tag c22">A04</span><span class="tag d43">D04</span></td>
+						</tr>
+						<tr>
+							<td><a href="#a06" class="link -txt -ancer -goAncer">布施</a></td>
+							<td><span class="tag c22">A06</span><span class="tag d43">D06</span></td>
+							<td><a href="#a12" class="link -txt -ancer -goAncer">東花園</a></td>
+							<td><span class="tag c22">A12</span></td>
+						</tr>
+						<tr>
+							<td><a href="#a17" class="link -txt -ancer -goAncer">生駒</a></td>
+							<td><span class="tag c22">A17</span><span class="tag fc3">C27</span><br class="tag spOnly"><span class="tag c22 num03">G17</span></td>
+							<td><a href="#a20" class="link -txt -ancer -goAncer">學園前</a></td>
+							<td><span class="tag c22">A20</span></td>
+						</tr>
+						<tr>
+							<td><a href="#a26" class="link -txt -ancer -goAncer">大和西大寺</a></td>
+							<td><span class="tag c22">A26</span><span class="tag e7a">B26</span></td>
+							<td><a href="#a28" class="link -txt -ancer -goAncer">近鐵奈良</a></td>
+							<td><span class="tag c22">A28</span></td>
+						</tr>
+						<tr>
+							<td><a href="#b01" class="link -txt -ancer -goAncer">京都</a></td>
+							<td><span class="tag e7a">B01</span></td>
+							<td><a href="#b07" class="link -txt -ancer -goAncer">近鐵丹波橋</a></td>
+							<td><span class="tag e7a">B07</span></td>
+						</tr>
+						<tr>
+							<td><a href="#b24" class="link -txt -ancer -goAncer">高之原</a></td>
+							<td><span class="tag e7a">B24</span></td>
+							<td><a href="#b28" class="link -txt -ancer -goAncer">西之京</a></td>
+							<td><span class="tag e7a">B28</span></td>
+						</tr>
+						<tr>
+							<td><a href="#b39" class="link -txt -ancer -goAncer">大和八木</a></td>
+							<td><span class="tag e7a">B39</span><span class="tag d43">D39</span></td>
+							<td><a href="#b42" class="link -txt -ancer -goAncer">橿原神宮前</a></td>
+							<td><span class="tag e7a">B42</span><span class="tag f00">F42</span></td>
+						</tr>
+						<tr>
+							<td><a href="#d25" class="link -txt -ancer -goAncer">大和高田</a></td>
+							<td><span class="tag d43">D25</span></td>
+							<td><a href="#d45" class="link -txt -ancer -goAncer">榛原</a></td>
+							<td><span class="tag d43">D45</span></td>
+						</tr>
+						<tr>
+							<td><a href="#d48" class="link -txt -ancer -goAncer">赤目口</a></td>
+							<td><span class="tag d43">D48</span></td>
+							<td><a href="#d49" class="link -txt -ancer -goAncer">名張</a></td>
+							<td><span class="tag d43">D49</span></td>
+						</tr>
+						<tr>
+							<td><a href="#d50" class="link -txt -ancer -goAncer">桔梗丘</a></td>
+							<td><span class="tag d43">D50</span></td>
+<!--
+							<td><a href="#d57" class="link -txt -ancer -goAncer">榊原溫泉口</a></td>
+							<td><span class="tag d43">D57</span></td>
+-->
+							<td><a href="#e01" class="link -txt -ancer -goAncer">近鐵名古屋</a></td>
+							<td><span class="tag b3d">E01</span></td>
+						</tr>
+						<tr>
+							<td><a href="#e13" class="link -txt -ancer -goAncer">桑名</a></td>
+							<td><span class="tag b3d">E13</span></td>
+							<td><a href="#e21" class="link -txt -ancer -goAncer">近鐵四日市</a></td>
+							<td><span class="tag b3d">E21</span><span class="tag b3d">K21</span></td>
+						</tr>
+						<tr>
+							<td><a href="#e31" class="link -txt -ancer -goAncer">白子</a></td>
+							<td><span class="tag b3d">E31</span></td>
+							<td><a href="#e39" class="link -txt -ancer -goAncer">津</a></td>
+							<td><span class="tag b3d">E39</span></td>
+						</tr>
+						<tr>
+							<td><a href="#e42" class="link -txt -ancer -goAncer">久居</a></td>
+							<td><span class="tag b3d">E42</span></td>
+							<td class="pd08"><a href="#f01" class="link -txt -ancer -goAncer">大阪<br class="spOnly">阿部野橋</a></td>
+							<td><span class="tag f00">F01</span></td>
+						</tr>
+						<tr>
+							<td><a href="#f16" class="link -txt -ancer -goAncer">古市</a></td>
+							<td><span class="tag f00">F16</span><span class="tag f00">O16</span></td>
+							<td><a href="#f23" class="link -txt -ancer -goAncer">尺土</a></td>
+							<td><span class="tag f00">F23</span><span class="tag f00">P23</span></td>
+									</tr>
+						<tr>
+							<td><a href="#f24" class="link -txt -ancer -goAncer">高田市</a></td>
+							<td><span class="tag f00">F24</span></td>
+							<td><a href="#f44" class="link -txt -ancer -goAncer">飛鳥</a></td>
+							<td><span class="tag f00">F44</span></td>
+						</tr>
+						<tr>
+							<td><a href="#f52" class="link -txt -ancer -goAncer">下市口</a></td>
+							<td><span class="tag f00">F52</span></td>
+							<td><a href="#f57" class="link -txt -ancer -goAncer">吉野</a></td>
+							<td><span class="tag f00">F57</span></td>
+						</tr>
+						<tr>
+							<td><a href="#m64" class="link -txt -ancer -goAncer">松阪</a></td>
+							<td><span class="tag b1b">M64</span></td>
+							<td><a href="#m73" class="link -txt -ancer -goAncer">伊勢市</a></td>
+							<td><span class="tag b1b">M73</span></td>
+						</tr>
+						<tr>
+							<td><a href="#m74" class="link -txt -ancer -goAncer">宇治山田</a></td>
+							<td><span class="tag b1b">M74</span></td>
+							<td><a href="#m75" class="link -txt -ancer -goAncer">五十鈴川</a></td>
+							<td><span class="tag b1b">M75</span></td>
+						</tr>
+						<tr>
+							<td><a href="#m78" class="link -txt -ancer -goAncer">鳥羽</a></td>
+							<td><span class="tag b1b">M78</span></td>
+							<td><a href="#m91" class="link -txt -ancer -goAncer">鵜方</a></td>
+							<td><span class="tag b1b">M91</span></td>
+						</tr>
+						<tr>
+							<td><a href="#m93" class="link -txt -ancer -goAncer">賢島</a></td>
+							<td><span class="tag b1b">M93</span></td>
+							<td><br></td>
+							<td><br></td>
+						</tr>
+								</tbody>
+							</table>
+						</div>
+						<div class="tableWrap">
+							<ul class="stationArea">
+								<li class="station01" id="a01">
+									<h4 class="c-title_sS -left -cBlk">大阪難波<span class="tag c22">A01</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>1</td>
+											<td>118</td>
+											<td>18</td>
+											<td>82</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/namba.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a02">
+									<h4 class="c-title_sS -left -cBlk">近鐵日本橋<span class="tag c22">A02</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+											<th>冷藏</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>14</td>
+											<td>51(7)</td>
+											<td>19(6)</td>
+											<td>32(4)</td>
+											<td>4</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a03">
+									<h4 class="c-title_sS -left -cBlk">大阪上本町<span class="tag c22">A03</span><span class="tag d43">D03</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+											<th>冷藏</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>6</td>
+											<td>24(10)</td>
+											<td>34(8)</td>
+											<td>200(10)</td>
+											<td>4</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/uehommachi.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a04">
+									<h4 class="c-title_sS -left -cBlk">鶴橋<span class="tag c22">A04</span><span class="tag d43">D04</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>3</td>
+											<td>11</td>
+											<td>12</td>
+											<td>19</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/tsuruhashi.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a06">
+									<h4 class="c-title_sS -left -cBlk">布施<span class="tag c22">A06</span><span class="tag d43">D06</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>2</td>
+											<td>10</td>
+											<td>8</td>
+											<td>85</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a12">
+									<h4 class="c-title_sS -left -cBlk">東花園<span class="tag c22">A12</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>2</td>
+											<td>4</td>
+											<td>14</td>
+											<td>55</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a17">
+									<h4 class="c-title_sS -left -cBlk">生駒<span class="tag c22">A17</span><span class="tag fc3">C27</span><span class="tag c22">G17</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>5</td>
+											<td>7</td>
+											<td>25</td>
+											<td>48</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a20">
+									<h4 class="c-title_sS -left -cBlk">學園前<span class="tag c22">A20</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>1</td>
+											<td>10</td>
+											<td>5</td>
+											<td>54</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a26">
+									<h4 class="c-title_sS -left -cBlk">大和西大寺<span class="tag c22">A26</span><span class="tag e7a">B26</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>1</td>
+											<td>14</td>
+											<td>18</td>
+											<td>49</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/yamato_saidaiji.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a28">
+									<h4 class="c-title_sS -left -cBlk">近鐵奈良<span class="tag c22">A28</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>65</td>
+											<td>254</td>
+											<td>107</td>
+											<td>163</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/nara.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="b01">
+									<h4 class="c-title_sS -left -cBlk">京都<span class="tag e7a">B01</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>10</td>
+											<td>12</td>
+											<td>23</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/kyoto.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="b07">
+									<h4 class="c-title_sS -left -cBlk">近鐵丹波橋<span class="tag e7a">B07</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>0</td>
+											<td>3</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="b24">
+									<h4 class="c-title_sS -left -cBlk">高之原<span class="tag e7a">B24</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>0</td>
+											<td>3</td>
+											<td>24</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="b28">
+									<h4 class="c-title_sS -left -cBlk">西之京<span class="tag e7a">B28</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>4</td>
+											<td>4</td>
+											<td>20</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="b39">
+									<h4 class="c-title_sS -left -cBlk">大和八木<span class="tag e7a">B39</span><span class="tag d43">D39</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>4</td>
+											<td>15</td>
+											<td>34</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/yamato_yagi.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="b42">
+									<h4 class="c-title_sS -left -cBlk">橿原神宮前<span class="tag e7a">B42</span><span class="tag f00">F42</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>1</td>
+											<td>10</td>
+											<td>19</td>
+											<td>80</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/kashiharajingumae.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="d25">
+									<h4 class="c-title_sS -left -cBlk">大和高田<span class="tag d43">D25</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>1</td>
+											<td>0</td>
+											<td>7</td>
+											<td>21</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="d45">
+									<h4 class="c-title_sS -left -cBlk">榛原<span class="tag d43">D45</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>1</td>
+											<td>2</td>
+											<td>5</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="d48">
+									<h4 class="c-title_sS -left -cBlk">赤目口<span class="tag d43">D48</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>2</td>
+											<td>3</td>
+											<td>10</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="d49">
+									<h4 class="c-title_sS -left -cBlk">名張<span class="tag d43">D49</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>1</td>
+											<td>2</td>
+											<td>7</td>
+											<td>16</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="d50">
+									<h4 class="c-title_sS -left -cBlk">桔梗丘<span class="tag d43">D50</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>0</td>
+											<td>3</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+<!--
+								<li class="station01" id="d57">
+									<h4 class="c-title_sS -left -cBlk">榊原溫泉口<span class="tag d43">D57</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>0</td>
+											<td>3</td>
+											<td>20</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+-->
+								<li class="station01" id="e01">
+									<h4 class="c-title_sS -left -cBlk">近鐵名古屋<span class="tag b3d">E01</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>49</td>
+											<td>27</td>
+											<td>77</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/nagoya.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="e13">
+									<h4 class="c-title_sS -left -cBlk">桑名<span class="tag b3d">E13</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>2</td>
+											<td>11</td>
+											<td>27</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="e21">
+									<h4 class="c-title_sS -left -cBlk">近鐵四日市<span class="tag b3d">E21</span><span class="tag b3d">K21</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>2</td>
+											<td>14</td>
+											<td>17</td>
+											<td>95</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="e31">
+									<h4 class="c-title_sS -left -cBlk">白子<span class="tag b3d">E31</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>0</td>
+											<td>3</td>
+											<td>10</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/shiroko.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="e39">
+									<h4 class="c-title_sS -left -cBlk">津<span class="tag b3d">E39</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>6</td>
+											<td>15</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="e42">
+									<h4 class="c-title_sS -left -cBlk">久居<span class="tag b3d">E42</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>1</td>
+											<td>4</td>
+											<td>11</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f01">
+									<h4 class="c-title_sS -left -cBlk">大阪阿部野橋<span class="tag f00">F01</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>9</td>
+											<td>33</td>
+											<td>55</td>
+											<td>193</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/abenobashi.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f16">
+									<h4 class="c-title_sS -left -cBlk">古市<span class="tag f00">F16</span><span class="tag f00">O16</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>2</td>
+											<td>3</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f23">
+									<h4 class="c-title_sS -left -cBlk">尺土<span class="tag f00">F23</span><span class="tag f00">P23</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>1</td>
+											<td>0</td>
+											<td>1</td>
+											<td>10</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f24">
+									<h4 class="c-title_sS -left -cBlk">高田市<span class="tag f00">F24</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>0</td>
+											<td>3</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f44">
+									<h4 class="c-title_sS -left -cBlk">飛鳥<span class="tag f00">F44</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>1</td>
+											<td>4</td>
+											<td>1</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f52">
+									<h4 class="c-title_sS -left -cBlk">下市口<span class="tag f00">F52</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>2</td>
+											<td>0</td>
+											<td>5</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f57">
+									<h4 class="c-title_sS -left -cBlk">吉野<span class="tag f00">F57</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>2</td>
+											<td>0</td>
+											<td>5</td>
+											<td>18</td>
+										</tr>
+									</table>
+									<p style="text-aling : center;margin-top : 10px;">
+									（僅於櫻花季期間增設）
+									</p>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>7</td>
+											<td>15</td>
+											<td>20</td>
+											<td>39</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/yoshino.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m64">
+									<h4 class="c-title_sS -left -cBlk">松阪<span class="tag b1b">M64</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>2</td>
+											<td>6</td>
+											<td>10</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m73">
+									<h4 class="c-title_sS -left -cBlk">伊勢市<span class="tag b1b">M73</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>6</td>
+											<td>12</td>
+											<td>10</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m74">
+									<h4 class="c-title_sS -left -cBlk">宇治山田<span class="tag b1b">M74</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>11</td>
+											<td>47</td>
+											<td>36</td>
+											<td>151</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/ujiyamada.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m75">
+									<h4 class="c-title_sS -left -cBlk">五十鈴川<span class="tag b1b">M75</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>28</td>
+											<td>12</td>
+											<td>10</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m78">
+									<h4 class="c-title_sS -left -cBlk">鳥羽<span class="tag b1b">M78</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>5</td>
+											<td>56</td>
+											<td>79</td>
+											<td>88</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/toba.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m91">
+									<h4 class="c-title_sS -left -cBlk">鵜方<span class="tag b1b">M91</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>0</td>
+											<td>25</td>
+											<td>14</td>
+											<td>14</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m93">
+									<h4 class="c-title_sS -left -cBlk">賢島<span class="tag b1b">M93</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>尺寸</th>
+											<th>特大</th>
+											<th>大</th>
+											<th>中</th>
+											<th>小</th>
+										</tr>
+										<tr>
+											<th>個數</th>
+											<td>3</td>
+											<td>14</td>
+											<td>19</td>
+											<td>53</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/kashikojima.html" class="link -txt">站內地圖</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">返回車站一覽表</a></li>
+									</ul>
+								</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/" class="link -txt">首頁</a></li>
+				<li>主要車站的投幣式置物櫃尺寸、個數</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(window).on("load", function () {
+			$(".c-picBox").heightLine();
+			$(".station01 tr >*").heightLine();
+		});
+	</script>
+</body>
+</html>

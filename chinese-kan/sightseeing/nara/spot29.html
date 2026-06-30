@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>茶道体验 | 观光景点 奈良 | 近铁电车</title>
+	<meta name="description" content="可能没有比茶道高手遵照有渊源的仪式，款待您享用抹茶的「茶会」更像日本的体验了。而且，要参加茶会，再也没有比茶室数量多，以细腻味美的日式点心而自豪地日本古都奈良更合适的地方了。有的设施还用英文为游客仔细地解说茶道的礼节，因此游客也能放心参加。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊势志摩）,名古屋,观光,近铁,近铁电车">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">奈良</p>
+								<p class="category">体验</p>
+								<h1 class="c-title_sXL">茶道体验</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nara/spot29/images/spot29_pic01.png" alt=""></figure>
+							<div class="c-lead">
+								<p>可能没有比茶道高手遵照有渊源的仪式，款待您享用抹茶的「茶会」更像日本的体验了。而且，要参加茶会，再也没有比茶室数量多，以细腻味美的日式点心而自豪地日本古都奈良更合适的地方了。有的设施还用英文为游客仔细地解说茶道的礼节，因此游客也能放心参加。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">图片库</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot29/images/spot29_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot29/images/spot29_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot29/images/spot29_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot29/images/spot29_pic04.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_spot_fom_nara.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/">首页</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/">观光景点</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/nara/">奈良</a></li>
+				<li>茶道体验</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-zh-cn.html'); ?>
+</body>
+</html>

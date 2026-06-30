@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>สามารถดูคำถามที่พบบ่อยและคำตอบได้ที่นี่ | รถไฟฟ้าคินเท็ตสึ</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="th typeBasic -other faq">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">สามารถดูคำถามที่พบบ่อยและคำตอบได้ที่นี่</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<p class="c-text"> ขอต้อนรับเข้าสู่เว็บไซต์ KINTETSU RAILWAY<br>
+							  ในหน้าเว็บไซต์นี้จะมีการแนะนำและอัพเดทคำถามข้อสงสัยต่างๆ เช่น ตั๋ว KINTETSU RAIL PASS , วิธีการซื้อตั๋วรถด่วนพิเศษ,<br>
+							   วิธีการใช้บริการรถไฟฟ้า และข้อมูลอื่นๆที่ได้รับจากทุกท่านในรูปแบบถาม-ตอบ （FAQ） เพื่อให้ทุกท่านได้รับทราบ </p>
+					</section>
+					<section>
+						<div class="p-accordionArea01">
+							<h2 class="accoTitle">เกี่ยวกับการใช้บริการรถไฟ</h2>
+							<div class="accoCont">
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">
+											มีการแบ่งเกณฑ์อายุระหว่างเด็กกับผู้ใหญ่อย่างไร
+										</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">
+■ผู้ใหญ่ : ผู้ที่มีอายุ 12 ปีขึ้นไป (นักเรียนชั้นมัธยมศึกษาตอนต้น)<br>
+■เด็ก : ผู้ที่มีอายุ 6-11 ปี (นักเรียนชั้นประถมศึกษา)<br>
+　ค่าโดยสาร / ค่าธรรมเนียมของเด็กจะมีราคาเป็นครึ่งหนึ่งของผู้ใหญ่ โดยจำนวนเศษที่มีถึง 10 เยนจะถูกปัดขึ้นเป็นหน่วย 10 เยน<br>
+■เด็กเล็กและเด็กทารก :<br>
+　ผู้ที่มีอายุต่ำกว่า 6 ปีไม่ต้องเสียค่าโดยสาร แต่เด็กอายุในเกณฑ์นี้จำเป็นต้องใช้ตั๋วเพื่อขึ้นรถในกรณีดังต่อไปนี้<br>
+・เด็กเล็ก (อายุ 1-5 ปี)<br>
+　1.กรณีที่เด็กเล็กขึ้นรถไฟคนเดียว<br>
+　2.กรณีที่มีเด็กเล็กเกิน 2 คน เดินทางไปกับผู้ใหญ่หรือเด็ก (อายุ 6-11 ปี) อีก 1 คน <br>
+　 (หากเด็กเล็กมีจำนวน 3 คนขึ้นไป จำเป็นต้องใช้ตั๋วเพื่อขึ้นรถ)<br>
+　3.กรณีที่มีเด็กเล็กเดินทางไปกับผู้โดยสารที่เป็นหมู่คณะ (เด็กเล็กผู้นั้นรวมอยู่ในหมู่คณะที่ได้รับการลดราคาตั๋ว)<br>
+・กรณีที่เด็กเล็กกับเด็กทารก (อายุต่ำกว่า 1 ปี)<br>
+　นั่งที่นั่งเป็น 1 ที่ในรถด่วนพิเศษ เด็กผู้นั้นจำเป็นต้องใช้ตั๋วโดยสารและตั๋วรถด่วนพิเศษเพื่อขึ้นรถ
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">
+											เด็กอายุกี่ขวบขึ้นไปที่ต้องมีตั๋วโดยสารและตั๋วรถด่วนพิเศษเพื่อขึ้นรถ
+										</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">
+											เด็กที่มีอายุ 6 ปีขึ้นไป ต้องใช้ตั๋วรถด่วนพิเศษ<br>
+											 หากเป็นเด็กทารก (อายุไม่เกิน 1 ขวบ) หรือเด็กเล็ก (อายุ 1 ขวบจนถึงอายุไม่เกิน 6 ขวบ) <br>
+											  ที่จะเดินทางด้วยรถด่วนพิเศษโดยนั่งแยกเป็น 1 ที่ เด็กผู้นั้นจะต้องมีตั๋วโดยสารและตั๋วรถด่วนพิเศษเป็นของตัวเองเพื่อขึ้นรถด้วย <br> แต่หากผู้ที่พามาจะให้เด็กนั่งบนตัก (ไม่ได้ให้เด็กนั่งแยกอีกที่นั่ง) เด็กผู้นั้นไม่จำเป็นต้องมีตั๋วโดยสารและตั๋วรถด่วนพิเศษ 
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">
+											นำเอาจักรยานเข้าไปภายในรถไฟได้หรือไม่
+										</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">
+											หากแยกชิ้นส่วนหรือเก็บทับซ้อนกันและใส่เอาไว้ในถุงเก็บเฉพาะ ท่านสามารถนำเอาเข้าไปภายในรถไฟได้โดยที่ไม่ต้องเสียค่าธรรมเนียม แต่ในกรณีที่เจ้าหน้าที่เกรงว่าอาจเป็นอุปสรรคในการขนส่ง เช่น กรณีที่รถไฟมีผู้โดยสารอยู่หนาแน่น เจ้าหน้าที่อาจปฏิเสธไม่ให้นำเอาเข้าไปภายในรถไฟ<br>
+											 [หมายเหตุ]<br>
+											  สัมภาระที่ผู้โดยสารสามารถนำเอาเข้าไปภายในรถไฟได้มีดังต่อไปนี้<br>
+											   ในกรณีที่เจ้าหน้าที่เกรงว่าอาจเป็นอุปสรรคในการขนส่ง เช่น กรณีที่รถไฟมีผู้โดยสารอยู่หนาแน่น เจ้าหน้าที่อาจปฏิเสธไม่ให้นำเอาเข้าไปภายในรถไฟ
+										</p>
+										<h3 class="c-title_sS -cBlk -left"> สัมภาระที่ไม่คิดค่าธรรมเนียม</h3>
+										<h4 class="c-title_sS -cBlk -left -decDot">สิ่งของที่ผู้โดยสารถือติดตัวเอาไว้ได้ โดยต้องมีขนาด (ความยาว+ความสูง+ความกว้าง) ไม่เกิน 250 ซม.,<br> มีน้ำหนักไม่เกิน 30 กก. (จำกัดถึง 2 ชิ้น) และมีความยาวไม่เกิน 2 เมตร</h4>
+										<ul class="p-listWrap -dot">
+											<li>
+												หากเป็นจักรยานต้องแยกชิ้นส่วนหรือเก็บทับซ้อนกันและใส่เอาไว้ในถุงเก็บเฉพาะเท่านั้น
+											</li>
+											<li>
+												หากเป็นอุปกรณ์กีฬาที่มีขนาดเกินข้อจำกัดของสัมภาระที่ไม่คิดค่าธรรมเนียม กรุณาสอบถามเจ้าหน้าที่
+											</li>
+										</ul>
+										<br>
+										<h4 class="c-title_sS -cBlk -left -decDot">หากเป็นสิ่งของและสัตว์เลี้ยงดังต่อไปนี้ก็ไม่มีการคิดค่าธรรมเนียมเช่นเดียวกัน</h4>
+										<ul class="p-listWrap -dot">
+											<li>รถเข็น (ยกเว้นรถเข็นไฟฟ้าขนาดใหญ่แบบ 3 ล้อหรือ 4 ล้อ)
+											</li>
+											<li>สุนัขนำทางผู้พิการทางสายตา, สุนัขช่วยเหลือผู้พิการทางการได้ยิน และสุนัขช่วยเหลือผู้พิการทางร่างกาย (เฉพาะสุนัขที่ได้รับการรับรองตามกฎหมายเท่านั้น, หากเป็นสุนัขนำทางผู้พิการทางสายตา กรุณาพกใบผู้ใช้ติดตัวมาด้วย ส่วนสุนัขช่วยเหลือผู้พิการทางการได้ยินและสุนัขช่วยเหลือผู้พิการทางร่างกาย กรุณาพกใบรับรองมาด้วย)
+											</li>
+										</ul>
+										<br>
+										<h3 class="c-title_sS -cBlk -left">สัมภาระที่คิดค่าธรรมเนียม</h3>
+										<h4 class="c-title_sS -cBlk -left -decDot">หากนำเอาสัตว์เลี้ยงที่มีขนาดเล็ก เช่น สุนัขขนาดเล็ก แมว หรือนกพิราบ ฯลฯ เข้าไปภายในรถไฟ กรุณาชำระค่าธรรมเนียมสัมภาระ (ภาชนะบรรจุสัตว์เลี้ยง 1 ชิ้นคิด 290 เยน) พร้อมกับปฏิบัติตามกฎระเบียบดังต่อไปนี้</h4>
+										<ul class="p-listWrap -dot">
+											<li>ไม่สามารถนำเอาสัตว์ป่าหรืองูเข้าไปภายในรถไฟได้</li>
+											<li>นำสัตว์เลี้ยงใส่ในภาชนะบรรจุที่มีขนาด (ความยาว+ความสูง+ความกว้าง) ประมาณ 90 ซม. และมีความยาวไม่เกิน 70 ซม.</li>
+											<li>น้ำหนักของภาชนะในตอนที่บรรจุสัตว์เลี้ยงเข้าไปต้องไม่เกิน 10 กก.</li>
+											<li>ต้องไม่สร้างความรบกวนหรือภัยอันตรายต่อผู้โดยสารคนอื่นๆ</li>
+										</ul>
+										<br>
+										<h3 class="c-title_sS -cBlk -left">สัมภาระที่ไม่อนุญาตให้นำเอาเข้าไปภายในรถไฟ</h3>
+										<p class="c-text">ท่านไม่สามารถนำเอาสัมภาระดังต่อไปนี้เข้าไปภายในรถไฟได้<br>
+											 [1] สิ่งของที่อาจเป็นอันตรายต่อผู้โดยสารคนอื่นๆ เช่น วัตถุอันตราย เป็นต้น<br>
+											 [2] สัตว์ (ยกเว้นสัตว์เลี้ยงที่มีขนาดเล็กตามที่มีระบุไว้ในหัวข้อสัมภาระที่คิดค่าธรรมเนียม)<br>
+											 [3] สิ่งของที่อาจสร้างความรบกวนต่อผู้โดยสารคนอื่นๆ เช่น ของสกปรก, ของที่มีกลิ่นเหม็น เป็นต้น<br>
+											 [4] สิ่งของที่อาจทำให้รถไฟเสียหาย<br>
+											 [5] สิ่งของอื่นๆตามที่บริษัทคินเท็ตสึได้กำหนดไว้ </p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">
+											นำเอาสัตว์เลี้ยงเข้าไปภายในรถไฟได้หรือไม่
+										</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">
+											หากนำเอาสัตว์เลี้ยงที่มีขนาดเล็ก เช่น สุนัขขนาดเล็ก แมว หรือนกพิราบ ฯลฯ เข้าไปภายในรถไฟ กรุณาชำระค่าธรรมเนียมสัมภาระ (ภาชนะบรรจุสัตว์เลี้ยง 1 ชิ้นคิด 290 เยน) พร้อมกับปฏิบัติตามกฎระเบียบดังต่อไปนี้
+										</p>
+										<ul class="p-listWrap -dot">
+											<li>ไม่สามารถนำเอาสัตว์ป่าหรืองูเข้าไปภายในรถไฟได้</li>
+											<li>นำสัตว์เลี้ยงใส่ในภาชนะบรรจุที่มีขนาด (ความยาว+ความสูง+ความกว้าง) ประมาณ 90 ซม. และมีความยาวไม่เกิน 70 ซม.</li>
+											<li>น้ำหนักของภาชนะในตอนที่บรรจุสัตว์เลี้ยงเข้าไปต้องไม่เกิน 10 กก.</li>
+											<li>ต้องไม่สร้างความรบกวนหรือภัยอันตรายต่อผู้โดยสารคนอื่นๆ </li>
+										</ul>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">
+											สามารถค้นหาเวลาออกรถและเส้นทางการเดินรถได้หรือไม่
+										</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">
+											กรุณาตรวจสอบโดยค้นหาเส้นทางเดินรถ / ค่าโดยสารจากที่นี่ (มีข้อมูลเฉพาะภาษาอังกฤษเท่านั้น)</p>
+										<p class="p-linkWrap">
+											<a href="https://eki.kintetsu.co.jp/english/N1" target="_blank" class="link -txt -other">ค้นหา (สำหรับผู้ใช้คอมพิวเตอร์)</a>
+										</p>
+										<p class="p-linkWrap">
+											<a href="https://eki.kintetsu.co.jp/english/sp/N1" target="_blank" class="link -txt -other">ค้นหา (สำหรับผู้ใช้สมาร์ทโฟน)</a></p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">
+											สามารถค้นหาค่าโดยสาร / ค่าธรรมเนียมได้หรือไม่
+										</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">
+											กรุณาตรวจสอบโดยค้นหาเส้นทางเดินรถ / ค่าโดยสารจากที่นี่ (มีข้อมูลเฉพาะภาษาอังกฤษเท่านั้น)
+										</p>
+										<p class="p-linkWrap"><a href="https://eki.kintetsu.co.jp/english/N1" target="_blank" class="link -txt -other">ค้นหา (สำหรับผู้ใช้คอมพิวเตอร์)</a></p>
+										<p class="p-linkWrap"><a href="https://eki.kintetsu.co.jp/english/sp/N1" target="_blank" class="link -txt -other">ค้นหา (สำหรับผู้ใช้สมาร์ทโฟน)</a></p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">
+											สามารถค้นหาตารางเวลารถไฟในแต่ละสถานีได้หรือไม่
+										</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">
+											กรุณาตรวจสอบตารางเวลารถไฟในแต่ละสถานีจากที่นี่ (มีข้อมูลเฉพาะภาษาอังกฤษเท่านั้น)
+										</p>
+										<p class="p-linkWrap"><a href="https://eki.kintetsu.co.jp/english/T1" target="_blank" class="link -txt -other">ค้นหา (สำหรับผู้ใช้คอมพิวเตอร์)</a></p>
+										<p class="p-linkWrap"><a href="https://eki.kintetsu.co.jp/english/sp/T1" target="_blank" class="link -txt -other">ค้นหา (สำหรับผู้ใช้สมาร์ทโฟน)</a></p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">
+											ดูป้ายบอกสถานีปลายทางอย่างไร
+										</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">
+											ป้ายบอกสถานีปลายทางมี 2 ประเภท คือป้ายที่ติดตั้งอยู่บริเวณช่องตรวจตั๋วและป้ายที่ติดตั้งอยู่ในชานชาลา ป้ายทั้งสองประเภทนี้มีการแสดงข้อมูลแตกต่างกัน ซึ่งข้อมูลหลักๆมีดังต่อไปนี้ (มีข้อมูลเฉพาะภาษาอังกฤษเท่านั้น)<br>
+											 ป้ายที่ติดตั้งอยู่บริเวณช่องตรวจตั๋ว : เวลาออกรถ, ประเภทรถไฟ, สถานีปลายทาง, หมายเลขชานชาลา, สถานีที่จอด<br>
+											 ป้ายที่ติดตั้งอยู่ในชานชาลา : เวลาออกรถ, ประเภทรถไฟ, สถานีปลายทาง, สถานีที่จอด
+										</p>
+										<p class="p-linkWrap"><a href="../../thai/about/howto/howto.html#cnt2" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+									</div>
+									<!-- ここまで -->
+								</div>
+							</div>
+						</div>
+						<div class="p-accordionArea01">
+							<h2 class="accoTitle">KINTETSU RAIL PASS</h2>
+							<div class="accoCont">
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">ตั๋ว KINTETSU RAIL PASS เป็นตั๋วแบบใด</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ตั๋ว KINTETSU RAIL PASS เป็นตั๋วโดยสารราคาประหยัดสำหรับนักท่องเที่ยวที่เดินทางมายังประเทศญี่ปุ่นเพื่อการท่องเที่ยวและได้รับสถานภาพการเข้าเมืองแบบ "พำนักระยะสั้น" ตามที่กฎหมายตรวจคนเข้าเมืองของประเทศญี่ปุ่นกำหนดไว้
+										</p>
+										<p class="p-linkWrap"><a href="../ticket/" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">ตั๋ว KINTETSU RAIL PASS มีกี่ประเภท</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">มีหลายประเภท ตั๋ว KINTETSU RAIL PASS 5day, KINTETSU RAIL PASS 5day plus ที่ท่านสามารถขึ้นรถไฟในทุกเส้นทางของคินเท็ตสึได้อย่างไม่จำกัดภายในระยะเวลา 5 วัน หรือตั๋ว KINTETSU RAIL PASS 1 day, 2 day ที่สามารถขึ้นรถไฟเพื่อท่องเที่ยวในแถบโอซาก้า – นารา – เกียวโตได้ตามต้องการในระยะเวลาที่กำหนด</p>
+										<p class="p-linkWrap"><a href="../ticket/" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">หาซื้อตั๋ว KINTETSU RAIL PASS ได้จากที่ไหน</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">นอกจากจะสามารถซื้อผ่านทางออนไลน์ได้แล้ว ท่านยังสามารถซื้อผ่านบริษัททัวร์ในแต่ละประเทศที่จำหน่าย KINTETSU RAIL PASS ได้ด้วย<br>
+											กรณีที่ซื้อผ่านบริษัททัวร์ในแต่ละประเทศ กรุณาสอบถามรายละเอียดเพิ่มเติมจากบริษัททัวร์นั้น ๆ
+										</p>
+										<p class="p-linkWrap"><a href="../ticket/get.html#get02" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<!--div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">มีข้อกำหนดอะไรเกี่ยวกับสถานภาพของผู้ซื้อตั๋ว KINTETSU RAIL PASS หรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">สามารถซื้อได้เฉพาะนักท่องเที่ยวชาวต่างชาติที่เดินทางมาญี่ปุ่นเพื่อท่องเที่ยวในฐานะผู้พำนักระยะสั้นเท่านั้น</p>
+										<p class="p-linkWrap"><a href="../ticket/conditions.html" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+									</div-->
+									<!-- ここまで -->
+								<!--/div-->
+								<!--div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">ช่วงเวลาการจัดจำหน่ายตั๋ว KINTETSU RAIL PASS เริ่มตั้งแต่กี่โมงถึงกี่โมง</p>
+									</div>
+									<div class="answer elem">
+<p class="c-text">
+ท่านสามารถซื้อได้ภายในช่วงเวลาทำการตั้งแต่ 5.30 น. ถึง 23.20 น. (เวลาในประเทศญี่ปุ่น) ณ สถานีของคินเท็ตสึที่มีการจัดจำหน่ายตั๋ว KINTETSU RAIL PASS 
+</p>
+<p style="text-indent : -1em;padding-left : 1em;" class="c-text">
+*ปัจจุบัน เวลาทำการของเคาน์เตอร์ในบางสถานีสั้นลง<br>
+สถานีโอซาก้าอุเอะฮอมมาจิ 7.00 น - 22:00 น<br>
+สถานีคินเท็ตสึนารา 5.30 น. - 23.00 น.
+</p>
+
+										<p class="p-linkWrap"><a href="../ticket/get.html#get03" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+									</div-->
+									<!-- ここまで -->
+								<!--/div-->
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">ใช้ตั๋ว KINTETSU RAIL PASS ขึ้นรถบัสได้หรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">หากเป็นตั๋ว KINTETSU RAIL PASS 5day plus ท่านสามารถใช้บริการรถบัสนาราโคซือ - รถบัสมิเอะโคซือ – รถบัสโทบะชิคาโมเมะได้ตามต้องการ ส่วนตั๋ว KINTETSU RAIL PASS 1 day, 2 day สามารถใช้บริการรสบัสนาราโคซือได้</p>
+										<p class="p-linkWrap">KINTETSU RAIL PASS 5day plus : 
+											<a href="../ticket/krp_5dayplus.html" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+										<p class="p-linkWrap">KINTETSU RAIL PASS 1 day :
+											<a href="../ticket/krp_1day.html" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+										<p class="p-linkWrap">KINTETSU RAIL PASS 2 day :
+											<a href="../ticket/krp_2day.html" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">มีคู่มือการใช้งานสำหรับตั๋ว KINTETSU RAIL PASS หรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="p-linkWrap">
+											<a href="../../guidebook/english/" target="_blank" class="link -txt">ดูรายละเอียดเพิ่มเติม</a>
+										</p>
+									</div>
+								<!--<div class="answer elem">
+										<p class="c-text">ท่านจะได้รับคู่มือการใช้งานในตอนที่ซื้อตั๋ว KINTETSU RAIL PASS อนึ่ง ท่านสามารถดาวน์โหลดคู่มือการใช้งาน (ไฟล์ PDF) ได้ที่นี่</p>
+										<p class="p-linkWrap">KINTETSU RAIL PASS 5day, KINTETSU RAIL PASS 5day plus : 
+											<a href="../../guidebook/english/" target="_blank" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+										<p class="p-linkWrap">KINTETSU RAIL PASS 1 day, 2 day : <br>
+											<a href="../../guidebook/english/" target="_blank" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+									</div>-->
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">ตั๋ว KINTETSU RAIL PASS มีสิทธิพิเศษ(เช่น ลดราคา ฯลฯ)หรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ตั๋วทุกประเภทมีสิทธิพิเศษต่างๆ เช่น สิทธิพิเศษจากสถานที่ท่องเที่ยว<br>
+											 สามารถดาวน์โหลดข้อมูล (ไฟล์ PDF) เกี่ยวกับสิทธิพิเศษจากสถานที่ท่องเที่ยวได้ที่นี่</p>
+										<p class="p-linkWrap"> KINTETSU RAIL PASS 5day, KINTETSU RAIL PASS 5day plus : 
+											<a href="../../guidebook/english/pdf/KRP_list_EN.pdf" target="_blank" class="link -txt -pdf">ดูรายละเอียดเพิ่มเติม</a></p>
+										<p class="p-linkWrap"> KINTETSU RAIL PASS 1 day, 2 day : 
+											<a href="../../guidebook/english/pdf/1day2day_list_EN.pdf" target="_blank" class="link -txt -pdf">ดูรายละเอียดเพิ่มเติม</a></p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<!--div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">ใช้ตั๋ว KINTETSU RAIL PASS ขึ้นรถด่วนพิเศษได้หรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ตั๋ว KINTETSU RAIL PASS จะแยกจากตั๋วรถด่วนพิเศษ ดังนั้น หากท่านต้องการใช้บริการรถด่วนพิเศษ กรุณาซื้อตั๋วรถด่วนพิเศษแยกอีกต่างหาก<br>
+										</p>
+										<p class="p-linkWrap"><a href="../about/limited_express/ticket.html" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+									</div-->
+									<!-- ここまで -->
+								<!--/div-->
+								<!--div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">ขอคืนเงินค่าตั๋ว KINTETSU RAIL PASS ได้หรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text"> หากตั๋วโดยสารยังอยู่ภายในระยะเวลาที่สามารถใช้งานได้ ท่านสามารถติดต่อขอคืนเงินได้ที่สถานีรถไฟ/บริษัทนำเที่ยวที่ซื้อมา แต่ต้องเสียค่าธรรมเนียมตามที่กำหนด อนึ่ง หากเป็นใบแลกตั๋ว ท่านจะสามารถขอคืนเงินได้ถ้ายังไม่ได้แลกตั๋ว แต่หากเป็นตั๋วโดยสาร ท่านจะสามารถขอคืนเงินได้ถ้ายังไม่ได้ใช้งาน
+										</p>
+										<p class="p-linkWrap"><a href="../ticket/conditions.html" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+									</div-->
+									<!-- ここまで -->
+								<!--/div-->
+								<!--div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">กรณีที่ทำตั๋ว KINTETSU RAIL PASS สูญหาย ต้องทำอย่างไร</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ทางเราจะไม่ออกใบแลกตั๋วหรือตั๋วโดยสารให้ใหม่ในกรณีที่ทำสูญหายหรือถูกขโมย
+										</p>
+										<p class="p-linkWrap"><a href="../ticket/conditions.html" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+									</div-->
+									<!-- ここまで -->
+								<!--/div-->
+							</div>
+						</div>
+            
+						<div class="p-accordionArea01">
+							<h2 class="accoTitle">KINTETSU RAIL PASS　วิธีใช้ตั๋วดิจิทัล</h2>
+							<div class="accoCont">
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">สามารถใช้ KINTETSU RAIL PASS ในการโดยสารรถไฟคินเท็ตสึได้ทั้งหมดหรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">คำตอบ: สามารถใช้ KINTETSU RAIL PASS โดยสารรถไฟคินเท็ตสึได้เฉพาะภายในบริเวณที่กำหนดไว้แต่ละช่วง และจำเป็นต้องซื้อตั๋วด่วนพิเศษต่างหาก หากต้องการโดยสารรถด่วนพิเศษ ท่านสามารถซื้อตั๋วดังกล่าวได้จาก<a href="../about/limited_express/">ตรงนี้</a> หรือช่องติดต่อสอบถามที่สถานี</p>							
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">สามารถใช้ KINTETSU RAIL PASS ในการโดยสารรถไฟของบริษัทอื่นที่เชื่อมต่อกันโดยตรงได้หรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ด้วยรถไฟคินเท็ตสึ ท่านสามารถเดินทางไปยังพื้นที่ต่างๆ ในส่วนของรถไฟใต้ดิน โอซาก้า เมโทร รถไฟใต้ดินสำนักงานขนส่งเมืองเกียวโต และบริษัทรถไฟฟ้าฮันชิง ได้โดยไม่ต้องผ่านช่องตรวจตั๋ว แต่จะไม่สามารถใช้ KINTETSU RAIL PASS กับช่วงระยะเหล่านี้ี้ได้ ด้วยเหตุนี้ ท่านจำเป็นต้องใช้ KINTETSU RAIL PASS ของท่าน ในการเดินทางไปยังจุดสิ้นสุดของรถไฟคินเท็ตสึ (สถานีนากาตะ สถานีโอซาก้านัมบะ และสถานีทาเคดะ) และซื้อตั๋วใหม่สำหรับโดยสารรถไฟอื่น หรือซื้อตั๋วปกติที่สถานีรถไฟคินเท็ตสึที่ท่านจะขึ้นโดยสาร เพื่อโดยสารสายรถไฟต่างๆ ที่ท่านต้องการได้</p>
+										
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">KINTETSU RAIL PASS มีวันสิ้นสุดอายุการใช้งานหรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">กรุณาเริ่มต้นใช้งาน ภายใน 180 วันนับจากวันที่ซื้อ<br>
+											(ตัวอย่างเช่น) กรณี KRP แบบ 5 วัน เมื่อครบ 180 วันนับจากวันที่ซื้อ ท่านสามารถเริ่มใช้งานได้ โดยนับเป็นวันที่ 1 ของการใช้งาน</p>
+										
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">พบข้อผิดพลาดบางอย่างตรงจุดเข้าออกรถไฟคินเท็ตสึ</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">กรุณารีเฟรชเบราว์เซอร์ที่ใช้แสดงตั๋ว หากทำเช่นนี้แล้ว ยังไม่สามารถแก้ไขปัญหาได้ ให้แสดงหน้าจอต่อเจ้าหน้าที่คินเท็ตสึ</p>
+										<figure class="c-picBox -wAuto"><img src="../../assets/ticket/images/english/digitalticket_faq_img01.png" alt=""/></figure></p>
+									</div>
+								<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<ul class="p-linkWrap l-gridWrap -col02">
+										<li><a href="../ticket/eticket.html" class="link -btn -line">วิธีใช้ตั๋วดิจิทัล</a></li>
+										<li><a href="../../../foreign/assets/ticket/eticket/pdf/pdf_rule_eticket.pdf?250422" class="link -btn -line" target="_blank">ระเบียบการจัดการตั๋วดิจิทัล</a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+
+						<div class="p-accordionArea01">
+							<h2 class="accoTitle">ตั๋วรถด่วนพิเศษ</h2>
+							<div class="accoCont">
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">รถด่วนพิเศษคืออะไร</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">รถด่วนพิเศษคือรถไฟที่เป็นที่นั่งแบบจองล่วงหน้าทั้งหมด ซึ่งท่านสามารถนั่งโดยสารไปยังจุดมุ่งหมายต่างๆได้อย่างสะดวกสบาย อนึ่ง หากท่านต้องการใช้บริการรถด่วนพิเศษ กรุณาซื้อตั๋วโดยสารและตั๋วด่วนพิเศษแยกอีกต่างหากด้วย 
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">หาซื้อตั๋วรถด่วนพิเศษของคินเท็ตสึได้จากที่ไหน</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ท่านสามารถซื้อตั๋วรถด่วนพิเศษด้วยวิธีการดังต่อไปนี้
+										</p>
+										<ul class="p-listWrap -dot ">
+											<li> ซื้อตั๋วทางอินเทอร์เน็ต</li>
+											<li> ซื้อตั๋วที่เคาน์เตอร์จำหน่ายตั๋วรถด่วนพิเศษที่มีเครื่องหมาย <img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/img_sign04.gif" class="labelImg" >ในสถานีรถไฟ <p class="p-linkWrap">
+													　<a href="../about/limited_express/ticket.html" class="link -txt">ดูรายละเอียดเพิ่มเติม</a>
+												</p>
+											</li>
+										</ul>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">ตั๋วรถด่วนพิเศษเป็นตั๋วแบบใด</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ตั๋วรถด่วนพิเศษเป็นตั๋วที่ท่านจำเป็นต้องใช้ในการขึ้นรถด่วนพิเศษซึ่งเป็นที่นั่งแบบจองล่วงหน้าทั้งหมด โดยบนตั๋วจะมี<br> ข้อมูลเกี่ยวกับวันที่สามารถขึ้นรถ, เวลาและชื่อสถานีที่ออกรถ, ช่วงระยะการเดินรถและหมายเลขที่นั่งระบุอยู่
+										</p>
+										<p class="p-linkWrap">
+											<a href="../about/limited_express/ticket.html#ticket03" class="link -txt">ดูรายละเอียดเพิ่มเติม</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">เปลี่ยนเวลาขึ้นรถด่วนพิเศษของคินเท็ตสึได้หรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">หากรถไฟที่ทำการจองที่นั่งแล้วยังไม่ออกเดินทาง ท่านสามารถเปลี่ยนเป็นรถไฟขบวนอื่นได้ 1 ครั้ง<br>
+										</p>
+										<p class="p-linkWrap">
+											<a href="../about/limited_express/ticket.html#ticket02" class="link -txt">ดูรายละเอียดเพิ่มเติม</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">ขอคืนเงินค่าตั๋วรถด่วนพิเศษได้หรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ท่านสามารถติดต่อขอคืนเงินได้ หากยังไม่ถึงเวลาออกรถ แต่ต้องเสียค่าธรรมเนียมในการคืนเงิน
+										</p>
+										<p class="p-linkWrap">
+											<a href="../about/limited_express/ticket.html#ticket02" class="link -txt">ดูรายละเอียดเพิ่มเติม</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">สามารถเปลี่ยนขบวนรถด่วนพิเศษของคินเท็ตสึได้หรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">กรณีที่ต้องเปลี่ยนรถจากขบวนหนึ่งไปต่ออีกขบวนหนึ่ง หากเป็นการต่อรถภายใน 30 นาที ณ สถานีที่ต้องเปลี่ยนขบวนรถ ทางเราจะออกตั๋วด่วนพิเศษรวมเป็นใบเดียวสำหรับการเดินทางตลอดเส้นทาง
+										</p>
+										<p class="p-linkWrap">
+											<a href="../about/limited_express/ticket.html#ticket04" class="link -txt">ดูรายละเอียดเพิ่มเติม</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">รถด่วนพิเศษของคินเท็ตสึมีประเภทใดบ้าง</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">
+“Shimakaze” รถด่วนพิเศษเพื่อการท่องเที่ยวที่เดินทางจากสถานีโอซาก้านัมบะ, สถานีเกียวโตและสถานีคินเท็ตสึนาโกย่า สู่มิเอะ (อิเซะชิมะ) “HINOTORI” ที่เดินทางมุ่งสู่สถานีโอซาก้านัมบะและสถานีคินเท็ตสึนาโกย่าเป็นหลัก รถด่วนพิเศษเพื่อการท่องเที่ยว “Blue Symphony” ที่เดินทางระหว่างสถานีโอซาก้าอะเบะโนะบาชิกับสถานีโยชิโนะ "AONIYOSHI" รถด่วนพิเศษเพื่อการท่องเที่ยวที่เดินทางระหว่างสถานีโอซาก้านัมบะ, สถานีคินเท็ตสึนาราและสถานีเกียวโต
+										</p>
+										<p class="p-linkWrap">
+											<a href="../about/limited_express/type.html" class="link -txt">ดูรายละเอียดเพิ่มเติม</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">รถด่วนพิเศษของคินเท็ตสึเดินทางผ่านที่ใดบ้าง</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text"> รถด่วนพิเศษที่สะดวกสบายและรวดเร็วของเราจะเดินทางผ่านแหล่งท่องเที่ยวต่างๆในโอซาก้า – นารา – เกียวโต – อิเซะชิมะ – นาโกย่า
+										</p>
+										<p class="p-linkWrap">
+											<a href="../about/limited_express/network.html" class="link -txt">กรุณาตรวจสอบแผนที่เส้นทางเดินรถของรถด่วนพิเศษที่นี่</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+							</div>
+						</div>
+						<div class="p-accordionArea01">
+							<h2 class="accoTitle">ตั๋วโดยสาร / บัตร IC</h2>
+							<div class="accoCont">
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">หาซื้อบัตร IC ได้จากที่ไหน</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ท่านสามารถซื้อบัตร IC ผ่านเครื่องจำหน่ายตั๋วอัตโนมัติ ณ จุดจำหน่ายตั๋วภายในสถานีรถไฟ
+										</p>
+										<p class="p-linkWrap">
+											<a href="<?php echo $pathStr; ?>foreign/english/about/howto/before.html#cnt2" class="link -txt">กรุณาตรวจสอบขั้นตอนการซื้อบัตร IC ที่นี่ (มีข้อมูลเฉพาะภาษาอังกฤษเท่านั้น)</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">บัตร IC สามารถเติมเงินได้หรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ท่านสามารถเติมเงินในบัตร IC ผ่านเครื่องจำหน่ายตั๋วอัตโนมัติ ณ จุดจำหน่ายตั๋วภายในสถานีรถไฟ
+										</p>
+										<p class="p-linkWrap">
+											<a href="<?php echo $pathStr; ?>foreign/english/about/howto/before.html#cnt2" class="link -txt">กรุณาตรวจสอบขั้นตอนการซื้อบัตร IC ที่นี่ (มีข้อมูลเฉพาะภาษาอังกฤษเท่านั้น)</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">หาซื้อตั๋วโดยสารของคินเท็ตสึได้จากที่ไหน</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text"> ท่านสามารถซื้อตั๋วโดยสารผ่านเครื่องจำหน่ายตั๋วอัตโนมัติ ณ จุดจำหน่ายตั๋วภายในสถานีรถไฟ
+										</p>
+										<p class="p-linkWrap">
+											<a href="<?php echo $pathStr; ?>foreign/english/about/howto/before.html#cnt2" class="link -txt">กรุณาตรวจสอบขั้นตอนการซื้อตั๋วโดยสารที่นี่ (มีข้อมูลเฉพาะภาษาอังกฤษเท่านั้น)</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">เปลี่ยนตั๋วโดยสารที่ซื้อไปแล้วได้หรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">หากต้องการเปลี่ยนช่วงระยะหรือเส้นทางการเดินรถหลังจากที่ใช้ตั๋วขึ้นรถไฟไปแล้ว ท่านต้องเสียค่าเดินทาง/ค่าธรรมเนียมเพิ่ม กรุณาติดต่อเจ้าหน้าที่ประจำสถานีหรือพนักงานตรวจตั๋วบนรถไฟ อนึ่ง หากจำนวนเงินในตั๋วใบเดิมที่ชำระไปแล้วไม่เพียงพอ ท่านต้องชำระส่วนต่างเพิ่ม ทั้งนี้ ทางเราจะไม่ทำการคืนเงินให้ ถึงแม้จำนวนเงินในตั๋วใบเดิมที่ชำระไปแล้วจะเกินราคาค่าโดยสารใหม่ก็ตาม
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">ขอคืนเงินค่าตั๋วโดยสารที่ซื้อไปแล้วได้หรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ท่านสามารถติดต่อขอคืนเงินได้ หากยังไม่ได้ใช้ตั๋ว (รถไฟธรรมดา) ในการขึ้นรถและตั๋วใบนั้นยังอยู่ในระยะเวลาที่สามารถใช้ได้ แต่ต้องเสียค่าธรรมเนียมในการคืนเงิน อนึ่ง หากเป็นตั๋วที่ซื้อผ่านบริษัททัวร์ กรุณาติดต่อขอคืนเงินกับทางบริษัททัวร์นั้นโดยตรง
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">กรณีที่ทำตั๋วโดยสารที่ซื้อไปแล้วสูญหาย ต้องทำอย่างไร</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ทางเราจะไม่ออกตั๋วโดยสารให้ใหม่ในกรณีที่ทำสูญหายหรือถูกขโมย ดังนั้นกรุณาซื้อใหม่อีกครั้ง
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">รถไฟประเภทใดที่สามารถขึ้นโดยใช้เพียงแค่ตั๋ว KINTETSU RAIL PASS / ตั๋วโดยสาร</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">อาทิเช่น รถด่วน, รถไฟธรรมดา ซึ่งเราได้ทำการจำแนกประเภทตามจำนวนสถานีที่จอด
+										</p>
+										<p class="p-linkWrap">
+											<a href="<?php echo $pathStr; ?>foreign/english/about/howto/before.html" class="link -txt">กรุณาตรวจสอบตารางการจำแนกประเภทรถไฟและแผนที่เส้นทางการเดินรถที่นี่ (เฉพาะภาษาอังกฤษเท่านั้น) </a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">หากลงสถานีเลยจากที่กำหนด ต้องทำการชำระเงินอย่างไร</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ในกรณีที่ลงสถานีเลยจากที่กำหนดหรือจำนวนเงินในบัตร IC มีไม่เพียงพอ กรุณาใช้บริการเครื่องปรับราคาตั๋วอัตโนมัติ
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+							</div>
+						</div>
+						<div class="p-accordionArea01">
+							<h2 class="accoTitle">บริการช่วยเหลือลูกค้าชาวต่างชาติ</h2>
+							<div class="accoCont">
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">
+											หากต้องการทราบข้อมูลเกี่ยวกับการซื้อตั๋ว, วิธีการขึ้นรถไฟ หรือข้อมูลการท่องเที่ยวโดยรอบสถานีรถไฟ ควรทำอย่างไร
+										</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">
+											ทางเราได้ทำการจัดเตรียมเจ้าหน้าที่ซึ่งสามารถพูดภาษาต่างประเทศ (โดยเฉพาะภาษาอังกฤษและภาษาจีน) อยู่บริเวณใกล้ช่องตรวจตั๋วของสถานี<br>
+											หากมีข้อสงสัยต่างๆ กรุณาสอบถาม<br>
+											<span class="dispTbl">
+												<span style="padding-right: 1em" class="dt">[สถานีที่สามารถใช้บริการ]</span>
+												<span class="dd">
+													สถานีโอซาก้านัมบะ สถานีคินเท็ตสึนารา สถานีเกียวโต และสถานีคินเท็ตสึนาโกย่า
+												</span>
+											</span><br>
+											[ช่วงเวลาให้บริการ] แตกต่างกันไปตามสถานีและวัน (วันธรรมดา / วันหยุด)<br>
+											*โปรดทราบว่าสถานีที่มีเจ้าหน้าที่ประจำสถานีอยู่อาจมีการเปลี่ยนแปลงตามฤดูกาล<br><br>
+หากท่านสอบถามเจ้าหน้าที่ประจำสถานีรถไฟ ทางเจ้าหน้าที่จะให้ข้อมูลโดยใช้ Wi-Fi กับแอพพลิเคชั่นช่วยแปลในแท็บเล็ตแปลให้ท่านฟัง แทนการพูดตอบด้วยภาษาต่างประเทศ<br>
+[ภาษาที่รองรับ]ภาษาอังกฤษ, ภาษาจีน (ตัวย่อ-ตัวเต็ม), ภาษาเกาหลี และภาษาไทย<br>
+											<span class="dispTbl">
+[สถานีที่ให้บริการ]<br>
+สถานีโอซาก้านัมบะ, สถานีคินเท็ตสึนิปปอมบาชิ, สถานีโอซาก้าอุเอะฮอมมาจิ, สถานีคินเท็ตสึนารา,<br class="pc">
+สถานีเกียวโต, สถานีโอซาก้าอะเบะโนะบาชิ, สถานีคินเท็ตสึนาโกย่า, สถานีโทบะ และสถานีคาชิโคะจิมะ อนึ่ง ในสถานีรถไฟที่มีโทรศัพท์ NTT ทางเจ้าหน้าที่จะทำการต่อสายไปยังโอเปอเรเตอร์และให้ข้อมูลโดยที่มีโอเปอเรเตอร์ช่วยแปลให้ท่านฟัง 
+											</span>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+							</div>
+						</div>
+						<div class="p-accordionArea01">
+							<h2 class="accoTitle">ข้อมูลอื่นๆ</h2>
+							<div class="accoCont">
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">ใช้บัตรเครดิตชำระเงินได้หรือไม่</p>
+									</div>
+									<div class="answer elem">
+<p class="c-text">สามารถใช้ในการซื้อตั๋วโดยสาร,ตั๋วโดยสารพิเศษได้<br>
+*สามารถซื้อได้ที่ช่องบริการของสถานี, เครื่องจำหน่ายตั๋วโดยสารพิเศษอัตโนมัติ, สำนักงานในสถานี<br>
+*บัตรเครดิตที่สามารถใช้ได้ : VISA, Master, JCB, Ammex, Diners<br>
+*ระยะเวลาจำหน่ายจะแตกต่างกันในแต่ละสถานี<br>
+*เวลาทำการของสำนักงานในสถานีคือเวลาต่อไปนี้<br>
+  วันธรรมดา : 10.00 - 19.00 น.<br>
+  วันหยุด      : 9.00 - 18.00 น.</p>
+<p class="c-text"> 
+สำนักงานในสถานีต่อไปนี้ สามารถใช้ UnionPay, Discover Card ได้<br>
+สถานี Osaka Namba,สถานี Osaka-Uehommachi, สถานี Osaka-Abenobashi, สถานี Kyoto, สถานี Kintetsu Nagoya, สถานี Kintetsu Yokkaichi, สถานี Ujiyamada
+</p>
+<p class="c-text">นอกจากนี้ บัตรที่มีฟังก์ชันการจ่ายเงินแบบแตะ เช่น Visa Touch ก็สามารถใช้โดยสารได้โดยแตะที่ประตูช่องตรวจตั๋ว</p>
+<p class="p-linkWrap"><a href="https://www.kintetsu.co.jp/foreign/thai/contactless/" class="link -txt">ดูรายละเอียดเพิ่มเติม</a></p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">สิ่งอำนวยความสะดวกบนรถไฟมีอะไรบ้าง</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">บนรถไฟธรรมดาจะมีที่นั่งพิเศษอยู่ กรุณายกที่นั่งนี้ให้แก่ผู้ที่มีความจำเป็นต้องนั่ง (คนชรา คนพิการ หญิงตั้งครรภ์ ฯลฯ)<br>
+						นอกจากนี้ยังมีขบวนรถสำหรับผู้หญิงที่ออกเดินทางจากสถานีคินเท็ตสึนาราถึงสถานีโอซาก้านัมบะทุกวันธรรมดา<br>
+						ในช่วงเวลาที่ออกรถเที่ยวแรกจนถึงเวลา 9.30 น. 
+										</p>
+										<p class="p-linkWrap">
+											<a href="<?php echo $pathStr; ?>foreign/english/about/howto/intrain.html" class="link -txt">ดูรายละเอียดเพิ่มเติม (มีข้อมูลเฉพาะภาษาอังกฤษเท่านั้น)</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">สิ่งอำนวยความสะดวกบนรถด่วนพิเศษมีอะไรบ้าง</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ภายในรถไฟขบวนด่วนพิเศษ มีห้องน้ำ อ่างล้างหน้า ที่นั่งสำหรับรถเข็นคนพิการ เป็นต้น</p>
+										<p class="p-linkWrap">
+											<a href="<?php echo $pathStr; ?>foreign/english/about/howto/intrain.html" class="link -txt">ดูรายละเอียดเพิ่มเติม (มีข้อมูลเฉพาะภาษาอังกฤษเท่านั้น)</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<!--div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">มีตู้ล็อกเกอร์หยอดเหรียญที่สถานีรถไฟหรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">มี ยกเว้นบางสถานี
+										</p>
+										<p class="p-linkWrap">
+											<a href="../coinlocker/index.html" class="link -txt">ดูรายละเอียดเพิ่มเติม</a>
+										</p>
+									</div-->
+									<!-- ここまで -->
+								<!--/div-->
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">มีข้อมูลการท่องเที่ยวเรียบเส้นทางรถไฟฟ้าคินเท็ตสึหรือไม่</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ท่านสามารถดูข้อมูลการท่องเที่ยวและข้อมูลการช้อปปิ้งในพื้นที่แถบโอซาก้า – นารา – เกียวโต – อิเซะชิมะ<br>
+						– นาโกย่าได้ที่เว็บไซต์ของเรา
+										</p>
+										<p class="p-linkWrap">
+											<a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/" class="link -txt">ดูรายละเอียดเพิ่มเติม</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">ควรเดินทางไปสถานที่ท่องเที่ยวต่างๆเรียบเส้นทางรถไฟฟ้าคินเท็ตสึอย่างไร</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">ท่านสามารถดูข้อมูลการเดินทางสู่พื้นที่แถบโอซาก้า – นารา – เกียวโต – อิเซะชิมะ – นาโกย่าได้ที่เว็บไซต์ของเรา</p>
+										<p class="p-linkWrap">
+											<a href="../access/major_sightseeing_spots.html" class="link -txt">ดูรายละเอียดเพิ่มเติม</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+							</div>
+						</div>
+						<div class="p-accordionArea01">
+							<h2 class="accoTitle">การเดินทางจากสนามบิน</h2>
+							<div class="accoCont">
+								<div class="faqBox">
+									<div class="question elem">
+										<p class="c-text">
+											หากต้องการขึ้นรถไฟฟ้าคินเท็ตสึจากสนามบิน ควรทำอย่างไร
+										</p>
+									</div>
+									<div class="answer elem">
+										<p class="c-text">
+											ท่านสามารถดูข้อมูลรายละเอียดจากแผนที่และรูปภาพ<br>
+										</p>
+										<p class="p-linkWrap">
+											（1）<a href="../access/kix.html" class="link -txt">ดูข้อมูลการเดินทางจากท่าอากาศยานนานาชาติคันไซสู่สถานีโอซาก้านัมบะของคินเท็ตสึได้ที่นี่</a>
+										</p>
+										<p class="p-linkWrap">
+											（2）<a href="../access/ngo.html" class="link -txt">ดูข้อมูลการเดินทางจากสนามบินนานาชาติชูบุเซ็นแทร์สู่สถานีคินเท็ตสึนาโกย่าได้ที่นี่</a>
+										</p>
+										<p class="p-linkWrap">
+											（3）<a href="../access/superexpress.html" class="link -txt">สำหรับท่านที่ต้องการใช้บริการรถไฟชินคันเซ็นของเจอาร์ สามารถดูข้อมูลได้ที่นี่</a>
+										</p>
+									</div>
+									<!-- ここまで -->
+								</div>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">หน้าหลัก</a></li>
+				<li>สามารถดูคำถามที่พบบ่อยและคำตอบได้ที่นี่</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

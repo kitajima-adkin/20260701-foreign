@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>마쓰사카 쇠고기 | 관광 명소 미에 | 긴테쓰 전차</title>
+	<meta name="description" content="미에 현에 오면 마쓰사카 쇠고기를 먹어야 합니다! 일본 3대 쇠고기의 하나로, 입에 들어가자마자 사르르 녹아듭니다. 샤부샤부에도 스키야키에도 고급 스테이크로도 최고의 맛입니다! 일본에 오면 꼭 먹어야 하는 것 중 하나입니다!">
+	<meta name="keywords" content="오사카,나라,교토,미에,이세시마,나고야,관광,긴테쓰,긴테쓰 전차">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">미에（이세시마）</p>
+								<p class="category">미식</p>
+								<h1 class="c-title_sXL">마쓰사카 쇠고기</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic01.png" alt="&copy;마쓰사카 시청"><figcaption class="caption ">
+									<p>&copy;마쓰사카 시청</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>미에 현에 오면 마쓰사카 쇠고기를 먹어야 합니다! 일본 3대 쇠고기의 하나로, 입에 들어가자마자 사르르 녹아듭니다. 샤부샤부에도 스키야키에도 고급 스테이크로도 최고의 맛입니다! 일본에 오면 꼭 먹어야 하는 것 중 하나입니다!</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">포토 갤러리</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic01.png" alt="&copy;마쓰사카 시청"><figcaption class="caption">&copy;마쓰사카 시청</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic02.png" alt="&copy;마쓰사카 시청"><figcaption class="caption">&copy;마쓰사카 시청</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic03.png" alt="&copy;Matsusaka City Tourism Association"><figcaption class="caption">&copy;Matsusaka City Tourism Association</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic05.png" alt="&copy;Matsusaka City Tourism Association"><figcaption class="caption">&copy;Matsusaka City Tourism Association</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic06.png" alt="&copy;Matsusaka City Tourism Association"><figcaption class="caption">&copy;Matsusaka City Tourism Association</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic07.png" alt="&copy;마쓰사카 시청"><figcaption class="caption">&copy;마쓰사카 시청</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic08.png" alt="&copy;마쓰사카 시청"><figcaption class="caption">&copy;마쓰사카 시청</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic09.png" alt="&copy;마쓰사카 시청"><figcaption class="caption">&copy;마쓰사카 시청</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_spot_fom_mie.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/">홈</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/">관광 스폿</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/mie/">미에（이세시마）</a></li>
+				<li>마츠사카 소고기</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-ko.html'); ?>
+</body>
+</html>

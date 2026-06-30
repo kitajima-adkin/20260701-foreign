@@ -1,0 +1,175 @@
+@media print,screen and (min-width:680px) {
+
+h2.current {
+	padding: 14px 0 11px 15px;
+	background-color: #005bac;
+	color: #fff;
+	font-size: 28px;
+	font-weight: bold;
+}
+h3.current {
+	margin-left: 16px;
+	margin-right: 16px;
+	padding: 17px 0 9px;
+	border-bottom: 1px solid #005bac;
+	color: #231815;
+	font-size: 28px;
+}
+/*.bd-box {
+	background: rgba(0, 0, 0, 0) url("../../common/img/bg_border_dotted01.png") repeat-x scroll left bottom;
+	overflow: hidden;
+	padding: 0 0 35px;
+}*/
+.bd-box.no_bg {
+	background: none;
+}
+.btn_list {
+	padding: 0 0 0 94px;
+	overflow: hidden;
+	text-align: center;
+}
+.btn_list li {
+	float: left;
+	margin: 0 40px 0 0;
+}
+.btn_list li a, .btn_list2 li a {
+	display: block;
+	width: 361px;
+	line-height: 51px;
+	background: url(../images/pc/parts/bg_btn_style01.png) left top no-repeat;
+	color: #595758;
+	/*	font-size: 18px;*/
+	text-align: center;
+}
+.btn_list li a:hover, .btn_list2 li a {
+	text-decoration: none;
+}
+.btn_list li.center {
+	width: 762px;
+	text-align: center;
+}
+.btn_list li.center a {
+	margin: 30px auto 0;
+}
+.btn_single {
+	width: 361px;
+	margin: 0 auto;
+}
+.btn_single a {
+	display: block;
+	width: 361px;
+	line-height: 51px;
+	background: url(../images/pc/parts/bg_btn_style01.png) left top no-repeat;
+	color: #595758;
+	/*	font-size: 18px;*/
+	text-align: center;
+}
+.btn_single a:hover {
+	text-decoration: none;
+}
+p.pageTop {
+	width: 866px;
+	margin: 0 auto 8px;
+	margin-top: 35px;
+	text-align: right;
+}
+p.pageTop a {
+	padding: 0 15px 0 0;
+	background: url(../images/pc/parts/icon_arrow_pageTop01.png) no-repeat right center;
+	color: #898989;
+	font-size: 15px;
+}
+.kip {
+	overflow: hidden;
+	line-height: 35px;
+	margin-top: 20px;
+	margin-left: 94px;
+	width: 856px;
+}
+.kip img {
+	float: left;
+	margin-right: 10px;
+	vertical-align: middle;
+}
+.kip a {
+	color: rgba(2,85,253,1.00);
+	text-decoration: underline;
+}
+/*Reservation for*/
+
+.limitedEx {
+	width: 820px;
+	border: 1px solid #f6986a;
+	border-radius: 10px;
+	padding: 20px;
+	margin: 30px auto 40px;
+	text-align: left;
+	font-size: 18px
+}
+.krp02 .limitedEx {
+	margin-bottom: 0;
+}
+#get04 .limitedEx {
+	margin-top: 0;
+}
+/*.limitedEx img {
+	display: inline-block;
+	margin: 0 0 1rem!important;
+}
+*/.limitedEx ul li:before {
+	content: "●";
+	display: block;
+	float: left;
+	margin-left: -1em;
+	width: 1em;
+	font-size: 15px;
+	margin-top: 0.25em;
+}
+.limitedEx ul li {
+	display: block;
+	padding-left: 1em;
+}
+.limitedEx ul li:after {
+	clear: both;
+	content: " ";
+	display: block;
+}
+.limitedEx ul li span {
+	display: block;
+	float: left;
+	margin-left: 6px;
+	word-wrap: break-word;
+	line-height: 1.5;
+}
+.limitedEx ul li a {
+	color: #4399b8;
+	text-decoration: underline;
+}
+.limitedEx ul li span, .limitedEx ul li a {
+	font-size: 17px;
+}
+.under_aqa {
+	color: #4EB1E1;
+	text-decoration: underline;
+}
+/*faqLink*/
+.faqLink {
+	color: #00A0E9;
+	text-decoration: underline;
+}
+/*pageLinkGray*/
+.pageLinkGray {
+	background: url(../images/pc/pageLinkGray.png) left top repeat-x;
+	background-size: 100% 100%;
+	padding: 15px;
+	position: relative;
+	color: #5f5c5d;
+	border: 1px solid #909091;
+}
+.pageLinkGray * {
+	color: #5f5c5d!important;
+}
+.limitedEx img.sp {
+    display: none!important;
+    margin: 0 0 1rem!important;
+}

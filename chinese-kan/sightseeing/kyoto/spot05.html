@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>三十三间堂 | 观光景点 京都 | 近铁电车</title>
+	<meta name="description" content="Most famous for its 1,001 life-size wooden statues of Kannon—the Buddhist god of mercy—Sanjusangendo is one of Kyoto's most impressive temples and a trove of Buddhist art. All National Treasures, the centerpiece of the statues is a towering 3-meter tall thousand-handed Kannon. Visit in January (on the Sunday closest to the 15th) to admire a traditional archery competition held on the temple grounds.">
+	<meta name="keywords" content="Osaka,Nara,Kyoto,Mie,Ise-Shima,Nagoya,Sightseeing,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">京都</p>
+								<p class="category">历史与传统文化</p>
+								<h1 class="c-title_sXL">三十三间堂</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -oneDay">1day PASS</li>
+									<li class="elem -twoDay">2day PASS</li>
+									<li class="elem -fiveDay">5day PASS</li>
+									<li class="elem -fiveDayPlus">5day plus PASS</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/images/spot_noimage01.png" alt="noimage"></figure>
+							<div class="c-lead">
+								<p>以一千零一尊千手观音像(※观音＝佛教的慈悲神)而闻名的三十三间堂是一座代表京都的美丽而又令人敬畏的寺院，显然它还是一个佛教艺术的宝库。千尊观音像全都被指定为国宝，最无与伦比的是位于其中心、高达3米以上的千手观音像。在一月(接近15日的星期天)到访此地时，还能欣赏从江户时代传承发展起来而且具有历史意义的弓道大会。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">资料</p>
+							<h3 class="c-title_sM">三十三间堂</h3>
+							<p class="area">京都</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>在近铁&ldquo;<strong>丹波桥站(B07)</strong>&rdquo;换乘京阪线,从京阪本线&ldquo;<strong>七条站(KH37)</strong>&rdquo;步行7分钟。</td>
+								</tr>
+								<tr>
+									<th>Adress</th>
+									<td>京都府京都市东山区三十三堂廻町657</td>
+								</tr>
+								<tr>
+									<th>网页</th>
+									<td class="p-linkWrap"><a href="http://www.sanjusangendo.jp/" target="_blank" class="link -pdf">http://www.sanjusangendo.jp/ (网站只有日文版)</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_spot_fom_kyoto.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/">首页</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/">观光景点</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/kyoto/">京都</a></li>
+				<li>三十三间堂</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-zh-cn.html'); ?>
+</body>
+</html>

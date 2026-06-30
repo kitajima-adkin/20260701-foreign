@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>茶粥、柿葉壽司 | 觀光景點 奈良 | 近鐵電車</title>
+	<meta name="description" content="遊客到奈良就應該品嘗古都的兩大特產。壽司是馳名全球的典型日式菜餚，而以柿葉包裹的壽司「柿葉壽司」則是奈良特有的亮點，柿葉能為加醋米飯注入幽香、使加醋米飯的風味變得更加突出。此外，以大米和綠茶烹調的「茶粥」 散發細膩的芳香和味道，使身心都暖和起來，的確是一道「簡單就是最好」的菜肴。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,觀光,近鐵,近鐵電車">
+	<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW sightseeing -spot">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">奈良</p>
+								<p class="category">美食</p>
+								<h1 class="c-title_sXL">茶粥、柿葉壽司</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nara/spot30/images/spot30_pic01.png" alt=""></figure>
+							<div class="c-lead">
+								<p>遊客到奈良就應該品嘗古都的兩大特產。壽司是馳名全球的典型日式菜餚，而以柿葉包裹的壽司「柿葉壽司」則是奈良特有的亮點，柿葉能為加醋米飯注入幽香、使加醋米飯的風味變得更加突出。此外，以大米和綠茶烹調的「茶粥」 散發細膩的芳香和味道，使身心都暖和起來，的確是一道「簡單就是最好」的菜肴。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">圖片庫</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot30/images/spot30_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot30/images/spot30_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot30/images/spot30_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot30/images/spot30_pic04.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_rail-pass.html'); ?>
+					</section>
+					<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_spot_fom_nara.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/">觀光景點</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/nara/">奈良</a></li>
+				<li>茶粥、柿葉壽司</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot-zh-tw.html'); ?>
+</body>
+
+</html>

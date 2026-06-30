@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>橿原神宮 | 觀光景點 奈良 | 近鐵電車</title>
+	<meta name="description" content="橿原神宮是明治23年(1890年)所創建的宏偉神社，該神宮是日本第一代天皇神武天皇於西元前660年即帝位(記載於日本最早的歷史書《古事記》與日本年代最久的正史《日本書記》)的地點。遊客穿越參拜道路正面的巨大木制鳥居，再通過南神門後，眼前就會出現畝傍山與興建於山麓上的外拝殿。從外拝殿出發可前往御本殿參拜供奉有御祭神的神武天皇與皇后。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,觀光,近鐵,近鐵電車">
+	<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW sightseeing -spot">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">奈良</p>
+								<p class="category">歷史與傳統文化</p>
+								<h1 class="c-title_sXL">橿原神宮</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -twoDay">2日券</li>
+									<li class="elem -fiveDay">5日券</li>
+									<li class="elem -fiveDayPlus">5日券plus</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nara/spot18/images/spot18_pic01.png" alt="&copy;Kashihara Jingu.">
+								<figcaption class="caption ">
+									<p>&copy;Kashihara Jingu.</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>橿原神宮是明治23年(1890年)所創建的宏偉神社，該神宮是日本第一代天皇神武天皇於西元前660年即帝位(記載於日本最早的歷史書《古事記》與日本年代最久的正史《日本書記》)的地點。遊客穿越參拜道路正面的巨大木制鳥居，再通過南神門後，眼前就會出現畝傍山與興建於山麓上的外拝殿。從外拝殿出發可前往御本殿參拜供奉有御祭神的神武天皇與皇后。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">圖片庫</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot18/images/spot18_pic01.png" alt="&copy;Kashihara Jingu.">
+											<figcaption class="caption">&copy;Kashihara Jingu.</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot18/images/spot18_pic02.png" alt="&copy;Kashihara Jingu.">
+											<figcaption class="caption">&copy;Kashihara Jingu.</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot18/images/spot18_pic03.png" alt="&copy;Kashihara Jingu.">
+											<figcaption class="caption">&copy;Kashihara Jingu.</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot18/images/spot18_pic04.png" alt="&copy;Kashihara Jingu.">
+											<figcaption class="caption">&copy;Kashihara Jingu.</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot18/images/spot18_pic05.png" alt="&copy;Kashihara Jingu.">
+											<figcaption class="caption">&copy;Kashihara Jingu.</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot18/images/spot18_pic06.png" alt="&copy;Kashihara Jingu.">
+											<figcaption class="caption">&copy;Kashihara Jingu.</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot18/images/spot18_pic07.png" alt="&copy;Kashihara Jingu.">
+											<figcaption class="caption">&copy;Kashihara Jingu.</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">資料</p>
+							<h3 class="c-title_sM">橿原神宮</h3>
+							<p class="area">奈良</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>請在近鐵「<strong>橿原神宮前站(B42/F42)</strong>」下車，然後步行約10分鐘可抵達目的地。</td>
+								</tr>
+								<tr>
+									<th>地址</th>
+									<td>奈良縣橿原市久米町934</td>
+								</tr>
+								<tr>
+									<th>網址</th>
+									<td class="p-linkWrap"><a href="http://www.kashiharajingu.or.jp/access/" target="_blank" class="link">http://www.kashiharajingu.or.jp/ (日語網站)</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_rail-pass.html'); ?>
+					</section>
+					<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_spot_fom_nara.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/">觀光景點</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/nara/">奈良</a></li>
+				<li>橿原神宮</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot-zh-tw.html'); ?>
+</body>
+
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>사이트 이용 안내 | 긴테쓰 전차</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">사이트 이용에 관하여</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<p class="c-text">당 사이트는 아래의 주의사항을 읽고 이해하신 후 이용해 주십시오. 또한, 당 사이트의 이용 안내는 예고 없이 변경될 수 있으니 양해해 주시기 바랍니다.</p>
+					</section>
+					<section>
+						<ul class="p-indListWrap">
+							<li class="elem">
+								<h3 class="c-title_sM -left">1. 당 사이트의 개인 관련 정보 취급 방침</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										당 사이트 내에서 취급하는 개인 관련 정보는 다음에 규정한 바 외에, 개인정보는 당사의 “개인정보보호방침”에 따르는 것으로 합니다.
+									</p>
+								</div>
+								<dl class="p-indentList">
+									<dt>(1)</dt>
+									<dd>
+										개인 관련 정보에는 “개인정보보호방침”에서 정하는 개인정보를 포함하며, 구체적으로는 다음과 같은 정보를 말합니다.
+										<dl class="p-indentList">
+											<dt>[a]</dt>
+											<dd>성명, 주소, 우편번호, 이메일 주소, 성별, 구매 이력 등, 고객의 회원 가입 등을 통해 취득한 정보</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[b]</dt>
+											<dd>쿠키 정보(※), IP 주소, 계약자 및 스마트폰 단말기의 고유 ID와 같은 식별자 정보 및 위치 정보, 검색 기록 등 인터넷 이용에 관련된 로그 정보
+												<ul class="p-listWrap -asterisk">
+													<li>※쿠키란 당 사이트에 접속했을 때에 사이트에서 웹 브라우저로 전송되어 저장되는 작은 텍스트 파일을 말합니다.</li>
+												</ul>
+											</dd>
+										</dl>
+										<p>또한, 당사가 고객의 [a] 및 [b]의 정보를 함께 취득한 경우에도 당사는 [a] 및 [b]의 정보를 별도로 취급하여 서로 결합하지 않도록 운용하고 있습니다.</p>
+									</dd>
+								</dl>
+								<dl class="p-indentList">
+									<dt>(2)</dt>
+									<dd>
+										당사는 고객의 개인 관련 정보를 다음과 같은 이용 목적 달성에 필요한 범위 내에서 이용합니다.
+										<dl class="p-indentList">
+											<dt>[a]</dt>
+											<dd>당사와 고객의 계약 체결 시, 계약하는 상대방을 식별하여 계약을 이행하기 위해</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[b]</dt>
+											<dd>고객의 문의에 대한 답변 및 고객이 의뢰한 각종 인쇄물, 또는 상품 등을 발송하기 위해</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[c]</dt>
+											<dd>당사 및 당사 그룹 기업이 실시하는 서비스(각종 회원제 서비스를 포함)에서 가입자를 식별하여 서비스 제공을 하기 위해</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[d]</dt>
+											<dd>당사 및 당사 그룹 기업이 실시하는 서비스에 관한 정보를 전자메일, 우편, 전화 등으로 고객에게 전달하기 위해</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[e]</dt>
+											<dd>당사 및 당사 그룹 기업이 주최하는 콘테스트, 경품 행사 등의 이벤트 활동에서 참가자를 식별하여 연락하기 위해</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[f]</dt>
+											<dd>당사 및 당사 그룹 기업이 제공하는 서비스에 관한 설문조사, 기타 조사, 의견 접수 등을 통해 서비스 개선에 도움이 되는 구체적인 자료를 입수하기 위해</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[g]</dt>
+											<dd>당 사이트에 접속한 고객의 방문 상황을 수집•기록•분석하기 위해</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[h]</dt>
+											<dd>웹 사이트상의 광고매체를 통해 당사 및 당사 그룹 기업이 제공하는 서비스를 표시하여 소개 또는 광고하기 위해</dd>
+										</dl>
+									</dd>
+								</dl>
+								<dl class="p-indentList">
+									<dt>(3)</dt>
+									<dd>
+										당사는 광고•홍보•마케팅(※)을 위해 성명이나 주소 등 특정의 개인을 직접 식별할 수 있는 정보를 제외한 후에, 개인 관련 정보를 긴테쓰 그룹 각사, 광고 배포 사업자, 데이터 분석 업체 등 제삼자(외국에 있는 제삼자를 포함)에 제공할 수 있습니다.
+										<ul class="p-listWrap -asterisk">
+											<li>
+												※당 사이트에 접속한 고객의 방문 상황을 수집•기록•분석할 뿐만 아니라, 웹 사이트상의 광고매체를 통해 당사 및 당사 그룹 기업이 제공하는 서비스를 표시하여 소개 또는 광고하는 것을 포함합니다.
+											</li>
+										</ul>
+									</dd>
+								</dl>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">2. 게재 정보 등에 관하여</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										당 사이트에 게재된 정보는 예고 없이 변경•추가•중지될 수 있으니, 이점 양해하시기 바랍니다.
+									</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">3. 저작권에 관하여</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										당 사이트를 통해 제공되는 어떠한 정보도 권리자의 허가없이 저작권법에서 정하는 개인의 사적 사용의 범위 외의 사용을 할 수 없습니다. 
+									</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">4. 면책사항</h3>
+								<div class="c-textBox">
+									<dl class="p-indentList">
+										<dt>(1)</dt>
+										<dd>당사는 당 사이트의 정보에 대해 완전성, 정확성, 유용성 등 어떠한 보증도 하지 않습니다.</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(2)</dt>
+										<dd>당사는 당 사이트상의 콘텐츠를 이용하거나 이용할 수 없는 것으로 인해 발생한 이용자의 손해에 대해 어떠한 책임도 지지 않습니다.</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(3)</dt>
+										<dd>당사는 당 사이트의 운용을 예고 없이 중단 또는 중지할 수 있습니다.</dd>
+									</dl>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">5. 링크에 관하여</h3>
+								<div class="c-textBox">
+									<dl class="p-indentList">
+										<dt>(1)</dt>
+										<dd>“KINTETSU Tourist Guide”의 링크 공유는 자유이지만, 링크 페이지는 원칙적으로 당 사이트의 톱페이지(<a href="https://www.kintetsu.co.jp/foreign/korean/">https://www.kintetsu.co.jp/foreign/korean/</a>)로 설정해 주십시오.</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(2)</dt>
+										<dd>프레임 내에서의 표시 등, 정보 발신원을 잘못 판단하게 하는 링크의 삽입 방법은 삼가 주십시오.</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(3)</dt>
+										<dd>“KINTETSU Tourist Guide”에 대한 부적절한 링크 공유는 당사에서 링크 해제를 요구할 수 있으니 양해하시기 바랍니다.
+											아래의 내용에 해당하는 홈페이지로부터의 링크는 엄격히 금지합니다.
+											<ul class="p-listWrap -dot">
+												<li>미풍양속에 반하는 내용</li>
+												<li>개인의 사생활을 침해하는 내용</li>
+												<li>당 사이트에 불이익이나 손해를 끼치는 내용</li>
+												<li>법률, 법령, 조례 등에 위반하는 내용</li>
+												<li>성인용 콘텐츠</li>
+												<li>당사가 부적절하다고 판단하는 내용</li>
+											</ul>
+										</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(4)</dt>
+										<dd>사이트에 링크한 것으로 인해 발생한 손해에 대해, 당사는 일절 책임을 지지 않으니 양해하시기 바랍니다.</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(5)</dt>
+										<dd>링크용 배너는 아래의 3종류 중에서 사용하시기 바랍니다. 또한, 링크 이외의 목적으로 사용하거나 배너를 재편집(변형, 변경, 수정 등)하여 사용하는 것은 엄격히 금지합니다.
+											<div class="p-boxWrapLine">
+												<ul class="l-gridWrap -col03 -noneBreak">
+													<li class="elem">
+														<h4 class="c-title_sS -left -decDot">W88 x H31픽셀<br>(파일 크기 7.97KB)</h4>
+														<figure class="c-picBox -wAuto -left">
+															<img src="<?php echo $pathStr; ?>foreign/assets/terms/images/korean/bnr_88x31.jpg" alt="banner">
+														</figure>
+													</li>
+													<li class="elem">
+														<h4 class="c-title_sS -left -decDot">W120 x H60픽셀<br>(파일 크기 14.9KB)</h4>
+														<figure class="c-picBox -wAuto -left">
+															<img src="<?php echo $pathStr; ?>foreign/assets/terms/images/korean/bnr_120x60.jpg" alt="banner">
+														</figure>
+													</li>
+													<li class="elem">
+														<h4 class="c-title_sS -left -decDot">W234 x H60픽셀<br>(파일 크기 24.9KB)</h4>
+														<figure class="c-picBox -wAuto -left">
+															<img src="<?php echo $pathStr; ?>foreign/assets/terms/images/korean/bnr_234x60.jpg" alt="banner">
+														</figure>
+													</li>
+												</ul>
+											</div>
+										</dd>
+									</dl>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">6. 권장 환경</h3>
+								<div class="c-textBox">
+									<p>당 사이트를 보실 경우에는 다음과 같은 환경을 권장합니다.</p>
+									<div class="detaBox">
+										<dl class="-normal">
+											<dt>브라우저: </dt>
+											<dd>Microsoft Edge (Windows)<br>
+												Safari (Macintosh/iPhone)<br>
+												Chrome (Windows/Android)<br>
+												Firefox (Windows)
+											</dd>
+										</dl>
+										<dl class="-normal">
+											<dt>버전:</dt>
+											<dd>최신 버전
+											</dd>
+										</dl>
+										<dl class="-normal">
+											<dt>화면 크기:</dt>
+											<dd>컴퓨터 1024×768pixel 이상<br>
+												스마트폰 960×640pixel 이상
+											</dd>
+										</dl>
+									</div>
+									<p>권장 환경 이외에서 이용하거나 권장 환경이라 하더라도 고객의 웹 브라우저 설정에 따라 이용할 수 없거나 바르게 표시되지 않는 경우가 있습니다.</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">7. 쿠키 정보의 수집과 무효화에 관하여</h3>
+								<div class="c-textBox">
+									<!-- <p></p> -->
+									<dl class="p-indentList">
+										<dt>(1)</dt>
+										<dd>당 사이트에서는 고객의 편의성 향상, 서비스의 품질 향상, 광고 배포의 목적으로 쿠키 정보를 수집할 수 있습니다. 쿠키를 통해 당 사이트에 접속한 고객의 방문 상황을 수집•기록•분석하는 액세스 해석 서비스나 시스템 등을 이용하지만, 당사는 이러한 정보와 고객의 성명, 주소, 전화번호, 이메일 주소, 구매 이력 등을 결합시키지 않습니다.</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(2)</dt>
+										<dd>쿠키 정보의 수집을 희망하지 않을 경우에는 불편을 끼쳐 죄송하오나, 아래의 해당 비즈니스 파트너 사이트에서 쿠키의 무효화(옵트아웃)를 실행해 주십시오. 이후, 고객에게 쿠키 정보를 이용한 광고는 무효화되지만, 브라우저의 변경, 쿠키 등의 삭제, 새로운 PC로 변경했을 때 등은 다시 무효화해야 합니다. </dd>
+									</dl>
+									<p>【제휴 사이트 명칭과 옵트아웃 절차】</p>
+									<div class="detaBox">
+										<dl class="-normal">
+											<dt class="-sizeL">Google</dt>
+											<dd><a href="https://adssettings.google.com/authenticated?hl=ko" target="_blank">https://adssettings.google.com/authenticated?hl=ko</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeL">Google Analytics</dt>
+											<dd><a href="https://tools.google.com/dlpage/gaoptout?hl=ko" target="_blank">https://tools.google.com/dlpage/gaoptout?hl=ko</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeL">Google Ads</dt>
+											<dd><a href="https://support.google.com/ads/answer/2662922?hl=ko" target="_blank">https://support.google.com/ads/answer/2662922?hl=ko</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeL">VPON</dt>
+											<dd><a href="http://opt.vpadn.com/cookie/" target="_blank">http://opt.vpadn.com/cookie/</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeL">Yahoo</dt>
+											<dd><a href="https://accounts.yahoo.co.jp/privacy/optout/ads?.done=https%3A%2F%2Fwww.yahoo.co.jp" target="_blank">https://accounts.yahoo.co.jp/privacy/optout/ads?.done=https%3A%2F%2Fwww.yahoo.co.jp</a></dd>
+										</dl>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">홈</a></li>
+				<li>사이트 이용 안내</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(window).on("load", function () {
+			$(".l-gridWrap.-col03 .c-picBox").heightLine();
+		});
+	</script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>二條城 | 觀光景點 京都 | 近鐵電車</title>
+	<meta name="description" content="二條城是幕府將軍德川家康於1603年所建，也是代表江戶時代建築的城堡，倘若您愛好研究歷史的話，絕對要造訪此地。其中最引人注目的地方是豪華絢麗的重點文物唐門、第15代幕府將軍德川慶喜發表大政奉還之意的大廳及仍保留著狩野派障壁畫的國寶二之丸御殿。遊客可租用包含英文在內之六種語言(日文、英文、中文、韓文、法文、西班牙文)的語音導覽服務，以藉此了解此一歷史性重點旅遊景點。此外二條城範圍廣大，其中包括二之丸庭園在內的三庭園都被指定為國家特別名勝。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,觀光,近鐵,近鐵電車">
+	<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW sightseeing -spot">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">京都</p>
+								<p class="category">歷史與傳統文化</p>
+								<h1 class="c-title_sXL">二條城</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/kyoto/spot04/images/spot04_pic01.png" alt="">
+								<figcaption class="caption ">
+									<p>&copy; the Motorikyu Nijo-jo Office.</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>二條城是幕府將軍德川家康於1603年所建，也是代表江戶時代建築的城堡，倘若您愛好研究歷史的話，絕對要造訪此地。其中最引人注目的地方是豪華絢麗的重點文物唐門、第15代幕府將軍德川慶喜發表大政奉還之意的大廳及仍保留著狩野派障壁畫的國寶二之丸御殿。遊客可租用包含英文在內之六種語言(日文、英文、中文、韓文、法文、西班牙文)的語音導覽服務，以藉此了解此一歷史性重點旅遊景點。此外二條城範圍廣大，其中包括二之丸庭園在內的三庭園都被指定為國家特別名勝。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">圖片庫</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot04/images/spot04_pic01.png" alt="">
+											<figcaption class="caption">&copy; the Motorikyu Nijo-jo Office.</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot04/images/spot04_pic02.png" alt="">
+											<figcaption class="caption">&copy; the Motorikyu Nijo-jo Office.</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot04/images/spot04_pic03.png" alt="">
+											<figcaption class="caption">&copy; the Motorikyu Nijo-jo Office.</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot04/images/spot04_pic04.png" alt="">
+											<figcaption class="caption">&copy; the Motorikyu Nijo-jo Office.</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot04/images/spot04_pic05.png" alt="&copy; the Motorikyu Nijo-jo Office.">
+											<figcaption class="caption">&copy; the Motorikyu Nijo-jo Office.</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">資料</p>
+							<h3 class="c-title_sM">二條城</h3>
+							<p class="area">京都</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>請在近鐵「<strong>京都站(B01)</strong>」換乘京都市營地鐵，然後在「<strong>二條城前站(T14)</strong>」下車就抵達目的地。</td>
+								</tr>
+								<tr>
+									<th>地址</th>
+									<td>京都府京都市中京區二條通堀川西入二條城町541</td>
+								</tr>
+								<tr>
+									<th>網址</th>
+									<td class="p-linkWrap"><a href="https://nijo-jocastle.city.kyoto.lg.jp/?lang=zh-hant" target="_blank" class="link">https://nijo-jocastle.city.kyoto.lg.jp/?lang=zh-hant</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_rail-pass.html'); ?>
+					</section>
+					<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_spot_fom_kyoto.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/">觀光景點</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/kyoto/">京都</a></li>
+				<li>二條城</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot-zh-tw.html'); ?>
+</body>
+
+</html>

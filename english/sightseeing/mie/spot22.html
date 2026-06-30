@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Matsusaka Beef | Sightseeing Spots MIE(Ise-Shima) | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="You haven't visited Mie Prefecture until you've indulged yourself with some perfectly marbled Matsusaka beef. One of three renowned cuts of beef in Japan, Matsusaka beef boasts  melt-in-your-mouth perfection whether you're cooking it in shabu-shabu, sukiyaki, or simply looking for a phenomenal steak with no frills and massive flavor. We think you'll agree it's worth every single yen.">
+	<meta name="keywords" content="Osaka,Nara,Kyoto,Mie,Ise-Shima,Nagoya,Sightseeing,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">MIE&#40;Ise-Shima&#41;</p>
+								<p class="category">Fine Dining</p>
+								<h1 class="c-title_sXL">Matsusaka Beef</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic01.png" alt="&copy;Matsusaka City Hall">
+								<figcaption class="caption ">
+									<p>&copy;Matsusaka City Hall</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>You haven't visited Mie Prefecture until you've indulged yourself with some perfectly marbled Matsusaka beef. One of three renowned cuts of beef in Japan, Matsusaka beef boasts  melt-in-your-mouth perfection whether you're cooking it in shabu-shabu, sukiyaki, or simply looking for a phenomenal steak with no frills and massive flavor. We think you'll agree it's worth every single yen.</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic01.png" alt="&copy;Matsusaka City Hall">
+											<figcaption class="caption">&copy;Matsusaka City Hall</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic02.png" alt="&copy;Matsusaka City Hall">
+											<figcaption class="caption">&copy;Matsusaka City Hall</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic03.png" alt="&copy;Matsusaka City Tourism Association">
+											<figcaption class="caption">&copy;Matsusaka City Tourism Association</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic05.png" alt="&copy;Matsusaka City Tourism Association">
+											<figcaption class="caption">&copy;Matsusaka City Tourism Association</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic06.png" alt="&copy;Matsusaka City Tourism Association">
+											<figcaption class="caption">&copy;Matsusaka City Tourism Association</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic07.png" alt="&copy;Matsusaka City Hall">
+											<figcaption class="caption">&copy;Matsusaka City Hall</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic08.png" alt="&copy;Matsusaka City Hall">
+											<figcaption class="caption">&copy;Matsusaka City Hall</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot22/images/spot22_pic09.png" alt="&copy;Matsusaka City Hall">
+											<figcaption class="caption">&copy;Matsusaka City Hall</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/en/en_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / mie
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/en/en_spot_fom_mie.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/">Sightseeing Spots</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/mie/">MIE&#40;Ise-Shima&#41;</a></li>
+				<li>Matsusaka Beef</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

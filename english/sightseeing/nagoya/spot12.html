@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Hitsumabushi | Sightseeing Spots NAGOYA | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="Eel is a true delicacy of Japanese cuisine, especially when it's served Nagoya-style. Hitsumabushi is a time-honored local favorite, and for good reason: it's three delicious dishes in one! With your first bowl, enjoy the succulent, savory grilled eel just as it is. With your second, accent it with wasabi, green onion, and seaweed to bring out new flavors. Finally, add green tea or dashi broth to make a dish that's sure to warm both body and soul. Popular eateries are known to put their own unique spin on the broth, so be sure to try it everywhere!">
+	<meta name="keywords" content="Osaka,Nara,Kyoto,Mie,Ise-Shima,Nagoya,Sightseeing,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">NAGOYA</p>
+								<p class="category">Fine Dining</p>
+								<h1 class="c-title_sXL">Hitsumabushi</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic07.png" alt="">
+							</figure>
+							<div class="c-lead">
+								<p>Eel is a true delicacy of Japanese cuisine, especially when it's served Nagoya-style. Hitsumabushi is a time-honored local favorite, and for good reason: it's three delicious dishes in one! With your first bowl, enjoy the succulent, savory grilled eel just as it is. With your second, accent it with wasabi, green onion, and seaweed to bring out new flavors. Finally, add green tea or dashi broth to make a dish that's sure to warm both body and soul. Popular eateries are known to put their own unique spin on the broth, so be sure to try it everywhere!</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic01.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic02.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic03.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic04.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic05.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic06.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic07.png" alt="">
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/en/en_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / nagoya
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/en/en_spot_fom_nagoya.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/">Sightseeing Spots</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nagoya/">NAGOYA</a></li>
+				<li>Hitsumabushi</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

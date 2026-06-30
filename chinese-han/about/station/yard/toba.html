@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>車站地圖 | 鳥羽站 | 車站服務和設備 | 鐵道旅遊 | 近鐵電車</title>
+	<meta name="description" content="車站地圖 | 鳥羽站 | 車站服務和設備 | 鐵道旅遊 | 近鐵電車">
+	<meta name="keywords" content="">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-TW typeBasic -other station-yard">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">車站地圖</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section>
+						<div class="innerWrap">
+							<div class="cardBox">
+								<p class="c-alR">這是截至2026年3月14日的資訊</p>
+								<figure class="p-boxWrapLine c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/yard/images/chinese-han/toba.png" alt="map">
+								</figure>
+								<ul class="p-boxWrapLine">
+									<h3>轉車指南</h3>
+									<li>月台 → 近鐵剪票口 → JR線 3分鐘</li>
+									<small style="color: #666;">
+										<p class="p-indent pdt10">※顯示月台中央處至其他線路最近剪票口的標準時間</p>
+									</small>
+								</ul>
+								<div class="mapIframeBox">
+									<p>[ Google Street View ]</p>
+									<iframe src="https://www.google.com/maps/embed?pb=!1m0!4v1503645590264!6m8!1m7!1sOV2aisSwnf8o_3Ynk1V-lA!2m2!1d34.48671188195593!2d136.8430907226728!3f298.64505834986624!4f-3.9647746792904996!5f0.7820865974627469" frameborder="0" style="border:0" allowfullscreen></iframe>
+								</div>
+								<figure class="p-boxWrapLine c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/yard/images/chinese-han/img_legend.png" alt="map">
+								</figure>
+								<p class="p-linkWrap -center"><a href="/station/station_info/han_station19009.html" class="link -btn -line -sizeM">車站服務和設備</a></p>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/about/">鐵道旅遊</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/about/ekikensaku/">車站服務和設備</a></li>
+				<li><a href="/station/station_info/han_station19009.html">鳥羽站</a></li>
+				<li>車站地圖</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

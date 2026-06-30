@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>車站地圖 | 近鐵奈良站 | 車站服務和設備 | 鐵道旅遊 | 近鐵電車</title>
+	<meta name="description" content="車站地圖 | 近鐵奈良站 | 車站服務和設備 | 鐵道旅遊 | 近鐵電車">
+	<meta name="keywords" content="">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-TW typeBasic -other station-yard">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">車站地圖</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section>
+						<div class="innerWrap">
+							<div class="cardBox">
+								<p class="c-alR">這是截至2026年3月14日的資訊</p>
+								<figure class="p-boxWrapLine c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/yard/images/chinese-han/nara.png" alt="map">
+								</figure>
+								<div class="mapIframeBox">
+									<p>[ Google Street View ]</p>
+									<iframe src="https://www.google.com/maps/embed?pb=!1m0!4v1503973356376!6m8!1m7!1srtVF1kRp8y2_J_TFmqg7UQ!2m2!1d34.68424196274272!2d135.8278733000221!3f281.8275537913969!4f-5.681845516249268!5f0.7820865974627469" frameborder="0" style="border:0" allowfullscreen></iframe>
+								</div>
+								<figure class="p-boxWrapLine c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/yard/images/chinese-han/img_legend.png" alt="map">
+								</figure>
+								<p class="p-linkWrap -center"><a href="/station/station_info/han_station03023.html" class="link -btn -line -sizeM">車站服務和設備</a></p>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/about/">鐵道旅遊</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/about/ekikensaku/">車站服務和設備</a></li>
+				<li><a href="/station/station_info/han_station03023.html">近鐵奈良站</a></li>
+				<li>車站地圖</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

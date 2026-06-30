@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>海女小屋八幡灶 | 观光景点 三重 | 近铁电车</title>
+	<meta name="description" content="在海女小屋八幡灶，您能亲身体验日本宝贵的传统文化。被称为&ldquo;海女&rdquo;的女性潜水员们生活在这里，现在也以自古以来传授下来的技术，潜入海里捕获各种宝物。海女们在您面前，为您烧烤捕获的海味，请您品尝。此外，您还能听听海女们的生活故事，或者穿上海女的传统衣服一起跳跳舞。这种好像穿越时空一样的体验，一定会成为您终生难忘的回忆! ">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊势志摩）,名古屋,观光,近铁,近铁电车">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?></head>
+<body class="zh-CN sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">三重（伊势志摩）</p>
+								<p class="category">体验</p>
+								<h1 class="c-title_sXL">八幡灶</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -fiveDay">5日券</li>
+									<li class="elem -fiveDayPlus">5日券plus</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic06.png" alt=""></figure>
+							<div class="c-lead">
+								<p>在海女小屋八幡灶，您能亲身体验日本宝贵的传统文化。被称为&ldquo;海女&rdquo;的女性潜水员们生活在这里，现在也以自古以来传授下来的技术，潜入海里捕获各种宝物。海女们在您面前，为您烧烤捕获的海味，请您品尝。此外，您还能听听海女们的生活故事，或者穿上海女的传统衣服一起跳跳舞。这种好像穿越时空一样的体验，一定会成为您终生难忘的回忆! </p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">图片库</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic04.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic05.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic06.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic07.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">资料</p>
+							<h3 class="c-title_sM">八幡灶</h3>
+							<p class="area">三重（伊势志摩）</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>从近铁&ldquo;<strong>鸟羽站(M78)</strong>&rdquo;乘坐穿梭巴士&ldquo;海女巴士&rdquo;。(约25分钟，需要预约。)</td>
+								</tr>
+								<tr>
+									<th>地址</th>
+									<td>三重县鸟羽市相差町819</td>
+								</tr>
+								<tr>
+									<th>网页</th>
+									<td class="p-linkWrap"><a href="http://amakoya.com/english%20page.htm" target="_blank" class="link">http://amakoya.com/english%20page.htm</a></td>
+								</tr>
+							<!--<tr>
+									<th>近铁周游券优惠</th>
+									<td>
+										<ul class="p-listWrap -dot">
+											<li>海女小屋体验费减100日元（仅限成人费用，现金支付）*不可与其他折扣叠加使用</li>
+										</ul>
+									</td>
+								</tr>-->
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_spot_fom_mie.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/">首页</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/">观光景点</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/mie/">三重（伊势志摩）</a></li>
+				<li>八幡灶</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-zh-cn.html'); ?>
+</body>
+</html>

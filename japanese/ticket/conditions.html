@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>購入と利用の条件について | お得なきっぷ | 近畿日本鉄道</title>
+	<meta name="description" content="KINTETSU RAIL PASSの購入と利用の条件について紹介します。近畿日本鉄道の公式サイトです。">
+	<meta name="keywords" content="KINTETSU RAIL PASS,近鉄電車周遊券,お得なきっぷ,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+
+<style>
+.ticketInfoBox{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+  width: 100%;
+  margin-bottom: 80px;
+  border: 1px solid #005bac;
+  box-sizing: border-box;
+}
+.ticketInfoBox .c-textBox{
+
+}
+.ticketInfoBox .c-title_sS {
+  background: #005bac;
+  display: grid;
+  align-items: center;
+  width: 100%;
+  padding: 10px 20px;
+  color: #ffffff;
+}
+.ticketInfoBox .c-textBox {
+  margin-top: 0;
+  padding: 10px 20px;
+}
+.c-textBox .note{
+	display: block;
+	line-height: 1.4;
+	font-size: 0.84em;
+	font-weight: normal;
+}
+
+@media only screen and (max-width: 960px) {
+  .ticketInfoBox {
+  }
+}
+@media only screen and (min-width: 961px) {
+	.ticketInfoBox .c-title_sS {
+		width: 160px;
+	}
+	.ticketInfoBox .c-textBox {
+		flex: 1;
+	}
+}
+
+</style>
+</head>
+<body class="jp typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">購入と利用の条件について<br>
+						<span class="sub">お得なきっぷ</span></h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<!--div class="p-accordionArea01 accoTitle">
+							<h3 class="accoTitle" style="text-align: center;">～お知らせ～</h3>
+							<div class="c-textBox accoCont">
+								<p class="c-title_sS">
+									KINTETSU RAIL PASSの磁気券の販売は2025年3月31日までとなります。<br>
+									2025年4月1日以降は、スマートフォン等を使いチケットレスで改札を通過できる、デジタル券のみを販売いたします。<br>
+									<br>
+									なお、2025年3月31日までにご購入された磁気券、およびバウチャー(引換券)は、引き続き指定された有効期限の日付までご利用いただけます。</p>
+									<p class="note" style="margin-top: 10px;">※利用開始日にご注意ください。<br>
+										※日付は日本時間です。<br>
+									※駅窓口等での引換え後の払い戻しは致しかねます。</p>
+							</div>
+						</div>
+							<script>
+								$(document).ready(function () {
+								function_accordion();
+								});
+							</script-->
+						<!--<div class="ticketInfoBox">
+							<div class="c-title_sS">
+								<h3>
+									お知らせ
+								</h3>
+							</div>
+							<div class="c-textBox">
+								<p>KINTETSU RAIL PASSの磁気券の販売は2025年3月31日までとなります。<br>
+									2025年4月1日以降は、スマートフォン等を使いチケットレスで改札を通過できる、デジタル券のみを販売いたします。</p>
+									<p style="margin-top: 10px;">なお、2025年3月31日までにご購入された磁気券、およびバウチャー（引換券）は、2025年7月31日までご利用いただけます。</p>
+									<p class="note" style="margin-top: 10px;">※利用開始日にご注意ください。<br>
+										※日付は日本時間です。<br>
+									※駅窓口等での引換え後の払い戻しは致しかねます。
+									</p>
+								</div>
+						</div>
+						<div class="c-textBox">
+							<h2 class="c-title_sL -left">購入条件について</h2>
+							<h3 class="l-bold c-cRed">短期滞在で観光目的の外国人旅行客の方が購入できます。</h3>
+						</div-->
+						<div class="c-textBox">
+							<!--h2 class="c-title_sL -left">利用条件について</h2-->
+							<ul class="p-listWrap -dot">
+								<!--li>
+									駅窓口等でKINTETSU RAIL PASS 1day, 2day, KINTETSU RAIL PASS, KINTETSU RAIL PASS plusの磁気券を交換される場合はパスポートを確認させていただきます。
+							</li>
+								<li>
+								日本の入国管理法が定める「短期滞在」の在留資格により観光等の目的での滞在が許されます。日本への入国にあたり観光目的の滞在を希望するとパスポートに「短期滞在」のスタンプが捺印されます。磁気券をお買い求めの場合、販売サイト等で事前決済後発行される引換証をもって訪日しても、このスタンプがないとKINTETSU RAIL PASS 1day, 2day、KINTETSU RAIL PASS、KINTETSU RAIL PASS plusと引換できません。「研修」「興行」「再入国」等の資格で入国した場合はご利用できません。
+							</li-->
+								<li>Kintetsu Rail Passは訪日旅行をされる外国人専用のパスです。</li>
+								<li>
+									インターネットや旅行会社で購入した乗車券は駅窓口では、払戻しの取扱いを行っておりません。
+									<!--購入先にお問い合わせ下さい。また、バウチャー（引換証）を駅窓口で乗車券に引き換えた後は、払戻しの取扱いを一切行っておりません。-->
+							</li>
+								<li>天災地変や事故等、諸事情による列車の遅れや観光施設等の休館などが発生した場合でも払い戻しはいたしません。</li>
+								<!--li>引換証・パス共、紛失・盗難による再発行はいたしません。</li-->
+								<li>パスは本人のみ使用可能です。他人への譲渡はできません。</li>
+								<li>有効区間外へご乗車の場合は、別途普通運賃をお支払いください。</li>
+								<li>特急列車をご利用になる場合は、別途特急券をお買い求めください。</li>
+								<li>パスのご利用中は必要に応じて掲示ができるようにパスポートを必ず持参してください。</li>
+								<li>パスのお取り扱い等に関しては、ご乗車される交通機関の約款や日本の法律等によります。</li>
+								<li>その他の取り扱いについては<a href="../../../foreign/assets/ticket/eticket/pdf/pdf_rule_eticket.pdf" target="_blank">デジタル券取扱規程</a>によります。</li>
+								<li>デジタル券の利用にはスマートフォンなどインターネット環境に接続できる機器が必要です。</li>
+								<li>デジタル券利用にかかる通信費用はお客様負担となります。</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/" class="link -txt">トップ</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/" class="link -txt">お得なきっぷ</a></li>
+				<li>購入と利用の条件について</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

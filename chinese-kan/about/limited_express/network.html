@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>特快路线图 | 特快指南 | 近铁电车</title>
+	<meta name="description" content="介绍近铁特快列车的路线图，停靠站。近铁电车的官方网站。">
+	<meta name="keywords" content="特快,路线图,近铁,近铁电车">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">特快路线图</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section>
+						<div class="innerWrap">
+							<h2 class="c-title_sL">点击车站名称，查看车站内部地图。</h2>
+							<!--<p style="font-weight : normal;font-size : 15px;text-align : right">截至2021年7月3日的当前信息。</p>-->
+							<figure class="c-picBox">
+								<img src="../../../../foreign/assets/about/station/yard/index/images/chinese-kan/img_map01.png" usemap="#map">
+								<map name="map" id="map">
+<area href="../station/yard/namba.html"             shape="poly" alt="大阪難波駅"     coords="48,115,125,43,138,55,63,132">
+<area href="../station/yard/uehommachi.html"        shape="poly" alt="大阪上本町駅"   coords="79,117,93,132,163,57,151,42">
+<area href="../station/yard/tsuruhashi.html"        shape="poly" alt="鶴橋駅"         coords="99,119,160,57,179,76,115,132">
+<area href="../station/yard/kyoto.html"             shape="rect" alt="京都駅"         coords="289,12,378,41">
+<area href="../station/yard/yamato_saidaiji.html"   shape="rect" alt="大和西大寺駅"   coords="348,144,461,168">
+<area href="../station/yard/nara.html"              shape="rect" alt="近鉄奈良駅"     coords="390,120,495,144">
+<area href="../station/yard/abenobashi.html"        shape="rect" alt="大阪阿部野橋駅" coords="13,209,148,236">
+<area href="../station/yard/kashiharajingumae.html" shape="rect" alt="橿原神宮前駅"   coords="342,349,460,374">
+<area href="../station/yard/yoshino.html"           shape="poly" alt="吉野駅"         coords="450,468,468,486,522,427,504,410">
+<area href="../station/yard/yamato_yagi.html"       shape="poly" alt="大和八木駅"     coords="337,252,399,192,416,210,352,270">
+<area href="../station/yard/kashikojima.html"       shape="rect" alt="賢島駅"         coords="640,501,733,525">
+<area href="../station/yard/toba.html"              shape="rect" alt="鳥羽駅"         coords="674,377,727,400">
+<area href="../station/yard/ujiyamada.html"         shape="rect" alt="宇治山田駅"     coords="640,341,725,365">
+<area href="../station/yard/ise_nakagawa.html"      shape="rect" alt="伊勢中川駅"     coords="576,276,666,303">
+<area href="../station/yard/shiroko.html"           shape="rect" alt="白子駅"         coords="677,159,742,189">
+<area href="../station/yard/nagoya.html"            shape="rect" alt="近鉄名古屋駅"   coords="657,11,783,41">
+								</map>
+						  </figure>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li>
+<a href="<?php echo $pathStr; ?>foreign/chinese-kan/">首页</a></li>
+				<li><a href="index.html">特快指南</a></li>
+				<li>特快路线图</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

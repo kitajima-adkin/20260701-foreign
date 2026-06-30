@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>关于特快车票 | 特快指南 | 近铁电车</title>
+	<meta name="description" content="乘坐近铁特快列车时所需的特快车票的指南页面。介绍特快车票的购买方法和识别方法。也可在线预约。近铁电车的官方网站。">
+	<meta name="keywords" content="特快,特快车票,近铁,近铁电车">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN typeBasic -other limitedexpress-ticket">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">关于特快车票</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-listWrap -dot">
+							<li>特快列车所有座位均对号入座，无自由入座席位。乘坐特快列车时，除车票外还需另外购买特快券。</li>
+							<li>特快券只能用以乘坐指定列车。</li>
+							<li>乘车中途，列车长有时会检查车票和特快券。</li>
+						</ul>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col02">
+							<li class="elem"><a href="#ticket01" class="link -btn -line -ancer">特快券的购买方法</a></li>
+							<li class="elem"><a href="#ticket02" class="link -btn -line -ancer">特快券的变更和退票</a></li>
+							<li class="elem"><a href="#ticket03" class="link -btn -line -ancer">特快券的确认方法</a></li>
+							<li class="elem"><a href="#ticket04" class="link -btn -line -ancer">特快列车的换乘</a></li>
+						</ul>
+					</section>
+					<section id="ticket01">
+						<h2 class="c-title_sL -bgBlue -left">特快券的购买方法</h2>
+						<h3 class="c-title_sM -left">在网上的购买方法</h3>
+						<ul class="l-gridWrap -grow_2t1 -sizeS">
+							<li class="elem -grow1">
+								<div class="c-picBox -wAuto">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/icon_e-ticket.png" alt="Excursion ticket1">
+								</div>
+							</li>
+							<li class="elem -grow2">
+								<p class="c-text">也可使用智能手机或电脑从网上购买特快车票。<br>
+								预约、购票同时进行。</p>
+							</li>
+						</ul>
+						<div class="howtobuyinternet">
+							<div>
+								<h4 class="c-title_sS -left -decDot">仅购买特快券
+</h4>
+								<p class="c-text">※需另外购买普通车票（近铁周游券等优惠车票及IC卡、碰一下支付、在车站购买的车票等）。
+</p>
+								<ul class="p-listWrap -dot">
+									<li>仅提供英语服务
+</li>
+									<li>可以进行详细的座席及区间指定
+</li>
+									<li>最多可免费进行3次列车变更
+</li>
+								</ul>
+								<p><a href="https://www.ticket.kintetsu.co.jp/vs/en/e-ticket/" class="under_aqa btn-ticket" target="_blank">在此购票</a></p>
+							</div>
+							<div>
+								<h4 class="c-title_sS -left -decDot">同时购买特快券与普通车票
+</h4>
+								<ul class="p-listWrap -dot">
+									<li>提供英语、韩语、简体中文、繁体中文服务</li>
+									<li>操作方式简单</li>
+									<li>仅可购买主要路线车票</li>
+									<li>不可指定座席、变更列车</li>
+								</ul>
+								<p><a href="https://ars-kintetsutk.triplabo.com/home" class="under_aqa btn-ticket" target="_blank">在此购票</a></p>
+							</div>
+						</div>
+						<h3 class="c-title_sM -left">在车站的购买方法</h3>
+						<ul class="l-gridWrap -grow_2t1" style="margin-top: 20px;">
+							<li class="elem -grow2">
+								<p class="c-text">在近铁各主要车站内标有“特快券售票处”的窗口或利用特快券自动售票机购票。</p>
+								<ul class="p-listWrap -dot c-cRed">
+									<li>乘车日期</li>
+									<li>列车班次（乘车站的列车出发时间或下车站的到达时间）</li>
+									<li>乘车区间</li>
+									<li>乘车人数</li>
+								</ul>
+								<p class="c-text">购买时请指定上述项目。</p>
+							</li>
+							<li class="elem -grow1">
+								<div class="c-picBox -wAuto">
+									<img src="../../../../foreign/assets/about/limited_express/ticket/images/img_sign04.gif" alt="image">
+								</div>
+								<div class="c-picBox -wAuto">
+									<img src="../../../../foreign/assets/about/limited_express/ticket/images/img_ticket01.jpg" alt="image">
+								</div>
+							</li>
+						</ul>
+					</section>
+					<section id="ticket02">
+						<h2 class="c-title_sL -bgBlue -left">特快券的变更和退票</h2>
+						<ul class="p-listWrap -dot">
+							<li>特快券只要指定座位的列车尚未出发，都可以改乘其他列车，但仅限1次。办理变更时，请前往特快券售票窗口，车费多退少补。</li>
+							<li>特快券只要在列车出发时间之前都可以办理退票，但需要另付手续费。</li>
+							<li>在旅行社购买的特快券需要退票时，请联系您购票的旅行社。</li>
+							<li>在网上购买的特快车票，请在网上进行变更或退票手续。</li>
+						</ul>
+					</section>
+					<section id="ticket03">
+						<h2 class="c-title_sL -bgBlue -left">特快券的确认方法</h2>
+						<p class="c-text">购买特快券后，请确认该券是否正确。<br> 关于票面显示内容，如有不清楚的地方，请咨询车站工作人员。
+						</p>
+						<h3 class="c-title_sM -left">特快券</h3>
+						<div class="c-picBox -wAuto -left">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/chinese-kan/img_ticket03.png" alt="image">
+						</div>
+						<h3 class="c-title_sM -left">包括车票在内的特快券</h3>
+						<div class="c-picBox -wAuto -left">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/chinese-kan/img_ticket04.png" alt="image">
+						</div>
+					</section>
+					<section id="ticket04">
+						<h2 class="c-title_sL -bgBlue -left">特快列车的换乘方法</h2>
+						<ul class="p-listWrap -dot">
+							<li>有的列车不直达目的地，需要换乘。</li>
+							<li>需要换乘特快列车时，只要是换乘站的转车时间在30分钟以内，即使横跨不同乘车区间也只发行一张特快券。</li>
+						</ul>
+						<h3 class="c-title_sM -left">有换乘标记的特快券</h3>
+						<div class="c-picBox -wAuto -left">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/chinese-kan/img_ticket05.png" alt="image">
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">首页</a></li>
+				<li><a href="index.html">特快指南</a></li>
+				<li>关于特快车票</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

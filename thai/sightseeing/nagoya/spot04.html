@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>พิพิธภัณฑ์วิทยาศาสตร์เมืองนาโกย่า | สถานที่ท่องเที่ยวในนาโกย่า | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="เตรียมพร้อมสนุกและเรียนรู้ทั้งวันเกี่ยวกับวิทยาศาสตร์ชีวภาพที่พิพิธภัณฑ์วิทยาศาสตร์เมืองนาโกย่า อาคารสามหลังสร้างขึ้นสำหรับเนื้อหาด้านดาราศาสตร์ เทคโนโลยี และวิทยาศาสตร์ชีวภาพ ทั้งเด็กและผู้ใหญ่ต่างสามารถรับประสบการณ์ตรงในด้านความมหัศจรรย์ของวิทยาศาสตร์ที่จัดแสดง โดยคุณสามารถรับชม สัมผัส และทดลองได้ด้วยตัวคุณเอง จากนั้น ล่องลอยไปท่ามกลางหมู่ดาวกับการชมดาวภายในพิพิธภัณฑ์ ซึ่งถือเป็นท้องฟ้าจำลองที่ใหญ่ที่สุดแห่งหนึ่งของโลก">
+	<meta name="keywords" content="โอซาก้า,นารา,เกียวโต,มิเอะ,อิเซะชิมะ,นาโกย่า,การท่องเที่ยว,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?></head>
+<body class="th sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">นาโกย่า</p>
+								<p class="category">สวนสนุก และสถานที่ให้ความบันเทิง</p>
+								<h1 class="c-title_sXL">พิพิธภัณฑ์วิทยาศาสตร์เมืองนาโกย่า</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nagoya/spot04/images/spot04_pic01.png" alt=""></figure>
+							<div class="c-lead">
+								<p>เตรียมพร้อมสนุกและเรียนรู้ทั้งวันเกี่ยวกับวิทยาศาสตร์ชีวภาพที่พิพิธภัณฑ์วิทยาศาสตร์เมืองนาโกย่า อาคารสามหลังสร้างขึ้นสำหรับเนื้อหาด้านดาราศาสตร์ เทคโนโลยี และวิทยาศาสตร์ชีวภาพ ทั้งเด็กและผู้ใหญ่ต่างสามารถรับประสบการณ์ตรงในด้านความมหัศจรรย์ของวิทยาศาสตร์ที่จัดแสดง โดยคุณสามารถรับชม สัมผัส และทดลองได้ด้วยตัวคุณเอง จากนั้น ล่องลอยไปท่ามกลางหมู่ดาวกับการชมดาวภายในพิพิธภัณฑ์ ซึ่งถือเป็นท้องฟ้าจำลองที่ใหญ่ที่สุดแห่งหนึ่งของโลก</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">อัลบั้มรูปภาพ</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot04/images/spot04_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot04/images/spot04_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot04/images/spot04_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot04/images/spot04_pic04.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot04/images/spot04_pic05.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot04/images/spot04_pic06.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot04/images/spot04_pic07.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot04/images/spot04_pic08.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">ข้อมูล</p>
+							<h3 class="c-title_sM">พิพิธภัณฑ์วิทยาศาสตร์เมืองนาโกย่า</h3>
+							<p class="area">นาโกย่า</p>
+							<table class="p-table">
+								<tr>
+									<th>วิธีไป</th>
+									<td>
+										นั่งรถไฟใต้ดินนาโกย่าซิตี้จาก<strong>สถานีคินเท็ตสึ-นาโกย่า (E01)</strong> รถไฟคินเท็ตสึ ไปลงที่<strong>สถานีฟุชิมิ (H09/T07)</strong> แล้วเดินต่ออีกประมาณ 5 นาที
+									</td>
+								</tr>
+								<tr>
+									<th>ที่อยู่</th>
+									<td>2-17-1 ซะกะเอะ นะกะ-กุ นาโกย่า-ชิ ไอชิ</td>
+								</tr>
+								<tr>
+									<th>เว็บไซต์</th>
+									<td class="p-linkWrap"><a href="http://www.ncsm.city.nagoya.jp/en/" target="_blank" class="link">http://www.ncsm.city.nagoya.jp/en/</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/th/th_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/th/th_spot_fom_nagoya.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/">บ้าน</a></li><li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/">สถานที่ท่องเที่ยว</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/nagoya/">นาโกย่า</a></li>
+				<li>พิพิธภัณฑ์วิทยาศาสตร์เมืองนาโกย่า</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-th.html'); ?>
+</body>
+</html>

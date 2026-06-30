@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>近鉄線へのアクセス | 近畿日本鉄道</title>
+	<meta name="description" content="空港・新幹線から近鉄線へのアクセスと、主要観光地への所要時間等を紹介します。近畿日本鉄道の公式サイトです。">
+	<meta name="keywords" content="空港,新幹線,アクセス,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">近鉄線へのアクセス</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<figure><img src="../../assets/access/images/japanese/fig_map01.png" alt="map" usemap="#Map" class="indexMap">
+							<map name="Map">
+								<area shape="poly" coords="212,260" href="#">
+								<area shape="poly" coords="217,257" href="#">
+								<area shape="poly" coords="426,261" href="#">
+								<area shape="poly" coords="412,265,475,231,489,251,423,288" href="<?php echo $pathStr; ?>foreign/japanese/access/superexpress.html">
+								<area shape="poly" coords="774,239,884,174,912,206,787,288,759,250" href="<?php echo $pathStr; ?>foreign/japanese/access/superexpress.html">
+								<area shape="poly" coords="211,256,300,205,319,247,229,292" href="<?php echo $pathStr; ?>foreign/japanese/access/superexpress.html">
+								<area shape="rect" coords="63,596,212,667" href="<?php echo $pathStr; ?>foreign/japanese/access/kix.html">
+								<area shape="rect" coords="728,400,932,469" href="<?php echo $pathStr; ?>foreign/japanese/access/ngo.html">
+							</map>
+						</figure>
+						<div class="innerWrap l-gridWrap -col02">
+							<div class="cardBox -horizontal elem">
+								<a href="kix.html">
+									<figure class="elemLeft c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic01.jpg">
+									</figure>
+									<div class="elemRight">
+										<h2 class="c-title_sS -left">関西国際空港から</h2>
+									</div>
+								</a>
+							</div>
+							<div class="cardBox -horizontal elem">
+								<a href="ngo.html">
+									<figure class="elemLeft c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic02.jpg">
+									</figure>
+									<div class="elemRight">
+										<h2 class="c-title_sS -left">中部国際空港から</h2>
+									</div>
+								</a>
+							</div>
+							<div class="cardBox -horizontal elem">
+								<a href="superexpress.html">
+									<figure class="elemLeft c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic03.jpg">
+									</figure>
+									<div class="elemRight">
+										<h2 class="c-title_sS -left">新幹線からのアクセス</h2>
+									</div>
+								</a>
+							</div>
+							<div class="cardBox -horizontal elem">
+								<a href="major_sightseeing_spots.html">
+									<figure class="elemLeft c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic04.jpg">
+									</figure>
+									<div class="elemRight">
+										<h2 class="c-title_sS -left">主要観光エリアへのアクセス</h2>
+									</div>
+								</a>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/" class="link -txt">トップ</a></li>
+				<li>近鉄線へのアクセス</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

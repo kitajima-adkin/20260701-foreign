@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Conditions of Purchase and Use | Unlimited Ride Tickets | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="This page contains information about the purchase and use conditions of a KINTETSU RAIL PASS. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="KINTETSU RAIL PASS,Unlimited Ride Tickets,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">Conditions of Purchase and Use<br>
+						<span class="sub">Unlimited Ride Tickets</span></h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<!--div class="p-accordionArea01 accoTitle">
+							<h3 class="accoTitle" style="text-align: center;">The magnetic KINTETSU RAIL PASS will be on sale until March 31, 2025.</h3>
+							<div class="c-textBox accoCont">
+								<p class="c-title_sS">
+									The magnetic KINTETSU RAIL PASS will be on sale until March 31, 2025.<br>
+									From April 1, 2025, the KINTETSU RAIL PASS will be available only as a ticketless digital pass, which allows passengers to pass through ticket gates using a smartphone or other device.<br>
+									<br>
+									Magnetic tickets and vouchers (exchange vouchers) purchased on or before March 31, 2025 will remain valid until their designated expiration date.</p>
+									<p class="note" style="margin-top: 10px;">*Please be aware of the start date of use<br>
+										*All dates are based on Japan Standard Time.<br>
+									*Refunds are not available after a voucher has been exchanged at a station counter or other designated locations.
+								</p>
+							</div>
+						</div-->
+
+						<div class="c-textBox">
+							<!--h2 class="c-title_sL -left">Conditions of purchase</h2>
+							<h3 class="l-bold c-cRed">Temporary visitors entering Japan for sightseeing purposes are eligible for purchase.</h3-->
+						</div>
+						<div class="c-textBox">
+							<!--h2 class="c-title_sL -left">Conditions of use</h2-->
+							<ul class="p-listWrap -dot">
+								<li>The Kintetsu Rail Pass is a pass exclusively for foreign visitors to Japan.</li>
+								<li>A refund for passes purchased online, through a travel agent, cannot be provided at a Kintetsu station ticket office.</li>
+								<li>No refunds will be provided as a result of train delays, closing of facilities offering benefits, etc. due to an act of providence, accident or other circumstances.</li>
+								<li>The pass may only be used by the holder, and cannot be transferred to anyone else.</li>
+								<li>To go outside the valid zones, please purchase a basic fare ticket additionally.</li>
+								<li>To board a Limited Express train, please purchase a Limited Express ticket additionally.</li>
+								<li>When using the pass, please be sure to carry your passport with you so that you can show it, if necessary.</li>
+								<li>These and other conditions of use shall be in accordance with the terms and conditions of the relevant transportation system and the laws of Japan</li>
+								<li>All other matters are based on <a href="../../../foreign/assets/ticket/eticket/pdf/pdf_rule_eticket.pdf" target="_blank">Digital Ticket Handling Regulations</a>.</li>
+								<li>To use a digital ticket, you will need a device that can connect to the Internet, such as a smartphone.</li>
+								<li>Communication and other fees related to the use of a digital ticket are to be borne by the customer.</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/ticket/" class="link -txt">Unlimited Ride Tickets</a></li>
+				<li>Conditions of Purchase and Use</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

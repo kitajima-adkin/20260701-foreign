@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>เงื่อนไขในการซื้อและการใช้บริการ | ตั๋วราคาพิเศษ | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="แนะนำเงื่อนไขในการซื้อและการใช้บริการบัตรเหมาจ่าย KINTETSU RAIL PASS เว็บไซต์ทางการของรถไฟฟ้าคินเท็ตสึ">
+	<meta name="keywords" content="KINTETSU RAIL PASS,ตั๋วเที่ยวรอบเขตพื้นที่ที่กำหนดของรถไฟฟ้าคินเท็ตสึ,ตั๋วราคาประหยัด,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="th typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">เงื่อนไขในการซื้อและการใช้บริการ<br>
+						<span class="sub">ตั๋วราคาพิเศษ</span></h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<!--div class="p-accordionArea01 accoTitle">
+							<h3 class="accoTitle" style="text-align: center;">ตั๋วแม่เหล็กของ KINTETSU RAIL PASS จะมีจำหน่ายจนถึงวันที่ 31 มีนาคม 2025</h3>
+							<div class="c-textBox accoCont">
+								<p class="c-title_sS">
+									ตั๋วแม่เหล็กของ KINTETSU RAIL PASS จะมีจำหน่ายจนถึงวันที่ 31 มีนาคม 2025<br>
+									ตั้งแต่วันที่ 1 เมษายน 2025 เป็นต้นไป จะจำหน่ายเฉพาะตั๋วดิจิทัลที่สามารถใช้งานผ่านสมาร์ตโฟนและผ่านช่องตรวจตั๋วได้โดยไม่ต้องมีตั๋วแม่เหล็ก<br>
+									<br>
+									อนึ่ง ตั๋วแม่เหล็กและเวาเชอร์(ตั๋วแลกภายหลัง)ที่ซื้อภายในวันที่ 31 มีนาคม 2025 จะสามารถใช้งานได้จนถึงวันหมดอายุที่กำหนดไว้</p>
+									<p class="note" style="margin-top: 10px;">*กรุณาระวังวันที่เริ่มใช้งาน<br>
+										*วันที่นี้เป็นวันที่ตามเวลาในประเทศญี่ปุ่น<br>
+									*ไม่สามารถคืนเงินหลังจากแลกเวาเชอร์ที่ช่องบริการของสถานีไปแล้วได้
+								</p>
+							</div>
+						</div-->
+						<div class="c-textBox">
+							<!--h2 class="c-title_sL -left">เงื่อนไขในการซื้อ</h2>
+							<h3 class="l-bold c-cRed">สามารถซื้อได้เฉพาะนักท่องเที่ยวชาวต่างชาติที่เดินทางมาญี่ปุ่นเพื่อท่องเที่ยวในฐานะผู้พำนักระยะสั้นเท่านั้น</h3-->
+						</div>
+						<div class="c-textBox">
+							<!--h2 class="c-title_sL -left">เงื่อนไขในการใช้บริการ</h2-->
+							<ul class="p-listWrap -dot">
+								<li>Kintetsu Rail Pass เป็นตั๋วพาสสำหรับชาวต่างชาติที่เดินทางในญี่ปุ่น</li>
+								<li>ตั๋วรถไฟที่ซื้อจากอินเตอร์เน็ตหรือบริษัทท่องเที่ยว จะไม่สามารถขอเงินคืนที่ช่องบริการของสถานีได้</li>
+								<li>ทางเราจะไม่รับคืนเงินค่าตั๋วโดยสารกรณีที่รถไฟมาช้าหรือกรณีที่สถานที่ท่องเที่ยวและสถานที่ต่างๆปิดให้บริการอันเนื่องมาจากเหตุการณ์ต่างๆ เช่น สภาพอากาศแปรปรวน เกิดอุบัติเหตุ ฯลฯ</li>
+								<li>เจ้าของพาสเป็นบุคคลที่สามารถใช้พาสได้แต่เพียงผู้เดียว ไม่สามารถเอาพาสของตัวเองให้คนอื่นใช้ร่วมด้วยได้</li>
+								<li> หากท่านขึ้นรถไฟไปยังเขตที่อยู่นอกเหนือการใช้บริการของพาส ท่านจะต้องชำระค่าโดยสารปกติแยกต่างหากด้วย</li>
+								<li> หากท่านต้องการใช้บริการรถด่วนพิเศษ ท่านต้องซื้อตั๋วรถด่วนพิเศษแยกต่างหากด้วย</li>
+								<li> ในระหว่างที่ท่านใช้พาส กรุณาพกหนังสือเดินทางติดตัวไปด้วยเพื่อยื่นแสดงในกรณีที่มีเหตุจำเป็นต้องใช้</li>
+								<li> กรุณาดำเนินการต่างๆเกี่ยวกับพาสโดยปฏิบัติตามกฎหมายของประเทศญี่ปุ่นและข้อกำหนดของระบบขนส่งมวลชนที่ท่านใช้บริการ ฯลฯ</li>
+								<li> รายละเอียดการจัดการอื่น ๆ อยู่ภายใต้ <a href="../../../foreign/assets/ticket/eticket/pdf/pdf_rule_eticket.pdf" target="_blank">ระเบียบการจัดการตั๋วดิจิทัล</a></li>
+								<li> ท่านต้องมีอุปกรณ์ที่สามารถเชื่อมต่ออินเทอร์เน็ตได้ เช่น สมาร์ทโฟน เพื่อใช้ตั๋วดิจิทัล</li>
+								<li> ค่าบริการการสื่อสารที่เกี่ยวข้องกับการใช้ตั๋วดิจิทัลจะเป็นภาระของลูกค้า</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="index.html" class="link -txt">หน้าหลัก</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/ticket/" class="link -txt">ตั๋วราคาพิเศษ</a></li>
+				<li>เงื่อนไขในการซื้อและการใช้บริการ</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

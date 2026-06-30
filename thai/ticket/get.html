@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>ข้อแนะนำเกี่ยวกับการซื้อ | ตั๋วราคาพิเศษ | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="แนะนำวิธีการซื้อบัตรเหมาจ่าย KINTETSU RAIL PASS เว็บไซต์ทางการของรถไฟฟ้าคินเท็ตสึ">
+	<meta name="keywords" content="KINTETSU RAIL PASS,ตั๋วเที่ยวรอบเขตพื้นที่ที่กำหนดของรถไฟฟ้าคินเท็ตสึ,ตั๋วราคาประหยัด,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="th typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">ข้อแนะนำเกี่ยวกับการซื้อ<br>
+						<span class="sub">ตั๋วราคาพิเศษ</span></h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<h2 class="c-title_sL -left">ท่านสามารถซื้อ KINTETSU RAIL PASS ได้ด้วยวิธีการดังต่อไปนี้</h2>
+						<div>
+							<p style="color:red;text-align : left;display : inline-block;font-size: 115%;">
+เฉพาะการใช้บริการ "KINTETSU RAIL PASS" เท่านั้นที่จะไม่สามารถขึ้นรถไฟขบวนด่วนพิเศษได้ <br>
+เมื่อจะขึ้นรถไฟขบวนด่วนพิเศษ กรุณาซื้อตั๋วรถด่วนพิเศษแยกต่างหาก
+							</p>
+						</div>
+						<div class="c-textBox">
+							<h3 class="c-title_sM -bgGray">1. ซื้อทางอินเทอร์เน็ต (ซื้อผ่านเว็บไซต์ภายนอก)</h3>
+							<p class="p-linkWrap -sizeVariable"><a id="anc-veltra" href="https://ars-kintetsu.linktivity.io/activity?lang=en" target="_blank"><img src="<?php echo $pathStr; ?>foreign/assets/ticket/get/images/thai/pic_get_01.jpg" alt="Click here to buy"></a>（*ภาษาอังกฤษเท่านั้น）</p>
+<!--
+							<div class="p-accordionArea01 accoTitle">
+								<h3 class="accoTitle" style="text-align: center;font-size: 1.2em;">ประกาศปรับราคา <br class="-spOnly">KINTETSU RAIL PASS ▼</h3>
+								<div class="accoCont">
+									<p class="c-title_sS" style="margin-top: 10px;">ทางบริษท ฯ ขอแจ้งให้ทราบว่าได้มีการปรับราคา KINTETSU RAIL PASS ในวันที่ 1 เมษายน 2024<br>
+									ราคาเก่าและราคาใหม่ตามตารางด้านล่างนี้</p>
+									<div class="tblScroll01 tableWrap">
+										<table class="tableColumn01" style="width: 100%;table-layout: auto;">
+											<tr>
+												<th>&nbsp;</th>
+												<th>1day PASS</th>
+												<th>2day PASS</th>
+												<th>5day PASS</th>
+												<th>5day plus PASS</th>
+											</tr>
+											<tbody>
+												<tr>
+													<th class="c-nowrap">สำหรับการซื้อภายในเวลา <br>23.59 น. ของวันที่ 31 <br>มีนาคม 2024</th>
+													<td class="c-nowrap">1,500เยน<br class="-spOnly"><small>（750เยน）</small></td>
+													<td class="c-nowrap">2,500เยน<br class="-spOnly"><small>（1,250เยน）</small></td>
+													<td class="c-nowrap">ในประเทศญี่ปุ่น<br>3,900เยน<small>（1,950เยน）</small><br>ต่างประเทศ<br>3,700เยน<small>（1,850เยน）</small></td>
+													<td class="c-nowrap">ในประเทศญี่ปุ่น<br>5,100เยน<small>（2,550เยน）</small><br>ต่างประเทศ<br>4,900เยน<small>（2,450เยน）</small></td>
+												</tr>
+												<tr>
+													<th class="c-nowrap">สำหรับการซื้อหลังเวลา <br>00.00 น. ของวันที่ 1 <br>เมษายน 2024</th>
+													<td class="c-nowrap">1,800เยน<br class="-spOnly"><small>（900เยน）</small></td>
+													<td class="c-nowrap">3,000เยน<br class="-spOnly"><small>（1,500เยน）</small></td>
+													<td class="c-nowrap">ในประเทศญี่ปุ่น<br>4,700เยน<small>（2,350เยน）</small><br>ต่างประเทศ<br>4,500เยน<small>（2,250เยน）</small></td>
+													<td class="c-nowrap">ในประเทศญี่ปุ่น<br>5,900เยน<small>（2,950เยน）</small><br>ต่างประเทศ<br>5,700เยน<small>（2,850เยน）</small></td>
+												</tr>
+											</tbody>
+										</table>
+									</div>
+									<ul class="p-listWrap -asterisk"><li>วันและเวลาเป็นเวลาท้องถิ่นในประเทศญี่ปุ่น</li><li>"การซื้อ" หมายถึงการชำระเงิน ณ สถานที่จำหน่ายแต่ละแห่ง</li><li>ลูกค้าอาจไม่สามารถซื้อได้ชั่วคราวระหว่างการปรับปรุงระบบ ในกรณีดังกล่าว โปรดลองใหม่อีกครั้งในภายหลัง</li><li>ราคาใน (   ) เป็นราคาสำหรับเด็ก</li></ul>
+								</div>
+								<script>
+									$(document).ready(function () {
+									function_accordion();
+									});
+								</script>
+							</div>
+-->
+						</div>
+						<div class="c-textBox">
+							<h3 class="c-title_sM -bgGray">2. การซื้อผ่านบริษัททัวร์ในแต่ละประเทศ</h3>
+							<p class="c-text">คุณสามารถหาซื้อได้ที่บริษัททัวร์ในแต่ละประเทศที่จำหน่าย KINTETSU RAIL PASS<br>กรุณาสอบถามข้อมูลเพิ่มเติมได้ที่บริษัททัวร์</p>
+						</div>
+					</section>
+					
+					<section class="innerWrap" id="">
+						<h2 class="c-title_sM -bgBlue">ก่อนซื้อตั๋ว</h2>
+						<h3 class="c-title_sS -left">●  ขอแนะนำให้ซื้อตั๋ว ด้วยอุปกรณ์สมาร์ทโฟนของผู้ใช้งานเอง</h3>
+						<p class="note c-fwN indent2">โดยหลัก แนะนำให้ทำ 1 รายการจอง ด้วยอุปกรณ์ 1 เครื่อง สำหรับผู้ใช้งาน 1 คน ทั้งนี้ หากท่านไม่มีอุปกรณ์หลายเครื่อง แต่ต้องการซื้อมากกว่า 1 ใบ ใน 1 การจอง ท่านสามารถซื้อได้หลายใบจากอุปกรณ์เพียงเครื่องเดียวของตัวแทนผู้ใช้งาน</p>
+						<h3 class="c-title_sS -left">● 1 การจอง สามารถซื้อได้สูงสุด 4 ใบ</h3>
+					</section>
+					<section class="innerWrap" id="">
+						<h2 class="c-title_sM -bgBlue">ก่อนการใช้งาน กรุณา</h2>
+						<ul class="p-listWrap -check c-fwBold">
+							<li class="checkOra"><span class="c-cRed"> กดปุ่ม "เริ่มใช้งาน" ตรง "วันเริ่มใช้งาน" </span><br><span class="c-fwN">ในส่วนนี้จะไม่สามารถยกเลิกได้</span></li>
+							<li>ปิดฟังก์ชันการแปลอัตโนมัติที่เบราว์เซอร์</li>
+							<li>ลบโหมดมืดจากอุปกรณ์</li>
+							<li>ปิดฟังก์ชันการหมุนหน้าจออัตโนมัติของอุปกรณ์</li>
+							<li> ไม่สามารถเข้าหรือออก ด้วยการใช้ฟังก์ชันการจับภาพหน้าจอ QR Code ได้</li>
+							<li>กรณีที่เข้าจากสภาพแวดล้อมที่ต่างไปจากที่แสดงตั๋วครั้งแรก จำเป็นต้องใช้รหัสผ่านแบบใช้ครั้งเดียว (OTP)</li>
+							<li> หากไม่สามารถใช้งานได้ ให้ตรวจสอบว่า "สภาพแวดล้อมที่แนะนำเพื่อการใช้งานตั๋วดิจิทัล" ถูกต้องหรือไม่
+								<p class="note c-fwN">[สภาพแวดล้อมที่แนะนำเพื่อการใช้งานตั๋วดิจิทัล]<br>
+									iOS15 ขึ้นไป / Safari (เวอร์ชันล่าสุด) Android 10.0 ขึ้นไป / Chrome (เวอร์ชันล่าสุด) <br>
+									*หากท่านอยู่ในสภาพแวดล้อมการท่องเว็บที่แนะนำ แต่ยังไม่สามารถใช้งานส่วนนี้ได้ อาจเป็นไปได้ว่าอุปกรณ์หรือการตั้งค่าบางอย่างไม่รองรับการใช้งานตั๋วนี้ </p>
+							</li>
+						</ul>
+						<p class="p-linkWrap -sizeVariable"><a href="eticket.html" class="link -btn -line">วิธีการซื้อตั๋วดิจิทัล</a></p>
+						<p class="p-linkWrap -sizeVariable"><a href="../faq/index.html" class="link -btn -line">คำถามที่พบบ่อย</a></p>
+					</section>
+					<section class="innerWrap" id="">
+						<h2 class="c-title_sM -bgBlue">แนะนำด้วยเช่นกัน! บริการส่งสัมภาระ</h2>
+						<ul class="p-listWrap -check c-fwBold">
+							<li>
+								บริการส่งสัมภาระไปยังโรงแรมในโอซาก้าและเกียวโต หรือจากโรงแรมไปยังสนามบินคันไซ สะดวกมาก<br>ไปเที่ยวให้สนุกแบบตัวเปล่ากันเถอะ!
+							</li>
+						</ul>
+						<p class="p-linkWrap -sizeVariable mgt25"><a href="https://airporter.co.jp/en/" target="_blank" class="link -btn -line">Airporter</a></p>
+					</section>
+					<section class="innerWrap" id="">
+						<p><small>QR Code นี้ เป็นเครื่องหมายทางการค้าที่ขึ้นทะเบียนไว้ของบริษัท Denso Wave Incorporated</small></p>
+					</section>
+
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/" class="link -txt">หน้าหลัก</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/ticket/" class="link -txt">ตั๋วราคาพิเศษ</a></li>
+				<li>ข้อแนะนำเกี่ยวกับการซื้อ</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+<!-- Event snippet for チケット購入 conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+	function gtag_report_conversion() {
+		gtag('event', 'conversion', {
+			'send_to': 'AW-955769544/q2_GCJijjGAQyMXfxwM'
+		});
+		return false;
+	}
+	$(function(){
+		$("#anc-veltra").on('click', function() {
+			gtag_report_conversion();
+		});
+	});
+</script>
+</body>
+</html>

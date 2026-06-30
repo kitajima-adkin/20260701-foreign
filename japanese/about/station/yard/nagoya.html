@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>駅構内図 | 近鉄名古屋駅 | 駅の設備とサービス | 鉄道での旅 | 近畿日本鉄道</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -other station-yard">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">駅構内図</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section>
+						<div class="innerWrap">
+							<div class="cardBox">
+								<p class="c-alR">2026年3月14日現在</p>
+								<figure class="p-boxWrapLine c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/yard/images/japanese/nagoya.png" alt="map">
+								</figure>
+								<ul class="p-boxWrapLine">
+									<h3>のりかえ案内</h3>
+									<li>ホーム → JR連絡改札口 → JR(在来線) 5分 (10分)</li>
+									<li>ホーム → JR連絡改札口 → JR(新幹線改札口) 10分 (15分)</li>
+									<li>ホーム → 名鉄連絡改札口 → 名鉄線 5分</li>
+									<li>ホーム → 地下改札口 → あおなみ線 17分</li>
+									<li>ホーム → 地下改札口 → 地下鉄(東山線) 8分</li>
+									<li>ホーム → 地下改札口 → 地下鉄(桜通線) 10分</li>
+									<small style="color: #666;">
+										<p class="p-indent pdt10">※ホーム中央部から他社線の最寄駅改札口までの標準時分を表示しています。</p>
+										<p class="p-indent">※()内は地下改札口を経由した場合の所要時分</p>
+									</small>
+								</ul>
+								<div class="mapIframeBox">
+									<p>[ Google Street View ]</p>
+									<iframe src="https://www.google.com/maps/embed?pb=!1m0!3m2!1sja!2sjp!4v1491891584211!6m8!1m7!1sX_scGvy2dJoKgOkFE5yMYw!2m2!1d35.16918869395187!2d136.8842667025527!3f244.01941051149373!4f8.587868422938058!5f0.7820865974627469" frameborder="0" style="border:0" allowfullscreen></iframe>
+								</div>
+								<figure class="p-boxWrapLine c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/yard/images/english/img_legend.png" alt="map">
+								</figure>
+								<p class="p-linkWrap -center"><a href="/station/station_info/en_station17048.html" class="link -btn -line -sizeM">駅の設備とサービス</a></p>
+							</div>
+
+						</div>
+					</section>
+
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/">トップ</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/about/">鉄道での旅</a></li>
+				<li><a href="/station/en_index.html">駅の設備とサービス</a></li>
+				<li><a href="/station/station_info/en_station17048.html">近鉄名古屋駅</a></li>
+				<li>駅構内図</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>特急券について | 特急ガイド | 近畿日本鉄道</title>
+	<meta name="description" content="近鉄特急に乗車するのに必要な特急券のご案内ページです。特急券の買い方や見方について紹介します。オンライン予約もご利用いただけます。近畿日本鉄道の公式サイトです。">
+	<meta name="keywords" content="特急,特急券,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -other limitedexpress-ticket">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">特急券について</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-listWrap -dot">
+							<li>特急列車は座席が全席指定になっています。自由席はありません。<br>特急列車をご利用の際は必ず乗車券のほかに特急券を購入してください。</li>
+							<li>特急券は指定した列車に限り有効です。</li>
+							<li>ご乗車中に、車掌が乗車券・特急券を確認させていただくことがあります。</li>
+						</ul>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col02">
+							<li class="elem"><a href="#ticket01" class="link -btn -line -ancer">特急券の買い方</a></li>
+							<li class="elem"><a href="#ticket02" class="link -btn -line -ancer">特急券の変更と払い戻し</a></li>
+							<li class="elem"><a href="#ticket03" class="link -btn -line -ancer">特急券の見方</a></li>
+							<li class="elem"><a href="#ticket04" class="link -btn -line -ancer">特急の乗り継ぎ</a></li>
+						</ul>
+					</section>
+					<section id="ticket01">
+						<h2 class="c-title_sL -bgBlue -left">特急券の買い方</h2>
+
+						<h3 class="c-title_sM -left">インターネットでの買い方</h3>
+						<ul class="l-gridWrap -grow_2t1 -sizeS">
+							<li class="elem -grow1">
+								<div class="c-picBox -wAuto">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/icon_e-ticket.png" alt="Excursion ticket1">
+								</div>
+							</li>
+							<li class="elem -grow2">
+								<p class="c-text">スマートフォン・パソコンを使ってインターネットからも特急券を購入していただけます。<br>
+								予約と購入は同時に行われます。</p>
+							</li>
+						</ul>
+						<div class="howtobuyinternet">
+							<div>
+								<h4 class="c-title_sS -left -decDot">特急券のみの購入</h4>
+								<p class="c-text">※別途、乗車券（Kintetsu Rail Passなどのお得なきっぷやICカード、タッチ決済、駅で購入された乗車券等）のご購入が必要です。</p>
+								<ul class="p-listWrap -dot">
+									<li>英語のみの対応</li>
+									<li>細かな座席や区間指定が可能</li>
+									<li>無料で３回まで列車の変更可能</li>
+								</ul>
+								<p><a href="https://www.ticket.kintetsu.co.jp/vs/en/e-ticket/" class="under_aqa btn-ticket" target="_blank">購入はこちらから</a></p>
+							</div>
+							<div>
+								<h4 class="c-title_sS -left -decDot">特急券と乗車券を合わせて購入</h4>
+								<ul class="p-listWrap -dot">
+									<li>英語・韓国語・簡体字・繁体字に対応</li>
+									<li>簡単らくらく操作</li>
+									<li>主要路線のみ購入可能</li>
+									<li>座席指定や列車変更不可</li>
+								</ul>
+								<p><a href="https://ars-kintetsutk.triplabo.com/home" class="under_aqa btn-ticket" target="_blank">購入はこちらから</a></p>
+							</div>
+						</div>
+						<h3 class="c-title_sM -left">駅での買い方</h3>
+						<ul class="l-gridWrap -grow_2t1" style="margin-top: 20px;">
+							<li class="elem -grow2">
+								<p class="c-text">近鉄の主要駅の「特急券うりば」の表示のある窓口または特急券自動発売機で</p>
+								<ul class="p-listWrap -dot c-cRed">
+									<li>乗車日</li>
+									<li>列車（乗車駅の発車時間または降車駅の到着時間）</li>
+									<li>乗車区間</li>
+									<li>乗車人数</li>
+								</ul>
+								<p>を指定してお求めください。</p>
+							</li>
+							<li class="elem -grow1">
+								<div class="c-picBox -wAuto">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/img_sign04.gif" alt="特急券うりば">
+								</div>
+								<div class="c-picBox ">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/img_ticket01.jpg" alt="image">
+								</div>
+							</li>
+						</ul>
+					</section>
+					<section id="ticket02">
+						<h2 class="c-title_sL -bgBlue -left">特急券の変更と払い戻し</h2>
+						<ul class="p-listWrap -dot">
+							<li>特急券は、座席を指定した列車が発車する前であれば、1回に限り他の列車に変更することができます。特急券発売窓口へお申し出ください。この場合、不足額はいただき、過剰額があれば払い戻しいたします。</li>
+							<li>特急券は、列車発車時刻前であれば、手数料をいただいて払い戻しいたします。</li>
+							<li>旅行会社で購入した特急券の払い戻しは、購入した旅行会社へお申し出ください。</li>
+							<li>インターネットでご購入された特急券は、インターネットでの変更・払い戻し手続きをお願いいたします。</li>
+						</ul>
+					</section>
+					<section id="ticket03">
+						<h2 class="c-title_sL -bgBlue -left">特急券の見方</h2>
+						<p class="c-text">特急券を購入後、その特急券が正しいものであることをご確認ください。<br>券面の表示について、ご不明な場合は駅係員にお聞きください。</p>
+						<h3 class="c-title_sM -left">特急券</h3>
+						<div class="c-picBox -wAuto -left">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/japanese/img_ticket03.png" alt="image">
+						</div>
+						<h3 class="c-title_sM -left">乗車券込特急券</h3>
+						<div class="c-picBox -wAuto -left">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/japanese/img_ticket04.png" alt="image">
+						</div>
+					</section>
+					<section id="ticket04">
+						<h2 class="c-title_sL -bgBlue -left">特急の乗り継ぎ</h2>
+						<ul class="p-listWrap -dot">
+							<li>目的地まで直通ではなく、乗り継ぎの必要な列車もあります。</li>
+							<li>特急を乗り継いでご利用いただく場合は、乗り継ぎ駅での接続時間が30分以内であれば、ご利用区間をとおして1枚の特急券を発行いたします。</li>
+						</ul>
+						<h3 class="c-title_sM -left">乗り継ぎのある特急券</h3>
+						<div class="c-picBox -wAuto -left">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/japanese/img_ticket05.png" alt="image">
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">トップ</a></li>
+				<li><a href="index.html">特急ガイド</a></li>
+				<li>特急券について</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>购买指南 | 优惠票 | 近铁电车</title>
+	<meta name="description" content="This page contains information about how to buy a KINTETSU RAIL PASS. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="KINTETSU RAIL PASS,Discount ticket,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">购买指南<br>
+						<span class="sub">优惠票</span></h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<h2 class="c-title_sL -left">近铁周游券（KINTETSU RAIL PASS）可通过以下方式购买。</h2>
+						<div>
+							<p style="color:red;text-align : left;display : inline-block;font-size: 115%;">
+仅持“近铁周游券”无法乘坐特快列车。<br>
+如要乘坐特快列车，请另外购买特快券。
+							</p>
+						</div>
+						<div class="c-textBox">
+							<h3 class="c-title_sM -bgGray">1. 在网上购买（进入外部网站）</h3>
+							<p class="p-linkWrap -sizeVariable"><a id="anc-veltra" href="https://ars-kintetsu.linktivity.io/activity?lang=zh" target="_blank"><img src="<?php echo $pathStr; ?>foreign/assets/ticket/get/images/chinese-kan/pic_get_01.png" alt=""></a></p>
+<!--
+							<div class="p-accordionArea01 accoTitle">
+								<h3 class="accoTitle" style="text-align: center;font-size: 1.2em;">近铁周游券 价格改动通知 ▼</h3>
+								<div class="accoCont">
+									<p class="c-title_sS" style="margin-top: 10px;">2024年4月1日起将对近铁周游券的价格进行改动。<br>新旧价格如下所示。</p>
+									<div class="tblScroll01 tableWrap">
+										<table class="tableColumn01" style="width: 100%;table-layout: auto;">
+											<tr>
+												<th>&nbsp;</th>
+												<th>1日券</th>
+												<th>2日券</th>
+												<th>5日券</th>
+												<th>5日券plus</th>
+											</tr>
+											<tbody>
+												<tr>
+													<th class="c-nowrap">如购买时间为截止<br>2024年3月31日23:59</th>
+													<td class="c-nowrap">1,500日元<br class="-spOnly"><small>（750日元）</small></td>
+													<td class="c-nowrap">2,500日元<br class="-spOnly"><small>（1,250日元）</small></td>
+													<td class="c-nowrap">日本国内<br>3,900日元<small>（1,950日元）</small><br>日本国外<br>3,700日元<small>（1,850日元）</small></td>
+													<td class="c-nowrap">日本国内<br>5,100日元<small>（2,550日元）</small><br>日本国外<br>4,900日元<small>（2,450日元）</small></td>
+												</tr>
+												<tr>
+													<th class="c-nowrap">如购买时间为<br>2024年4月1日00:00起</th>
+													<td class="c-nowrap">1,800日元<br class="-spOnly"><small>（900日元）</small></td>
+													<td class="c-nowrap">3,000日元<br class="-spOnly"><small>（1,500日元）</small></td>
+													<td class="c-nowrap">日本国内<br>4,700日元<small>（2,350日元）</small><br>日本国外<br>4,500日元<small>（2,250日元）</small></td>
+													<td class="c-nowrap">日本国内<br>5,900日元<small>（2,950日元）</small><br>日本国外<br>5,700日元<small>（2,850日元）</small></td>
+												</tr>
+											</tbody>
+										</table>
+									</div>
+									<ul class="p-listWrap -asterisk"><li>以上时间均为日本时间。</li><li>“购买”是指在各购票网站中完成支付。</li><li>系统切换时存在暂时无法购买的可能性，此时请稍后再试。</li><li>（）内为儿童票价。</li></ul>
+								</div>
+								<script>
+									$(document).ready(function () {
+									function_accordion();
+									});
+								</script>
+							</div>
+-->
+						</div>
+						<div class="c-textBox">
+							<h3 class="c-title_sM -bgGray">2. 在各国旅行社购买</h3>
+							<p class="c-text">可到销售近铁周游券的各国旅行社购买。<br> 详情请咨询旅行社。</p>
+						</div>
+					</section>
+
+					<section class="innerWrap" id="">
+						<h2 class="c-title_sM -bgBlue">购票前注意事项</h2>
+						<h3 class="c-title_sS -left">● 建议用户购票时使用自己的智能手机</h3>
+						<p class="note c-fwN indent2">建议1人使用1台终端设备预订1次，但在其他人没有<br>
+							终端设备等情况下需要1次预订多张票时，请代表者使用1台终端设备进行预订。</p>
+						<h3 class="c-title_sS -left">● 1次预订最多只能购买4张票。</h3>
+					</section>
+					<section class="innerWrap" id="">
+						<h2 class="c-title_sM -bgBlue">使用前注意事项</h2>
+						<ul class="p-listWrap -check c-fwBold">
+							<li class="checkOra"><span class="c-cRed">务请在“开始使用日期”按下“开始使用”按钮。</span><br><span class="c-fwN">该操作无法取消。</span></li>
+							<li>请关闭浏览器的自动翻译功能。</li>
+							<li>请关闭深色模式。</li>
+							<li>为了防止在使用电子票时页面发生旋转，请关闭终端<br>设备的屏幕自动旋转功能。</li>
+							<li>无法使用二维码的屏幕截图进出站。</li>
+							<li>如果在和初次显示电子票的设备的运行环境不一致的<br>
+								情况下，出示电子票的显示页面，将会被要求输入一次性验证码。</li>
+							<li>无法使用的情况下，请检查是否满足“使用电子票时建议的设备运行环境”。
+								<p class="note c-fwN">【使用电子票时建议的设备运行环境】<br>
+									iOS 15以上/Safari（最新版）、Android 10.0以上/Chrome（最新版）<br>
+									※即使您使用的是我们建议的浏览器，但根据您使用的终端设备和设备的运行环境，也可能出现无法使用的情况。</p>
+							</li>
+						</ul>
+						<p class="p-linkWrap -sizeVariable"><a href="eticket.html" class="link -btn -line">数字车票的使用方法</a></p>
+						<p class="p-linkWrap -sizeVariable"><a href="../faq/index.html" class="link -btn -line">常见问题</a></p>
+					</section>
+					<section class="innerWrap" id="">
+						<h2 class="c-title_sM -bgBlue">同时推荐“行李托运服务”！</h2>
+						<ul class="p-listWrap -check c-fwBold">
+							<li>
+								大阪、京都间酒店移动，或从酒店到关西机场，使用行李托运服务，省却携带行李的麻烦。<br>欢迎享受轻便旅行的乐趣！
+							</li>
+						</ul>
+						<p class="p-linkWrap -sizeVariable mgt25"><a href="https://airporter.co.jp/zh-hans/" target="_blank" class="link -btn -line">Airporter</a></p>
+					</section>
+					<section class="innerWrap" id="">
+						<p><small>二维码为株式会社DENSO WAVE的注册商标。</small></p>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/" class="link -txt">首页</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/ticket/" class="link -txt">优惠票</a></li>
+				<li>购买指南</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+<!-- Event snippet for チケット購入 conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+	function gtag_report_conversion() {
+		gtag('event', 'conversion', {
+			'send_to': 'AW-955769544/q2_GCJijjGAQyMXfxwM'
+		});
+		return false;
+	}
+	$(function(){
+		$("#anc-veltra").on('click', function() {
+			gtag_report_conversion();
+		});
+	});
+</script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>บริการแนะนำรถไฟคินเท็ตสึ | รถไฟฟ้าคินเท็ตสึ</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="th typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">บริการแนะนำรถไฟคินเท็ตสึ</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section>
+						<div class="innerWrap ">
+							<h2 class="c-title_sL">ช่วยเหลือให้เป็นการท่องเที่ยวที่สบาย<br>บริการแนะนำรถไฟคินเท็ตสึ</h2>
+							<ul class="p-indListWrap">
+								<li class="elem">
+									<h3 class="c-title_sM -left">1. คอมมิวนิเคชั่น การ์ด</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">
+													ในแต่ละสถานี มีการเตรียม "คอมมิวนิเคชั่น การ์ด" ซึ่งเขียนเป็นภาษาอังกฤษ, ภาษาจีน (ต่อย่อ, <br />
+													ตัวเต็ม) ภาษาเกาหลี, ภาษาไทย เพื่อให้มีความราบรื่นในการรองรับการติดต่อสอบถามเกี่ยวกับการแนะนำสถานที่ให้แก่ลูกค้าชาวต่างประเทศ หรือ การใช้งานรถไฟคินเท็ตสึ
+												</p>
+												<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/thai/service/CommunicationCard.pdf" class="link -btn -gray">ดูด้วยไฟล์ PDF</a></p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox -wAuto">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/img_01.png" alt="บริการพนักงานต้อนรับประจำสถานี (Station concierge service)">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">2. บริการพนักงานต้อนรับประจำสถานี <br><span style="margin-left:1em">(Station concierge service)</span></h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">
+													บริเวณใกล้ๆช่องตรวจตั๋วของสถานีตามด้านล่างนี้ จะมี "พนักงานต้อนรับประจำสถานี" ที่สามารถพูดภาษาต่างประเทศได้ (ภาษาจีนเป็นหลัก) อยู่สามารถใช้บริการได้เมื่อลูกค้าต้องการ</p>
+												<p class="c-text">■สถานีประจำการของพนักงานต้อนรับ : <br />
+													สถานีโอซาก้านัมบะ สถานีคินเท็ตสึนารา สถานีเกียวโต และสถานีคินเท็ตสึนาโกย่า<br />
+													■เนื้อหาการให้บริการ : <br />
+													บริการให้คำแนะนำเกี่ยวกับวิธีการซื้อตั๋ว และการท่องเที่ยวซึ่งอยู่ในพื้นที่เส้นทางรถไฟ ฯลฯ<br />
+													■เวลาประจำการของเจ้าหน้าที่ : แตกต่างกันไปตามสถานีและวัน (วันธรรมดา / วันหยุด)<br>
+													*โปรดทราบว่าสถานีที่มีพนักงานต้อนรับประจำสถานีอยู่อาจมีการเปลี่ยนแปลงตามฤดูกาล
+												</p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox -wAuto">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/concierge.jpg" alt="บริการพนักงานต้อนรับประจำสถานี (Station concierge service)">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">3. บริการหมายเลขสถานี</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">ทุกสถานีของรถไฟคินเท็ตสึ นำหมายเลขสถานีเข้ามาใช้ แสดงให้เข้าใจง่ายด้วยตัวอักษรภาษาอังกฤษ, หมายเลข, และสีของเส้นทางรถไฟ ไปจนถึงจุดหมายปลายทาง</p>
+												<p class="c-text">เขียนไว้ในป้ายแนะนำ เช่น ป้ายชื่อสถานีที่ชานชาลา หรือ การแนะนำสถานีที่รถไฟจอด เป็นต้น</p>
+												<p class="p-linkWrap -sizeVariable"><a href="https://www.kintetsu.co.jp/foreign/thai/about/station/route_map/index.html" target="_blank" class="link -btn -gray">ดูด้วยแผนที่เส้นทางรถไฟ</a></p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox -wAuto">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/thai/img_03_th.png" alt="ช่องตรวจตั๋ว (Ticket Gate)">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">4.บริการแปลภาษาด้วยแท็บเล็ต เป็นต้น</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">
+													ใช้ Wi-Fi กับแอพพลิเคชั่นแปลภาษาของแท็บเล็ตที่จัดวางไว้ในสถานี แปลภาษาโดยการรับรู้ด้วยเสียงในการแนะนำสถานที่
+												</p>
+												<p class="c-text">
+													■สถานีประจำการของบริการ : <br />
+สถานีโอซาก้านัมบะ สถานีคินเท็ตสึนิปปอมบาชิ สถานีโอซาก้าอุเอะฮอมมาจิ สถานีคินเท็ตสึนารา<br>
+สถานีเกียวโต สถานีโอซาก้าอะเบะโนะบาชิ สถานีคินเท็ตสึนาโกย่า สถานีโทบะ สถานีคาชิโคะจิมะ
+												</p>
+												<p class="c-text">
+													อีกทั้ง ที่สถานีที่ติดตั้งโทรศัพท์ของ NTT จะต่อสายถึงโอเปอเรเตอร์ โดยอาศัยล่ามโอเปอเรเตอร์ ในการแนะนำสถานที่ ภาษาที่รองรับคือ ภาษาอังกฤษ ภาษาจีน (ตัวย่อ ตัวเต็ม) ภาษาเกาหลี ภาษาไทย
+												</p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox -wAuto">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/tablet.jpg" alt="บริการแปลภาษาด้วยแท็บเล็ต เป็นต้น">
+											</figure>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/" class="link -txt">หน้าหลัก</a></li>
+				<li>บริการแนะนำรถไฟคินเท็ตสึ</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

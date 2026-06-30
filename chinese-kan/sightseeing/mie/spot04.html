@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>猿田彦神社 | 观光景点 三重 | 近铁电车</title>
+	<meta name="description" content="猿田彦大神会在事情发生的最初时期出现，然后把万事往最好方向&ldquo;引导&rdquo;的大神。猿田彦大神是根据日本最古老的历史书《古事记》，《日本书纪》等传说记载而流传至今的神。目前猿田彦依然吸引着许多参访者，他们祈祷得到大神的引导，往好的方向迈进。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊势志摩）,名古屋,观光,近铁,近铁电车">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?></head>
+<body class="zh-CN sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">三重（伊势志摩）</p>
+								<p class="category">历史与传统文化</p>
+								<h1 class="c-title_sXL">猿田彦神社</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -fiveDay">5日券</li>
+									<li class="elem -fiveDayPlus">5日券plus</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/mie/spot04/images/spot04_pic01.png" alt=""></figure>
+							<div class="c-lead">
+								<p>猿田彦大神会在事情发生的最初时期出现，然后把万事往最好方向&ldquo;引导&rdquo;的大神。猿田彦大神是根据日本最古老的历史书《古事记》，《日本书纪》等传说记载而流传至今的神。目前猿田彦依然吸引着许多参访者，他们祈祷得到大神的引导，往好的方向迈进。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">图片库</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot04/images/spot04_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot04/images/spot04_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot04/images/spot04_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot04/images/spot04_pic04.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot04/images/spot04_pic05.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">资料</p>
+							<h3 class="c-title_sM">猿田彦神社</h3>
+							<p class="area">三重（伊势志摩）</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>在近铁&ldquo;<strong>宇治山田站(M74)</strong>&rdquo;或&ldquo;<strong>五十铃川站(M75)</strong>&rdquo;下车，乘坐三重交通巴士到&ldquo;猿田彦神社前&rdquo;巴士站，一下车就是。</td>
+								</tr>
+								<tr>
+									<th>地址</th>
+									<td>三重县伊势市宇治浦田2-1-10</td>
+								</tr>
+								<tr>
+									<th>网页</th>
+									<td class="p-linkWrap"><a href="https://www.sarutahikojinja.or.jp/english/" target="_blank" class="link">https://www.sarutahikojinja.or.jp/english/</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_spot_fom_mie.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/">首页</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/">观光景点</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/mie/">三重（伊势志摩）</a></li>
+				<li>猿田彦神社</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-zh-cn.html'); ?>
+</body>
+</html>

@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>お得なきっぷ | 近畿日本鉄道</title>
+	<meta name="description" content="外国人旅行者向けのお得なきっぷを紹介します。近畿日本鉄道の公式サイトです。">
+	<meta name="keywords" content="お得なきっぷ,近鉄,近鉄電車">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -ticket">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min">
+				<ul class="kvSlide">
+					<li><img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/ticket_kv_pic01.jpg" alt=""></li>
+				</ul>
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">お得なきっぷ</h1>
+					<h2 class="sub">大阪、奈良、京都、名古屋、三重（伊勢志摩）への手頃な価格の便利なデジタル券です。<br>
+					24時間、どこでも、ネットで購入でき、スマートフォン等で表示したQRコードを改札にかざして乗車できます。</h2>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap tabSection">
+						<ul class="p-passtypeArea -tagLinkList p-linkWrap l-gridWrap -col04">
+							<li class="elem"><a href="#oneDay" class="link -btn -line -ancer -oneDay">1day PASS</a></li>
+							<li class="elem"><a href="#twoDay" class="link -btn -line -ancer -twoDay">2day PASS</a></li>
+							<li class="elem"><a href="#fiveDay" class="link -btn -line -ancer -fiveDay">5day PASS</a></li>
+							<li class="elem"><a href="#fiveDayPlus" class="link -btn -line -ancer -fiveDayPlus">5day plus PASS</a></li>
+						</ul>
+					</section>
+					<section class="innerWrap">
+						<div class="p-linkWrap l-gridWrap -col02 -sizeVariable -center">
+							<a href="<?php echo $pathStr; ?>foreign/japanese/ticket/get.html" class="elem link -btn -line ">購入に関する案内</a>
+							<a href="<?php echo $pathStr; ?>foreign/japanese/ticket/conditions.html" class="elem link -btn -line">購入と利用の条件について</a>
+						</div>
+						<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="">デジタル券の使い方</a></p>
+						<!-- <div class="c-lead -lineTop">
+							<p>こちらのきっぷは短期滞在目的で観光される外国人旅行者の方のみご購入いただけます。</p>
+						</div> -->
+					</section>
+					<style>
+						.mapArea {
+							margin-top: 40px;
+						}
+						.mapBtnWrap {
+							max-width: 962px;
+							width: 100%;
+							text-align: center;
+							margin: auto;
+							letter-spacing: 5px;
+							display: flex;
+							flex-wrap: wrap;
+							justify-content: space-between;
+						}
+						.btnmap {
+							display: block;
+							background: #ffffff;
+							letter-spacing: 1px;
+							padding: 5px 10px;
+							color: white;
+							cursor: pointer;
+							/* border-radius: 20px; */
+							user-select: none;
+							transition: all 0.4s;
+							margin-bottom: 3px;
+							/* text-shadow: -1px -1px 0 #4d4d4d; */
+							width: calc((100% - 15px)/4);
+							border: 1px solid #ffffff;
+						}
+						@media screen and (max-width: 960px) {
+							.btnmap {
+								width: calc((100% - 5px)/2);
+							}
+						}
+						.btnmap.-active {}
+						#btn1day.btnmap {
+							color: #e40732;
+							border-color: #e40732;
+						}
+						#btn1day.btnmap.-active {
+							color: #ffffff;
+							background: #e40732;
+						}
+						#btn2day.btnmap {
+							color: #7a4b8c;
+							border-color: #7a4b8c;
+						}
+						#btn2day.btnmap.-active {
+							color: #ffffff;
+							background: #7a4b8c;
+						}
+						#btn5day.btnmap {
+							color: #005bac;
+							border-color: #005bac;
+						}
+						#btn5day.btnmap.-active {
+							color: #ffffff;
+							background: #005bac;
+						}
+						#btn5dayplus.btnmap {
+							color: #15a45c;
+							border-color: #15a45c;
+						}
+						#btn5dayplus.btnmap.-active {
+							color: #ffffff;
+							background: #15a45c;
+						}
+						.btnmap:hover {
+							color: yellow;
+							opacity: 0.8;
+						}
+						.mapImgWrap {
+							max-width: 962px;
+							width: 100%;
+							position: relative;
+							margin: auto;
+							overflow: hidden;
+							box-sizing: border-box;
+							margin-bottom: 20px;
+							padding: 2px;
+						}
+						.mapImgWrap img {
+							border: 1px solid #e40732;
+						}
+						.c-title_sXL+.sub, .c-title_sXL .sub {
+							margin-top: 15px;
+						}
+						@media only screen and (max-width: 768px) {
+							.c-title_sXL+.sub, .c-title_sXL .sub {
+								font-size: 1.5rem;
+							}
+						}
+						.p-linkWrap .link.-btn.-line.-colorOra.highlight {
+							color: #f78100;
+							font-size: 1.8rem;
+							font-weight: bold;
+							min-width: 60%;
+							max-width: 100%;
+							padding: 15px 40px 15px 40px;
+							border-width: 5px;
+							background-color: rgb(247, 129, 0, 0.1);	
+						}
+						.p-linkWrap .link.-btn.-line.-colorOra.highlight:hover {
+							color: #ffffff;
+							background-color: #f78100;
+						}
+						@media only screen and (max-width: 768px) {
+							.p-linkWrap .link.-btn.-line.-colorOra.highlight {width: 100%;padding: 15px 40px 15px 40px;}
+						}
+						
+						
+						
+					</style>
+					<section class="mapArea innerWrap">
+						<div class="mapBtnWrap">
+							<p id="btn1day" class="btnmap -active">1day PASS</p>
+							<p id="btn2day" class="btnmap">2day PASS</p>
+							<p id="btn5day" class="btnmap">5day PASS</p>
+							<p id="btn5dayplus" class="btnmap">5day plus PASS</p>
+						</div>
+						<div class="mapImgWrap">
+							<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/img-back.png" style="width:100%;position:relative;border: none;">
+							<img id="img01" src="<?php echo $pathStr; ?>foreign/assets/ticket/images/japanese/img-krp1day.png" style="width:100%;position:absolute;top:0;left:0;opacity:1;">
+							<img id="img02" src="<?php echo $pathStr; ?>foreign/assets/ticket/images/japanese/img-krp2day.png" style="width:100%;position:absolute;top:0;left:0;opacity:0;">
+							<img id="img03" src="<?php echo $pathStr; ?>foreign/assets/ticket/images/japanese/img-krp5day.png" style="width:100%;position:absolute;top:0;left:0;opacity:0;">
+							<img id="img04" src="<?php echo $pathStr; ?>foreign/assets/ticket/images/japanese/img-krp5dayplus.png" style="width:100%;position:absolute;top:0;left:0;opacity:0;">
+						</div>
+					</section>
+<!---->
+					<section class="innerWrap movieArea -center">
+						<h3>近鉄レールパスで行く奈良・三重の旅</h3>
+						<button class="js-modal-button" data-video-id="i2Kniztyn88"><img src="../../../foreign/assets/ticket/krp/images/thumbnail_travel_to_nara_and_mie.jpg" alt=""></button>
+					</section>
+<!---->
+					<section class="p-passtypeArea">
+						<div id="oneDay" class="passTypeBox -oneDay">
+							<div class="title">
+								<h3 class="elem">KINTETSU RAIL PASS 1day</h3>
+								<div class="elem">
+									<div class="dayLabel">
+										<p><span class="num">1</span><br>day</p>
+									</div>
+								</div>
+							</div>
+							<div class="priceInfoWrap">
+								<div class="p-priceBox -large">
+									<div class="elem">
+										<p><span class="price">1,900</span>円</p>
+										<p class="child">こども <span class="price">950</span>円</p>
+									</div>
+								</div>
+								<div class="c-textBox">
+									<div class="passSummary">
+										<ul class="tag">
+											<li>大阪</li>
+											<li>奈良</li>
+											<li>京都</li>
+										</ul>
+										<p class="text">1日乗り放題</p>
+									</div>
+									<p>大阪・京都から奈良を1日でめぐるなら、このきっぷが便利でお得！</p>
+									<p class="p-txt -emphasis">約40箇所の観光施設優待あり</p>
+									<p class="p-linkWrap -center"><a href="#allocated1day" target="_blank" class="link -txt passZoneCont non-scroll">利用エリア</a></p>
+									<div style="display: none;">
+										<div id="allocated1day">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/english/img-krp1day.png" alt="">
+										</div>
+									</div>
+									<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/krp_1day.html" class="link -btn -line -sizeM">詳しくはこちら</a></p>
+									<p class="p-linkWrap -sizeVariable"><a href="get.html" class="link -btn -unique">KINTETSU RAIL PASS 購入はこちら</a></p>
+									<p class="p-linkWrap -sizeVariable -center"><a href="eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="padding: 15px 40px 15px 20px;">デジタル券の使い方</a></p>
+								</div>
+							</div>
+							<div class="p-accordionArea01 p-subMenuArea open">
+								<div class="accoTitle">
+									<h3 class="c-title_sXL"><span class="sub">KINTETSU RAIL PASS 1day</span><br class="-spOnly">で旅行を計画する</h3>
+								</div>
+								<div class="accoCont innerWrap p-otherMenuArea">
+									<ul class="l-gridWrap -col04">
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/1day_plan01.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot20/images/spot20_pic01.png">
+													</figure>
+													<p class="spotName">初心者向け　奈良の歴史・文化巡りコース</p>
+												</a>
+											</div>
+										</li>
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/1day_plan02.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot27/images/spot27_pic01.png">
+													</figure>
+													<p class="spotName">奈良の自然景観&街歩きコース</p>
+												</a>
+											</div>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div id="twoDay" class="passTypeBox -twoDay">
+							<div class="title">
+								<h3 class="elem">KINTETSU RAIL PASS 2day</h3>
+								<div class="elem">
+									<div class="dayLabel">
+										<p><span class="num">2</span><br>day</p>
+									</div>
+								</div>
+							</div>
+							<div class="priceInfoWrap">
+								<div class="p-priceBox -large">
+									<div class="elem">
+										<p><span class="price">3,700</span>円</p>
+										<p class="child">こども <span class="price">1,850</span>円</p>
+									</div>
+								</div>
+								<div class="c-textBox">
+									<div class="passSummary">
+										<ul class="tag">
+											<li>大阪</li>
+											<li>奈良</li>
+											<li>京都</li>
+										</ul>
+										<p class="text">2日間乗り放題</p>
+									</div>
+									<p>大阪・奈良・京都をじっくり楽しむなら、このきっぷが便利でお得！</p>
+									<p class="p-txt -emphasis">約40箇所の観光施設優待あり</p>
+									<p class="p-linkWrap -center"><a href="#allocated2day" target="_blank" class="link -txt passZoneCont non-scroll">利用エリア</a></p>
+									<div style="display: none;">
+										<div id="allocated2day">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/english/img-krp2day.png" alt="">
+										</div>
+									</div>
+									<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/krp_2day.html" class="link -btn -line -sizeM">詳しくはこちら</a></p>
+									<p class="p-linkWrap -sizeVariable"><a href="get.html" class="link -btn -unique">KINTETSU RAIL PASS 購入はこちら</a></p>
+									<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="padding: 15px 40px 15px 20px;">デジタル券の使い方</a></p>
+								</div>
+							</div>
+							<div class="p-accordionArea01 p-subMenuArea open">
+								<div class="accoTitle">
+									<h3 class="c-title_sXL"><span class="sub">KINTETSU RAIL PASS 2day</span><br class="-spOnly">で旅行を計画する</h3>
+								</div>
+								<div class="accoCont innerWrap p-otherMenuArea">
+									<ul class="l-gridWrap -col04">
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/2day_plan01.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot01/images/spot01_pic01.png">
+													</figure>
+													<p class="spotName">奈良のすべてを満喫コース</p>
+												</a>
+											</div>
+										</li>
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/2day_plan02.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot07/images/spot07_pic03.png">
+													</figure>
+													<p class="spotName">大阪・奈良・京都　歴史満喫コース</p>
+												</a>
+											</div>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div id="fiveDay" class="passTypeBox -fiveDay">
+							<div class="title">
+								<h3 class="elem">KINTETSU RAIL PASS 5day</h3>
+								<div class="elem">
+									<div class="dayLabel">
+										<p><span class="num">5</span><br>day</p>
+									</div>
+								</div>
+							</div>
+							<div class="priceInfoWrap">
+								<div class="p-priceBox -large">
+									<div class="elem">
+										<p><span class="price">4,900</span>円</p>
+										<p class="child">こども <span class="price">2,450</span>円</p>
+									</div>
+								</div>
+								<div class="c-textBox">
+									<div class="passSummary">
+										<ul class="tag">
+											<li>大阪</li>
+											<li>奈良</li>
+											<li>京都</li>
+											<li>三重</li>
+											<li>名古屋</li>
+										</ul>
+										<p class="text">電車が5日間乗り放題</p>
+									</div>
+									<p>5日間近鉄電車が乗り降り自由</p>
+									<p>大阪・奈良・京都・三重（伊勢志摩）・名古屋へお得な旅をしよう！</p>
+									<p class="p-txt -emphasis">約70箇所の観光施設優待あり</p>
+									<p class="p-linkWrap -center"><a href="#allocated5day" target="_blank" class="link -txt passZoneCont non-scroll">利用エリア</a></p>
+									<div style="display: none;">
+										<div id="allocated5day">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/english/img-krp5day.png" alt="">
+										</div>
+									</div>
+									<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/krp_5day.html" class="link -btn -line -sizeM">詳しくはこちら</a></p>
+									<p class="p-linkWrap -sizeVariable"><a href="get.html" class="link -btn -unique">KINTETSU RAIL PASS 購入はこちら</a></p>
+									<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="padding: 15px 40px 15px 20px;">デジタル券の使い方</a></p>
+								</div>
+							</div>
+							<div class="p-accordionArea01 p-subMenuArea open">
+								<div class="accoTitle">
+									<h3 class="c-title_sXL"><span class="sub">KINTETSU RAIL PASS 5day</span><br class="-spOnly">で旅行を計画する</h3>
+								</div>
+								<div class="accoCont innerWrap p-otherMenuArea">
+									<ul class="l-gridWrap -col04">
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/5day_plan04.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/kyoto/spot12/images/spot12_pic01.png">
+													</figure>
+													<p class="spotName">大阪周辺の体験コース</p>
+												</a>
+											</div>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div id="fiveDayPlus" class="passTypeBox -fiveDayPlus">
+							<div class="title">
+								<h3 class="elem">KINTETSU RAIL PASS 5day plus</h3>
+								<div class="elem">
+									<div class="dayLabel">
+										<p><span class="num">5</span><br>day</p>
+									</div>
+								</div>
+							</div>
+							<div class="priceInfoWrap">
+								<div class="p-priceBox -large">
+									<div class="elem">
+										<p><span class="price">6,700</span>円</p>
+										<p class="child">こども <span class="price">3,350</span>円</p>
+									</div>
+								</div>
+								<div class="c-textBox">
+									<div class="passSummary">
+										<ul class="tag">
+											<li>大阪</li>
+											<li>奈良</li>
+											<li>京都</li>
+											<li>三重</li>
+											<li>名古屋</li>
+										</ul>
+										<p class="text">電車とバスが5日間乗り放題</p>
+									</div>
+									<p>これ１枚で、関西エリアをワイドに楽しめる！</p>
+									<p class="p-txt -emphasis">約70箇所の観光施設優待あり</p>
+									<p class="p-linkWrap -center"><a href="#allocated5dayplus" target="_blank" class="link -txt passZoneCont non-scroll">利用エリア</a></p>
+									<div style="display: none;">
+										<div id="allocated5dayplus">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/english/img-krp5dayplus.png" alt="">
+										</div>
+									</div>
+									<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/krp_5dayplus.html" class="link -btn -line -sizeM">詳しくはこちら</a></p>
+									<p class="p-linkWrap -sizeVariable"><a href="get.html" class="link -btn -unique">KINTETSU RAIL PASS 購入はこちら</a></p>
+									<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="padding: 15px 40px 15px 20px;">デジタル券の使い方</a></p>
+								</div>
+							</div>
+							<div class="p-accordionArea01 p-subMenuArea open">
+								<div class="accoTitle">
+									<h3 class="c-title_sXL"><span class="sub">KINTETSU RAIL PASS 5day plus</span><br>で旅行を計画する</h3>
+								</div>
+								<div class="accoCont innerWrap p-otherMenuArea">
+									<ul class="l-gridWrap -col04">
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/4day_plan01.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/osaka/spot01/images/spot01_pic09.png">
+													</figure>
+													<p class="spotName">大阪起点ゴールデンコース</p>
+												</a>
+											</div>
+										</li>
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/5day_plan01.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/mie/spot08/images/spot08_pic05.png">
+													</figure>
+													<p class="spotName">名古屋から三重（伊勢志摩）へ　アミューズメントコース</p>
+												</a>
+											</div>
+										</li>
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/5day_plan02.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/5day_plan02_mainphoto.jpg">
+													</figure>
+													<p class="spotName">大阪・奈良・京都・三重（伊勢志摩）・名古屋　欲張りコース</p>
+												</a>
+											</div>
+										</li>
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/5day_plan03.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/mie/spot16/images/spot16_pic01.png">
+													</figure>
+													<p class="spotName">大阪・三重（伊勢志摩）・名古屋　じっくり周遊コース</p>
+												</a>
+											</div>
+										</li>
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/5day_plan05.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/mie/spot10/images/spot10_pic01.png">
+													</figure>
+													<p class="spotName">大阪・奈良・京都・三重（伊勢志摩）・名古屋　街歩き・ショッピングコース</p>
+												</a>
+											</div>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+
+<!--
+						<div id="bnr33SUN">
+							<a href="https://www.nankai.co.jp/contents/3-3-sun/index.html" target="_blank">
+								<img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/bnr_33SUN.jpg"
+								alt="3-3-SUNデジタルフリーきっぷ（Osaka-Nagoya Rail Pass）">
+							</a>
+						</div>
+-->
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/">トップ</a></li>
+				<li>お得なきっぷ</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		var nowimg = "1";
+		var nxtimg = "";
+		$(function () {
+			$(".btnmap").on('click', function () {
+				if ($(".btnmap").hasClass("-active")) {
+					$(".btnmap").removeClass("-active");
+					$(this).addClass("-active");
+				}
+			});
+			$("#btn1day").on('click', function () {
+				nxtimg = "1";
+				imgchange();
+			});
+			$("#btn2day").on('click', function () {
+				nxtimg = "2";
+				imgchange();
+			});
+			$("#btn5day").on('click', function () {
+				nxtimg = "3";
+				imgchange();
+			});
+			$("#btn5dayplus").on('click', function () {
+				nxtimg = "4";
+				imgchange();
+			});
+			var imgchange = function () {
+				if (nxtimg != nowimg) {
+					nowimg = nxtimg;
+					$("#img01").css({
+						"opacity": 0,
+						"border-color": "#e40732"
+					});
+					$("#img02").css({
+						"opacity": 0,
+						"border-color": "#7a4b8c"
+					});
+					$("#img03").css({
+						"opacity": 0,
+						"border-color": "#005bac"
+					});
+					$("#img04").css({
+						"opacity": 0,
+						"border-color": "#15a45c"
+					});
+					$("#img0" + nowimg).animate({
+						opacity: 1
+					}, 0);
+				}
+			}
+		});
+	</script>
+<link rel="stylesheet" type="text/css" href="../../../foreign/assets/movie/css/modal-video.min.css">
+<script src="../../../foreign/assets/movie/js/jquery-modal-video.min.js"></script>
+<script>$(function() {$('.js-modal-button').modalVideo();});</script>
+</body>
+</html>

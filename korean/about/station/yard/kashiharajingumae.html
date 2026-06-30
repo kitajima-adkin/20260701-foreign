@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>역 구내도 | 가시하라진구마에역 | 역 시설 정보 | 철도 이용 안내 | 긴테쓰 전차</title>
+	<meta name="description" content="This page contains information about テンプレ for foreign travelers. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Discount ticket,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko typeBasic -other station-yard">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">역 구내도</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section>
+						<div class="innerWrap">
+							<div class="cardBox">
+								<p class="c-alR">2026년 6월 1일 현재</p>
+								<figure class="p-boxWrapLine c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/yard/images/korean/kashiharajingumae.png?v=260601" alt="map">
+								</figure>
+								<ul class="p-boxWrapLine">
+									<h3>환승 안내</h3>
+									<li>가시하라선 ↔ 미나미오사카선/요시노선 4분</li>
+									<!--small style="color: #666;">
+										<p class="p-indent pdt10">※플랫폼 중앙 부분에서 타사 노선의 가장 가까운 역 개찰구까지의 표준 시간을 표시하고 있습니다.</p>
+									</small-->
+								</ul>
+								<div class="mapIframeBox">
+									<p>[ Google Street View ]</p>
+									<iframe src="https://www.google.com/maps/embed?pb=!1m0!4v1503643987985!6m8!1m7!1s4sY7qUk_-PRIKCk2aujPKA!2m2!1d34.48346194358813!2d135.7937609318848!3f157.11310573203178!4f-10.444765325912698!5f0.7820865974627469" frameborder="0" style="border:0" allowfullscreen></iframe>
+								</div>
+								<figure class="p-boxWrapLine c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/yard/images/korean/img_legend.png" alt="map">
+								</figure>
+								<p class="p-linkWrap -center"><a href="/station/station_info/kr_station07032.html" class="link -btn -line -sizeM">역 시설 정보</a></p>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/">홈</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/about/">철도 이용 안내</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/about/ekikensaku/">역 시설 정보</a></li>
+				<li><a href="/station/station_info/kr_station07032.html">가시하라진구마에역</a></li>
+				<li>역 구내도</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

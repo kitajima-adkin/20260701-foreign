@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-VN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>KINTETSU Free Wi-Fi的指南｜Kintetsu Railway Co.,Ltd.</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN typeBasic -other wifi">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">Free Wi-Fi的指南</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section class="wifiMap">
+						<h3 class="c-title_sM -left">对象特快列车</h3>
+						<ul class="p-listWrap -dot">
+							<li class="c-text"><a href="../hinotori/index.html" class="font_bold">“HINOTORI”</a></li>
+							<li class="c-text"><a href="../shimakaze/index.html" class="font_bold">特快观光列车“Shimakaze”</a></li>
+							<li class="c-text"><a href="../aoniyoshi/index.html" class="font_bold">特快观光列车“AONIYOSHI”</a></li>
+							<li class="c-text"><a href="../about/limited_express/type.html#urban" class="font_bold">“Urban Liner”</a></li>
+							<li class="c-text"><a href="../about/limited_express/type.html#iseshima" class="font_bold">“伊势志摩Liner”</a></li>
+						</ul>
+						<ul class="p-listWrap -asterisk">
+							<li class="c-text"><a href="../about/limited_express/type.html" class="font_bold">查看其它特快列车</a></li>
+						</ul>
+					</section>
+					<section class="stations">
+						<h3 class="c-title_sM -left">对象车站</h3>
+						<div class="tableWrap tblScroll01">
+							<table class="tableColumn01">
+								<tbody>
+									<tr>
+										<th class="wifi-red">大阪难波</th>
+										<td class="dN719"><span class="wborder">A01</span></td>
+										<th class="wifi-red">近铁奈良</th>
+										<td class="dN719"><span class="wborder">A28</span></td>
+									</tr>
+									<tr>
+										<th class="wifi-red">京都</th>
+										<td class="dN795"><span class="wborder">B01</span></td>
+										<th class="wifi-red">近铁名古屋</th>
+										<td class="dF38"><span class="wborder">E01</span></td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<div class="wifiBtn">
+							<ul class="l-gridWrap -col02">
+								<li class="elem wifiBtn02">
+									<a href="#howto02">
+										<figure><img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/chinese-kan/wifi_logo02.png" alt=""></figure>
+										<span class="textWrap">
+											<span>Kintetsu Railway Free Wi-Fi</span><span>使用方法</span>
+										</span>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section class="howto">
+						<h2 class="c-title_sL -bgBlue -left">使用方法</h2>
+						<div class="logo" id="howto02">
+							<figure class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/chinese-kan/wifi_logo02.png" class="wifiLogo2">
+							</figure>
+							<p class="subText01">
+								Kintetsu Railway<br>Free Wi-Fi
+							</p>
+						</div>
+						<div class="c-flowBoxWrap">
+							<div class="l-gridWrap -col03 -left">
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">1</span></h4>
+									<div class="c-textBox">
+										<p class="c-text">
+										<!--点击“设置”<br>
+											打开“Wi-Fi”，选择<br>
+											“Kintetsu_Railway_Free_Wi-Fi”<br>
+											返回顶部页面，点击“浏览器”-->
+											点击“设置”<br>
+											打开“Wi-Fi”并从列表中选择“Kintetsu_Railway_Free_Wi-Fi”或“Kintestu_Railway_Free_Wi-Fi2”。<br>
+											返回顶部页面，点击“浏览器”
+										</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/chinese-kan/wifi02_img01.png" class="wifi flow">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">2</span></h4>
+									<div class="c-textBox">
+										<p class="c-text"><span class="c-fwBold">登录界面</span></p>
+										<p class="c-text">
+											Login Page:<a href="http://a.wi2.co.jp/" target="_blank" class="font_bold">a.wi2.co.jp</a>
+										</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/chinese-kan/wifi02_img02.png" class="wifi flow">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">3</span></h4>
+									<div class="c-textBox">
+										<p class="c-text"><span class="c-fwBold">SNS 登录方式</span><br>请在各登录页面上输入 ID 及密码，进
+											行认证。</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/chinese-kan/wifi02_img03.png" class="wifi flow">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">4</span></h4>
+									<div class="c-textBox">
+										<p class="c-text"><span class="c-fwBold">邮箱地址注册方式</span><br> 输入邮箱地址后，请点击发送键，进行
+											临时注册。
+										</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/chinese-kan/railway_wifi_img05.png" class="wifi flow">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">5</span></h4>
+									<div class="c-textBox">
+										<p class="c-text">收到邮件后，请 5 分钟之内点击信中 URL 链接，进行正式注册。</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/chinese-kan/railway_wifi_img04.png" class="wifi flow">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">6</span></h4>
+									<div class="c-textBox">
+										<p class="c-text">您现在已经连接到互联网。</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/chinese-kan/wifi02_img06.png" class="wifi flow">
+									</figure>
+								</div>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">首頁</a></li>
+				<li>Free Wi-Fi使用指南</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

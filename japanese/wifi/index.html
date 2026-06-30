@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>KINTETSU Free Wi-Fiのご案内 | 近畿日本鉄道</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -other wifi">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">KINTETSU Free Wi-Fiのご案内</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section class="wifiMap">
+						<h3 class="c-title_sM -left">対象の特急車両</h3>
+						<ul class="p-listWrap -dot">
+							<li class="c-text"><a href="../hinotori/index.html" class="font_bold">「ひのとり」</a></li>
+							<li class="c-text"><a href="../shimakaze/index.html" class="font_bold">観光特急「しまかぜ」</a></li>
+							<li class="c-text"><a href="../aoniyoshi/index.html" class="font_bold">観光特急「あをによし」</a></li>
+							<li class="c-text"><a href="../about/limited_express/type.html#urban" class="font_bold">「アーバンライナー」</a></li>
+							<li class="c-text"><a href="../about/limited_express/type.html#iseshima" class="font_bold">「伊勢志摩ライナー」</a></li>
+						</ul>
+						<ul class="p-listWrap -asterisk">
+							<li class="c-text"><a href="../about/limited_express/type.html" class="font_bold">その他の特急列車はこちらから</a></li>
+						</ul>
+					</section>
+					<section class="stations">
+						<h3 class="c-title_sM -left">対象の駅</h3>
+						<div class="tableWrap tblScroll01">
+							<table class="tableColumn01">
+								<tbody>
+									<tr>
+										<th class="wifi-red">大阪難波</th>
+										<td class="dN719"><span class="wborder">A01</span></td>
+										<th class="wifi-red">近鉄奈良</th>
+										<td class="dN719"><span class="wborder">A28</span></td>
+									</tr>
+									<tr>
+										<th class="wifi-red">京都</th>
+										<td class="dN795"><span class="wborder">B01</span></td>
+										<th class="wifi-red">近鉄名古屋</th>
+										<td class="dF38"><span class="wborder">E01</span></td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<div class="wifiBtn">
+							<ul class="l-gridWrap -col02">
+								<li class="elem wifiBtn02">
+									<a href="#howto02">
+										<figure><img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/japanese/wifi_logo02.png" alt=""></figure>
+										<span class="textWrap">
+											<span>Kintetsu Railway Free Wi-Fi</span><span>使用方法</span>
+										</span>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section class="howto">
+						<h2 class="c-title_sL -bgBlue -left">使用方法</h2>
+						<div class="logo" id="howto02">
+							<figure class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/japanese/wifi_logo02.png" class="wifiLogo2" alt="">
+							</figure>
+							<p class="subText01">
+								Kintetsu Railway<br>Free Wi-Fi
+							</p>
+						</div>
+						<div class="c-flowBoxWrap">
+							<div class="l-gridWrap -col03 -left">
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">1</span></h4>
+									<div class="c-textBox">
+										<p class="c-text">
+										<!--「設定」をタップします。「Wi-Fi」をONにして一覧から「Kintetsu_Railway_Free_Wi-Fi」を選択します。-->
+											「設定」をタップします。<br>
+											「Wi-Fi」をONにして一覧から「KINTETSU_Free_Wi-Fi」または「KINTETSU_Free_Wi-Fi2」を選択します。<br>
+											トップページに戻り「ブラウザ」をタップします。
+										</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/japanese/railway_wifi_img01.png" class="wifi flow" alt="">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">2</span></h4>
+									<div class="c-textBox">
+										<p class="c-text"><span class="c-fwBold">ログイン画面</span></p>
+									<p class="c-text">Login Page： <a href="http://a.wi2.co.jp/" target="_blank" class="font_bold">a.wi2.co.jp</a></p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/japanese/railway_wifi_img02.png" class="wifi flow" alt="">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">3</span></h4>
+									<div class="c-textBox">
+										<p class="c-text"><span class="c-fwBold">SNSログイン方式</span><br>
+											それぞれのログイン画面からID／パスワードを入力し認証を実施。</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/japanese/railway_wifi_img03.png" class="wifi flow" alt="">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">4</span></h4>
+									<div class="c-textBox">
+										<p class="c-text"><span class="c-fwBold">メールアドレス登録方式</span><br>
+											メールアドレスを入力のうえ送信ボタンをタップし、仮登録。</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/japanese/railway_wifi_img05.png" class="wifi flow" alt="">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">5</span></h4>
+									<div class="c-textBox">
+										<p class="c-text">送信されてきたメールに記載されているURLを5分以内にタップして本登録。</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/japanese/railway_wifi_img04.png" class="wifi flow" alt="">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">6</span></h4>
+									<div class="c-textBox">
+										<p class="c-text">インターネットがご利用いただけます。</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/japanese/railway_wifi_img06.png" class="wifi flow" alt="">
+									</figure>
+								</div>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">トップ</a></li>
+				<li>KINTETSU Free Wi-Fiのご案内</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

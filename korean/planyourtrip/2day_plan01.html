@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>2DAYS 나라의 모든 것! 코스 | 긴테쓰 전차</title>
+	<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/planyourtrip/css/planyourtrip.css">
+</head>
+
+<body class="ko typeBasic -other planyourtrip">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents plan2day">
+			<!-- plan 1day -->
+			<section class="kvArea">
+				<figure class="elem picArea"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot01/images/spot01_pic01.png" alt="가스가타이샤"></figure>
+				<div class="elem titleArea">
+					<p class="iconPass">2day PASS</p>
+					<h1 class="planTitle">2DAYS 나라의 모든 것! 코스</h1>
+					<h2 class="planLead">나라의 문화, 역사, 자연을 최대한 체험하세요!</h2>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section class="planArea">
+						<p class="dayTitle">1일째</p>
+						<div class="planBoxWrap">
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_ag">A01</p>
+									<h3>긴테쓰 오사카난바 역</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -train"></span> 약 40분(680엔)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_ag">A28</p>
+									<h3>긴테쓰나라 역</h3>
+								</div>
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>나라 교통 버스 긴테쓰나라 역 버스정류장</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -bus"></span> 약 8분(250엔)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>나라 교통 버스 가스가타이샤 혼덴 버스정류장</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot01.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot01/images/spot01_pic11.png" alt="가스가타이샤"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">가스가타이샤</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>체류시간</dt>
+														<dd>약 1시간</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS혜택</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+<li>
+국보전 배관료 일반 500엔→400엔<br>
+※ 특별전의 경우는 별도 요금으로 변동 있음
+</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">유네스코 세계문화유산에 등록된 유서 깊은 이 신사는 예로부터 원생림으로 둘러싸인 인상적인 주색 기둥과 석등으로 보는 이들을 매료시킵니다. 20년마다 진행되는 전통적인 재건식 덕분에 신사 설립 후 1000년 이상이 지나도 역사적인 건축물은 깨끗하게 보존되어 있습니다. 보는 순간 숨을 멈출 정도로 신비로운 장소를 놓치지 마세요.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot20.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot20/images/spot20_pic01.png" alt="나라 공원"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">나라 공원</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>체류시간</dt>
+														<dd>약 30분</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">나라 시에 위치한 수많은 역사적, 문화적 국보를 자랑하는 나라 공원은 꼭 봐야 할 관광 명소. 신들의 사자로 불리는 사슴들이 자유롭게 거리를 걷는, 매우 특징 있고 매력적인 광경이 당신을 기다립니다.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot02.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot02/images/spot02_pic06.png" alt="도다이지"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">도다이지</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>체류시간</dt>
+														<dd>약 1시간</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">일본에서 가장 유명하고 역사적으로 중요한 사원 중 하나인 도다이지에는 세계 최대급 금동불상이라 불리는 존엄한 &lsquo;대불&rsquo;이 있으며 거대한 문부터 인상적인 수호상까지 수많은 국보가 소장되어 있습니다. 넓디넓은 경내를 산책하면 나라가 일본의 수도였던 시대로 시간 여행을 떠난 기분!</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+									<div class="planBoxCont">
+										<!-- 交通手段 -->
+										<p class="means"><span class="icon -foot"></span> 약 12분</p>
+									</div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot03.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot03/images/spot03_pic04.png" alt="나라국립박물관"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">나라국립박물관</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>체류시간</dt>
+														<dd>약 40분</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS 혜택</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+<li>
+명품전에 한해 일반 700엔→600엔<br>
+대학생 350엔→300엔"
+</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">일본 최대급의 불교 예술 컬렉션을 자랑하는 이 박물관의 상설 컬렉션은, 조각, 회화, 두루마리, 의식도구, 기타 역사적 보물의 보고입니다. 상설 전시 외에도 특별전에서는 불교 미술을 중심으로 한 다채로운 전시물을 감상할 수 있습니다.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+									<div class="planBoxCont">
+										<!-- 交通手段 -->
+										<p class="means"><span class="icon -foot"></span> 약 6분</p>
+									</div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot08.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot08/images/spot08_pic06.png" alt="고후쿠지"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">고후쿠지</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>체류시간</dt>
+														<dd>약 1시간</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS 혜택</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>국보관 배관료: 700엔 &rarr; 600엔</li>
+																<li>동금당 배관료: 300엔 &rarr; 250엔</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">나라 공원 바로 옆에 있는 이 세계유산에는 일본에서 두 번째로 높은 오층탑과 세계적으로 유명한 아수라의 건칠상 등 많은 국보가 있습니다. 중요 문화재로 지정되어 있는 남원당(南円堂)은, 특히 해가 질 때 아름다운 모습을 보여줍니다.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+									<div class="planBoxCont">
+										<!-- 交通手段 -->
+										<p class="means"><span class="icon -foot"></span> 약 3분</p>
+									</div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot30.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot30/images/spot30_pic01.png" alt="히라소 나라점"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">히라소 나라점</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>체류시간</dt>
+														<dd>약 40분</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="">나라 현 나라 시 이마미카도초 30-1</p>
+														<p class="p-txt">나라에 오면, 옛 도읍지의 2대 명물을 맛보고 돌아가야 합니다. 스시는 세계적으로 알려진 전형적인 일식요리이지만, 초밥에 은은한 향의 악센트를 더해주는 감잎으로 싼 &apos;감잎 스시&apos;는 나라 특유의 명작입니다. 또한 쌀과 녹차로 만든 &apos;차죽&apos;은, 그 향도 맛도 섬세하여 심신이 따뜻해지는 바로 &lsquo;심플 이즈 베스트&apos;의 요리입니다.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+									<div class="planBoxCont">
+										<!-- 交通手段 -->
+										<p class="means"><span class="icon -foot"></span> 약 4분</p>
+									</div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot14.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot14/images/spot14_pic06.png" alt="간고지"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">간고지</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>체류시간</dt>
+														<dd>약 30분</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS 혜택</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>배관료 어른 500엔&rarr;400엔</li>
+																<li>특별전 어른 600엔&rarr;540엔</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">간고지는 일본에서 가장 오래된 본격적인 사원인 아스카데라(호코지)를 전신으로 하여, 헤이조쿄 천도와 함께 현재 위치에 신축 이설되었습니다. 건축물은 극락당(본당)과 선실이 국보로 지정되어 있고, 특히 법륜관 내에 안치된 오층소탑(국보)은 볼거리 중 하나입니다. 경내에는 사시사철 꽃이 피어 일년 내내 감상할 수 있습니다. 1998년에는 세계유산에도 등록되었습니다.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+									<div class="planBoxCont">
+										<!-- 交通手段 -->
+										<p class="means"><span class="icon -foot"></span> 약 3분</p>
+									</div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot27.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot27/images/spot27_pic01.png" alt="나라마치"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">나라마치</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>체류시간</dt>
+														<dd>약 2시간</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">나라 시의 구시가지. 소중하게 보존된, 매력적인 기와 지붕의 옛 상가가 즐비한 거리는, 여행자를 매료시킬 것이 분명합니다. 구 저택의 대부분은 지금은 박물관으로 개조되어, 에도와 메이지 시대 일본인의 생활상을 엿볼 수 있습니다. 현대적인 카페와 갤러리 등의 가게도 많아, 현재와 과거를 즐길 수 있는 멋진 거리입니다.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot31.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot31/images/spot31_pic01.png" alt="에도가와 나라마치점"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">에도가와 나라마치점</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>체류시간</dt>
+														<dd>약 1시간</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS 혜택</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>한 분당 세금 포함 1,500엔 이상 식사하신 분에게 소프트 드링크 1잔 서비스(단, 1인당 1잔)</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">나라마치 중심에 위치한 장어요리 전문점 에도가와에서는 일본 요리의 진미 중 하나인 장어를 맛볼 수 있습니다. 140년의 역사를 가진, 옛 포목점에서 리폼된 건물 또한 지극히 일본적인 분위기를 자아내며, 품위있는 공간에서 식사를 할 수 있습니다. 장어 외에 텐푸라, 사시미 등 인기 있는 일본 요리와 현지 음식인 &apos;아스카 나베&apos;도 있어 메뉴가 풍부합니다. 양심적인 가격이므로 점심에도 밤에도 즐길 수 있습니다.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>나라에서 숙박</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -none"></span> <!-- Overnight stay -->&nbsp;</p>
+								</div>
+							</div>
+						</div>
+						<p class="dayTitle">2일째</p>
+						<div class="planBoxWrap">
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_ag">A28</p>
+									<h3>긴테쓰나라 역<br>【환승: 긴테쓰 야마토사이다이지 역(A26/ B26)】&rarr;【환승: 긴테쓰 가시하라진구마에 역(B42/ F42)】</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -train"></span> 약 50분(700엔)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_fnop">F44</p>
+									<h3>긴테쓰 아스카 역</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot noLink">
+										<!-- スポット -->
+										<!-- <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot00.html"> -->
+										<div class="inner">
+											<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/cycling_nara_pic01.jpg" alt="나라 주변 사이클링"></figure>
+											<div class="c-textBox">
+												<h3 class="spotName">나라 주변 사이클링</h3>
+												<dl class="spotStaytime">
+													<!-- 滞在時間 -->
+													<dt>체류시간</dt>
+													<dd>약 3시간</dd>
+												</dl>
+												<div class="spotInfo">
+													<p class="p-txt">추천코스: 다카마츠즈카 고분 &rarr; 가메이시(거북이돌) &rarr; 나라 현립 만요 문화관 &rarr; 아스카데라 &rarr; 이시부타이 고분</p>
+												</div>
+											</div>
+										</div><!-- </a> -->
+									</div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot25.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot25/images/spot25_pic01.png" alt="다카마츠즈카 고분"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">다카마츠즈카 고분</h3>
+													<div class="spotInfo">
+														<p class="p-txt">아스카무라에서 만날 수 있는, 고대의 무수한 보물 중에서도 특히 주목할 만한 다카마츠즈카 고분은 7~8세기 전환기에 만들어졌다고 합니다. 1960년대에 이 지역 농부가 우연히 발견한 고분은, 천황이나 귀족의 무덤이었다는 설이 있습니다. 이 안에서 발굴된 아름다운 프레스코 벽화도, 지금은 국보로 지정되어 있으며, 내의 벽화관에서는 석실 복원 모형과 모사 등을 감상할 수 있습니다.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot24.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot24/images/spot24_pic01.png" alt="가메이시(돌거북)"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">가메이시(돌거북)</h3>
+													<div class="spotInfo">
+														<p class="p-txt">아스카무라에 있는, 수많은 신기한 고대 유물 중 하나인 &apos;가메이시&apos;는 웃고 있는 거북을 닮은 동물이 조각된 큰 바위입니다. 이 바위에는 무서운 전설이 전해집니다. 예전에는 북쪽을 향하던 바위가 지금은 남쪽을 향하고 있다고 하는데, 서쪽을 향하는 때에는 일본 전국이 진흙탕이 되어 멸망한다고 합니다.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot15.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot15/images/spot15_pic01.png" alt="나라 현립 만요 문화관"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">나라 현립 만요 문화관</h3>
+													<div class="spotInfo">
+														<p class="p-txt">8세기에 편집된 《만요슈》는 가장 오래되고 유명한 와카(일본의 고전시, 단가) 시집. 이 근대적인 박물관에서는 만요슈의 시가 탄생한 아스카·나라 시대 사람들의 생활을 표현한 전시가 소개되어져 있습니다. 문을 열면 일본 문화의 원점으로 상상의 나래가 펼쳐집니다. 일본화를 중심으로 한 전시회도 놓치지 마십시오.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot11.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot11/images/spot11_pic03.png" alt="아스카데라"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">아스카데라</h3>
+													<div class="spotInfo">
+														<p class="p-txt">불교가 일본에 들어온 직후에 세워진 이 사원에서는, 609년이나 거슬러 올라가는 일본에서 가장 오래된 위대한 불상을 만날 수 있습니다. 광대한 경내의 옛 건축물은 조금밖에 현존하지 않지만, 이 유서 깊은 신성한 장소에 오면 여행자는 다른 곳에서는 체험할 수 없는 일본 불교의 초기 시대를 엿볼 수 있습니다.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot32.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot32/images/spot32_pic08.png" alt="Caf&eacute; 코토다마"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Caf&eacute; 코토다마</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>체류시간</dt>
+														<dd>약 1시간</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">약 2백 년 전에 건축된 술창고를 개조해 만든 세련된 분위기의 카페에서는 맛있고, 느긋하게 시간이 흐르는 한때를 보낼 수 있습니다. 예약을 하면 현지 식재료로 정성스럽게 요리한 런치 코스를 맛볼 수 있습니다. 또한 식후에는 음료를 마시며 복고풍 인테리어에 잠겨 타임슬립한 기분을 마음껏 즐길 수 있습니다.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot23.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot23/images/spot23_pic02.png" alt="이시부타이 고분"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">이시부타이 고분</h3>
+													<div class="spotInfo">
+														<p class="p-txt">마치 거대한 바위로 둘러싸인 무대처럼 보이는 이 돌로 된 고분은 아스카 시대에 불교를 보급시킨 위인인 소가노 우마코의 묘라고 전해지고 있습니다. 어느 계절에 찾아도 광경은 훌륭하지만 밤 벚꽃 일루미네이션을 배경으로 라이브 음악 공연 등이 개최되는 봄에 더욱 가고 싶은 매력적인 관광지입니다.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_fnop">F44</p>
+									<h3>긴테쓰 아스카 역</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -train"></span> 약 50분(560엔)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_fnop">F57</p>
+									<h3>긴테쓰 요시노 역</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 약 3분</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>요시노 로프웨이 센본구치 역(KINTETSU RAIL PASS 대상 외)</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -ropeway"></span> 약 3분</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>요시노 로프웨이 요시노야마 역(KINTETSU RAIL PASS 대상 외)</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 약 10분</p>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot09.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot09/images/spot09_pic02.png" alt="긴푸센지"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">긴푸센지</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>체류시간</dt>
+														<dd>약 1시간</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS 혜택</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>
+어른 800엔→720엔  
+중, 고등학생 600엔→540엔 
+어린이 400엔→360엔<br>
+※특별 배관 중에는 별도 요금
+																</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">수도자에게 중요한 순례지인 긴푸센지는 헤이안 시대부터 아름다운 벚꽃으로 유명한 요시노 지방에 위치하며 종교적 의의와 인상적인 자연미를 만끽할 수 있는 명소입니다. 수호신인 자오곤겐의 기백이 느껴지는 조각상을 감상하고 직접 수도자의 길을 체험하고 깨달음을 얻으러 떠나볼까요?</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 약 4분</p>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/spot19.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot19/images/spot19_pic01.png" alt="요시미즈 신사"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">요시미즈 신사</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>체류시간</dt>
+														<dd>약 1시간</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS 혜택</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>어른 600엔&rarr;540엔 중, 고등학생 400엔&rarr;360엔 어린이 300엔&rarr;270엔</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">벚꽃 명소로 유명한 요시노 산의 중턱에는 여러 시대에 걸쳐 천황과 무장이 방문하던 역사적인 신사가 있습니다. 요시미즈 신사도 그 중 하나입니다. 봄에 와서, 일찍이 도요토미 히데요시가 한 것처럼 천 그루 벚꽃의 화려한 색깔을 감상하거나, 가을에 방문하여 빨간색과 금색의 불타는 듯한 단풍의 장대함을 만끽하십시오.</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 약 20분</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>요시노 로프웨이 요시노야마 역(KINTETSU RAIL PASS 대상 외)</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -ropeway"></span> 약 3분</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>요시노 로프웨이 센본구치 역(KINTETSU RAIL PASS 대상 외)</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 약 3분</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_fnop">F57</p>
+									<h3>긴테쓰 요시노 역</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -train"></span> 약 1시간 40분(1,170엔)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_fnop">F01</p>
+									<h3>긴테쓰 오사카아베노바시 역</h3>
+								</div>
+							</div>
+						</div>
+<!--
+						<div class="travelExpenses">
+							<div class="priceBox">
+								<dl class="list">
+									<dt>교통비*</dt>
+									<dd>3,360엔</dd>
+									<dt>KINTETSU RAIL PASS 2day</dt>
+									<dd>3,700엔</dd>
+								</dl>
+								<dl class="list total">
+									<dt><span>절약</span></dt>
+									<dd><span>340엔</span></dd>
+								</dl>
+							</div>
+							<ul class="p-listWrap -asterisk">
+								<li>KINTETSU RAIL PASS에 포함되지 않는 교통비는 제외됩니다.</li>
+							</ul>
+							<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/korean/ticket/krp_2day.html" class="link -btn -unique -sizeM -twoDay">KINTETSU RAIL PASS 2day</a></p>
+						</div>
+-->
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">홈</a></li>
+				<li>2DAYS 나라의 모든 것! 코스</li>
+			</ul>
+		</div>
+	</div>
+	<!--include--> <?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+	<!--include--> <?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+
+</html>  

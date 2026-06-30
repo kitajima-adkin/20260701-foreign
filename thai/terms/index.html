@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>เงื่อนไขการใช้บริการเว็บไซต์ | รถไฟฟ้าคินเท็ตสึ</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="th typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">เงื่อนไขการใช้บริการเว็บไซต์</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<p class="c-text">กรุณาอ่านและทำความเข้าใจข้อควรระวังต่อไปนี้ก่อนใช้บริการเว็บไซต์นี้ ทั้งนี้ ข้อตกลงและเงื่อนไขในการใช้บริการเว็บไซต์นี้อาจมีการเปลี่ยนแปลงได้ โดยไม่ต้องแจ้งให้ทราบล่วงหน้า</p>
+					</section>
+					<section>
+						<ul class="p-indListWrap">
+							<li class="elem">
+								<h3 class="c-title_sM -left">1. การจัดการข้อมูลส่วนบุคคลในเว็บไซต์นี้</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										บริษัทฯ จะจัดการข้อมูลส่วนบุคคลที่อาจรวบรวมได้ระหว่างการเยี่ยมชมหรือใช้บริการเว็บไซต์ของท่าน ตามข้อกำหนดต่อไปนี้ โดยข้อมูลส่วนบุคคลจะได้รับการควบคุมตาม “นโยบายการคุ้มครองข้อมูลส่วนบุคคล” ของบริษัทฯ
+									</p>
+								</div>
+								<dl class="p-indentList">
+									<dt>(1)</dt>
+									<dd>
+										ข้อมูลส่วนบุคคลรวมถึงข้อมูลส่วนบุคคลที่กำหนดไว้ใน “นโยบายการคุ้มครองข้อมูลส่วนบุคคล” หมายถึงข้อมูลต่อไปนี้โดยเฉพาะ
+										<dl class="p-indentList">
+											<dt>[a]</dt>
+											<dd>ข้อมูลที่รวบรวมได้จากการลงทะเบียนสมาชิกของลูกค้า เช่น ชื่อและนามสกุล, ที่อยู่, รหัสไปรษณีย์, อีเมลแอดเดรส, เพศ และประวัติการสั่งซื้อ ฯลฯ</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[b]</dt>
+											<dd>ข้อมูลที่ใช้ระบุตัวตน เช่น ไฟล์คุกกี้(*), เลขที่อยู่ไอพี (IP Address), รหัสเฉพาะของผู้ทำสัญญาและอุปกรณ์สมาร์ทโฟน รวมถึงข้อมูลล็อกอินในการเข้าใช้บริการอินเตอร์เน็ต เช่น ข้อมูลตำแหน่งที่ตั้ง, ประวัติการท่องเว็บไซต์ ฯลฯ
+												* คุกกี้ หมายถึง
+												<ul class="p-listWrap -asterisk">
+													<li>ไฟล์ข้อมูลขนาดเล็กที่ส่งจากเว็บไซต์ไปยังเว็บเบราว์เซอร์และเก็บไว้ในคอมพิวเตอร์ของท่านเมื่อเยี่ยมชมเว็บไซต์แห่งนี้</li>
+												</ul>
+											</dd>
+										</dl>
+										<p>ทั้งนี้ บริษัทฯ จะจัดการข้อมูล [a] และ [b] แยกกันต่างหากและไม่เชื่อมโยงข้อมูลถึงกัน แม้ว่าบริษัทฯจะได้รับข้อมูลจากท่าน ทั้ง [a] และ [b] ก็ตาม</p>
+									</dd>
+								</dl>
+								<dl class="p-indentList">
+									<dt>(2)</dt>
+									<dd>
+										บริษัทฯ จะใช้ข้อมูลส่วนบุคคลของลูกค้าเฉพาะในขอบเขตที่จำเป็น เพื่อให้บรรลุวัตถุประสงค์ในการใช้งานดังต่อไปนี้
+										<dl class="p-indentList">
+											<dt>[a]</dt>
+											<dd>เพื่อระบุคู่สัญญาและดำเนินการตามสัญญาเมื่อมีการทำสัญญาระหว่างบริษัทฯกับลูกค้า</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[b]</dt>
+											<dd>เพื่อตอบข้อซักถามจากลูกค้า รวมถึงส่งมอบสิ่งตีพิมพ์และสินค้าประเภทต่าง ๆ ตามที่ลูกค้าร้องขอ</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[c]</dt>
+											<dd>เพื่อระบุตัวบุคคลในฐานะผู้บอกรับเป็นสมาชิก รวมถึงให้บริการลูกค้าสำหรับการบริการที่นำเสนอ โดยบริษัทฯ และกลุ่มบริษัทในเครือ (รวมถึงการบริการต่าง ๆ ที่จำกัดเฉพาะสมาชิกเท่านั้น)</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[d]</dt>
+											<dd>เพื่อถ่ายทอดข้อมูลเกี่ยวกับการให้บริการโดยบริษัทฯ และกลุ่มบริษัทในเครือให้ลูกค้าทราบผ่านทางอีเมลแอดเดรส, ไปรษณีย์ และโทรศัพท์ ฯลฯ</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[e]</dt>
+											<dd> เพื่อระบุและติดต่อผู้เข้าร่วมสำหรับการแข่งขันหรือกิจกรรมต่าง ๆ ที่จัดขึ้นโดยบริษัทฯ และกลุ่มบริษัทในเครือ เช่น การแจกของรางวัล ฯลฯ</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[f]</dt>
+											<dd>เพื่อหาข้อมูลอย่างเป็นรูปธรรมสำหรับใช้ปรับปรุงการให้บริการของบริษัทฯ ผ่านการทำแบบสอบถาม สำรวจ และขอความคิดเห็นเกี่ยวกับการให้บริการโดยบริษัทฯ และกลุ่มบริษัทในเครือ</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[g]</dt>
+											<dd>เพื่อรวบรวม บันทึก และวิเคราะห์สถานการณ์การเยี่ยมชมเว็บไซต์ของลูกค้า</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[h]</dt>
+											<dd>เพื่อแสดง แนะนำ หรือโฆษณาเกี่ยวกับให้บริการโดยบริษัทฯและกลุ่มบริษัทในเครือ ผ่านสื่อโฆษณาทางเว็บไซต์</dd>
+										</dl>
+									</dd>
+								</dl>
+								<dl class="p-indentList">
+									<dt>(3)</dt>
+									<dd>บริษัทอาจนำเสนอข้อมูลส่วนบุคคลให้แก่บุคคลที่สาม (รวมถึงบุคคลที่สามซึ่งอยู่ในต่างประเทศ) รับทราบ เช่น บริษัทในเครือคินเท็ตสึแต่ละแห่ง, บริษัทโฆษณา และบริษัทวิเคราะห์ข้อมูล ฯลฯ หลังจากลบข้อมูลที่สามารถระบุถึงตัวบุคคลได้โดยตรงออกเป็นที่เรียบร้อยแล้ว เช่น ชื่อและนามสกุล, ที่อยู่ ฯลฯ โดยมีวัตถุประสงค์เพื่อการโฆษณา การส่งเสริมการขาย และการตลาด (*)
+										<ul class="p-listWrap -asterisk">
+											<li>
+												* นอกจากรวบรวม บันทึก และวิเคราะห์สถานการณ์การเยี่ยมชมเว็บไซต์ของลูกค้าแล้ว ยังหมายรวมถึงการแสดง แนะนำ หรือโฆษณาเกี่ยวกับการให้บริการโดยบริษัทฯ และกลุ่มบริษัทในเครือผ่านสื่อโฆษณาทางเว็บไซต์
+											</li>
+										</ul>
+									</dd>
+								</dl>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">2. ข้อมูลที่แสดงบนเว็บไซต์ ฯลฯ</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										โปรดทราบว่าข้อมูลที่แสดงบนเว็บไซต์นี้อาจเปลี่ยนแปลง เพิ่มเติมหรือยกเลิก โดยไม่ต้องแจ้งให้ทราบล่วงหน้า
+									</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">3. ลิขสิทธิ์</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										ห้ามใช้งานข้อมูลที่ได้จากเว็บไซต์นี้ไม่ว่าจะเป็นข้อมูลใดก็ตาม นอกเหนือจากเพื่อการใช้งานส่วนบุคคลตามที่กำหนดไว้ในกฎหมายว่าด้วยลิขสิทธิ์ หากไม่ได้รับอนุญาตจากเจ้าของลิขสิทธิ์ดังกล่าว
+									</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">4. ข้อจำกัดความรับผิดชอบ</h3>
+								<div class="c-textBox">
+									<dl class="p-indentList">
+										<dt>(1)</dt>
+										<dd>บริษัทฯ ไม่รับประกันใด ๆ ทั้งสิ้น เกี่ยวกับความครบถ้วนสมบูรณ์ ความถูกต้อง และความเป็นประโยชน์ ฯลฯ ของข้อมูลในเว็บไซต์นี้</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(2)</dt>
+										<dd>บริษัทฯ จะไม่รับผิดชอบใด ๆ ทั้งสิ้น เกี่ยวกับความเสียหายของผู้ใช้งานที่เกิดจากการนำเนื้อหาบนเว็บไซต์นี้ไปใช้ หรือการที่ไม่สามารถนำไปใช้งานได้</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(3)</dt>
+										<dd>บริษัทฯ อาจหยุดหรือยกเลิกการให้บริการเว็บไซต์นี้โดยไม่ต้องแจ้งให้ทราบล่วงหน้า</dd>
+									</dl>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">5. การเชื่อมโยงเข้ามายังเว็บไซต์นี้</h3>
+								<div class="c-textBox">
+									<dl class="p-indentList">
+										<dt>(1)</dt>
+										<dd>คุณสามารถเชื่อมโยงมายังเว็บไซต์ “KINTETSU RAILWAY” ได้อย่างอิสระ แต่โดยหลักเกณฑ์แล้วขอให้เชื่อมโยงมายังหน้าหลักของเว็บไซต์นี้ (<a href="https://www.kintetsu.co.jp/foreign/thai/">https://www.kintetsu.co.jp/foreign/thai/</a>)
+										</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(2)</dt>
+										<dd>ห้ามใช้การติดตั้งลิงค์ที่อาจทำให้เข้าใจแหล่งที่มาของข้อมูลผิดไป เช่น การแสดงเว็บไซต์ของบริษัทภายในเฟรม ฯลฯ</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(3)</dt>
+										<dd>โปรดทราบว่าบริษัทฯ อาจขอให้ยกเลิกลิงค์ที่มีการเชื่อมโยงมายังเว็บไซต์ “KINTETSU RAILWAY” อย่างไม่เหมาะสมและขอปฏิเสธการติดตั้งลิงค์จากเว็บไซต์ที่มีเนื้อหาดังต่อไปนี้
+											<ul class="p-listWrap -dot">
+												<li>เนื้อหาที่ขัดต่อศีลธรรมอันดี</li>
+												<li>เนื้อหาที่ล่วงละเมิดความเป็นส่วนตัวและสิทธิส่วนบุคคล</li>
+												<li>เนื้อหาที่ก่อให้เกิดการเสียผลประโยชน์และความเสียหายต่อเว็บไซต์นี้</li>
+												<li>เนื้อหาที่ขัดต่อกฎหมาย บทบัญญัติ และเทศบัญญัติ ฯลฯ</li>
+												<li>เนื้อหาที่มีลักษณะอันลามก</li>
+												<li>เนื้อหาที่บริษัทฯ พิจารณาแล้วเห็นว่าไม่เหมาะสม</li>
+											</ul>
+										</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(4)</dt>
+										<dd>โปรดทราบว่าบริษัทฯ จะไม่รับผิดชอบใด ๆ ทั้งสิ้น เกี่ยวกับความเสียหายที่เกิดจากการติดตั้งลิงค์เชื่อมโยงมายังเว็บไซต์นี้</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(5)</dt>
+										<dd>กรุณาเลือกแบนเนอร์จาก 3 ตัวเลือกด้านล่าง ทั้งนี้ ห้ามนำไปใช้งานนอกเหนือจากการทำเป็นลิงค์ และห้ามปรับเปลี่ยน (เปลี่ยนรูปแบบ เปลี่ยนแปลง แก้ไข ฯลฯ) อย่างเด็ดขาด
+											<div class="p-boxWrapLine">
+												<ul class="l-gridWrap -col03 -noneBreak">
+													<li class="elem">
+														<h4 class="c-title_sS -left -decDot">W88 x H31 pixel(ขนาดไฟล์ 7.97KB)</h4>
+														<figure class="c-picBox -wAuto -left">
+															<img src="<?php echo $pathStr; ?>foreign/assets/terms/images/thai/bnr_88x31.jpg" alt="banner">
+														</figure>
+													</li>
+													<li class="elem">
+														<h4 class="c-title_sS -left -decDot">W120 x H60 pixel(ขนาดไฟล์ 14.9KB)</h4>
+														<figure class="c-picBox -wAuto -left">
+															<img src="<?php echo $pathStr; ?>foreign/assets/terms/images/thai/bnr_120x60.jpg" alt="banner">
+														</figure>
+													</li>
+													<li class="elem">
+														<h4 class="c-title_sS -left -decDot">W234 x H60 pixel(ขนาดไฟล์ 24.9KB)</h4>
+														<figure class="c-picBox -wAuto -left">
+															<img src="<?php echo $pathStr; ?>foreign/assets/terms/images/thai/bnr_234x60.jpg" alt="banner">
+														</figure>
+													</li>
+												</ul>
+											</div>
+										</dd>
+									</dl>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">6. สภาพแวดล้อมทางคอมพิวเตอร์ที่แนะนำ</h3>
+								<div class="c-textBox">
+									<p>ขอแนะนำให้ใช้เบราว์เซอร์และความละเอียดของหน้าจอตามที่ระบุไว้ด้านล่างเมื่อเข้าเยี่ยมชมเว็บไซต์นี้</p>
+									<div class="detaBox">
+										<dl class="-normal">
+											<dt>เบราว์เซอร์ :</dt>
+											<dd>Microsoft Edge(Windows)<br>
+												Safari(Macintosh/iPhone)<br>
+												Chrome(Windows/Android)<br>
+												Firefox(Windows)
+											</dd>
+										</dl>
+										<dl class="-normal">
+											<dt>เวอร์ชั่น :</dt>
+											<dd>เวอร์ชั่นล่าสุด
+											</dd>
+										</dl>
+										<dl class="-normal">
+											<dt>ขนาดหน้าจอ :</dt>
+											<dd>คอมพิวเตอร์	 1024×768pixel หรือมากกว่า<br>
+												โทรศัพท์สมาร์ทโฟน   960×640pixel หรือมากกว่า
+											</dd>
+										</dl>
+									</div>
+									<p>เว็บไซต์นี้อาจไม่สามารถใช้งานได้หรือแสดงผลได้ไม่ถูกต้อง หากใช้งานบนสภาพแวดล้อมทางคอมพิวเตอร์นอกเหนือจากที่ระบุข้างต้น หรือในสภาพแวดล้อมทางคอมพิวเตอร์ตามที่แนะนำแต่มีการตั้งค่าเบราว์เซอร์ไม่เหมาะสม</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">7. การรวบรวมข้อมูลคุกกี้และการปิดใช้งานคุกกี้</h3>
+								<div class="c-textBox">
+									<!-- <p></p> -->
+									<dl class="p-indentList">
+										<dt>(1)</dt>
+										<dd>เว็บไซต์นี้อาจมีการรวบรวมข้อมูลคุกกี้ เพื่อความสะดวกในการใช้งานของลูกค้า การปรับปรุงคุณภาพของการให้บริการ และการโฆษณาที่เหมาะสม บริษัทฯ ใช้บริการ/ระบบวิเคราะห์การเข้าถึง เพื่อรวบรวม บันทึก และวิเคราะห์สถานการณ์การเยี่ยมชมเว็บไซต์นี้ของลูกค้าผ่านทางคุกกี้ อย่างไรก็ตาม บริษัทฯ จะไม่เชื่อมโยงข้อมูลเหล่านี้เข้ากับชื่อและนามสกุล ที่อยู่ หมายเลขโทรศัพท์ อีเมลแอดเดรส และประวัติการสั่งซื้อของลูกค้า ฯลฯ</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(2)</dt>
+										<dd>หากต้องการปิดกั้นการรวบรวมข้อมูลคุกกี้ กรุณาปิดการใช้งานคุกกี้ (Opt-out : เลือกออก) ผ่านเว็บไซต์พันธมิตรทางธุรกิจของบริษัทฯ ตามที่ระบุไว้ด้านล่าง วิธีนี้จะปิดกั้นลูกค้าจากโฆษณาที่ใช้ข้อมูลคุกกี้ อย่างไรก็ตาม ลูกค้าต้องปิดใช้งานคุกกี้อีกครั้ง หากมีการเปลี่ยนแปลงเบราว์เซอร์ ลบคุกกี้ เปลี่ยนคอมพิวเตอร์เครื่องใหม่ ฯลฯ</dd>
+									</dl>
+									<p>[ เว็บไซต์พันธมิตรและขั้นตอนการปิดใช้งานคุกกี้ ]</p>
+									<div class="detaBox">
+										<dl class="-normal">
+											<dt class="-sizeM">Google</dt>
+											<dd><a href="https://adssettings.google.com/authenticated?hl=ja" target="_blank">https://adssettings.google.com/authenticated?hl=ja</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeM">Google Analytics</dt>
+											<dd><a href="https://tools.google.com/dlpage/gaoptout?hl=en" target="_blank">https://tools.google.com/dlpage/gaoptout?hl=en</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeM">Google Ads</dt>
+											<dd><a href="https://support.google.com/ads/answer/2662922?hl=en" target="_blank">https://support.google.com/ads/answer/2662922?hl=en</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeM">VPON</dt>
+											<dd><a href="http://opt.vpadn.com/cookie/" target="_blank">http://opt.vpadn.com/cookie/</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeM">Yahoo</dt>
+											<dd><a href="https://accounts.yahoo.co.jp/privacy/optout/ads?.done=https%3A%2F%2Fwww.yahoo.co.jp" target="_blank">https://accounts.yahoo.co.jp/privacy/optout/ads?.done=https%3A%2F%2Fwww.yahoo.co.jp</a></dd>
+										</dl>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">หน้าหลัก</a></li>
+				<li>เงื่อนไขการใช้บริการเว็บไซต์</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(window).on("load", function () {
+			$(".l-gridWrap.-col03 .c-picBox").heightLine();
+		});
+	</script>
+</body>
+</html>    

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>链接 | 近铁电车</title>
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-CN typeBasic -other">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+				<section class="kvArea -min -noPic">
+					<div class="c-titleArea">
+						<h1 class="c-title_sXL">链接</h1>
+					</div>
+				</section>
+				<main>
+					<article class="innerWrap">
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">旅游协会</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://osaka-info.jp/zh-CN/" target="_blank" class="link -txt -other">OSAKA-INFO 大阪 欢迎您</a></li>
+								<li><a href="https://www.visitnara.jp/" target="_blank" class="link -txt -other">Visit Nara</a></li>
+								<li><a href="https://narashikanko.or.jp/cn/" target="_blank" class="link -txt -other">奈良市观光中心-奈良市简介</a></li>
+								<li><a href="http://www.kyototourism.org/cn/" target="_blank" class="link -txt -other">京都再发现</a></li>
+								<li><a href="https://kyoto.travel/cn/" target="_blank" class="link -txt -other">京都攻略旅游指南</a></li>
+								<li><a href="https://www.kankomie.or.jp/cn/" target="_blank" class="link -txt -other">日本三重观光</a></li>
+								<li><a href="https://toba.gr.jp/en/" target="_blank" class="link -txt -other">鸟羽市观光协会</a></li>
+								<li><a href="https://zh-cn.ise-kanko.jp/" target="_blank" class="link -txt -other">伊势市观光协会</a></li>
+								<li><a href="https://www.nagoya-info.jp/zhcn/" target="_blank" class="link -txt -other">名古屋观光会议事务局</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">旅行社为外国游客提供的产品信息</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.japantraveleronline.cn/?_ga=2.185330668.430196602.1709260972-1725016460.1709260972" target="_blank" class="link -txt -other">KNT（近畿日本Tourist）</a></li>
+								<li><a href="https://www.jtbgmt.com/zh-cn/" target="_blank" class="link -txt -other">JTB Global Marketing &amp; Travel</a></li>
+								<li><a href="http://www.ntainbound.com" target="_blank" class="link -txt -other">日本旅游</a></li>
+								<li><a href="https://www.club-t.com/" target="_blank" class="link -txt -other">CLUB TOURISM</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">沿线的酒店</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://global.miyakohotels.ne.jp/zh-hans/" target="_blank" class="link -txt -other">都酒店&amp;度假村</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/yokkaichi/zh-hans/" target="_blank" class="link -txt -other">四日市 都酒店</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/shima-classic/zh-hans/" target="_blank" class="link -txt -other">志摩观光酒店 经典馆</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/baysuites/zh-hans/" target="_blank" class="link -txt -other">志摩观光酒店 湾景套房</a></li>
+								<li><a href="https://www.parque-net.com/foreign/chinese2/" target="_blank" class="link -txt -other">志摩西班牙村酒店</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/westinkyoto/zh-hans/" target="_blank" class="link -txt -other">京都威斯汀都酒店</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/kyoto-station/zh-hans/" target="_blank" class="link -txt -other">近铁京都站 都城市酒店</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/kyoto-hachijo/zh-hans/" target="_blank" class="link -txt -other">京都八条 都酒店</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/osaka/zh-hans/" target="_blank" class="link -txt -other">大阪喜来登都酒店</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/osaka-m-miyako/zh-hans/" target="_blank" class="link -txt -other">大阪万豪都酒店</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/tennoji/zh-hans/" target="_blank" class="link -txt -other">大阪天王寺 都城市酒店</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/hotel-kintetsu/zh-hans/" target="_blank" class="link -txt -other">近铁环球影城酒店</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/amagasaki/zh-hans/" target="_blank" class="link -txt -other">尼崎 都酒店</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/bayside-terrace/zh-hans" target="_blank" class="link -txt -other">志摩海滩 都度假酒店</a></li>
+								<li><a href="https://www.hojoen.com/zhcn/" target="_blank" class="link -txt -other">贤岛宝生苑</a></li>
+								<li><a href="https://www.tobaseasidehotel.co.jp/en/" target="_blank" class="link -txt -other">鸟羽海滨温泉酒店</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/aqua-forest/zh-hans/" target="_blank" class="link -txt -other">奥志摩水森 都度假酒店</a></li>
+								<li><a href="http://www.naramikasa.com/lg_cn/" target="_blank" class="link -txt -other">奈良 万叶若草之宿 三笠</a></li>
+								<li><a href="http://www.nara-ryoutei.com/tsukihitei/zh/" target="_blank" class="link -txt -other">奈良/春日奥山 月日亭</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">游乐园</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.parque-net.com/foreign/chinese2/" target="_blank" class="link -txt -other">志摩西班牙村</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">商业设施</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.abenoharukas-300.jp/zh/" target="_blank" class="link -txt -other">阿倍野HARUKAS</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">买东西</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://abenoharukas.d-kintetsu.co.jp/special/foreign/index-cs.html" target="_blank" class="link -txt -other">近铁百货店</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">交通工具</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.kintetsu-bus.co.jp/" target="_blank" class="link -txt -other">近鉄巴士</a></li>
+								<li><a href="https://www.narakotsu.co.jp/language/cn/" target="_blank" class="link -txt -other">奈良交通</a></li>
+								<li><a href="https://www.sanco.co.jp/#" target="_blank" class="link -txt -other">三重交通巴士</a></li>
+								<li><a href="https://www.gozaisho.co.jp/en/" target="_blank" class="link -txt -other">御在所空中缆车</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">相关交通机构</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.meitetsu.co.jp/chs/" target="_blank" class="link -txt -other">名铁</a></li>
+								<li><a href="https://www.howto-osaka.com/cn/top.html" target="_blank" class="link -txt -other">南海</a></li>
+								<li><a href="https://www.kate.co.jp/scn/" target="_blank" class="link -txt -other">关西机场交通</a></li>
+								<li><a href="https://www.westjr.co.jp/global/sc/" target="_blank" class="link -txt -other">JR西日本</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">机场</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.kansai-airport.or.jp/cn/" target="_blank" class="link -txt -other">关西国际机场</a></li>
+								<li><a href="https://www.centrair.jp/zh/" target="_blank" class="link -txt -other">中部国际机场（新特丽亚）</a></li>
+							</ul>
+						</section>
+					</article>
+				</main>
+			</div>
+		</div>
+		<div class="breadCrumbs" itemscope itemtype="">
+			<div class="innerWrap">
+				<ul class="links">
+					<li>
+						<a href="<?php echo $pathStr; ?>foreign/chinese-kan/">首页</a></li>
+					<li>链接</li>
+				</ul>
+			</div>
+		</div>
+		<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+		<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+
+</html>

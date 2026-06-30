@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>ลิงค์ | รถไฟฟ้าคินเท็ตสึ</title>
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="th typeBasic -other">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+				<section class="kvArea -min -noPic">
+					<div class="c-titleArea">
+						<h1 class="c-title_sXL">ลิงค์</h1>
+					</div>
+				</section>
+				<main>
+					<article class="innerWrap">
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">องค์กรเพื่อการท่องเที่ยว</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://osaka-info.jp/th/" target="_blank" class="link -txt -other">สำนักงานการท่องเที่ยวจังหวัดโอซาก้า</a></li>
+								<li><a href="https://www.visitnara.jp/" target="_blank" class="link -txt -other">Visit Nara</a></li>
+								<li><a href="https://narashikanko.or.jp/en/" target="_blank" class="link -txt -other">สมาคมการท่องเที่ยวเมืองนารา</a></li>
+								<li><a href="http://www.kyototourism.org/en/" target="_blank" class="link -txt -other">Kyoto Prefecture, Kyoto Tourism</a></li>
+								<li><a href="https://kyoto.travel/en/" target="_blank" class="link -txt -other">เกียวโตคู่มือท่องเที่ยว</a></li>
+								<li><a href="https://www.kankomie.or.jp/th/" target="_blank" class="link -txt -other">สมาคมการท่องเที่ยวเมืองมิเอะ</a></li>
+								<li><a href="https://toba.gr.jp/en/" target="_blank" class="link -txt -other">ศูนย์ข้อมูลการท่องเที่ยวเมืองโทบะ</a></li>
+								<li><a href="https://th.ise-kanko.jp/" target="_blank" class="link -txt -other">Ise City Tourist Association</a></li>
+								<li><a href="https://www.nagoya-info.jp/th/" target="_blank" class="link -txt -other">สำนักงานการท่องเที่ยวเมืองนาโกย่า</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">ข้อมูลผลิตภัณฑ์ท่องเที่ยวที่บริษัทท่องเที่ยวให้บริการลูกค้าจากต่างประเทศ</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.japantraveleronline.com/?_ga=2.175826919.430196602.1709260972-1725016460.1709260972" target="_blank" class="link -txt -other">KNT (Kinki Nippon Tourist)</a></li>
+								<li><a href="http://www.jtbgmt.com/en/" target="_blank" class="link -txt -other">JTB Global Marketing &amp; Travel</a></li>
+								<li><a href="http://www.ntainbound.com" target="_blank" class="link -txt -other">NTA (NIPPON TRAVEL AGENCY)</a></li>
+								<li><a href="https://www.club-t.com/" target="_blank" class="link -txt -other">CLUB TOURISM</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">โรงแรมที่อยู่ในพื้นที่เดินรถไฟฟ้าคินเท็ตสึ</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://global.miyakohotels.ne.jp/" target="_blank" class="link -txt -other">MIYAKO HOTELS & RESORTS</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/yokkaichi/" target="_blank" class="link -txt -other">Miyako Hotel Yokkaichi</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/shima-classic/" target="_blank" class="link -txt -other">Shima Kanko Hotel Classic</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/baysuites/" target="_blank" class="link -txt -other">Shima Kanko Hotel Bay Suites</a></li>
+								<li><a href="https://www.parque-net.com/foreign/english/" target="_blank" class="link -txt -other">Hotel Shima Spain Mura</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/westinkyoto/" target="_blank" class="link -txt -other">The Westin Miyako Kyoto</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/kyoto-station/" target="_blank" class="link -txt -other">Miyako City Kintetsu Kyoto Station</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/kyoto-hachijo/" target="_blank" class="link -txt -other">Miyako Hotel Kyoto Hachijo</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/osaka/" target="_blank" class="link -txt -other">Sheraton Miyako Hotel Osaka</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/osaka-m-miyako/" target="_blank" class="link -txt -other">OSAKA MARRIOTT MIYAKO HOTEL</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/tennoji/" target="_blank" class="link -txt -other">Miyako City Osaka Tennoji</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/hotel-kintetsu/" target="_blank" class="link -txt -other">Hotel Kintetsu Universal City</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/amagasaki/" target="_blank" class="link -txt -other">Miyako Hotel Amagasaki</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/bayside-terrace/" target="_blank" class="link -txt -other">Miyako Resort Shima Bayside Terrace</a></li>
+								<li><a href="https://www.hojoen.com/en/" target="_blank" class="link -txt -other">Kashikojima Hojoen</a></li>
+								<li><a href="https://www.tobaseasidehotel.co.jp/en/" target="_blank" class="link -txt -other">TOBA SEASIDE HOTEL</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/aqua-forest/" target="_blank" class="link -txt -other">Miyako Resort Okushima Aqua Forest</a></li>
+								<li><a href="http://www.naramikasa.com/lg_en/" target="_blank" class="link -txt -other">Nara Manyo-Wakakusa-no-Yado Mikasa</a></li>
+								<li><a href="http://www.nara-ryoutei.com/tsukihitei/en/" target="_blank" class="link -txt -other">Nara Tsukihi-Tei Ryokan</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">และสวนสนุก</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.parque-net.com/foreign/english/" target="_blank" class="link -txt -other">หมู่บ้านชิมะสเปนมุระ</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">สิ่งอำนวยความสะดวกทางการค้า</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.abenoharukas-300.jp/en/" target="_blank" class="link -txt -other">อะเบะโนะฮารุคัส</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">ช้อปปิ้ง</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://abenoharukas.d-kintetsu.co.jp/special/foreign/index-th.html" target="_blank" class="link -txt -other">ห้างสรรพสินค้าคินเท็ตสึ</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">พาหนะ</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.kintetsu-bus.co.jp/" target="_blank" class="link -txt -other">รถบัส Kintetsu</a></li>
+								<li><a href="https://www.narakotsu.co.jp/language/en/" target="_blank" class="link -txt -other">รถบัสโคท์ซู นารา</a></li>
+								<li><a href="https://www.sanco.co.jp/#" target="_blank" class="link -txt -other">รถบัสโคท์ซู มิเอะ</a></li>
+								<li><a href="https://www.gozaisho.co.jp/en/" target="_blank" class="link -txt -other">กระเช้าลอยฟ้าโกซะอิโชะ</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">การคมนาคมขนส่งที่เกี่ยวข้อง</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.meitetsu.co.jp/tha/" target="_blank" class="link -txt -other">รถไฟฟ้าเมเท็ตสึ</a></li>
+								<li><a href="https://www.howto-osaka.com/th/" target="_blank" class="link -txt -other">นันไก</a></li>
+								<li><a href="https://www.kate.co.jp/en/" target="_blank" class="link -txt -other">การคมนาคมขนส่งสนามบินคันไซ</a></li>
+								<li><a href="https://www.westjr.co.jp/global/th/" target="_blank" class="link -txt -other">JR-WEST (West Japan Railway Company)</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">สนามบิน</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="http://www.kansai-airport.or.jp/en/" target="_blank" class="link -txt -other">ท่าอากาศยานนานาชาติคันไซ</a></li>
+								<li><a href="http://www.centrair.jp/th/" target="_blank" class="link -txt -other">สนามบินนานาชาติชูบุเซ็นแทร์ (นาโกย่า)</a></li>
+							</ul>
+						</section>
+					</article>
+				</main>
+			</div>
+		</div>
+		<div class="breadCrumbs" itemscope itemtype="">
+			<div class="innerWrap">
+				<ul class="links">
+					<li><a href="../">บ้าน</a></li>
+					<li>ลิงค์</li>
+				</ul>
+			</div>
+		</div>
+		<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+		<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+
+</html>                                                                                                                       

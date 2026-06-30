@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>特急ガイド | 近畿日本鉄道</title>
+	<meta name="description" content="近鉄特急のご利用案内ページです。特急の種類から、路線図、停車駅、特急券の情報を紹介します。オンライン予約もご利用いただけます。近畿日本鉄道の公式サイトです。">
+	<meta name="keywords" content="特急,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -other about">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">特急ガイド</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="l-gridWrap -col02">
+							<li class="elem"><a href="ticket.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/japanese/title01.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/japanese/info01-1.jpg" alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="type.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/japanese/title02.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/japanese/info02-1.jpg" alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="network.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/japanese/title03.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/japanese/info03-1.jpg" alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="ticket.html#ticket01" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/japanese/info04.jpg" alt="">
+								</a></li>
+						</ul>
+						<p class="c-text">近鉄特急は大阪・奈良・京都・伊勢志摩・名古屋の観光地を早く快適・便利に結びます。 <br />
+  近鉄特急は全席座席指定です。座席にすわってゆったりと目的地に旅行するなら近鉄特急が便利です。 <br />
+  近鉄特急のご乗車には乗車運賃に加えて特急料金のお支払が必要です。 追加で特急券をお買い求めください。</p>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">トップ</a></li>
+				<li>特急ガイド</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

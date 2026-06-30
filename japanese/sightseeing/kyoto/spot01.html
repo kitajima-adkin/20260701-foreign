@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>清水寺 | 観光スポット 京都 | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="世界遺産にも登録されている、京都を代表する清水寺は約1200年の歴史を誇ります。見どころは数え切れないほどありますが、何よりも巨大な木造の舞台が有名。13メートルの高さがあり、ここから見下ろせる山の木々は絶景です。特に秋の季節に訪れれば、日没後にライトアップされた紅葉がまさに幻想的な光景です。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,観光,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">京都</p>
+								<p class="category">歴史・伝統文化</p>
+								<h1 class="c-title_sXL">清水寺 </h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/kyoto/spot01/images/spot01_pic03.png" alt="">
+							</figure>
+							<div class="c-lead">
+								<p>世界遺産にも登録されている、京都を代表する清水寺は約1200年の歴史を誇ります。見どころは数え切れないほどありますが、何よりも巨大な木造の舞台が有名。13メートルの高さがあり、ここから見下ろせる山の木々は絶景です。特に秋の季節に訪れれば、日没後にライトアップされた紅葉がまさに幻想的な光景です。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot01/images/spot01_pic01.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot01/images/spot01_pic02.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot01/images/spot01_pic03.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot01/images/spot01_pic04.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot01/images/spot01_pic05.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot01/images/spot01_pic06.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot01/images/spot01_pic07.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot01/images/spot01_pic08.png" alt="">
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">DATA</p>
+							<h3 class="c-title_sM">清水寺 </h3>
+							<p class="area">京都</p>
+							<table class="p-table">
+								<tr>
+									<th>アクセス</th>
+									<td>近鉄<strong>「京都駅(B01)」</strong>より京都市営バス「五条坂」から徒歩約10分、「清水道」から徒歩約10分</td>
+								</tr>
+								<tr>
+									<th>住所</th>
+									<td>京都府京都市東山区清水1-294</td>
+								</tr>
+								<tr>
+									<th>WEB</th>
+									<td class="p-linkWrap"><a href="https://www.kiyomizudera.or.jp" target="_blank" class="link">https://www.kiyomizudera.or.jp</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/jp/jp_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / kyoto
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/jp/jp_spot_fom_kyoto.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/">観光スポット</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/kyoto/">京都</a></li>
+				<li>清水寺</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

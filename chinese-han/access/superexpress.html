@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>由新幹線車站出發 | 前往近鐵地區的交通方式 | 近鐵電車</title>
+	<meta name="description" content="介紹從新幹線到近鐵線的交通方式。近鐵電車的官方網站。">
+	<meta name="keywords" content="新幹線,交通方式,近鐵,近鐵電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-TW typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">由新幹線車站出發</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<figure class="c-picBox -wAuto -mapping"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-han/img_map01.png" alt="由新幹線車站出發" usemap="#map">
+                          <map name="map">
+                            <area shape="rect" coords="356,90,452,161" href="#acces_kyoto">
+                            <area shape="rect" coords="154,173,273,228" href="#acces_osaka-namba">
+                            <area shape="rect" coords="149,246,278,303" href="#acces_osaka-abenobashi">
+                            <area shape="rect" coords="312,216,421,286" href="#acces_kintetsu-tsuruhashi">
+                            <area shape="rect" coords="656,89,749,160" href="#acces_kintetsu-nagoya">
+                            <area shape="rect" coords="505,90,609,162" href="#acces_shinkansen">
+                          </map>		
+						</figure>
+						<ul class="p-listWrap -asterisk">
+							<li>點擊各近鐵電車的車站、新幹線 ，可以瀏覽到各處交通資訊。</li>
+						</ul>
+					</section>
+					<section id="acces_osaka-namba">
+						<h3 class="c-title_sM -bgGray">從新幹線車站前往近鐵大阪難波站</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/chinese-han/about/station/yard/namba.html" class="link -txt">站內結構圖</a></p>
+						<h4 class="c-title_sS -left">轉乘方法</h4>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-han/img_express03.png" alt="image"></figure>
+						<ul class="p-listWrap -asterisk">
+							<li>所需時間約37分鐘</li>
+						</ul>
+					</section>
+					<section id="acces_kyoto">
+						<h3 class="c-title_sM -bgGray">從新幹線車站前往近鐵京都站</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/chinese-han/about/station/yard/kyoto.html" class="link -txt">站內結構圖</a></p>
+						<h4 class="c-title_sS -left">轉乘方法</h4>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-han/img_express01.png" alt="image"></figure>
+						<ul class="p-listWrap -asterisk">
+							<li>所需時間約10分鐘</li>
+						</ul>
+					</section>
+					<section id="acces_kintetsu-nagoya">
+						<h3 class="c-title_sM -bgGray">從新幹線車站前往近鐵名古屋站</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/chinese-han/about/station/yard/nagoya.html" class="link -txt">站內結構圖</a></p>
+						<h4 class="c-title_sS -left">轉乘方法</h4>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-han/img_express02.png" alt="image"></figure>
+						<ul class="p-listWrap -asterisk">
+							<li>所需時間約15分鐘</li>
+						</ul>
+					</section>
+					<section id="acces_osaka-abenobashi">
+						<h3 class="c-title_sM -bgGray">從新幹線車站前往大阪阿部野橋站</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/chinese-han/about/station/yard/abenobashi.html" class="link -txt">站內結構圖</a></p>
+						<h4 class="c-title_sS -left">轉乘方法</h4>
+						<div class="p-indListWrap">
+							<div class="elem">
+								<h5>【利用地鐵御堂筋線】</h5>
+								<figure class="c-picBox -wAuto elem"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-han/img_express06.png" alt="image"></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>所需時間約43分鐘</li>
+								</ul>
+							</div>
+							<div class="elem">
+								<h5>【利用JR線】</h5>
+								<figure class="c-picBox -wAuto elem"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-han/img_express05.png" alt="image"></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>所需時間約49分鐘</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section id="acces_kintetsu-tsuruhashi">
+						<h3 class="c-title_sM -bgGray">從新幹線車站前往近鐵鶴橋站</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/chinese-han/about/station/yard/tsuruhashi.html" class="link -txt">站內結構圖</a></p>
+						<h4 class="c-title_sS -left">轉乘方法</h4>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-han/img_express04.png" alt="image"></figure>
+						<ul class="p-listWrap -asterisk">
+							<li>所需時間約39分鐘</li>
+						</ul>
+					</section>
+					<section id="acces_shinkansen">
+						<h3 class="c-title_sM -bgGray">從近鐵大阪難波站換乘新幹線</h3>
+						<div class="p-indListWrap">
+							<div class="elem">
+								<h4 class="c-title_sS -left">近鐵 大阪難波站→JR新大阪</h4>
+								<figure class="c-picBox -wAuto elem"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-han/img_express08.png" alt="image"></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>所需時間約37分鐘</li>
+								</ul>
+							</div>
+							<div class="elem">
+								<h4 class="c-title_sS -left">京都站→JR京都站</h4>
+								<figure class="c-picBox -wAuto elem"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-han/img_express07.png" alt="image"></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>所需時間約10分鐘</li>
+								</ul>
+							</div>
+							<div class="elem">
+								<h4 class="c-title_sS -left">近鐵名古屋站→JR名古屋站</h4>
+								<figure class="c-picBox -wAuto elem"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-han/img_express09.png" alt="image"></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>所需時間約15分鐘</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/" class="link -txt">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/access/">前往近鐵地區的交通方式</a></li>
+				<li>由新幹線車站出發</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

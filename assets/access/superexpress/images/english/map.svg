@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="918" height="520" viewBox="0 0 918 520">
+  <defs>
+    <style>
+.cls-1{fill:#fff;}.cls-2{fill:#ffc5c5;opacity:0.65;}
+		.cls-2{
+        stroke-width: 0;
+        fill: red;
+        opacity: 0.38;
+      }
+      svg {
+        max-width: 100%; /* ① */
+      }
+</style>
+  </defs>
+  <title>アセット 8</title>
+  <g id="レイヤー_2" data-name="レイヤー 2">
+    <g id="レイヤー_1-2" data-name="レイヤー 1">
+      <rect class="cls-1" width="918" height="520"/>
+      <rect id="kyoto" class="cls-2" x="385" y="90" width="90" height="53"/>
+      <rect id="kintetsu-tsuruhashi" class="cls-2" x="352.493" y="226.7" width="90" height="53"/>
+      <rect id="osaka-namba" class="cls-2" x="179.305" y="171.7" width="103.308" height="53"/>
+      <rect id="osaka-abenobashi" class="cls-2" x="179.305" y="246.907" width="103.308" height="53"/>
+      <rect id="shinkansen" class="cls-2" x="533.981" y="90" width="92" height="55"/>
+      <rect id="kintetsu-nagoya" class="cls-2" x="684.626" y="90.5" width="90" height="52"/>
+    </g>
+  </g>
+</svg>

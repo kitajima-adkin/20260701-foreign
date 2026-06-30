@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Kintetsu Limited Express Information | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="This page contains information for using Kintetsu Limited Express trains, including Limited Express types, the Limited Express Network map, stop stations and Limited Express Tickets. You can make online reservations for Kintetsu Limited Express trains. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Limited Express,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en typeBasic -other about">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">Kintetsu Limited Express Information</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="l-gridWrap -col02">
+							<li class="elem"><a href="ticket.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/english/title01.gif" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/english/info01-1.jpg" alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="type.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/english/title02.gif" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/english/info02-1.jpg" alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="network.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/english/title03.gif" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/english/info03-1.jpg" alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="ticket.html#ticket01" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/english/info04.jpg" alt="">
+								</a></li>
+						</ul>
+						<p class="c-text">Kintetsu Limited Express trains link sightseeing areas in Osaka, Nara, Kyoto, Ise-Shima and Nagoya comfortably and conveniently. The Kintetsu Limited Express only has reserved seats. It provides you with a convenient means of arriving at your destination while comfortably and relaxingly sitting in your seat. To board a Limited Express train, you need to pay a Limited Express charge in addition to the basic fare. Be sure to purchase an additional Limited Express ticket.</p>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">HOME</a></li>
+				<li>Kintetsu Limited Express Information</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

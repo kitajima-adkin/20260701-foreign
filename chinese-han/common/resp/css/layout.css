@@ -1,0 +1,227 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+/*=========================================================================
+
+	base
+	
+=========================================================================*/
+
+.clearfix:after {
+	content: ".";
+	display: block;
+	height: 0px;
+	clear: both;
+	visibility: hidden;
+}
+.clearfix {
+	display: inline-block;
+}
+/* Hides from IE-mac \*/
+* html .clearfix {
+	height: 1px;
+}
+.clearfix {
+	display: block;
+}
+.pb5 {
+	padding-bottom: 5px;
+}
+.pb10 {
+	padding-bottom: 10px;
+}
+.pb15 {
+	padding-bottom: 15px;
+}
+.pb20 {
+	padding-bottom: 20px;
+}
+.pb25 {
+	padding-bottom: 25px;
+}
+.pb30 {
+	padding-bottom: 30px;
+}
+.pb35 {
+	padding-bottom: 35px;
+}
+.pb40 {
+	padding-bottom: 40px;
+}
+.pb45 {
+	padding-bottom: 45px;
+}
+.mb5 {
+	margin-bottom: 5px;
+}
+.mb10 {
+	margin-bottom: 10px;
+}
+.mb15 {
+	margin-bottom: 15px;
+}
+.mb20 {
+	margin-bottom: 20px;
+}
+.mb25 {
+	margin-bottom: 25px;
+}
+.mb30 {
+	margin-bottom: 30px;
+}
+.mb35 {
+	margin-bottom: 35px;
+}
+.mb40 {
+	margin-bottom: 40px;
+}
+.mb45 {
+	margin-bottom: 45px;
+}
+.resp_sp {
+	display: none!important;
+}
+.resp_pc {
+	display: block!important;
+}
+/* for pc */
+
+#wrapper {
+	width: 100%;
+}
+#footer ul {
+	float: left;
+	display: block;
+	width: auto;
+	margin-right: 0px;
+}
+#footer ul li {
+	font-size: 12px;
+	clear: both;
+	margin-top: 15px;
+	margin-right: 46px;
+	width: auto;
+}
+#footer li.sub {
+	background: url(../../../../english/common/resp/top/images/list.png) 11px center no-repeat;
+	padding-left: 12px;
+}
+#footer ul li a {
+	background: none;
+}
+#footer .first-child li {
+	width: 60px;
+}
+#footer .last-child li {
+	margin-right: 0px;
+}
+
+/*
+#footer ul li {
+    clear: both;
+    font-size: 12px;
+    margin-right: 33px;
+    margin-top: 15px;
+}
+*/
+/* for smartphone */
+
+@media screen and (max-width:680px) {
+.resp_pc {
+	display: none!important;
+}
+.resp_sp {
+	display: block!important;
+}
+/*=========================================================================
+	
+		header
+		
+	=========================================================================*/
+	
+#header_sp {
+	width: 96%;
+	margin: 2%;
+}
+#header_sp h1 {
+	float: left;
+	display: block;
+	width: 250px;
+	height: 0;
+	padding: 43px 0 0 0;
+	background: url(../../img/logo_header01.png) no-repeat;
+	background-size: 250px 43px;
+	overflow: hidden;
+}
+#header_sp .menu {
+	position: absolute;
+	width: 40px;
+	right: 2%;
+	z-index: 52;
+}
+#header_sp .menu a {
+	display: block;
+	width: 40px;
+	height: 0;
+	padding: 40px 0 0 0;
+	background: url(../images/sp/btn_menu.png) no-repeat;
+	background-size: 40px 40px;
+	overflow: hidden;
+}
+#header_sp .menu a.cls {
+	background: url(../images/sp/btn_close.png) no-repeat;
+	background-size: 40px 40px;
+}
+#header_sp #spgnav {
+	display: none;
+	position: absolute;
+	width: 80%;
+	height: auto;
+	min-height: 300px;
+	background: #19346d;
+	margin-left: 18%;
+	right: 0;
+	top: 0;
+	padding-top: 60px;
+	z-index: 51;
+	box-shadow: 0 0 5px 5px rgba(0,0,0,0.4);
+}
+#header_sp #gspnav .sectitle {
+	padding: 10px;
+	background: #FFF;
+	color: #000;
+	font-weight: bold;
+}
+#header_sp #spgnav ul {
+	width: 100%;
+	margin: 0;
+	padding: 0;
+	border-top: 5px solid #FFF;
+}
+#header_sp #spgnav ul:first-child {
+	border-top: none;
+}
+#header_sp #spgnav li {
+	padding: 14px;
+	border-bottom: 1px solid #999;
+}
+#header_sp #spgnav li a {
+	color: #FFF;
+}
+#header_sp #spgnav ul.sub {
+	background: rgba(92,92,92,0.6);
+}
+#header_sp #spgnav ul.sub li {
+	float: left;
+	width: 50%;
+	padding: 10px 0;
+	text-align: center;
+}
+#header_sp #spgnav ul.sub li:nth-child(odd) {
+	width: 49%;
+	border-right: 1px solid #FFF;
+}
+}
+
+/* /////////////////////// for smartphone */

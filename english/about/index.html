@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Travel by Train | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="This page contains information for using Kintetsu Railway, including information about fares, timetables and train types; the railway network map; and how to buy a ticket. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Fare,Timetable,Train Network Map,Ticket,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en typeBasic -other about">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">Travel by Train</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="l-gridWrap -col02">
+							<li class="elem"><a href="modal.html" class="c-picBox boxLink modalIframe">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/english/h4.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/english/012-1.png" alt="">
+									</div>
+								</a></li>
+							<li class="elem">
+								<a href="https://eki.kintetsu.co.jp/english/T1" class="c-picBox boxLink -pcOnly">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/english/h5.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/english/013-1.png" alt="">
+									</div>
+								</a>
+								<a href="https://eki.kintetsu.co.jp/english/sp/T1" class="c-picBox boxLink -spOnly">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/english/h5.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/english/013-1.png" alt="">
+									</div>
+								</a>
+							</li>
+							<li class="elem"><a href="/station/en_index.html" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/english/h6.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/english/ct6.png" alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="station/route_map/" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/english/h7.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/english/ct7.png" alt="">
+									</div>
+								</a></li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="howto/before.html">Before Boarding a Train</a></span></h2>
+						<ul class="l-gridWrap -col03">
+							<li class="elem"><a href="howto/before.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/english/btn-1.jpg" alt="Before buying your ticket"></a></li>
+							<li class="elem"><a href="howto/before.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/english/btn-2.jpg" alt="Buying your ticket"></a></li>
+							<li class="elem"><a href="howto/before.html#cnt3" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/english/btn-3.jpg" alt="When you have a problem"></a></li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="howto/howto.html">Boarding a Train</a></span></h2>
+						<ul class="l-gridWrap -col03">
+							<li class="elem"><a href="howto/howto.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/english/btn-4.jpg" alt="Going through a gate"></a></li>
+							<li class="elem"><a href="howto/howto.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/english/btn-5.jpg" alt="Finding your train and boarding it"></a></li>
+							<li class="elem"><a href="howto/howto.html#ForPassengersUsingWheelchairs" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/english/btn-11.jpg" alt="For Passengers using wheelchairs"></a></li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="howto/intrain.html">In the Train Car</a></span></h2>
+						<ul class="l-gridWrap -col03">
+							<li class="elem"><a href="howto/intrain.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/english/btn-6.jpg" alt="Onboard facilities"></a></li>
+							<li class="elem"><a href="howto/intrain.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/english/btn-7.jpg" alt="Manners on the train"></a></li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="howto/getoff.html">Getting Off the Train and Afterwards</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem"><a href="howto/getoff.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/english/btn-8.jpg" alt="Getting off the train"></a></li>
+							<li class="elem"><a href="howto/getoff.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/english/btn-9.jpg" alt="Finding your exit gate"></a></li>
+							<li class="elem"><a href="howto/getoff.html#cnt3" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/english/btn-10.jpg" alt="Going through the gate"></a></li>
+							<li class="elem"><a href="../coinlocker/index.html " class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/english/btn-12.jpg" alt="Size and number of coin lockers located in major stations"></a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">HOME</a></li>
+				<li>Travel by Train</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(function () {
+			$(".modalIframe").colorbox({
+				opacity: 0.7,
+				fixed: true,
+				iframe: true,
+				maxWidth: 960,
+				innerWidth: '90%', //幅の指定
+				innerHeight: '80%' //高さの指定
+			});
+			$(window).resize(function () {
+				$.colorbox.resize({
+					preloading: false,
+					arrowKey: false,
+					loop: false,
+					iframe: true,
+					maxWidth: 960,
+					innerWidth: '90%', //幅の指定
+					innerHeight: '80%' //高さの指定
+				});
+			});
+		});
+	</script>
+</body>
+</html>

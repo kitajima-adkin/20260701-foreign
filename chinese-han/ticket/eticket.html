@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>數位票券使用方法 | 優惠票 | 近鐵電車</title>
+	<meta name="description" content="介紹KINTETSU RAIL PASS的購買和使用條件。近鐵電車的官方網站。">
+	<meta name="keywords" content="KINTETSU RAIL PASS,近鐵電車周遊券,經濟實惠車票,近鐵,近鐵電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/chinese-han/common/css/eticket.css">
+</head>
+<body class="zh-TW typeBasic -other eticket">
+<!--body Start include-->
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+
+<div class="container">
+	<div class="contents">
+		<div class="contents">
+			<section class="kvArea -min">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">數位票券使用方法</h1>
+					<h2 class="sub">KINTETSU RAIL PASS是前往大阪、奈良、京都、名古屋、三重（伊勢志摩）方便又實惠的數位票券。<br>
+					在此說明KINTETSU RAIL PASS的使用方法。</h2>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+
+					<section class="innerWrap">
+						<h2 class="c-title_sM -cBlk">了解數位票券使用方法的影片請點擊此處</h2>
+					</section>
+
+					<div class="eticketImgs">
+						<button class="js-modal-button" data-video-id="3rnzcXKZOoU"><img src="../../../foreign/assets/ticket/krp/images/thumbnail_howto_krp.jpg" alt=""></button>
+					</div>
+					<ul class="p-linkWrap l-gridWrap -col02">
+						<li class="elem"><a href="#eticket01" class="link -btn -line -ancer">購票前</a></li>
+						<li class="elem"><a href="#eticket02" class="link -btn -line -ancer">使用前</a></li>
+						<li class="elem"><a href="#eticket03" class="link -btn -line -ancer">使用方法 ～開始使用時～</a></li>
+						<li class="elem"><a href="#eticket04" class="link -btn -line -ancer">使用方法 ～搭乘近鐵電車、纜車時～</a></li>
+						<li class="elem"><a href="#eticket05" class="link -btn -line -ancer">使用方法 ～使用伊賀鐵道、巴士、設施～</a></li>
+						<li class="elem"><a href="#otp" class="link -btn -line -ancer">當系統要求您輸入一次性密碼（OTP）時</a></li>
+					</ul>
+
+					<section id="eticket01">
+						<h2 class="c-title_sM -bgBlue">購票前</h2>
+						<h3 class="c-title_sS -left">建议用户购票时使用自己的智能手机</h3>
+						<p>建议1人使用1台终端设备预订1次，但在其他人没有
+终端设备等情况下需要1次预订多张票时，请代表者使用1台终端设备进行预订。</p>
+						<h3 class="c-title_sS -left">1次预订最多只能购买4张票。</h3>
+					</section>
+					<section id="eticket02">
+						<h2 class="c-title_sM -bgBlue">使用前</h2>
+						<ul class="p-listWrap -check c-fwBold">
+							<li class="checkOra"><span class="-colorOra">請務必在「使用開始日」按下「開始使用」按鈕。 </span><br><span class="c-fwN">無法取消。 </span></li>
+							<li>請關閉瀏覽器的自動翻譯功能。</li>
+							<li>請關閉深色模式。</li>
+							<li>使用票券時，請關閉畫面的自動旋轉功能，以免畫面旋轉</li>
+							<li>無法使用QR碼的截圖進出站。</li>
+							<li>如果您從與首次顯示票券的環境不同的環境存取票券，則會要求您輸入一次性密碼。</li>
+							<li>如果無法使用，請檢查是否符合「數位票券的建議使用
+環境」。
+								<p class="c-fwN note">【數位票券的建議使用環境】<br>
+									iOS 15以上/Safari（最新版本）、Android 10.0以上
+/Chrome（最新版本）
+<br>
+									※即使符合建議瀏覽環境，仍可能會因您使用的裝置或使用環境而無法使用。</p>
+							</li>
+						</ul>
+					</section>
+					<section id="eticket03">
+						<h2 class="c-title_sM -bgBlue">使用方法 ～開始使用時～</h2>
+						<ul class="p-listWrap -check c-fwBold">
+							<li class="checkOra -colorOra">請務必在「使用開始日」按下「開始使用」按鈕。
+							</li>
+						</ul>
+						<div class="stepSliderWrap">
+							<div class="stepSlider">
+								<div class="slick-slide step01">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_01.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step1</span></h3>
+											<p>透過購買時收到的兌換券的網址顯示數位票券</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step02">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_02.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step2</span></h3>
+											<p>更改為您使用的語言。</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step03">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_03.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step3</span></h3>
+											<p>顯示票券。</p>
+											<p class="c-fwN">※即使關閉顯示票券的瀏覽器，再次存取步驟①中使用的網址時，電子票券仍將顯示為您上次操作時的狀態。</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step04">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_04.png" alt="" />
+											<figcaption>範例：近鐵電車的迷你券</figcaption>
+										</figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step4</span></h3>
+											<p>請點按您想使用的迷你券，再按「開始使用」。</p>
+											<p class="-colorOra">※請在使用當天，即將使用之前按「開始使用」。<br>當您啟動一張迷你票時，所有迷你票將自動啟動。<br>※一旦開始使用，則無法取消或退款。</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step05">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_05.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step5</span></h3>
+											<p>開始使用後票券列表會變成綠色。</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div><!--/stepSliderWrap-->
+
+					</section>
+					<section id="eticket04">
+						<h2 class="c-title_sM -bgBlue">使用方法<br class="-spOnly">～搭乘近鐵電車、纜車時～</h2>
+						<div class="stepSliderWrap">
+							<div class="stepSlider">
+								<div class="slick-slide step01">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_04.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step1</span></h3>
+											<p>請點按您想使用的迷你券，再按「開始使用」。（僅在初次搭乘時）</p>
+											<p class="c-fwN">※請在即將使用之前選擇開始使用。<br>
+												當您開始使用任意一張迷你券時，所有迷你券都會<br>
+自動開始使用。<br>
+												※開始使用後就無法退票或退款。</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step02">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_06.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step2</span></h3>
+											<p>點按「近鐵 自由乘車券」的迷你券，並顯示QR碼。</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step03">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_06.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step3</span></h3>
+											<p>請在檢票機的QR讀碼器掃瞄QR碼並上下車。</p>
+											<p class="c-fwN">※搭乘纜車時，請向工作人員出示「近鐵 自由乘車券」的迷你券。<br>
+※QR碼每五分鐘更新一次。請在網路已連線的狀態下使用。<br>
+※如果長時間顯示車票，在近鐵車站進出檢票口時可能會發生錯誤。在這種情況下，請刷新正在顯示票券的瀏覽器。</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step04">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_07.png" alt="" />
+											<figcaption>範例：如果為兩名大人與一名兒童，共有三人份的票券</figcaption>
+										</figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step4</span></h3>
+											<p>如果在一筆訂單內購買多張票券</p>
+											<p class="c-fwN">滑動後會依照購買張數顯示多個QR碼。<br>
+												請裝置持有者在剪票口的QR碼讀碼器掃瞄每張票的QR
+碼，並請同行者先依序通過剪票口。</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step05">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_07.png" alt="" /></figure>
+										<div class="txts">
+											<p>1. 在剪票口掃瞄QR碼<br>
+												2. 同行者①通過剪票口<br>
+												3. 在剪票口掃瞄第二張QR碼<br>
+												4. 同行者②通過剪票口<br>
+												5. ～按人數重複操作～<br>
+												 6. 在剪票口掃瞄最後的QR碼<br>
+												7. 裝置持有者通過剪票口</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div><!--/stepSliderWrap-->
+
+					</section>
+					<section id="eticket05">
+						<h2 class="c-title_sM -bgBlue" style="padding: 5px 0px;">使用方法 <br class="-spOnly">～使用伊賀鐵道、巴士、設施～</h2>
+						<div class="stepSliderWrap">
+							<div class="stepSlider">
+								<div class="slick-slide step01">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_08.png" alt="" />
+											<figcaption>※顯示的圖片可能會未經事先通知而更改。</figcaption>
+										</figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step1</span></h3>
+											<p>點按您想使用的迷你券並顯示圖片。</p>
+											<p>在伊賀鐵道、巴士上下車或使用設施優惠時，請向人員出示圖片。</p>
+											<p>如果在一筆訂單內購買多張票券，圖片下方會顯示
+人數，請向人員出示圖片。</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step02">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_09.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step2</span></h3>
+											<p>如果在一筆訂單內購買多張票券，圖片下方會顯示人數，請向人員出示圖片。</p>
+											<p class="c-fwN">※請在網路已連線的狀態下出示，以便人員檢查畫面並非截圖。</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div><!--/stepSliderWrap-->
+
+					</section>
+					<section id="otp">
+						<h2 class="c-title_sM">當系統要求您輸入一次性密碼（OTP）時</h2>
+						<p class="-colorBlue c-fwBold">如果在與首次顯示票券不同的環境下開啟顯示票券畫面，會要求輸入一次性密碼。請依照畫面指示操作。</p>
+						<p class="example">範例1：在電腦上檢查可順利顯示後，實際使用時在行動裝置上顯示。<br>
+範例2：更換了顯示票券的行動裝置。<br>
+範例3：在同一行動裝置上用不同的瀏覽器顯示票券。</p>
+						<div class="stepSliderWrap">
+							<div class="stepSlider">
+								<div class="slick-slide step01">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_10.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step1</span></h3>
+											<p>註冊電子郵件地址。</p>
+											<p class="c-fwN">※請注意：如果輸入錯誤將無法修改。<br>
+※一旦通過驗證後，將無法修改電子郵件地址。</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step02">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_11.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step2</span></h3>
+											<p>您將會收到一封電子郵件。</p>
+											<p class="c-fwN">※如果您找不到該郵件，則它可能被分類到垃圾郵件資料夾中。</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step03">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/chinese-han/screen_12.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step3</span></h3>
+											<p>輸入郵件中提供的一次性密碼。</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div><!--/stepSliderWrap-->
+					</section>
+					<section>
+					<ul class="p-linkWrap l-gridWrap -col02">
+						<li class="elem"><a href="../faq/index.html" class="link -btn -line">常見問題</a></li>
+						<li class="elem"><a href="../../../foreign/assets/ticket/eticket/pdf/pdf_rule_eticket.pdf?250422" class="link -btn -line" target="_blank">數位票券處理準則</a></li>
+					</ul>
+					</section>
+					<section>
+						<p><small>QR碼是（株）DENSO WAVE的註冊商標。</small></p>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+</div>
+<p class="p-linkWrap -center"><a href="#otp" class="-fixedBtn"><span class="link -btn">當系統要求您輸入<br class="-spOnly">一次性密碼（OTP）時</span></a></p>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/" class="link -txt">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/ticket/" class="link -txt">優惠票</a></li>
+				<li>關於購票和使用條件</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+<script>
+	$(function(){
+	  $('.stepSlider').slick({
+		  slidesToShow: 1, 
+		  slidesToScroll: 1, 
+		 autoplay: false,
+		 dots: true, 
+	  arrows: true, 
+	   infinite: false
+	});
+	});
+	   //
+			floatingMenu = $(".-fixedBtn");
+			eveTimer = null;
+			floatingMenu_fadeSpeed = 300;
+			floatingMenuHeight = $(".-fixedBtn").outerHeight(); // フッターの高さ
+			footHeight = $("footer").innerHeight() + floatingMenuHeight + 35; // フッターの高さ
+			scrollHeight = $(document).innerHeight();
+			scrollPosition = $(window).innerHeight() + $(window).scrollTop(); // ウィンドウの高さ+スクロールし
+			$(window).scroll(function (e) {
+				scrollHeight = $(document).innerHeight();
+				scrollPosition = $(window).innerHeight() + $(window).scrollTop(); // ウィンドウの高さ+スクロールした高さ→ 現在のトップからの位置
+				//		footAreaBottomHeight = $(".footer_area-bottom").innerHeight() - 30;
+				if (scrollHeight - scrollPosition <= footHeight) {
+					$(floatingMenu).css({
+						position: "initial"
+					});
+				} else {
+					$(floatingMenu).css({
+						position: "fixed"
+					});
+				}
+			});
+		//
+	$(function(){
+	   floatingMenu.parent().css({
+						height: floatingMenuHeight + "px"
+					});
+	});
+</script>
+<link rel="stylesheet" type="text/css" href="../../../foreign/assets/movie/css/modal-video.min.css">
+<script src="../../../foreign/assets/movie/js/jquery-modal-video.min.js"></script>
+<script>$(function() {$('.js-modal-button').modalVideo();});</script>
+</body>
+</html>

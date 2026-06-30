@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>KINTETSU RAIL PASS 2day（大阪－奈良－京都） | お得なきっぷ | 近畿日本鉄道</title>
+	<meta name="description" content="大阪、京都から奈良への旅行に便利で観光施設等の優待もついたKINTETSU RAIL PASS 2dayを紹介します。近畿日本鉄道の公式サイトです。">
+	<meta name="keywords" content="KINTETSU RAIL PASS,近鉄電車周遊券,お得なきっぷ,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<style>
+		.p-priceBox.-perType li .price {
+			font-size: 8.4rem;
+		}
+		@media only screen and (max-width: 960px) {
+			.p-priceBox.-perType li .price {
+				font-size: 6rem;
+			}
+		}
+		@media only screen and (max-width: 330px) {
+			.p-priceBox.-perType li .price {
+				font-size: 4rem;
+			}
+		}
+	</style>
+</head>
+<body class="jp typeBasic -ticket -detail">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min">
+				<ul class="kvSlide">
+					<li><img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/ticket_2day_kv_pic01.jpg" alt=""></li>
+				</ul>
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">KINTETSU RAIL PASS 2day</h1>
+					<h2 class="sub">お得なきっぷ</h2>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<div class="l-gridWrap -col02">
+							<div class="elem ">
+								<div class="c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_2day_railpass_pic01.png" style="border: 1px solid #dddddd;" alt="">
+								</div>
+							</div>
+							<div class="elem ">
+								<ul class="p-listWrap -check">
+									<li>ネットで決済後すぐに使える、便利なデジタルパス</li>
+									<li>このパスは、大阪、奈良、京都の旅行に便利</li>
+									<li>利用エリア内の近鉄線が乗り放題</li>
+									<li>利用エリア内の奈良交通路線バスが乗り放題</li>
+									<li>約40施設の特典が受けられます</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">発売額</h2>
+						<ul class="p-priceBox -perType">
+							<li>
+								<p>
+									<span class="type">おとな</span>
+								</p>
+								<p>
+									<span class="price">3,700</span>円
+								</p>
+							</li>
+							<li>
+								<p>
+									<span class="type">こども</span>
+								</p>
+								<p>
+									<span class="price">1,850</span>円
+								</p>
+							</li>
+						</ul>
+						<ul class="p-listWrap -asterisk">
+							<li>おとな：12歳以上、こども：6歳～12歳未満</li>
+							<li>6歳未満は無料</li>
+						</ul>
+						<table class="p-table">
+							<tr>
+								<th>発売期間</th>
+								<td>通年販売</td>
+							</tr>
+							<tr>
+								<th>有効期間</th>
+								<td>乗車開始日から連続2日間有効</td>
+							</tr>
+						</table>
+						<div class="p-linkWrap l-gridWrap -col02 -sizeVariable -center" style="justify-content: space-evenly;">
+							<p class="p-linkWrap"><a href="get.html" class="link -btn -unique">KINTETSU RAIL PASS の購入はこちらから</a></p>
+							<p class=""><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/eticket.html" class="link -btn -unique">デジタル券の使い方</a></p>
+							<ul class="p-listWrap -asterisk -center">
+								<li>短期滞在で観光目的の外国人旅行者の方が購入できます</li>
+							</ul>
+						</div>
+						<p class="p-linkWrap -center">
+							<a href="<?php echo $pathStr; ?>foreign/japanese/ticket/conditions.html" class="link -btn -line -colorOra">購入と利用の条件について</a>
+						</p>
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">きっぷがご利用できる区間</h2>
+						<p class="c-text">近鉄電車所定区間：大阪府・奈良県・京都府下全域<br>
+							奈良交通バス所定区間：奈良公園・西の京・法隆寺・明日香・室生・山の辺の道区間</p>
+						<figure class="c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/japanese/img-krp2day.png">
+						</figure>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/japanese/guidebook/japanese/pdf/krp_2day_2020_english.pdf" target="_blank" class="link -txt -pdf">詳しくはこちら</a></p>
+						<div class="p-boxWrapBgGray">
+							<p>
+「KINTETSU RAIL PASS」のみの利用では、特急へはご乗車いただけません。<br>
+特急ご乗車の際は、別途特急券をお買い求めください。
+							</p>
+							<p class="p-linkWrap -sizeVariable"><a href="https://www.ticket.kintetsu.co.jp/vs/en/e-ticket/" class="link -btn -orange -noRounded">特急券のお求めはこちらから</a></p>
+						</div>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/" class="link -btn -orange -noRounded">観光情報</a></p>
+					</section>
+					<section>
+						<div class="p-accordionArea01">
+							<div class="accoTitle">近鉄電車・ケーブルカーの乗り方</div>
+							<div class="accoCont">
+								<p class="c-text">デジタルきっぷ・タッチ決済乗車サービス対応改札機をご利用ください。デジタルきっぷ・タッチ決済乗車サービス対応改札機のない駅や改札口をご利用の際は、乗車券を係員にご呈示ください。</p>
+								<!--p class="c-text">窓口で引き換えた磁気券の場合は、自動改札機をご利用ください。</p-->
+								<ul class="p-listWrap -asterisk">
+									<!--li>磁気券にご利用開始日の印字のない場合は、係員が乗車券の表面に利用開始日を押印または記入いたします。</li-->
+									<li>旅行中に呈示を求められた場合は呈示してください。</li>
+								</ul>
+								<p class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/howto.html" class="link -txt">改札の通り方</a></p>
+								<p class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/japanese/about/station/route_map/" class="link -txt">近鉄電車路線図</a></p>
+							</div>
+						</div>
+						<div class="p-accordionArea01">
+							<div class="accoTitle">バスのご乗車方法</div>
+							<div class="accoCont">
+								<div class="l-gridWrap -grow_2t1 -noneBreak">
+									<div class="elem">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_howtoride_fig01.png" alt="KRPday01">
+										</figure>
+									</div>
+									<div class="elem">
+										<p>乗車券に記載の使用開始日を乗務員・駅係員にご呈示ください。</p>
+									</div>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">バスに乗る方法</h4>
+								<p class="c-text">前乗りタイプと後乗りタイプのバスがあります。</p>
+								<div class="c-textBox">
+									<h5 class="c-title_sS -cBlk -left">前乗りタイプ</h5>
+									<p class="c-text">前乗りタイプの場合は、乗車する際に、乗車券に記載の使用開始日を乗務員にご呈示ください。</p>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/japanese/krp1d2d_mainimg07.png" alt="KRPday04">
+									</figure>
+									<h5 class="c-title_sS -cBlk -left">後乗りタイプ</h5>
+									<p class="c-text">後乗りタイプの場合は、乗車時に整理券、降車する際に、乗車券に記載の使用開始日を乗務員にご呈示ください。</p>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/japanese/krp1d2d_mainimg08.png" alt="KRPday04">
+									</figure>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">バスを降りる方法</h4>
+								<div class="l-gridWrap -grow_2t1 -sizeS">
+									<div class="elem -grow2">
+										<p>降車予定のバス停の手前で、お近くの降車ボタンを押してください。
+											降車ボタンは座席近くや握り棒に設置してあります。</p>
+									</div>
+									<div class="elem -grow1">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_howtoride_fig04.png" alt="krp1d2d_mainimg09">
+										</figure>
+									</div>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">バスの行先表示の見方</h4>
+								<div class="l-gridWrap -grow_2t1 -sizeS">
+									<div class="elem -grow2">
+										<p>バス車両の前面・後ろ面・左側面に行先表示器が付いています。
+											バスの系統番号・行き先を確認の上ご乗車ください。</p>
+									</div>
+									<div class="elem -grow1">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/japanese/krp1d2d_mainimg10.png" alt="krp1d2d_mainimg10">
+										</figure>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">近鉄エリアの観光施設等優待</h2>
+						<p class="c-text">大阪・奈良・京都エリアの観光施設等優待</p>
+						<h5 class="c-title_sS -left">使い方</h5>
+						<p class="c-text">乗車券のご提示で観光施設等の優待を受けることができます。優待施設は「観光優待施設一覧」をご覧ください。<br>
+							近鉄電車の乗車有効期間、1施設につき1回限り有効です。</p>
+						<ul class="p-listWrap -asterisk">
+							<li>他の優待券等との併用はできません。</li>
+						</ul>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/guidebook/english/pdf/1day2day_list_EN.pdf" target="_blank" class="link -btn -line -pdf">観光優待施設一覧</a></p>
+						<p class="p-linkWrap -sizeVariable">
+							<a href="<?php echo $pathStr; ?>foreign/guidebook/japanese/" target="_blank" class="link -btn -line">
+								<span style="display:inline-block">ユーザーガイド</span>
+								<span style="display:inline-block">（英語/中国語/韓国語）</span>
+							</a>
+						</p>
+						<div class="p-boxWrapLine">
+							<h5 class="c-title_sS -cBlk">ガイドブックはPDF形式で入手できます</h5>
+							<p>PDFファイルを表示するには、Adobe Acrobat Readerが必要です。<br>インストールしていない場合は、下のアイコンをクリックして最初にダウンロードしてください。</p>
+							<figure class="c-picBox -wAuto">
+								<a href="https://get.adobe.com/jp/reader/" target="_blank">
+									<img src="<?php echo $pathStr; ?>foreign/assets/common/images/btn_adobe01.png">
+								</a>
+							</figure>
+						</div>
+						<p class="p-linkWrap -sizeVariable -center"><a href="get.html" class="link -btn -unique">KINTETSU RAIL PASSの<br>購入はこちらから</a></p>
+					</section>
+					<section class="p-accordionArea01 p-subMenuArea open">
+						<div class="accoTitle">
+							<h3 class="c-title_sXL"><span class="sub">KINTETSU RAIL PASS 2day</span>で<br class="-spOnly">旅行を計画する</h3>
+						</div>
+						<div class="accoCont innerWrap p-otherMenuArea">
+							<ul class="l-gridWrap -col04">
+								<li class="elem">
+									<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/2day_plan01.html">
+											<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot01/images/spot01_pic01.png">
+											</figure>
+											<p class="spotName">奈良のすべてを満喫コース</p>
+										</a>
+									</div>
+								</li>
+								<li class="elem">
+									<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/2day_plan02.html">
+											<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot07/images/spot07_pic03.png">
+											</figure>
+											<p class="spotName">大阪・奈良・京都　歴史満喫コース</p>
+										</a>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/">トップ</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/">お得なきっぷ</a></li>
+				<li>KINTETSU RAIL PASS 2day Osaka - Nara - Kyoto</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

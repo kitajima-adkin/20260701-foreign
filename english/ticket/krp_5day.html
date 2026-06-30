@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>KINTETSU RAIL PASS 5day | Unlimited Ride Tickets | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="This page contains information about the KINTETSU RAIL PASS, which is a pass that allows unlimited rides on the entire Kintetsu Line and access to special benefits offered by various facilities, which is convenient for travel around the Osaka, Nara, Kyoto, Ise-Shima and Nagoya areas. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="KINTETSU RAIL PASS,Unlimited Ride Tickets,Kintetsu,Kintetsu Railway">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<style>
+		.p-linkWrap .link.-btn.-line.-colorOra.highlight {
+			color: #f78100;
+			font-size: 1.8rem;
+			font-weight: bold;
+			min-width: 60%;
+			max-width: 100%;
+			padding: 15px 40px 15px 40px;
+			border-width: 5px;
+			background-color: rgb(247, 129, 0, 0.1);	
+		}
+		.p-linkWrap .link.-btn.-line.-colorOra.highlight:hover {
+			color: #ffffff;
+			background-color: #f78100;
+		}
+		@media only screen and (max-width: 768px) {
+			.p-linkWrap .link.-btn.-line.-colorOra.highlight {width: 100%;padding: 15px 40px 15px 40px;}
+		}
+	</style>
+</head>
+
+<body class="en typeBasic -ticket -detail">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min">
+				<ul class="kvSlide">
+					<li><img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/ticket_5day_kv_pic01.jpg" alt=""></li>
+				</ul>
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">KINTETSU RAIL PASS 5day</h1>
+					<h2 class="sub">Unlimited Ride Tickets</h2>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<div class="l-gridWrap -col02">
+							<div class="elem ">
+								<div class="c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_5day_railpass_pic01.png" alt="">
+								</div>
+							</div>
+							<div class="elem ">
+								<ul class="p-listWrap -check">
+									<li>A convenient digital ticket that you can use immediately after payment online</li>
+									<li>This pass is convenient for travel in Osaka, Nara, Kyoto, Nagoya and Mie.</li>
+									<li>Unlimited rides on all Kintetsu lines and Iga Tetsudo line for 5days.</li>
+									<li>Special benefits offered by approx. 70 facilities.</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">Price</h2>
+						<div class="l-gridWrap -col02">
+							<div class="elem -bgYellow" style="width: 100%;margin: 0;">
+								<ul class="p-priceBox -perType">
+									<li>
+										<p>
+											<span class="type">Adult</span>
+										</p>
+										<p>
+											<span class="price">4,900</span>yen
+										</p>
+									</li>
+									<li>
+										<p>
+											<span class="type">Child</span>
+										</p>
+										<p>
+											<span class="price">2,450</span>yen
+										</p>
+									</li>
+								</ul>
+							</div>
+						</div>
+						<ul class="p-listWrap -asterisk">
+							<li>Adult: age 12 and over, Child: age 6 through 11</li>
+							<li>Children under 6 travel free</li>
+						</ul>
+						<table class="p-table">
+							<tr>
+								<th>Availability</th>
+								<td>all year</td>
+							</tr>
+							<tr>
+								<th>Validity</th>
+								<td>Valid for five consecutive days from the first date of use</td>
+							</tr>
+						</table>
+						<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/english/ticket/get.html" class="link -btn -unique">Click here to buy KINTETSU RAIL PASS</a></p>
+						<p class="p-linkWrap -center">
+							<a href="<?php echo $pathStr; ?>foreign/english/ticket/conditions.html" class="link -btn -line -colorOra">Conditions of purchase and use</a>
+						</p>
+						<p class="p-linkWrap -sizeVariable -center"><a href="eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="">How to use the digital ticket</a></p>
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">Designated zones for the pass</h2>
+						<p class="c-text">Unlimited rides on all the Kintetsu lines, Iga Tetsudo line. You can get on and off as many times as you like, at any stops along routes in the area.</p>
+						<figure class="c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/english/img-krp5day.png">
+						</figure>
+						<div class="p-boxWrapBgGray">
+							<p>
+<!--To board a Limited Express train, both a Kintetsu Rail Pass and a Limited Express ticket are required.-->
+KINTETSU RAIL PASS alone does not allow you to board Limited Express trains.<br>
+To board a Limited Express train, please additionally purchase a Limited Express ticket.
+							</p>
+							<p class="p-linkWrap -sizeVariable"><a href="https://www.ticket.kintetsu.co.jp/vs/en/e-ticket/" class="link -btn -orange -noRounded">Reservation for Limited Express</a></p>
+						</div>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/" class="link -btn -orange -noRounded">Sightseeing Spot</a></p>
+					</section>
+					<section>
+						<div class="p-accordionArea01">
+							<div class="accoTitle">How to Ride on the Kintetsu Line , Iga Tetsudo Line and cable car</div>
+							<div class="accoCont">
+								<p class="c-text">
+									Please use a gate that accepts digital tickets and the Tap to Ride service. At stations or gates that do not accept digital tickets and the Tap to Ride service , please show your ticket to station staff.
+								</p>
+
+								<ul class="p-listWrap -asterisk">
+									<li>When asked to show your ticket during the trip, please show your ticket.</li>
+									<li>Passes cannot be used for ropeways.</li>
+								</ul>
+								<p class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/howto.html" class="link -txt">How to pass through the gate</a></p>
+								<p class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/english/about/station/route_map/" class="link -txt">Railway Network Map</a></p>
+							</div>
+						</div>
+						<!--
+						<div class="p-accordionArea01">
+							<div class="accoTitle">How to Ride the Bus</div>
+							<div class="accoCont">
+								<div class="l-gridWrap -grow_2t1 -noneBreak">
+									<div class="elem">
+										<figure class="c-picBox -wAuto">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_howtoride_fig01.png" alt="">
+										</figure>
+									</div>
+									<div class="elem">
+										<p>Show the ticket (printed with day of use) to the crew or station attendant.</p>
+									</div>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">How to ride the Bus</h4>
+								<p class="c-text">There are two types of buses: one where you board from the front of the bus, and the other where you board from the back.
+								</p>
+								<div class="c-textBox">
+									<h5 class="c-title_sS -cBlk -left">Front-boarding bus</h5>
+									<p class="c-text">For a front-boarding bus, show the ticket (printed with day of use) to the crew or station attendant when you board the bus.</p>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_howtoride_fig02.png" alt="">
+									</figure>
+									<h5 class="c-title_sS -cBlk -left">Back-boarding bus</h5>
+									<p class="c-text">For a back-boarding bus, pick up a boarding ticket when you board the bus, and show the ticket (printed with day of use) to the crew or station attendant when you get off the bus.</p>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_howtoride_fig03.png" alt="">
+									</figure>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">How to get off the bus</h4>
+								<div class="l-gridWrap -grow_2t1 -sizeS">
+									<div class="elem -grow2">
+										<p>Push the nearby stop button right before the bus stop where you wish to get off. The stop buttons are located near the seats and poles.</p>
+									</div>
+									<div class="elem">
+										<figure class="c-picBox -wAuto">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_howtoride_fig04.png" alt="">
+										</figure>
+									</div>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">Bus destination display</h4>
+								<div class="l-gridWrap -grow_2t1 -sizeS">
+									<div class="elem -grow2">
+										<p>The bus destination is displayed at the front, back, and sides of the bus. Please check the bus number and its destination before boarding.</p>
+									</div>
+									<div class="elem">
+										<figure class="c-picBox -wAuto">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_howtoride_fig05.png" alt="">
+										</figure>
+									</div>
+								</div>
+							</div>
+						</div>
+-->
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">Special benefits offered by facilities, etc. in the Kintetsu area</h2>
+						<p class="c-text">Special benefits offered by facilities, etc. in Osaka, Nara, Kyoto, Mie and Nagoya areas</p>
+						<h5 class="c-title_sS -left">How to use</h5>
+						<p class="c-text">KINTETSU RAIL PASS holders can receive special benefits at facilities, etc. by presenting the pass. For details of facilities offering special benefits, see the information on "List of facilities offering special benefits." Benefits are valid within the period of validity of the pass and good for one use per facility only.</p>
+						<ul class="p-listWrap -asterisk">
+							<li>Benefits are not valid in combination with other service coupons, etc.</li>
+						</ul>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/guidebook/english/pdf/KRP_list_EN.pdf" target="_blank" class="link -btn -line -pdf">List of facilities offering special benefits</a></p>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/guidebook/english/"                 target="_blank" class="link -btn -line">User guide<!--<br>(English/Chinese/Korean) --></a></p>
+						<div class="p-boxWrapLine">
+							<h5 class="c-title_sS -cBlk">The guidebook is available in PDF format.</h5>
+							<p>To view the PDF files, you will need Adobe Acrobat Reader. If you have not installed it, click the icon below to download it first.</p>
+							<figure class="c-picBox -wAuto">
+								<a href="https://get.adobe.com/jp/reader/" target="_blank">
+									<img src="<?php echo $pathStr; ?>foreign/assets/common/images/btn_adobe01.png" alt="Adobe Acrobat Reader">
+								</a>
+							</figure>
+						</div>
+						<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/english/ticket/get.html" class="link -btn -unique">Click here to buy KINTETSU RAIL PASS</a></p>
+					</section>
+					<section class="p-accordionArea01 p-subMenuArea open">
+						<div class="accoTitle">
+							<h3 class="c-title_sXL"><span class="sub">KINTETSU RAIL PASS 5day</span><br class="-spOnly">Plan your trip</h3>
+						</div>
+						<div class="accoCont innerWrap p-otherMenuArea">
+							<ul class="l-gridWrap -col04">
+								<li class="elem">
+									<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/5day_plan04.html">
+											<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/kyoto/spot12/images/spot12_pic01.png">
+											</figure>
+											<p class="spotName">Experience the Best of Areas Around Osaka Course</p>
+										</a>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/ticket/">Unlimited Ride Tickets</a></li>
+				<li>KINTETSU RAIL PASS 5day</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

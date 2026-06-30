@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>ABENO HARUKAS | Sightseeing Spots OSAKA | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="The tallest building in Japan at a towering 300m, Abeno Harukas is a symbol of urban Osaka. This multi-purpose facility features Japan's largest department store, an observation deck offering stunning views of the city, an art museum, a hotel and more, making it a can't-miss destination for any traveler.">
+	<meta name="keywords" content="Osaka,Nara,Kyoto,Mie,Ise-Shima,Nagoya,Sightseeing,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">OSAKA</p>
+								<p class="category">Parks and Amusement</p>
+								<h1 class="c-title_sXL">ABENO HARUKAS</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -twoDay">2day PASS</li>
+									<li class="elem -fiveDay">5day PASS</li>
+									<li class="elem -fiveDayPlus">5day plus PASS</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic02.png" alt="">
+							</figure>
+							<div class="c-lead">
+								<p>An Osaka landmark building boasting a height of 300 m. This multi-purpose facility features Japan's largest department store, an observation deck offering stunning views of the city, an art museum, a hotel and more, making it a can't-miss destination for any traveler.</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic01.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic02.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic03.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic04.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic05.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic06.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic07.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic08.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic09.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic10.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic11.png" alt="">
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">DATA</p>
+							<h3 class="c-title_sM">ABENO HARUKAS</h3>
+							<p class="area">OSAKA</p>
+							<table class="p-table">
+								<tr>
+									<th>Access</th>
+									<td>From Kintetsu <strong>Osaka-Abenobashi Station (F01)</strong>, walk approx. 1 minute.</td>
+								</tr>
+								<tr>
+									<th>Address</th>
+									<td>1-1-43 Abenosuji, Abeno-ku, Osaka-shi, Osaka</td>
+								</tr>
+								<tr>
+									<th>WEB</th>
+									<td class="p-linkWrap"><a href="https://www.abenoharukas-300.jp/en/" target="_blank" class="link">https://www.abenoharukas-300.jp/en/</a></td>
+								</tr>
+							<!--<tr>
+									<th>KINTETSU RAIL PASS Benefit</th>
+									<td>
+										<ul class="p-listWrap -dot">
+											<li>
+												For HARUKAS 300 (Observatory) admission, group admission fees apply.<br>
+												Adult admission fee: 1,500 yen &rarr; 1,350 yen / Admission fee for junior high school and high school students: 1,200 yen &rarr; 1,080 yen / Child admission fee: 700 yen &rarr; 630 yen
+											</li>
+											<li>[Kintetsu Department Store Main Store Abeno Harukas] A purchase of 2,200 yen or more can enjoy a 5% discount. (Some products, including food and already discounted products, are excluded from the discount.)</li>
+										</ul>
+									</td>
+								</tr>-->
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/en/en_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / osaka
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/en/en_spot_fom_osaka.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/">Sightseeing Spots</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/osaka/">OSAKA</a></li>
+				<li>ABENO HARUKAS</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

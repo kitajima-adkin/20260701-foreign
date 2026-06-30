@@ -1,0 +1,2 @@
+[2019-8-16 12:06:00] layer "MH_HT_0726.psd1": Unsupported extension: psd
+[2019-8-16 12:06:00] layer "MH_HT_0726.psd1": Invalid quality: 10

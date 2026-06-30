@@ -1,0 +1,357 @@
+@charset "UTF-8";
+/*================================================================================
+
+media query mixin
+
+================================================================================*/
+/* common color
+----------------------------------------------------------------------------*/
+/*路線*/
+/*    google font on web
+--------------------------------------------------------------------------------*/
+@font-face {
+  font-family: 'Source Sans Pro';
+  font-style: normal;
+  font-weight: 400;
+  src: local("Source Sans Pro"), local("SourceSansPro-Regular"), url(//themes.googleusercontent.com/static/fonts/sourcesanspro/v7/ODelI1aHBYDBqgeIAH2zlNzbP97U9sKh0jjxbPbfOKg.ttf) format("truetype"); }
+@font-face {
+  font-family: 'Source Sans Pro';
+  font-style: normal;
+  font-weight: 600;
+  src: local("Source Sans Pro Semibold"), local("SourceSansPro-Semibold"), url(//themes.googleusercontent.com/static/fonts/sourcesanspro/v7/toadOcfmlt9b38dHJxOBGNNE-IuDiR70wI4zXaKqWCM.ttf) format("truetype"); }
+/*    google font on server
+--------------------------------------------------------------------------------*/
+/*    icomoon
+--------------------------------------------------------------------------------*/
+@font-face {
+  font-family: 'icomoon';
+  src: url("fonts/icomoon.eot?g5brci");
+  src: url("fonts/icomoon.eot?g5brci#iefix") format("embedded-opentype"), url("fonts/icomoon.ttf?g5brci") format("truetype"), url("fonts/icomoon.woff?g5brci") format("woff"), url("fonts/icomoon.svg?g5brci#icomoon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block; }
+[class^="icon-"],
+[class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; }
+
+.icon-search01:before {
+  content: "\e90b"; }
+
+.icon-reserve01:before {
+  content: "\e90a"; }
+
+.icon-arrow02:before {
+  content: "\e909"; }
+
+.icon-another01:before {
+  content: "\e908"; }
+
+.icon-arrow01:before {
+  content: "\e900"; }
+
+.icon-language01:before {
+  content: "\e901"; }
+
+.icon-logomark01:before {
+  content: "\e902"; }
+
+.icon-pass01:before {
+  content: "\e903"; }
+
+.icon-pdf01:before {
+  content: "\e904"; }
+
+.icon-share01:before {
+  content: "\e905"; }
+
+.icon-train01:before {
+  content: "\e906"; }
+
+.icon-wifi01:before {
+  content: "\e907"; }
+
+/*    custom
+--------------------------------------------------------------------------------*/
+body.planyourtrip .kvArea {
+  display: table;
+  table-layout: fixed;
+  width: 100%; }
+  body.planyourtrip .kvArea .picArea {
+    background: #000000; }
+  @media only screen and (max-width: 768px) {
+    body.planyourtrip .kvArea {
+      display: block; } }
+  body.planyourtrip .kvArea .elem {
+    display: table-cell;
+    width: 50%;
+    vertical-align: middle; }
+    @media only screen and (max-width: 768px) {
+      body.planyourtrip .kvArea .elem {
+        display: block;
+        width: 100%; } }
+  body.planyourtrip .kvArea .titleArea {
+    padding: 20px; }
+    body.planyourtrip .kvArea .titleArea .iconPass {
+      display: inline-block;
+      padding: 3px 5px;
+      background: #ffffff;
+      text-align: center;
+      font-size: 1.8rem;
+      font-weight: bold; }
+    body.planyourtrip .kvArea .titleArea .planTitle {
+      margin-top: 30px;
+      color: #ffffff;
+      font-size: 3.2rem;
+      line-height: 1.3; }
+    body.planyourtrip .kvArea .titleArea .planLead {
+      margin-top: 20px;
+      color: #ffffff;
+      font-size: 1.4rem; }
+body.planyourtrip main {
+  margin-top: 60px; }
+body.planyourtrip .plan1day .kvArea .iconPass {
+  color: #E40732; }
+body.planyourtrip .plan1day .kvArea .titleArea {
+  background: #E40732; }
+body.planyourtrip .plan1day .planArea .dayTitle {
+  background: rgba(228, 7, 50, 0.2); }
+body.planyourtrip .plan2day .kvArea .iconPass {
+  color: #7A4B8C; }
+body.planyourtrip .plan2day .kvArea .titleArea {
+  background: #7A4B8C; }
+body.planyourtrip .plan2day .planArea .dayTitle {
+  background: rgba(122, 75, 140, 0.2); }
+body.planyourtrip .plan5day .kvArea .iconPass {
+  color: #005BAC; }
+body.planyourtrip .plan5day .kvArea .titleArea {
+  background: #005BAC; }
+body.planyourtrip .plan5day .planArea .dayTitle {
+  background: rgba(0, 91, 172, 0.2); }
+body.planyourtrip .plan5dayPlus .kvArea .iconPass {
+  color: #15A45C; }
+body.planyourtrip .plan5dayPlus .kvArea .titleArea {
+  background: #15A45C; }
+body.planyourtrip .plan5dayPlus .planArea .dayTitle {
+  background: rgba(21, 164, 92, 0.2); }
+body.planyourtrip .planArea .dayTitle {
+  padding: 10px;
+  text-align: center;
+  font-size: 2.4rem;
+  font-weight: bold; }
+body.planyourtrip .planArea .applyIcon {
+  font-size: 60%;
+  color: #E40732;
+  padding-left: 10px; }
+body.planyourtrip .planArea .planBoxWrap {
+  margin-top: 40px; }
+  body.planyourtrip .planArea .planBoxWrap .planBox {
+    position: relative; }
+    body.planyourtrip .planArea .planBoxWrap .planBox .planBoxTitle {
+      background: #ededed;
+      padding: 10px;
+      font-size: 2rem;
+      font-weight: bold;
+      display: flex;
+      align-items: flex-start;
+      width: 100%; }
+      body.planyourtrip .planArea .planBoxWrap .planBox .planBoxTitle::before {
+        content: "";
+        width: 1px;
+        height: 100%;
+        background: #000000;
+        position: absolute;
+        left: 33px;
+        top: 15px;
+        z-index: 1; }
+    body.planyourtrip .planArea .planBoxWrap .planBox:last-of-type .planBoxTitle::before {
+      display: none; }
+    body.planyourtrip .planArea .planBoxWrap .planBox .lavel {
+      position: relative;
+      z-index: 2;
+      border-radius: 5px;
+      color: #ffffff;
+      display: inline-block;
+      padding: 2px 10px;
+      font-size: 2rem;
+      font-weight: bold;
+      margin-right: 10px; }
+      body.planyourtrip .planArea .planBoxWrap .planBox .lavel.-line_ag {
+        background: #D21544; }
+      body.planyourtrip .planArea .planBoxWrap .planBox .lavel.-line_bhi {
+        background: #FAB202; }
+      body.planyourtrip .planArea .planBoxWrap .planBox .lavel.-line_c {
+        background: #30CD32; }
+      body.planyourtrip .planArea .planBoxWrap .planBox .lavel.-line_dj {
+        background: #4694D1; }
+      body.planyourtrip .planArea .planBoxWrap .planBox .lavel.-line_ekl {
+        background: #143F97; }
+      body.planyourtrip .planArea .planBoxWrap .planBox .lavel.-line_fnop {
+        background: #008E46; }
+      body.planyourtrip .planArea .planBoxWrap .planBox .lavel.-line_m {
+        background: #00B3C1; }
+      body.planyourtrip .planArea .planBoxWrap .planBox .lavel.-line_yz {
+        background: #DC9965; }
+      body.planyourtrip .planArea .planBoxWrap .planBox .lavel.-none {
+        padding: 5px 14px; }
+        body.planyourtrip .planArea .planBoxWrap .planBox .lavel.-none::before {
+          content: "";
+          display: block;
+          width: 18px;
+          height: 18px;
+          background-color: #000000;
+          border-radius: 100px; }
+    body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont {
+      padding: 25px 25px 25px 70px; }
+      @media only screen and (max-width: 768px) {
+        body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont {
+          padding: 15px 15px 15px 70px; } }
+      body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont > .planBoxCont {
+        padding-left: 0; }
+      body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont + .planBoxCont {
+        padding-top: 0; }
+      body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .means {
+        font-size: 1.4rem; }
+        body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .means .icon {
+          display: inline-block;
+          vertical-align: text-top;
+          margin-right: 5px;
+          width: 40px;
+          height: 35px; }
+          body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .means .icon.-train {
+            background: url(/foreign/assets/common/images/icon_train02.png) no-repeat 0 0;
+            background-size: contain; }
+          body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .means .icon.-bus {
+            background: url(/foreign/assets/common/images/icon_bus02.png) no-repeat 0 0;
+            background-size: contain; }
+          body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .means .icon.-foot {
+            background: url(/foreign/assets/common/images/icon_foot01.png) no-repeat 0 0;
+            background-size: contain; }
+          body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .means .icon.-ropeway {
+            background: url(/foreign/assets/common/images/icon_ropeway01.png) no-repeat 0 0;
+            background-size: contain; }
+      body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot {
+        position: relative;
+        border: 1px solid #ededed;
+        padding: 15px;
+        padding-bottom: 50px; }
+        body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot + .spot {
+          margin-top: 20px; }
+        @media only screen and (max-width: 768px) {
+          body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot {
+            display: block; } }
+        body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .inner:before, body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .inner:after {
+          content: "";
+          display: table; }
+        body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .inner:after {
+          clear: both; }
+        @media print, screen and (min-width: 960px) {
+          body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot {
+            padding-right: 60px;
+            padding-bottom: 15px; } }
+        body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot:hover {
+          cursor: pointer;
+          opacity: 0.6;
+          transition: all 0.4s;
+          border: 1px solid #005BAC; }
+        body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot > a {
+          display: block;
+          transition: all 0.4s; }
+          body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot > a::after {
+            font-family: 'icomoon' !important;
+            speak: none;
+            font-style: normal;
+            font-weight: normal;
+            font-variant: normal;
+            text-transform: none;
+            line-height: 1;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            content: "\e900";
+            display: inline-block;
+            width: 36px;
+            height: 36px;
+            border: 1px solid #000000;
+            border-radius: 100px;
+            position: absolute;
+            right: 12px;
+            bottom: 12px;
+            vertical-align: middle;
+            font-size: 1.4rem;
+            line-height: 2.5;
+            text-align: center; }
+            @media only screen and (max-width: 768px) {
+              body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot > a::after {
+                width: 26px;
+                height: 26px;
+                line-height: 1.8; } }
+        body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-picBox {
+          width: 180px;
+          float: left;
+          background: #000000; }
+          @media only screen and (max-width: 768px) {
+            body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-picBox {
+              display: block;
+              float: none;
+              width: 100%; } }
+        body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-textBox {
+          width: 70%;
+          width: calc(100% - 200px);
+          float: right; }
+          @media only screen and (max-width: 768px) {
+            body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-textBox {
+              float: none;
+              width: 100%; } }
+          @media print, screen and (min-width: 768px) {
+            body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-textBox {
+              margin: 0;
+              padding-left: 15px; } }
+          body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-textBox .spotName {
+            font-size: 2.4rem;
+            color: #005BAC; }
+          body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-textBox .spotStaytime,
+          body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-textBox .spotBenefit {
+            margin-top: 5px; }
+            body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-textBox .spotStaytime dt,
+            body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-textBox .spotStaytime dd,
+            body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-textBox .spotBenefit dt,
+            body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-textBox .spotBenefit dd {
+              vertical-align: top; }
+            body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-textBox .spotStaytime dt,
+            body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .c-textBox .spotBenefit dt {
+              font-weight: bold;
+              margin-right: 10px;
+              color: #005BAC; }
+        body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .spotInfo {
+          margin-top: 10px;
+          padding-top: 10px;
+          border-top: 1px dashed #BBBBBB; }
+          @media only screen and (max-width: 768px) {
+            body.planyourtrip .planArea .planBoxWrap .planBox .planBoxCont .spot .spotInfo {
+              width: 100%; } }
+body.planyourtrip .planArea .travelExpenses {
+  margin-top: 60px; }
+  body.planyourtrip .planArea .travelExpenses .tableWrap table[class^="table"] tr > th,
+  body.planyourtrip .planArea .travelExpenses .tableWrap table[class^="table"] tr > td {
+    vertical-align: middle; }
+  body.planyourtrip .planArea .travelExpenses th {
+    text-align: center; }
+  body.planyourtrip .planArea .travelExpenses td {
+    text-align: right; }
+  body.planyourtrip .planArea .travelExpenses th.total {
+    background: #005BAC;
+    color: #ffffff;
+    font-size: 1.8rem; }
+  body.planyourtrip .planArea .travelExpenses td.total {
+    font-size: 2.4rem;
+    font-weight: bold;
+    color: #005BAC; }

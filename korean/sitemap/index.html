@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>사이트맵 | 긴테쓰 전차</title>
+	<meta name="description" content="This page contains information about SITEMAP for foreign travelers. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Discount ticket,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+				<section class="kvArea -min -noPic">
+					<div class="c-titleArea">
+						<h1 class="c-title_sXL">사이트맵</h1>
+					</div>
+				</section>
+				<main>
+					<article>
+						<section>
+							<div class="innerWrap l-gridWrap -col02">
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../about/" class="link -txt">철도 이용 안내</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../about/modal.html" class="link -txt" rel="shadowbox">노선/운임 검색</a>
+										</li>
+										<li><a href="https://eki.kintetsu.co.jp/korean/T1" class="link -txt">시각표</a></li>
+										<li><a href="/foreign/korean/about/ekikensaku/" class="link -txt">역 시설 정보</a></li>
+										<li><a href="../about/station/route_map/" class="link -txt">노선도</a></li>
+										<li><a href="../about/howto/" class="link -txt">전차 타는 법</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../about/limited_express/" class="link -txt">특급
+											가이드</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../about/limited_express/ticket.html" class="link -txt">특급권에 관하여</a></li>
+										<li><a href="../about/limited_express/type.html" class="link -txt">특급 열차의 종류</a></li>
+										<li><a href="../about/limited_express/network.html" class="link -txt">특급 노선도</a></li>
+										<li><a href="../about/limited_express/ticket.html#ticket01" class="link -txt">온라인 특급권 구매</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../ticket/" class="link -txt">실속 승차권</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../ticket/krp_1day.html" class="link -txt">KINTETSU RAIL PASS 1day</a></li>
+										<li><a href="../ticket/krp_2day.html" class="link -txt">KINTETSU RAIL PASS 2day</a></li>
+										<li><a href="../ticket/krp_5day.html" class="link -txt">KINTETSU RAIL PASS 5day</a></li>
+										<li><a href="../ticket/krp_5dayplus.html" class="link -txt">KINTETSU RAIL PASS 5day plus</a></li>
+									<!--<li><a href="https://www.nankai.co.jp/contents/3-3-sun/ko/index.html" class="link -txt" target="_blank">Osaka-Nagoya Rail Pass</a></li>-->
+										<li><a href="../ticket/get.html" class="link -txt">구매에 관한 안내</a></li>
+										<li><a href="../ticket/conditions.html" class="link -txt">구매와 이용 조건에 관하여</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../sightseeing/index.html" class="link -txt">관광정보 특집</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../planyourtrip/index.html"  class="link -txt">모델 코스 목록</a></li>
+										<li><a href="../sightseeing/osaka/index.html" class="link -txt">오사카 지역 정보</a></li>
+										<li><a href="../sightseeing/nara/index.html" class="link -txt">나라 지역 정보</a></li>
+										<li><a href="../sightseeing/kyoto/index.html" class="link -txt">교토 지역 정보</a></li>
+										<li><a href="../sightseeing/mie/index.html" class="link -txt">미에 지역 정보(이세시마)</a></li>
+										<li><a href="../sightseeing/nagoya/index.html" class="link -txt">나고야 지역 정보</a></li>
+										<li><a href="../movie/index.html" class="link -txt">동영상 컬렉션</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../access/index.html" class="link -txt">긴테쓰 선으로 가시는 법</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../access/kix.html" class="link -txt">간사이국제공항으로부터</a></li>
+										<li><a href="../access/ngo.html" class="link -txt">주부국제공항(센트레아)으로부터</a></li>
+										<li><a href="../access/superexpress.html" class="link -txt">신칸센으로부터의 접근</a></li>
+										<li><a href="../access/major_sightseeing_spots.html" class="link -txt">주요 관광지역까지의 접근</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../wifi/index.html" class="link -txt">무료 Wi-Fi 안내</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../service/index.html" class="link -txt">철도 안내 서비스</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../faq/index.html" class="link -txt">자주 찾는 질문과 답변(FAQ)</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../links/index.html" class="link -txt">링크</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../terms/index.html" class="link -txt">사이트 이용 안내</a></h2>
+								</div>
+							</div>
+						</section>
+					</article>
+				</main>
+			</div>
+		</div>
+		<div class="breadCrumbs" itemscope itemtype="">
+			<div class="innerWrap">
+				<ul class="links">
+					<li><a href="<?php echo $pathStr; ?>foreign/korean/" class="link -txt">홈</a></li>
+					<li>사이트맵</li>
+				</ul>
+			</div>
+		</div>
+			<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+				<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>列车的乘坐方法 | 铁道之旅 | 近铁电车</title>
+	<meta name="description" content="近铁电车的乘坐方法的指南页面。介绍车票的购买方法和检票口的通过方法，车站的种类等乘坐近铁电车的基本信息。近铁电车的官方网站。">
+	<meta name="keywords" content="车票,乘坐方法,近铁,近铁电车">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">列车的乘坐方法</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="before.html">乘坐列车之前</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem">
+								<a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/before.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/chinese-kan/btn-1.jpg" alt="购买车票之前"></a>
+							</li>
+							<li class="elem">
+								<a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/before.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/chinese-kan/btn-2.jpg" alt="车票的购买"></a>
+							</li>
+							<li class="elem">
+								<a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/before.html#cnt3" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/chinese-kan/btn-3.jpg" alt="碰到困难时"></a>
+							</li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/howto.html">乘坐列车时</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem">
+								<a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/howto.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/chinese-kan/btn-4.jpg" alt="通过检票口"></a>
+							</li>
+							<li class="elem">
+								<a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/howto.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/chinese-kan/btn-5.jpg" alt="乘坐列车"></a>
+							</li>
+							<!-- <li class="elem">
+								<a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/howto.html#ForPassengersUsingWheelchairs" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/chinese-kan/btn-11.jpg" alt="For Passengers using wheelchairs"></a>
+							</li> -->
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/intrain.html">在列车里</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem">
+								<a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/intrain.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/chinese-kan/btn-6.jpg" alt="列车的设备"></a>
+							</li>
+							<li class="elem">
+								<a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/intrain.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/chinese-kan/btn-7.jpg" alt="乘车礼仪的指南"></a>
+							</li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/getoff.html">下车以后</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem">
+								<a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/getoff.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/chinese-kan/btn-8.jpg" alt="下车"></a>
+							</li>
+							<li class="elem">
+								<a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/getoff.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/chinese-kan/btn-9.jpg" alt="寻找检票口（出口）"></a>
+							</li>
+							<li class="elem">
+								<a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/getoff.html#cnt3" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/chinese-kan/btn-10.jpg" alt="通过检票口"></a>
+							</li>
+							<li class="elem">
+								<a href="<?php echo $pathStr; ?>foreign/chinese-kan/coinlocker/index.html " class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/chinese-kan/btn-12.png" alt="主要车站的投币式储存柜尺寸/数量"></a>
+							</li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">首页</a></li>
+				<li><a href="../index.html">铁道之旅</a></li>
+				<li>列车的乘坐方法</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

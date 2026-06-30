@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>전차를 탈 때에는 | 전차 타는 법 | 철도 이용 안내 | 긴테쓰 전차</title>
+
+
+	<meta name="copyright" content="Copyright(C) Kintetsu Railway Co.,Ltd. All Right Reserved.">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko typeBasic -other howto-howto">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">
+						전차를 탈 때에는
+					</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="#cnt1" class="link -btn -line -ancer">개찰기를 통과한다</a></li>
+							<li class="elem"><a href="#cnt2" class="link -btn -line -ancer">전차를 탄다</a></li>
+						</ul>
+					</section>
+					<section id="cnt1">
+						<h2 class="c-title_sL -bgBlue">
+							개찰기를 통과한다
+						</h2>
+						<p class="c-text">
+							자동개찰기를 이용해서 역구내로 들어가십시오.
+						</p>
+						<ul class="l-gridWrap -col03">
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									승차권, 자기 카드,<br>
+									IC 카드 대응자동개찰기
+								</h4>
+								<div class="c-picBox -wAuto">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt1-1.jpg"
+									alt="승차권, 자기 카드, IC 카드 대응자동개찰기">
+								</div>
+							</li>
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									IC 카드 전용 자동개찰기
+								</h4>
+								<div class="c-picBox -wAuto">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt1-2.jpg"
+									alt="IC 카드 전용 자동개찰기">
+								</div>
+							</li>
+<li class="elem">
+	<h4 class="c-title_sM -left -decDot">
+		터치 결제가 되는 자동 개찰기
+	</h4>
+	<div class="c-picBox -wAuto">
+		<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_kaisatsuki.v2.webp"
+		alt="터치 결제가 되는 자동 개찰기"
+		style="max-width: 224px;">
+	</div>
+</li>
+						</ul>
+						<div class="p-boxWrap p-posAbs tomc">
+							<h3 class="c-title_sM -bgGray -left">
+								승차권, 자기 카드의 경우
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								승차권, 자기 카드
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt1-3.jpg"
+								alt="승차권, 자기 카드의 경우">
+								<p class="c-text">
+									자동개찰기의 승차권 투입구에 넣어 주십시오.<br>
+									승차권을 받는 것을 잊지 않도록 주의하십시오.
+								</p>
+							</div>
+						</div>
+						<div class="p-boxWrap p-posAbs ic">
+							<h3 class="c-title_sM -bgGray -left">
+								QR 코드(디지털 티켓)의 경우
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								QR 코드(디지털 티켓)
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/japanese/cnt1-5.jpg"
+								alt="">
+								<p class="c-text" style="width: 250px;text-align: left;">
+									스마트폰 등의 단말기에서 QR 코드를 표시한 후 자동개찰기의 QR 코드 리더에 가져다대 주십시오.
+								</p>
+							</div>
+							<p class="c-text">
+								※ QR 코드는 (주) 덴소웹의 등록상표입니다.
+							</p>
+						</div>
+						<div class="p-boxWrap p-posAbs ic">
+							<h3 class="c-title_sM -bgGray -left">
+								IC 카드의 경우
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								IC 카드(ICOCA, Suica 등)
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt1-4.jpg"
+								alt="IC 카드(ICOCA, Suica 등)">
+								<p class="c-text">
+									IC 카드의 리더 부분에 카드를 대십시오.
+								</p>
+							</div>
+						</div>
+<div class="p-boxWrap p-posAbs ic">
+	<h3 class="c-title_sM -bgGray -left">
+		터치 결제가 되는 카드 등의 경우
+	</h3>
+	<h4 class="c-title_sM -left -decDot">
+		터치 결제가 되는 카드(신용카드/직불카드/선불카드) 및 카드가 설정된 스마트폰 등
+	</h4>
+	<div class="c-picBox -wAuto">
+		<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_howto_touch.webp?250226"
+		alt="터치 결제가 되는 카드(신용카드/직불카드/선불카드) 및 카드가 설정된 스마트폰 등">
+		<p class="c-text"style="width: 275px;">
+
+		</p>
+	</div>
+</div>
+					</section>
+					<section id="cnt2">
+						<h2 class="c-title_sL -bgBlue">
+							전차를 탄다
+						</h2>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								열차 종류와 타는 곳 확인
+							</h3>
+							<p class="c-text">
+								열차는 종류에 따라 다른 역에 정차합니다.<br>
+								목적의 열차에 승차할 때는 유도 안내나 종합 열차 행선지 안내 표시기를 참고하십시오.
+							</p>
+							<h4 class="c-title_sM -left -decDot">
+								개찰기 부근
+							</h4>
+							<h5 class="c-title_sS -left">
+								&lt;유도 안내&gt;
+							</h5>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-0.jpg"
+								alt="유도 안내">
+							</div>
+							<h5 class="c-title_sS -left">
+								&lt;종합 열차 행선지 안내 표시기&gt;
+							</h5>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-1.jpg"
+								alt="종합 열차 행선지 안내 표시기">
+							</div>
+							<h4 class="c-title_sM -left -decDot">
+								플랫폼 부근
+							</h4>
+							<h5 class="c-title_sS -left">
+								&lt;열차 행선 안내 표시기 &gt;
+							</h5>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-2.jpg"
+								alt="열차 행선 안내 표시기">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								전차 구별하는 법
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								일반 열차
+							</h4>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-3.jpg"
+								alt="일반 열차">
+							</div>
+							<h5 class="c-title_sS -left">
+								&lt;그 밖의 열차 종류&gt;
+							</h5>
+							<ul class="l-gridWrap -col04 c-picBox -wAuto">
+								<li class="elem"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-4.jpg" alt="Ujiyamada"></li>
+								<li class="elem"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-5.jpg" alt="Nagano"></li>
+								<li class="elem"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-6.jpg" alt="Aoyamacho"></li>
+								<li class="elem"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-7.jpg" alt="Kashiharajingu-mae"></li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">
+								특급열차
+							</h4>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-8.jpg"
+								alt="특급열차">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								정차역을 확인
+							</h3>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/osaka_teisya_72ppi.png" alt="정차역을 확인 " style="width: 100%;">
+							</div>
+							<p class="p-linkWrap -sizeVariable -center">
+								<a href="../station/route_map/" class="link -btn -line">
+									자세한 내용은 여기로
+								</a>
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								플랫폼에서 승차 방법
+							</h3>
+							<p class="c-text">
+								플랫폼에서는 안전하고 쾌적한 여행이 될 수 있도록 전차가 도착할 때까지 줄을 서 주십시오.<br>
+								발차 순간에 뛰어들어 승차하는 것은 위험하니 하지마십시오.
+							</p>
+							<ul class="p-linkWrap l-gridWrap -col02">
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										노란색 선 안쪽에서 기다리십시오.
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-10.jpg"
+										alt="노란색 선 안쪽에서 기다리십시오.">
+									</div>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										뛰어들어 승차하는 것은 위험하니 하지마십시오.
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-11.jpg"
+										alt="뛰어들어 승차하는 것은 위험하니 하지마십시오.">
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								역에서의 매너
+							</h3>
+							<p class="c-text">
+								역에서는 승객이 서로 쾌적한 여행이 될 수 있도록 다음 매너를 지켜주시기 바랍니다.
+							</p>
+							<ul class="p-linkWrap l-gridWrap -col03">
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										휴대전화
+									</h4>
+									<div class="c-picBox -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-12.jpg" alt="휴대전화">
+									</div>
+									<p class="c-text">
+										전차를 타기 전에 진동 모드로 바꿔 주십시오.<br> 휴대전화를 조작하면서 걷는 것은 위험하니 하지 마십시오.
+									</p>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										여행용 가방이나 수화물취급
+									</h4>
+									<div class="c-picBox -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-13.jpg"
+										alt="여행용 가방이나 수화물취급">
+									</div>
+									<p class="c-text">
+										계단이나 에스컬레이터에서 여행용 가방이나 수화물을 떨어뜨리지 않도록 주의하십시오.
+										이동 시에는 주위의 승객을 배려해 주십시오.
+									</p>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										흡연
+									</h4>
+									<div class="c-picBox -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/korean/cnt2-14.jpg"
+										alt="흡연">
+									</div>
+									<p class="c-text">
+										역 구내와 전차 안에서는 금연입니다.
+										지정된 장소에서 흡연해 주십시오.
+									</p>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="before.html"  class="link -btn -line">전차를 타기 전에</a></li>
+							<li class="elem"><a href="intrain.html" class="link -btn -line">전차 안에서</a></li>
+							<li class="elem"><a href="getoff.html"  class="link -btn -line">전차를 내리고 나서</a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">홈</a></li>
+				<li><a href="../index.html">철도 이용 안내</a></li>
+				<li><a href="index.html">전차 타는 법</a></li>
+				<li>전차를 탈 때에는</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>간고지 | 관광 명소 나라 | 긴테쓰 전차</title>
+	<meta name="description" content="간고지는 일본에서 가장 오래된 본격적인 사원인 아스카데라(호코지)를 전신으로 하여, 헤이조쿄 천도와 함께 현재 위치에 신축 이설되었습니다. 건축물은 극락당(본당)과 선실이 국보로 지정되어 있고, 특히 법륜관 내에 안치된 오층소탑(국보)은 볼거리 중 하나입니다. 경내에는 사시사철 꽃이 피어 일년 내내 감상할 수 있습니다. 1998년에는 세계유산에도 등록되었습니다.">
+	<meta name="keywords" content="오사카,나라,교토,미에,이세시마,나고야,관광,긴테쓰,긴테쓰 전차">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">나라</p>
+								<p class="category">역사 및 전통 문화</p>
+								<h1 class="c-title_sXL">간고지</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -oneDay">1day PASS</li>
+									<li class="elem -twoDay">2day PASS</li>
+									<li class="elem -fiveDay">5day PASS</li>
+									<li class="elem -fiveDayPlus">5day plus PASS</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nara/spot14/images/spot14_pic06.png" alt="&copy;Eibun Kuwabara"><figcaption class="caption ">
+									<p>&copy;Eibun Kuwabara</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>간고지는 일본에서 가장 오래된 본격적인 사원인 아스카데라(호코지)를 전신으로 하여, 헤이조쿄 천도와 함께 현재 위치에 신축 이설되었습니다. 건축물은 극락당(본당)과 선실이 국보로 지정되어 있고, 특히 법륜관 내에 안치된 오층소탑(국보)은 볼거리 중 하나입니다. 경내에는 사시사철 꽃이 피어 일년 내내 감상할 수 있습니다. 1998년에는 세계유산에도 등록되었습니다.</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">포토 갤러리</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot14/images/spot14_pic01.png" alt="&copy;Eibun Kuwabara"><figcaption class="caption">&copy;Eibun Kuwabara</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot14/images/spot14_pic02.png" alt="&copy;Eibun Kuwabara"><figcaption class="caption">&copy;Eibun Kuwabara</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot14/images/spot14_pic03.png" alt="&copy;Eibun Kuwabara"><figcaption class="caption">&copy;Eibun Kuwabara</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot14/images/spot14_pic04.png" alt="&copy;Eibun Kuwabara"><figcaption class="caption">&copy;Eibun Kuwabara</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot14/images/spot14_pic05.png" alt="&copy;Eibun Kuwabara"><figcaption class="caption">&copy;Eibun Kuwabara</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot14/images/spot14_pic06.png" alt="&copy;Eibun Kuwabara"><figcaption class="caption">&copy;Eibun Kuwabara</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot14/images/spot14_pic07.png" alt="&copy;Eibun Kuwabara"><figcaption class="caption">&copy;Eibun Kuwabara</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">데이터</p>
+							<h3 class="c-title_sM">간고지</h3>
+							<p class="area">나라</p>
+							<table class="p-table">
+								<tr>
+									<th>접속</th>
+									<td>긴테쓰 &lsquo;<strong>긴테쓰나라 역(A28)</strong>&apos;에서 도보 약 15분</td>
+								</tr>
+								<tr>
+									<th>주소</th>
+									<td>나라 현 나라 시 추인초 11</td>
+								</tr>
+								<tr>
+									<th>WEB</th>
+									<td class="p-linkWrap"><a href="https://gangoji-tera.or.jp/en/" target="_blank" class="link">http://www.gangoji.or.jp/</a></td>
+								</tr>
+							<!--<tr>
+									<th>KINTETSU RAIL PASS 혜택</th>
+									<td>
+										<ul class="p-listWrap -dot">
+											<li>배관료 어른 500엔&rarr;400엔</li>
+											<li>특별전 어른 600엔&rarr;540엔</li>
+										</ul>
+									</td>
+								</tr>-->
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_spot_fom_nara.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/">홈</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/">관광 스폿</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/">나라</a></li>
+				<li>간고지</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-ko.html'); ?>
+</body>
+</html>

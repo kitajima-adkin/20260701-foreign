@@ -1,0 +1,18 @@
+@charset "UTF-8";
+
+body.menu{
+  display: flex;
+  flex-flow: column;
+  flex-direction: column;
+  min-height: 100vh;
+}
+footer{flex: 1;}
+
+@media only screen and (min-width: 1024px) {
+  /* 1024px以上*/
+	body.menu .to_foreignpage {
+		display: flex;
+		margin: 100px auto;
+	}
+	body.menu .to_foreignpage p {margin-right: 20px;}
+}

@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>路线，票价搜索 | 铁道之旅 | 近铁电车</title>
+	<meta name="description" content="On this page you can search for Kintetsu train routes/fares. By entering the names of the departure station and arrival station, and time & date, you can find out the travel time, train route, fare and Limited Express charge. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Route,Fare,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<script src="<?php echo $pathStr; ?>foreign/assets/common/js/jquery.min.js"></script>
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/about/rsps/css/english/modal.css" media="all">
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/about/rsps/css/english/spmodal.css" media="all">
+	<link rel="stylesheet" href="//code.jquery.com/ui/1.10.4/themes/smoothness/jquery-ui.css">
+	<style>
+		@media screen and (max-width: 680px){
+			table.table input, table.table select {
+				padding: 20px;
+			}
+		}
+	</style>
+	<script src="//code.jquery.com/ui/1.9.2/jquery-ui.js"></script>
+	<script>
+		 $(function() {
+			$(window).load(function(){
+				var date    = new Date();
+				var now_day = date.getDate();
+				var now_hour;
+				var now_min;
+				if (date.getHours() < 10)  { now_hour = "0" + date.getHours(); }
+				else{                        now_hour = date.getHours();       }
+				if (date.getMinutes() < 10){ now_min  = "0" + date.getMinutes(); }
+				else{                        now_min  = date.getMinutes(); }
+				$('#d').empty();
+				$('#d').append($('<option>').val('-').html('日'));
+				for (i=1; i<=31;i++) {
+					if (i < 10){ i="0" + i;}
+					if (i == now_day){ $('#d').append($('<option selected>').val(i).html(i+'日'));}
+					else             { $('#d').append($('<option>'         ).val(i).html(i+'日'));}
+				}
+				var mNames = ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'];
+				var mmonth = mNames[date.getMonth()];
+				var mmonth2 ;
+				var month   ;
+				var month2  ;
+				if ((date.getMonth()+1) == 12)         { mmonth2 = mNames['0'];               }
+				else                                   { mmonth2 = mNames[date.getMonth()+1]; }
+				if (date.getMonth() < 9){
+					month = "0" + (date.getMonth()+1);
+					if ((date.getMonth()+2) < 10)      { month2  = "0" + (date.getMonth()+2); }
+					else{
+						if ((date.getMonth()+2) == 13) { month2  = '01';                      }
+						else                           { month2  = (date.getMonth() + 2);     }
+					}
+				}else {
+					month = (date.getMonth() + 1);
+					if ((date.getMonth() + 2) == 13)   { month2  = '01';                      }
+					else                               { month2  = (date.getMonth() + 2);     }
+				}
+				var fullyear = "";
+				var fullyear2= "";
+				var year = date.getFullYear() + '年' + mmonth;
+				var year2    = "";
+				var year3    = "";
+				var year4    = "";
+				if (month2 == '01'){
+					fullyear = date.getFullYear() + 1;
+					year2 = fullyear + '年' + mmonth2;
+				}else{
+					year2 = date.getFullYear() + '年' + mmonth2;
+				}
+					year3 += date.getFullYear();
+					year3 += month;
+				if (month2 == '01') {
+					fullyear2 = date.getFullYear() + 1;
+					year4 += fullyear2;
+					year4 += month2;
+				}else{
+					year4 += date.getFullYear();
+					year4 += month2;
+				}
+				$('#No'  ).empty();
+				$('#No'  ).append($('<option>').val('-').html('年/月'));
+				$('#No'  ).append($('<option selected>').val(year3).html(year));
+				$('#No'  ).append($('<option>').val(year4).html(year2));
+				$('#hour').empty();
+				$('#hour').append($('<option>').val('-').html('点'));
+				for (i=0; i<=23;i++) {		// プルダウン作成
+					if (i < 10){i="0" + i; }
+					if (i == now_hour) { $('#hour').append($('<option selected>' ).val(i).html(i)); }
+					else               { $('#hour').append($('<option>'          ).val(i).html(i)); }
+				}
+				$('#min').empty();
+				$('#min').append($('<option>').val('-').html('分'));
+				for (i=0; i<=59;i++) {		// プルダウン作成
+					if (i < 10){ i="0" + i; }
+					if (i == now_min) { $('#min'  ).append($('<option selected>' ).val(i).html(i)); }
+					else              { $('#min'  ).append($('<option>'          ).val(i).html(i)); }
+				}
+			});
+			$("#ekimei").autocomplete({
+				source: function(req, resp){
+					$.ajax({
+						url      : "ekimei.php",
+						type     : "POST",
+						cache    : false,
+						dataType : "json",
+						data     : {param1: req.term},
+						success  : function(o){resp(o);},
+						error    : function(xhr, ts, err){resp(['']);}
+					});
+					response(filteredArray);
+				}
+			}).autocomplete('option', 'minLength', 1);
+			$("#gesha").autocomplete({
+				source : function(req, resp){
+					$.ajax({
+						url      : "ekimei.php",
+						type     : "POST",
+						cache    : false,
+						dataType : "json",
+						data     : {param1: req.term},
+						success  : function(o){resp(o);},
+						error    : function(xhr, ts, err){resp(['']);}
+					});
+					response(filteredArray);
+				}
+			}).autocomplete('option', 'minLength', 1);
+			$('#online').on('change', function () {// 乗車駅路線記号セレクトボックスチェンジ
+				var online = $('#online').val();
+				if (online == '-'){
+					$('#onNo').empty();
+					$('#onNo').append($('<option>').val('-').html('No.'));
+				}else{
+					$.ajax({
+						url  : "rosen.php",
+						type : "POST",
+						data : {
+							"flg"  : "1",
+							"line" : online
+						},dataType : 'json'
+					}).done(function(data) {
+						if(data.status_code == 200){
+							if(data.results.length > 0){
+								$('#onNo').empty();
+								$('#onNo').append($('<option>').val('-').html('No.'));
+								for (i=0; i<data.results.length;i++) {	// プルダウン作成
+									$('#onNo').append($('<option>').val(data.results[i]).html(data.results[i]));
+								}
+							}
+						}
+					}).fail(function(data) {console.log(data);});
+				}
+			});
+			$('#offline').on('change', function () {	// 下車駅路線記号セレクトボックスチェンジ
+				var offline = $('#offline').val();
+				if (offline == '-'){
+					$('#offNo').empty();
+					$('#offNo').append($('<option>').val('-').html('No.'));
+				}else{
+					$.ajax({
+						url  : "rosen.php",
+						type : "POST",
+						data : {
+							"flg"  : "1",
+							"line" : offline
+						},dataType : 'json'
+					}).done(function(data) {
+						if(data.status_code == 200){
+							if(data.results.length > 0){
+								$('#offNo').empty();
+								$('#offNo').append($('<option>').val('-').html('No.'));
+								for (i=0; i<data.results.length;i++) {	// プルダウン作成
+									$('#offNo').append($('<option>').val(data.results[i]).html(data.results[i]));
+								}
+							}
+						}
+					}).fail(function(data) {console.log(data); });
+				}
+			});
+			$('#onNo').on('change', function () {	// 乗車駅路線番号セレクトボックスチェンジ
+				var onNo = $('#onNo').val();
+				var online = $('#online').val();
+				$.ajax({
+					url  : "rosen.php",
+					type : "POST",
+					data : {
+						"flg"  : "2",
+						"No"   : onNo,
+						"line" : online
+					},dataType : 'json'
+				}).done(function(data) {
+					if(data.status_code == 200){
+						$('#ekimei').val(data.ekimei);
+					}
+				}).fail(function(data) {console.log(data); });
+			});
+			$('#offNo').on('change', function () {	// 下車駅路線番号セレクトボックスチェンジ
+				var offNo   = $('#offNo'   ).val();
+				var offline = $('#offline' ).val();
+				$.ajax({
+					url  : "rosen.php",
+					type : "POST",
+					data : {
+						"flg"  : "2",
+						"No"   : offNo,
+						"line" : offline
+					},dataType : 'json'
+				}).done(function(data) {
+					if(data.status_code == 200){
+						$('#gesha').val(data.ekimei);
+					}
+				}).fail(function(data) {console.log(data);});
+			});
+			$('#useline').on('change', function () {	// よく使う駅セレクトボックスチェンジ
+				var useline = $('#useline').val();
+				$.ajax({
+					url  : "rosen.php",
+					type : "POST",
+					data : {
+						"flg"  : "3",
+						"line" : useline
+					},dataType : 'json'
+				}).done(function(data) {
+					if(data.status_code == 200){
+						$('#ekimei').val(data.ekimei);
+						$('#gesha' ).val(data.gesha);
+					}
+				}).fail(function(data) {console.log(data);});
+			});
+			$("#btnSerch").click(function(){	// 次へボタン押下
+				if(kensaku()){	// 日付チェック		// 駅名エンコード
+					var ekimei = $('#ekimei').val();
+					var gesha  = $('#gesha').val();
+					$('#sf').val(ekimei);
+					$('#st').val(gesha );
+					var date = $('#No'  ).val() + $('#d').val();
+					var time = $('#hour').val() + $('#min').val();
+					$('#date').val(date);
+					$('#time').val(time);
+					$("input").each(function() {		// input項目チェック
+						var check_id = this.id;
+							check_id = '#' + check_id;
+						var str = $(check_id).val();
+						if (str.match(/[&<>"\']/)){ exit; }		// XSSチェック
+					});
+					$("select").each(function() {
+						var check_id2 = this.id;
+							check_id2 = '#' + check_id2;
+						var str2 = $(check_id2).val();
+						if (str2.match(/[&<>"\']/)){ exit; }		// XSSチェック
+					});
+					$('#myFORM').submit();
+				}else{
+					year  = new String( $('#No').val().substring(0,4) );
+					month = new String( $('#No').val().substring(4,6) );
+					day   = new String( $('#d').val() );
+					var mNames = ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'];
+					var mmonth = mNames[Number(month)];
+					alert("所指定的日期（"+year+'年'+mmonth+'月'+day+"日）不存在。");
+				}
+			});
+		 	function kensaku() {
+				var day  = $('#d' ).val();
+				var year = $('#No').val();
+				if(day_chk(day, year) == false) { return false; }
+				return true;
+			}
+			function day_chk(day, year_org){
+				List = new Array(31,28,31,30,31,30,31,31,30,31,30,31);
+				var day,month,year;
+					day   = day;
+					day   = day * 10;
+					day   = day / 10;
+					year  = new String( year_org.substring(0,4) );
+					month = new String( year_org.substring(4,6) );
+					month = month * 10;
+					month = month / 10;
+				if((month == 2) && ((year % 4 == 0) && ((year % 100 != 0) || (year % 400 == 0)))) {
+					List[1]++;
+				}
+				if( day > List[month -1] || day == 0) { return false; }
+				else                                  { return true;  }
+			}
+			$("#btnChange").click(function(){// 駅名入れ替え
+				var ekimei = $('#ekimei').val();
+				var gesha  = $('#gesha' ).val();
+				$('#ekimei'  ).val(gesha);
+				$('#gesha'   ).val(ekimei);
+			});
+			$("#btnClear").click(function(){// 入力内容クリア
+				$('#ekimei'  ).val('');
+				$('#gesha'   ).val('');
+				$('#online'  ).val('-');
+				$('#offline' ).val('-');
+				$('#onNo'    ).empty();
+				$('#onNo'    ).append($('<option>').val('-').html('No.'));
+				$('#offNo'   ).empty();
+				$('#offNo'   ).append($('<option>').val('-').html('No.'));
+				$('#useline' ).val('-');
+			});
+		 });
+		 $(window).load(function() {
+			if ( navigator.userAgent.indexOf('iPhone') > 0 || navigator.userAgent.indexOf('iPod') > 0 || (navigator.userAgent.indexOf('Android') > 0 && navigator.userAgent.indexOf('Mobile') > 0) ) {
+				$("#myFORM"     ).attr("action", "https://eki.kintetsu.co.jp/chinese-kan/sp/N2");
+				$("#lnk_rosenzu").attr("href",   "https://eki.kintetsu.co.jp/chinese-kan/sp/N1");
+			}
+		 });
+	</script>
+	<script>
+		$(function () {
+			var urlParam = location.search.substring(1);
+			if(urlParam) {
+				var param = urlParam.split('&');
+				for (i = 0; i < param.length; i++) {
+					var paramItem = param[i].split('=');
+					if(paramItem[0]=="st"){
+						var onNo   = paramItem[1].slice( 1, 3 );
+						var online = paramItem[1].slice( 0, 1 ).replace(/[A-Z]/g, function(s) {return String.fromCharCode(s.charCodeAt(0) + 65248)});
+						$("#online").val(online);
+						$.ajax({
+							url  : "rosen.php",
+							type : "POST",
+							data : {
+								"flg"  : "1",
+								"line" : online
+							},dataType : 'json'
+						}).done(function(data) {
+							if(data.status_code == 200){
+								if(data.results.length > 0){
+									$('#onNo').empty();
+									$('#onNo').append($('<option>').val('-').html('No.'));
+									for (i=0; i<data.results.length;i++) {	// プルダウン作成
+										$('#onNo').append($('<option>').val(data.results[i]).html(data.results[i]));
+									}
+								}
+							}
+							$("#onNo").val(onNo);
+						}).fail(function(data) {console.log(data);});
+						$.ajax({
+							url  : "rosen.php",
+							type : "POST",
+							data : {
+								"flg"  : "2",
+								"No"   : onNo,
+								"line" : online
+							},dataType : 'json'
+						}).done(function(data) {
+							if(data.status_code == 200){
+								console.log(data.ekimei);
+								$('#ekimei').val(data.ekimei);
+							}
+						}).fail(function(data) {console.log(data); });
+					}
+				}
+			};
+		});
+	</script>
+</head>
+<body class="zh-CN typeBasic -other searchModal">
+	<!-- Google Tag Manager -->
+	<noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-PT9RQF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<script>
+		(function (w, d, s, l, i) {
+			w[l] = w[l] || [];
+			w[l].push({
+				'gtm.start': new Date().getTime(),
+				event: 'gtm.js'
+			});
+			var f = d.getElementsByTagName(s)[0],
+				j = d.createElement(s),
+				dl = l != 'dataLayer' ? '&l=' + l : '';
+			j.async = true;
+			j.src = '//www.googletagmanager.com/gtm.js?id=' + i + dl;
+			f.parentNode.insertBefore(j, f);
+		})(window, document, 'script', 'dataLayer', 'GTM-PT9RQF');
+	</script>
+	<!-- End Google Tag Manager -->
+	<div class="container">
+		<div class="contents">
+			<main>
+				<form action="https://eki.kintetsu.co.jp/chinese-kan/N2" name="myFORM" id="myFORM" method="GET" target="_blank">
+					<input type="hidden" name="date" id="date" value="">
+					<input type="hidden" name="time" id="time" value="">
+					<input type="hidden" name="sf" id="sf" value="">
+					<input type="hidden" name="st" id="st" value="">
+					<div id="wrapper" class="cf">
+						<section class="cnt innerWrap" id="cnt1">
+							<h1 class="c-title_sL"><span>路线，票价搜索</span></h1>
+							<h2 class="c-title_sM -left cf">输入搜索条件<span class="p-linkWrap"><a href="https://eki.kintetsu.co.jp/chinese-kan/N1" target="_blank" id="lnk_rosenzu" class="link -txt">从路线图中搜索</a></span></h2>
+							<table id="table1" class="table">
+								<tr>
+									<th rowspan="4">乘车，下车站</th>
+									<td colspan="3" class="first-child">
+										<p class="sub">请输入站名。只要从车站号码或经常使用的区间中选择，即可自动输入站名。</p>
+									</td>
+								</tr>
+								<tr>
+									<td class="t1">
+										<h3 class="c-title_sS -decDot -left">乘车站</h3>
+										<input type="text" id="ekimei" name="ekimei" class="txt" value=""><span class="right">车站</span>
+									</td>
+									<td class="w0"> <a class="left" href="javascript:void(0);" id="btnChange"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/chinese-kan/change.png"></a></td>
+									<td class="t1">
+										<h3 class="c-title_sS -decDot -left">下车站</h3>
+										<input type="text" id="gesha" name="gesha" class="txt" value=""><span class="right">车站</span>
+									</td>
+								</tr>
+								<tr>
+									<td colspan="2">
+										<h3 class="c-title_sS -decDot -left">乘车站号码</h3>
+										<div class="ipSelect -normal01">
+											<select name="online" id="online">
+												<option value="-">路线记号</option>
+												<option value="Ａ">Ａ</option>
+												<option value="Ｂ">Ｂ</option>
+												<option value="Ｃ">Ｃ</option>
+												<option value="Ｄ">Ｄ</option>
+												<option value="Ｅ">Ｅ</option>
+												<option value="Ｆ">Ｆ</option>
+												<option value="Ｇ">Ｇ</option>
+												<option value="Ｈ">Ｈ</option>
+												<option value="Ｉ">Ｉ</option>
+												<option value="Ｊ">Ｊ</option>
+												<option value="Ｋ">Ｋ</option>
+												<option value="Ｌ">Ｌ</option>
+												<option value="Ｍ">Ｍ</option>
+												<option value="Ｎ">Ｎ</option>
+												<option value="Ｏ">Ｏ</option>
+												<option value="Ｐ">Ｐ</option>
+												<option value="Ｙ">Ｙ</option>
+												<option value="Ｚ">Ｚ</option>
+											</select>
+										</div>
+										<div class="ipSelect -normal01">
+											<select name="onNo" id="onNo">
+												<option value="-">No.</option>
+											</select>
+										</div>
+									</td>
+									<td>
+										<h3 class="c-title_sS -decDot -left">下车站号码</h3>
+										<div class="ipSelect -normal01">
+											<select name="offline" class="hidden" id="offline">
+												<option value="-">路线记号</option>
+												<option value="Ａ">Ａ</option>
+												<option value="Ｂ">Ｂ</option>
+												<option value="Ｃ">Ｃ</option>
+												<option value="Ｄ">Ｄ</option>
+												<option value="Ｅ">Ｅ</option>
+												<option value="Ｆ">Ｆ</option>
+												<option value="Ｇ">Ｇ</option>
+												<option value="Ｈ">Ｈ</option>
+												<option value="Ｉ">Ｉ</option>
+												<option value="Ｊ">Ｊ</option>
+												<option value="Ｋ">Ｋ</option>
+												<option value="Ｌ">Ｌ</option>
+												<option value="Ｍ">Ｍ</option>
+												<option value="Ｎ">Ｎ</option>
+												<option value="Ｏ">Ｏ</option>
+												<option value="Ｐ">Ｐ</option>
+												<option value="Ｙ">Ｙ</option>
+												<option value="Ｚ">Ｚ</option>
+											</select>
+										</div>
+										<div class="ipSelect -normal01">
+											<select name="offNo" id="offNo">
+												<option value="-">No.</option>
+											</select>
+										</div>
+									</td>
+								</tr>
+								<tr>
+									<td colspan="3" class="hidden">
+										<h3 class="c-title_sS -decDot -left">指定经常使用的区间</h3>
+										<div class="ipSelect -normal01">
+											<select name="useline" id="useline">
+												<option value="-">-</option>
+												<option value="1">大阪难波 - 近铁名古屋</option>
+												<option value="8">大阪上本町 - 近铁奈良</option>
+												<option value="9">大阪上本町 - 贤岛</option>
+												<option value="4">大阪阿部野桥 - 橿原神宮前</option>
+												<option value="10">大阪阿部野桥 - 吉野</option>
+												<option value="11">京都 - 近铁奈良</option>
+												<option value="12">京都 - 吉野</option>
+												<option value="13">近铁名古屋 - 贤岛</option>
+											</select>
+										</div>
+									</td>
+								</tr>
+								<tr class="dotted hidden">
+									<th rowspan="4">乘坐日期和时间</th>
+									<td colspan="3" class="cf">
+										<div class="ravelbox">
+											<h4 class="c-title_sS -decDot -left">指定日期</h4>
+											<div class="ipSelect -normal01">
+												<select name="day" id="d">
+													<option value="-">Day</option>
+													<option value="1">1</option>
+													<option value="2">2</option>
+												</select>
+											</div>
+											<div class="ipSelect -normal01">
+												<select name="month" id="No">
+													<option value="y/m">Month/Year</option>
+													<option value="01">01/2016</option>
+												</select>
+											</div>
+										</div>
+										<div class="ravelbox hidden">
+											<h4 class="c-title_sS -decDot -left">指定时间</h4>
+											<div class="ipSelect -normal01">
+												<select name="hour" id="hour">
+													<option value="-"></option>
+													<option value="0">0</option>
+													<option value="23">23</option>
+												</select>
+											</div>:
+											<div class="ipSelect -normal01">
+												<select name="min" id="min">
+													<option value="-"></option>
+													<option value="0">0</option>
+													<option value="59">59</option>
+												</select>
+											</div>
+										</div>
+										<div class="ravelbox hidden">
+											<div class="ipRadio -normal01">
+												<input type="radio" name="sr" id="sr" value="0" checked>
+												<label type="radio" name="sr" for="sr" class="radioLabel">出发</label>
+											</div>
+											<div class="ipRadio -normal01">
+												<input type="radio" name="sr" id="sr2" value="1">
+												<label type="radio" name="sr" for="sr2" class="radioLabel">到达</label>
+											</div>
+										</div>
+									</td>
+								</tr>
+							</table>
+						</section>
+						<section class="cnt innerWrap" id="cnt2">
+							<h2 class="c-title_sM -left">条件的详细设定</h2>
+							<table id="table2" class="table">
+								<tr>
+									<th>显示条件</th>
+									<td>
+										<p class="ipRadio -normal01">
+											<input type="radio" name="rp" id="rp" value="0" checked>
+											<label type="radio" name="rp" for="rp" class="radioLabel">时间</label>
+										</p>
+									</td>
+									<td>
+										<p class="ipRadio -normal01">
+											<input type="radio" name="rp" id="rp2" value="2">
+											<label type="radio" name="rp" for="rp2" class="radioLabel">换乘次数</label>
+										</p>
+									</td>
+									<td></td>
+								</tr>
+								<tr>
+									<th>换乘等待时间</th>
+									<td>
+										<p class="ipRadio -normal01">
+											<input type="radio" name="tp" id="tp" value="1">
+											<label type="radio" name="tp" for="tp" class="radioLabel">缓慢</label>
+										</p>
+									</td>
+									<td>
+										<p class="ipRadio -normal01">
+											<input type="radio" name="tp" id="tp0" value="0" checked>
+											<label type="radio" name="tp" for="tp0" class="radioLabel">普通</label>
+										</p>
+									</td>
+									<td>
+										<p class="ipRadio -normal01">
+											<input type="radio" name="tp" id="tp2" value="2">
+											<label type="radio" name="tp" for="tp2" class="radioLabel">快速</label>
+										</p>
+									</td>
+								</tr>
+								<tr>
+									<th>是否乘坐近铁特快</th>
+									<td>
+										<p class="ipRadio -normal01">
+											<input type="radio" name="ep" id="ep" value="0">
+											<label type="radio" name="ep" for="ep" class="radioLabel">不乘坐</label>
+										</p>
+									</td>
+									<td>
+										<p class="ipRadio -normal01">
+											<input type="radio" name="ep" id="ep1" value="1" checked>
+											<label type="radio" name="ep" for="ep1" class="radioLabel">乘坐</label>
+										</p>
+									</td>
+									<td></td>
+								</tr>
+								<tr class="last-child">
+									<th>显示结果数</th>
+									<td>
+										<p class="ipRadio -normal01">
+											<input type="radio" name="pn" id="pn3" value="3" checked>
+											<label type="radio" name="pn" for="pn3" class="radioLabel">3</label>
+										</p>
+									</td>
+									<td>
+										<p class="ipRadio -normal01">
+											<input type="radio" name="pn" id="pn5" value="5">
+											<label type="radio" name="pn" for="pn5" class="radioLabel">5</label>
+										</p>
+									</td>
+									<td></td>
+								</tr>
+							</table>
+						</section>
+						<section id="buttonbox" class="">
+							<ul class="cf">
+								<li class="bottom1"><a href="javascript:void(0);" id="btnSerch"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/chinese-kan/serch.png"></a></li>
+								<li class="bottom2"><a href="javascript:void(0);" id="btnClear"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/chinese-kan/clear.png"></a></li>
+							</ul>
+						</section>
+					</div>
+				</form>
+			</main>
+		</div>
+	</div>
+</body>
+</html>

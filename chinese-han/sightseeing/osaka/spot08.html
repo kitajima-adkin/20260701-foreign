@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>海遊館 | 觀光景點 大阪 | 近鐵電車</title>
+	<meta name="description" content="參觀者不分男女老幼、而且無論是否喜歡生物，大概都會為這座水族館陶醉。館內十四個巨大的海水槽複製出太平洋的海洋環境，範圍從日本海域一直延伸到南極大陸，帶您踏上宏觀太平洋壯闊美景的旅程。體驗型展覽也很有魅力，遊客能藉此觸摸到鯊魚身體。這裡收集了約620種充滿魅力的海洋生物、總數量達到30,000多隻，海遊館恭候您的光臨。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,觀光,近鐵,近鐵電車">
+	<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW sightseeing -spot">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">大阪</p>
+								<p class="category">公園與娛樂</p>
+								<h1 class="c-title_sXL">海遊館</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/osaka/spot08/images/spot08_pic06.png" alt=""></figure>
+							<div class="c-lead">
+								<p>參觀者不分男女老幼、而且無論是否喜歡生物，大概都會為這座水族館陶醉。館內十四個巨大的海水槽複製出太平洋的海洋環境，範圍從日本海域一直延伸到南極大陸，帶您踏上宏觀太平洋壯闊美景的旅程。體驗型展覽也很有魅力，遊客能藉此觸摸到鯊魚身體。這裡收集了約620種充滿魅力的海洋生物、總數量達到30,000多隻，海遊館恭候您的光臨。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">圖片庫</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot08/images/spot08_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot08/images/spot08_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot08/images/spot08_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot08/images/spot08_pic04.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot08/images/spot08_pic05.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot08/images/spot08_pic06.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot08/images/spot08_pic07.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot08/images/spot08_pic08.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot08/images/spot08_pic09.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot08/images/spot08_pic10.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">資料</p>
+							<h3 class="c-title_sM">海遊館</h3>
+							<p class="area">大阪</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>請從大阪地鐵「<strong>大阪港站(C11)</strong>」下車，再步行約5分鐘就能抵達。</td>
+								</tr>
+								<tr>
+									<th>地址</th>
+									<td>大阪府大阪市港區海岸大街1-1-10</td>
+								</tr>
+								<tr>
+									<th>網址</th>
+									<td class="p-linkWrap"><a href="https://www.kaiyukan.com/language/chinese_traditional/" target="_blank" class="link">https://www.kaiyukan.com/language/chinese_traditional/</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_rail-pass.html'); ?>
+					</section>
+					<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_spot_fom_osaka.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/">觀光景點</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/osaka/">大阪</a></li>
+				<li>海遊館</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot-zh-tw.html'); ?>
+</body>
+
+</html>

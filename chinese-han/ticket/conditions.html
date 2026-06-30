@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>關於購票和使用條件 | 優惠票 | 近鐵電車</title>
+	<meta name="description" content="介紹KINTETSU RAIL PASS的購買和使用條件。近鐵電車的官方網站。">
+	<meta name="keywords" content="KINTETSU RAIL PASS,近鐵電車周遊券,經濟實惠車票,近鐵,近鐵電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-TW typeBasic -other">
+<!--body Start include-->
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">關於購票和使用條件<br>
+						<span class="sub">優惠票</span></h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<!--div class="p-accordionArea01 accoTitle">
+							<h3 class="accoTitle" style="text-align: center;">KINTETSU RAIL PASS 背磁式票券的銷售將於2025年3月31日結束。</h3>
+							<div class="c-textBox accoCont">
+								<p class="c-title_sS">
+									KINTETSU RAIL PASS 背磁式票券的銷售將於2025年3月31日結束。<br>
+									自2025年4月1日起，將只銷售可使用智慧手機等無票通過檢票口的數位票券。<br>
+									<br>
+									2025年3月31日前購買的背磁式票券、兌換券可繼續使用至指定的有效期限日期。</p>
+									<p class="note" style="margin-top: 10px;">*請注意使用開始日期。<br>
+										*日期為日本時間。<br>
+									※在車站窗口等兌換後的票券將無法退款。
+								</p>
+							</div>
+						</div-->
+						<div class="c-textBox">
+							<!--h2 class="c-title_sL -left">關於購票條件</h2>
+							<h3 class="l-bold c-cRed">以短期觀光為目的的外國遊客才可購買。</h3-->
+						</div>
+						<div class="c-textBox">
+							<!--h2 class="c-title_sL -left">關於使用條件</h2-->
+							<ul class="p-listWrap -dot">
+								<li>近鐵電車周遊券（Kintetsu Rail Pass）是專供訪日外國旅客使用的票券。</li>
+								<li>在網路或旅行社等購買的周遊券，不能在車站窗口辦理退票。</li>
+								<li>即使由於天災地禍、事故等各種情況造成列車誤點、或觀光設施休館等，也不受理退票。</li>
+								<li>周遊券僅限本人使用，不可轉讓給他人。</li>
+								<li>前往有效區間外時，請另外支付基本票價。</li>
+								<li>利用特急列車時，請另外購買特急券。</li>
+								<li>使用周遊券時，請務必隨身攜帶護照以便在必要時出示。</li>
+								<li>關於周遊券的處理等事宜，將依據您所乘坐的交通機關之條款和日本的法律等。</li>
+								<li>其他處理以<a href="../../../foreign/assets/ticket/eticket/pdf/pdf_rule_eticket.pdf" target="_blank">數位票券處理</a>為準則。</li>
+								<li>要使用數位票券，需要可以連接網路的智慧手機等機器。</li>
+								<li>使用數位票券相關的通訊費用由顧客承擔。</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/" class="link -txt">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/ticket/" class="link -txt">優惠票</a></li>
+				<li>關於購票和使用條件</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

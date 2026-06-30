@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>東山動植物園 | 観光スポット 名古屋 | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="東山動植物園の豊富な動物と植物の種類は大人も子供も満足できるものであります。動物園では日本最大級の約500種類の動物が観られ、植物園では約7,000種類の植物が観られます。園では年間に様々なイベントも開催され、園長とのツアー、クイズ、ゲーム、動物の餌やりなどが楽しめます。 ">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,観光,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">名古屋</p>
+								<p class="category">アミューズメント・パーク</p>
+								<h1 class="c-title_sXL">東山動植物園</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nagoya/spot05/images/spot05_pic01.png" alt="">
+							</figure>
+							<div class="c-lead">
+								<p>東山動植物園の豊富な動物と植物の種類は大人も子供も満足できるものであります。動物園では日本最大級の約500種類の動物が観られ、植物園では約7,000種類の植物が観られます。園では年間に様々なイベントも開催され、園長とのツアー、クイズ、ゲーム、動物の餌やりなどが楽しめます。 </p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot05/images/spot05_pic01.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot05/images/spot05_pic02.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot05/images/spot05_pic03.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot05/images/spot05_pic04.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot05/images/spot05_pic05.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot05/images/spot05_pic06.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot05/images/spot05_pic07.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot05/images/spot05_pic08.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot05/images/spot05_pic09.png" alt="">
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">DATA</p>
+							<h3 class="c-title_sM">東山動植物園</h3>
+							<p class="area">名古屋</p>
+							<table class="p-table">
+								<tr>
+									<th>アクセス</th>
+									<td>近鉄「<strong>近鉄名古屋(E01)</strong>」で名古屋市営地下鉄乗り換え、名古屋市営地下鉄「<strong>東山公園駅(H17)</strong>」から徒歩約3分</td>
+								</tr>
+								<tr>
+									<th>住所</th>
+									<td>愛知県名古屋市千種区東山元町3-70</td>
+								</tr>
+								<tr>
+									<th>WEB</th>
+									<td class="p-linkWrap"><a href="http://www.higashiyama.city.nagoya.jp/" target="_blank" class="link">http://www.higashiyama.city.nagoya.jp/</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/jp/jp_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / nagoya
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/jp/jp_spot_fom_nagoya.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/">観光スポット</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/nagoya/">名古屋</a></li>
+				<li>東山動植物園</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

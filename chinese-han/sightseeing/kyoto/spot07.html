@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>三千院 | 觀光景點 京都 | 近鐵電車</title>
+	<meta name="description" content="廣闊且綠意盎然的三千院位於京都市，是一處距市區車程約一小時的寧靜之地，對於想要造訪遠離城市之名勝的遊客來說，非常推薦到此處一遊。三千院最引人入勝的一點當屬苔庭，這裡的可愛石像必定讓您著迷。每當秋季來臨時，樹木彷彿像火焰般地染成紅色與黃色而特別渲染出此地的美景。遊客穿過林蔭環繞的道路，迎面而來的就是著名的往生極樂院的美麗身姿，往生極樂院內有一座給人印象深刻的阿彌陀佛的佛像。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,觀光,近鐵,近鐵電車">
+	<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW sightseeing -spot">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">京都</p>
+								<p class="category">歷史與傳統文化</p>
+								<h1 class="c-title_sXL">三千院</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/kyoto/spot07/images/spot07_pic09.png" alt=""></figure>
+							<div class="c-lead">
+								<p>廣闊且綠意盎然的三千院位於京都市，是一處距市區車程約一小時的寧靜之地，對於想要造訪遠離城市之名勝的遊客來說，非常推薦到此處一遊。三千院最引人入勝的一點當屬苔庭，這裡的可愛石像必定讓您著迷。每當秋季來臨時，樹木彷彿像火焰般地染成紅色與黃色而特別渲染出此地的美景。遊客穿過林蔭環繞的道路，迎面而來的就是著名的往生極樂院的美麗身姿，往生極樂院內有一座給人印象深刻的阿彌陀佛的佛像。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">圖片庫</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot07/images/spot07_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot07/images/spot07_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot07/images/spot07_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot07/images/spot07_pic04.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot07/images/spot07_pic05.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot07/images/spot07_pic06.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot07/images/spot07_pic07.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot07/images/spot07_pic08.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot07/images/spot07_pic09.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">資料</p>
+							<h3 class="c-title_sM">三千院</h3>
+							<p class="area">京都</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>請從近鐵「<strong>京都站(B01)</strong>」乘坐京都市營巴士至「大原」，然後步行約10分鐘就能抵達。</td>
+								</tr>
+								<tr>
+									<th>地址</th>
+									<td>京都府京都市左京區大原來迎院町540</td>
+								</tr>
+								<tr>
+									<th>網址</th>
+									<td class="p-linkWrap"><a href="http://www.sanzenin.or.jp/en/dl/tc.pdf" target="_blank" class="link">http://www.sanzenin.or.jp/en/dl/tc.pdf</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_rail-pass.html'); ?>
+					</section>
+					<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_spot_fom_kyoto.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/">觀光景點</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/kyoto/">京都</a></li>
+				<li>三千院</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot-zh-tw.html'); ?>
+</body>
+
+</html>

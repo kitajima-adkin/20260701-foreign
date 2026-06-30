@@ -1,0 +1,43 @@
+@charset "utf-8";
+
+
+
+#header .language{
+	position:absolute;
+	top:0px;
+	left:625px;
+	width:324px;
+	height:45px;
+	padding:0 0 0 1px;
+	background:transparent url(../img/bg_language01.png) no-repeat left top;
+	overflow:hidden;
+}
+	#header .language li{
+		float:left;
+		padding:0 2px 3px 1px;
+		margin:0 2px 0 0;
+	}
+	#header .language li.last{
+		margin:0;
+	}
+	#header .language li a {
+		display:block;
+		padding:0 0 2px 0;
+		width:60px;
+		height:39px;
+		background-repeat:no-repeat;
+		background-position:0 0;
+		vertical-align:bottom;
+	}
+	#header .language #lng_menu_0 { background-image:url(../img/btn_language00_off.png); }
+	#header .language #lng_menu_1 { background-image:url(../img/btn_language01_off.png); }
+	#header .language #lng_menu_2 { background-image:url(../img/btn_language02_off.png); }
+	#header .language #lng_menu_3 { background-image:url(../img/btn_language03_off.png); }
+	#header .language #lng_menu_4 { background-image:url(../img/btn_language04_off.png); }
+	#header .language #lng_menu_5 { background-image:url(../img/btn_language05_off.png); }
+	
+	/* setting:english */
+	#header .language #lng_menu_1 { display:none; }
+	#header .language #lng_menu_5 { margin:0; }
+	/* //setting:english */
+

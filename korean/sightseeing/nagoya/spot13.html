@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>기시멘 | 관광 명소 나고야 | 긴테쓰 전차</title>
+	<meta name="description" content="라멘에 소바, 그리고 우동. 일본은 면을 좋아하는 사람들에게 천국임이 틀림없지만, 나고야의 면요리는 역시 기시멘입니다. 굵고 납작한 우동 모양의 밀가루면은, 구수한 가다랑어 육수에 시금치나 가마보코 어묵, 튀김과 같은 전통적인 고명을 올려 제공됩니다. 따뜻하게도 차게도 즐길 수 있는, 그야말로 나고야의 소울푸드입니다.">
+	<meta name="keywords" content="오사카,나라,교토,미에,이세시마,나고야,관광,긴테쓰,긴테쓰 전차">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">나고야</p>
+								<p class="category">미식</p>
+								<h1 class="c-title_sXL">기시멘</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nagoya/spot13/images/spot13_pic01.png" alt=""></figure>
+							<div class="c-lead">
+								<p>라멘에 소바, 그리고 우동. 일본은 면을 좋아하는 사람들에게 천국임이 틀림없지만, 나고야의 면요리는 역시 기시멘입니다. 굵고 납작한 우동 모양의 밀가루면은, 구수한 가다랑어 육수에 시금치나 가마보코 어묵, 튀김과 같은 전통적인 고명을 올려 제공됩니다. 따뜻하게도 차게도 즐길 수 있는, 그야말로 나고야의 소울푸드입니다.</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">포토 갤러리</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot13/images/spot13_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot13/images/spot13_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot13/images/spot13_pic03.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_spot_fom_nagoya.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/">홈</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/">관광 스폿</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nagoya/">나고야</a></li>
+				<li>기시멘</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-ko.html'); ?>
+</body>
+</html>

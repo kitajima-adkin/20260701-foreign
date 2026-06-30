@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Foreign Passenger Support Services | Kintetsu Railway Co.,Ltd.</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">Foreign Passenger Support Services</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section>
+						<div class="innerWrap ">
+							<h2 class="c-title_sL">Kintetsu helps make your trip more comfortable.</h2>
+							<ul class="p-indListWrap">
+								<li class="elem">
+									<h3 class="c-title_sM -left">1. Communication card</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">
+													To smoothly provide information and answer questions about Kintetsu trains to foreign passengers, each Kintetsu station has communication cards written in English, (simplified and traditional) Chinese, Korean, and Thai.
+												</p>
+												<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/english/service/CommunicationCard.pdf" class="link -btn -gray">Click here to open the PDF file.</a></p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/img_01.png" alt="Communication card">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">2. Station Concierge service</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">
+													Each of the following stations has a Station Concierge near the ticket gates who can speak foreign languages (mainly Chinese).<br>
+													Please do not hesitate to ask the Station Concierge if you need help. 
+</p>
+												<p class="c-text">
+													■Stations with a Station Concierge:<br />
+													Osaka-Namba, Kintetsu-Nara, Kyoto and Kintetsu-Nagoya Stations<br />
+													■Services provided by the Station Concierge: Showing how to buy tickets, providing information on sightseeing spots along the KINTETSU Line, etc.<br />
+													■Service hours: Vary according to the station, and whether a weekday or weekend/national holiday.<br>
+													* Please note that stations with a Station Concierge are subject to change depending on the season and other factors.
+												</p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/concierge.jpg" alt="Station Concierge service">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">3. Station Numbering service</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">Distinctive codes are assigned to all Kintetsu stations to make destinations more easily recognizable. Stations are clearly indicated by codes, each of which consists of a letter and a number and the line's color.</p>
+												<p class="c-text">Codes are shown on platform station signs, guide signs for stations where trains stop, and other guide signs.</p>
+												<p class="p-linkWrap -sizeVariable"><a href="https://www.kintetsu.co.jp/foreign/english/about/station/route_map/index.html" target="_blank" class="link -btn -gray">Click here to open the route map.</a></p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/english/img_03_en.png" alt="Ticket Gate">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">4. Translation service using a tablet, etc.</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">Voice recognition translation service is available at stations using a WiFi-connected tablet and a translation app. <br />
+												</p>
+												<p class="c-text">■Stations with a translation service : <br>Osaka-Namba, Kintetsu-Nippombashi, Osaka-Uehommachi, Kintetsu-Nara,<br>Kyoto, Osaka-Abenobashi, Kintetsu-Nagoya, Toba and Kashikojima Stations</p>
+												<p class="c-text">Furthermore, at stations where an NTT public telephone is located, information is provided using an operator-assisted telephone interpretation service. Available languages are English, Chinese, Korean, and Thai.</p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/tablet.jpg" alt="Translation service">
+											</figure>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li>Foreign Passenger Support Services</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Okonomiyaki, Takoyaki, Kushikatsu | Sightseeing Spots OSAKA | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="No trip to Osaka is complete without trying out the staples of the city's street food culture. Enjoy okonomiyaki, a savory pancake with fillings and toppings &quot;as you like it.&quot; Treat yourself to takoyaki, bite-sized battered balls filled with succulent chunks of octopus. And don&#39;t forget kushikatsu, bite-sized chunks of meat and vegetables deep-fried to a golden brown.">
+	<meta name="keywords" content="Osaka,Nara,Kyoto,Mie,Ise-Shima,Nagoya,Sightseeing,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">OSAKA</p>
+								<p class="category">Fine Dining</p>
+								<h1 class="c-title_sXL">Okonomiyaki, Takoyaki, Kushikatsu</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic01.png" alt="&copy;Osaka Convention & Tourism Bureau">
+								<figcaption class="caption ">
+									<p>&copy;Osaka Convention & Tourism Bureau</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>No trip to Osaka is complete without trying out the staples of the city's street food culture. Enjoy okonomiyaki, a savory pancake with fillings and toppings "as you like it." Treat yourself to takoyaki, bite-sized battered balls filled with succulent chunks of octopus. And don't forget kushikatsu, bite-sized chunks of meat and vegetables deep-fried to a golden brown.</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic01.png" alt="&copy;Osaka Convention & Tourism Bureau">
+											<figcaption class="caption">&copy;Osaka Convention & Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic02.png" alt="&copy;Osaka Convention & Tourism Bureau">
+											<figcaption class="caption">&copy;Osaka Convention & Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic03.png" alt="&copy;Osaka Convention & Tourism Bureau">
+											<figcaption class="caption">&copy;Osaka Convention & Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic04.png" alt="&copy;Osaka Convention & Tourism Bureau">
+											<figcaption class="caption">&copy;Osaka Convention & Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic05.png" alt="&copy;Osaka Convention & Tourism Bureau">
+											<figcaption class="caption">&copy;Osaka Convention & Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic06.png" alt="&copy;Osaka Convention & Tourism Bureau">
+											<figcaption class="caption">&copy;Osaka Convention & Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic07.png" alt="&copy;Osaka Convention & Tourism Bureau">
+											<figcaption class="caption">&copy;Osaka Convention & Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic08.png" alt="&copy;Osaka Convention & Tourism Bureau">
+											<figcaption class="caption">&copy;Osaka Convention & Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic09.png" alt="&copy;Osaka Convention & Tourism Bureau">
+											<figcaption class="caption">&copy;Osaka Convention & Tourism Bureau</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/en/en_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / osaka
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/en/en_spot_fom_osaka.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/">Sightseeing Spots</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/osaka/">OSAKA</a></li>
+				<li>Okonomiyaki, Takoyaki, Kushikatsu</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

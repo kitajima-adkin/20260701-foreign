@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>
+주요 역의 코인 로커 사이즈·개수 | 긴테쓰 전차
+</title>
+	<meta name="description" content="주요 역의 코인 로커 사이즈·개수">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko typeBasic -other coinlocker">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">
+						주요 역의 코인 로커 사이즈·개수
+					</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-listWrap -dot">
+							<li>
+								2026년 5월 22일 현재의 정보입니다.
+							</li>
+						</ul>
+						<ul class="l-gridWrap -col02 p-linkWrap">
+							<li class="elem"><a href="#coinlocke01" class="link -btn -line">사이즈와 이용요금 기준</a></li>
+							<li class="elem"><a href="#coinlocke02" class="link -btn -line">코인 로커 설치 개수</a></li>
+						</ul>
+					</section>
+					<section id="coinlocke01">
+						<h3 class=" c-title_sM -bgBlue -left">
+							코인 로커 사이즈와 이용요금 기준
+						</h3>
+						<p class="c-text">
+							코인 로커 사이즈에 따라 요금이 변동합니다.
+						</p>
+						<ul class="p-listWrap -asterisk">
+							<li>
+							<!--( ) 안은 ‘스마트 로커’ 이용요금입니다.-->
+								( ) 안은 ‘스마트 로커’ 요금입니다.
+							</li>
+						</ul>
+						<div class="tableWrap tblScroll01">
+							<table class="tableColumn01 indication">
+								<thead>
+									<tr>
+										<th style="width : 16.5%" class="wSize-S">분류</th>
+										<th style="width : 16.5%">특대</th>
+										<th style="width : 16.5%">대</th>
+										<th style="width : 16.5%">대</th>
+										<th style="width : 16.5%">소</th>
+										<th style="width : 16.5%">
+											냉장<br>
+											<span style="font-weight:normal;font-size : 90%">
+											※ 스마트 로커만
+											</span>
+										</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<th class="middle">사이즈<br>(mm)</th>
+										<td class="size" style="text-align : center;">
+											<p class="size01" style="display : inline-block;text-align : left">
+											<span class="blue">●</span>높이<br>
+											1,020~1,135<br>
+											<span class="green">●</span>폭<br>
+											246~360<br>
+											<span class="red">●</span>안길이<br>
+											575~645<br>
+											</p>
+											<div class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/coinlocker/images/img_index01.png" alt=""></p>
+										</td>
+										<td class="size" style="text-align : center;">
+											<p class="size01" style="display : inline-block;text-align : left">
+											<span class="blue">●</span>높이<br>
+											640~868<br>
+											<span class="green">●</span>폭<br>
+											330~360<br>
+											<span class="red">●</span>안길이<br>
+											425~645<br>
+											</p>
+											<div class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/coinlocker/images/img_index02.png" alt=""></p>
+										</td>
+										<td class="size" style="text-align : center;">
+											<p class="size01" style="display : inline-block;text-align : left">
+											<span class="blue">●</span>높이<br>
+											405~567<br>
+											<span class="green">●</span>폭<br>
+											246~360<br>
+											<span class="red">●</span>안길이<br>
+											425~645<br>
+											</p>
+											<div class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/coinlocker/images/img_index03.png" alt=""></p>
+										</td>
+										<td class="size" style="text-align : center;">
+											<p class="size01" style="display : inline-block;text-align : left">
+											<span class="blue">●</span>높이<br>
+											260~326<br>
+											<span class="green">●</span>폭<br>
+											335~360<br>
+											<span class="red">●</span>안길이<br>
+											425~645<br>
+											</p>
+											<div class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/coinlocker/images/img_index04.png" alt=""></div>
+										</td>
+										<td class="size" style="text-align : center;">
+											<p class="size01" style="display : inline-block;text-align : left">
+											<span class="blue">●</span>높이<br>
+											273<br>
+											<span class="green">●</span>폭<br>
+											540<br>
+											<span class="red">●</span>안길이<br>
+											470<br>
+											</p>
+											<div class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/coinlocker/images/img_index04.png" alt=""></div>
+										</td>
+									</tr>
+									<tr class="price">
+										<th class="middle">요금</th>
+										<td class="center middle">800〜1,000엔</td>
+										<td class="center middle">600〜900엔<br>(2,800엔)</td>
+										<td class="center middle">400〜700엔<br>(2,300엔)</td>
+										<td class="center middle">400〜600엔<br>(1,900엔)</td>
+										<td class="center middle">
+											400엔<br>단, 2시간마다 요금이 추가됩니다. <br>(최대 요금: 1,200엔)
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<section>
+							<header>
+								<h4>
+									스마트 로커란
+								</h4>
+							</header>
+							<div>
+								<p>
+인터넷 통신을 활용한 현금 없이 이용할 수 있는 로커. 수하물 보관뿐만 아니라 배송 서비스 등 다양한 용도로 활용 가능한 로커입니다.<br>
+14시까지 짐을 맡기고, 오사카 시내에 있는 약 160개 호텔 중에서 터치패널로 선택한 후 교통 IC 카드로 결제하시면 당일 저녁까지 지정 호텔까지 배송해 드리는 캐시리스 서비스입니다. (냉장 로커은 호텔 배송 서비스 이용 불가)
+								</p>
+							</div>
+						</section>
+					</section>
+					<section id="coinlocke02">
+						<h3 class="c-title_sM -bgBlue -left">
+							주요 역의 코인 로커 설치 개수
+						</h3>
+						<ul class="p-listWrap -dot c-text">
+							<li>
+								아래 이외의 역에 대해서는 <a href="<?php echo $pathStr; ?>foreign/korean/about/ekikensaku/">각 역의 역정보 페이지</a>에서 코인 로커 유무를 확인할 수 있습니다.
+							</li>
+							<li>
+								코인 로커 이용 상황에 따라서는 이용할 수 없을 경우가 있습니다.
+							</li>
+							<li>
+							<!--이용하실 때는 동전이 필요합니다. 동전교환기가 설치되어 있지 않은 경우가 있습니다.-->
+								스마트 로커를 제외한 코인 로커를 이용하실 때는 동전이 필요합니다만 동전교환기가 설치되어 있지 않은 경우가 있습니다.
+							</li>
+						</ul>
+						<ul class="p-listWrap -asterisk">
+							<li>( ) 안은 스마트 로커의 갯수입니다.</li>
+							<li>냉장은 스마트 로커에서만 가능합니다.</li>
+						</ul>
+						<div class="tableWrap tblScroll01">
+							<table class="tableColumn01 number p-linkWrap">
+								<tbody>
+									<tr>
+							<th>역명</th>
+							<th>역 번호</th>
+							<th>역명</th>
+							<th>역 번호</th>
+						</tr>
+						<tr>
+							<td><a href="#a01" class="link -txt -ancer -goAncer">오사카난바</a></td>
+							<td><span class="tag c22">A01</span></td>
+							<td><a href="#a02" class="link -txt -ancer -goAncer">긴테쓰닛폰바시</a></td>
+							<td><span class="tag c22">A02</span></td>
+						</tr>
+						<tr>
+							<td><a href="#a03" class="link -txt -ancer -goAncer">오사카우에혼마치</a></td>
+							<td><span class="tag c22">A03</span><span class="tag d43">D03</span></td>
+							<td><a href="#a04" class="link -txt -ancer -goAncer">쓰루하시</a></td>
+							<td><span class="tag c22">A04</span><span class="tag d43">D04</span></td>
+						</tr>
+						<tr>
+							<td><a href="#a06" class="link -txt -ancer -goAncer">후세</a></td>
+							<td><span class="tag c22">A06</span><span class="tag d43">D06</span></td>
+							<td><a href="#a12" class="link -txt -ancer -goAncer">히가시하나조노</a></td>
+							<td><span class="tag c22">A12</span></td>
+						</tr>
+						<tr>
+							<td><a href="#a17" class="link -txt -ancer -goAncer">이코마</a></td>
+							<td><span class="tag c22">A17</span><span class="tag fc3">C27</span><br class="tag spOnly"><span class="tag c22 num03">G17</span></td>
+							<td><a href="#a20" class="link -txt -ancer -goAncer">가쿠엔마에</a></td>
+							<td><span class="tag c22">A20</span></td>
+						</tr>
+						<tr>
+							<td><a href="#a26" class="link -txt -ancer -goAncer">야마토사이다이지</a></td>
+							<td><span class="tag c22">A26</span><span class="tag e7a">B26</span></td>
+							<td><a href="#a28" class="link -txt -ancer -goAncer">긴테쓰나라</a></td>
+							<td><span class="tag c22">A28</span></td>
+						</tr>
+						<tr>
+							<td><a href="#b01" class="link -txt -ancer -goAncer">교토</a></td>
+							<td><span class="tag e7a">B01</span></td>
+							<td><a href="#b07" class="link -txt -ancer -goAncer">긴테쓰탄바바시</a></td>
+							<td><span class="tag e7a">B07</span></td>
+						</tr>
+						<tr>
+							<td><a href="#b24" class="link -txt -ancer -goAncer">다카노하라</a></td>
+							<td><span class="tag e7a">B24</span></td>
+							<td><a href="#b28" class="link -txt -ancer -goAncer">니시노쿄</a></td>
+							<td><span class="tag e7a">B28</span></td>
+						</tr>
+						<tr>
+							<td><a href="#b39" class="link -txt -ancer -goAncer">야마토야기</a></td>
+							<td><span class="tag e7a">B39</span><span class="tag d43">D39</span></td>
+							<td><a href="#b42" class="link -txt -ancer -goAncer">가시하라진구마에</a></td>
+							<td><span class="tag e7a">B42</span><span class="tag f00">F42</span></td>
+						</tr>
+						<tr>
+							<td><a href="#d25" class="link -txt -ancer -goAncer">야마토타카다</a></td>
+							<td><span class="tag d43">D25</span></td>
+							<td><a href="#d45" class="link -txt -ancer -goAncer">하이바라</a></td>
+							<td><span class="tag d43">D45</span></td>
+						</tr>
+						<tr>
+							<td><a href="#d48" class="link -txt -ancer -goAncer">아카메구치</a></td>
+							<td><span class="tag d43">D48</span></td>
+							<td><a href="#d49" class="link -txt -ancer -goAncer">나바리</a></td>
+							<td><span class="tag d43">D49</span></td>
+						</tr>
+						<tr>
+							<td><a href="#d50" class="link -txt -ancer -goAncer">기쿄가오카</a></td>
+							<td><span class="tag d43">D50</span></td>
+<!--
+							<td><a href="#d57" class="link -txt -ancer -goAncer">사카키바라온센구치</a></td>
+							<td><span class="tag d43">D57</span></td>
+-->
+							<td><a href="#e01" class="link -txt -ancer -goAncer">긴테쓰나고야</a></td>
+							<td><span class="tag b3d">E01</span></td>
+						</tr>
+						<tr>
+							<td><a href="#e13" class="link -txt -ancer -goAncer">구와나</a></td>
+							<td><span class="tag b3d">E13</span></td>
+							<td><a href="#e21" class="link -txt -ancer -goAncer">긴테쓰욧카이치</a></td>
+							<td><span class="tag b3d">E21</span><span class="tag b3d">K21</span></td>
+						</tr>
+						<tr>
+							<td><a href="#e31" class="link -txt -ancer -goAncer">시로코</a></td>
+							<td><span class="tag b3d">E31</span></td>
+							<td><a href="#e39" class="link -txt -ancer -goAncer">쓰</a></td>
+							<td><span class="tag b3d">E39</span></td>
+						</tr>
+						<tr>
+							<td><a href="#e42" class="link -txt -ancer -goAncer">히사이</a></td>
+							<td><span class="tag b3d">E42</span></td>
+							<td><a href="#f01" class="link -txt -ancer -goAncer">오사카아베노바시</a></td>
+							<td><span class="tag f00">F01</span></td>
+						</tr>
+						<tr>
+							<td><a href="#f16" class="link -txt -ancer -goAncer">후루이치</a></td>
+							<td><span class="tag f00">F16</span><span class="tag f00">O16</span></td>
+							<td><a href="#f23" class="link -txt -ancer -goAncer">샤쿠도</a></td>
+							<td><span class="tag f00">F23</span><span class="tag f00">P23</span></td>
+						</tr>
+						<tr>
+							<td><a href="#f24" class="link -txt -ancer -goAncer">다카다시</a></td>
+							<td><span class="tag f00">F24</span></td>
+							<td><a href="#f44" class="link -txt -ancer -goAncer">아스카</a></td>
+							<td><span class="tag f00">F44</span></td>
+						</tr>
+						<tr>
+							<td><a href="#f52" class="link -txt -ancer -goAncer">시모이치구치</a></td>
+							<td><span class="tag f00">F52</span></td>
+							<td><a href="#f57" class="link -txt -ancer -goAncer">요시노</a></td>
+							<td><span class="tag f00">F57</span></td>
+						</tr>
+						<tr>
+							<td><a href="#m64" class="link -txt -ancer -goAncer">마쓰사카</a></td>
+							<td><span class="tag b1b">M64</span></td>
+							<td><a href="#m73" class="link -txt -ancer -goAncer">이세시</a></td>
+							<td><span class="tag b1b">M73</span></td>
+						</tr>
+						<tr>
+							<td><a href="#m74" class="link -txt -ancer -goAncer">우지야마다</a></td>
+							<td><span class="tag b1b">M74</span></td>
+							<td><a href="#m75" class="link -txt -ancer -goAncer">이스즈가와</a></td>
+							<td><span class="tag b1b">M75</span></td>
+						</tr>
+						<tr>
+							<td><a href="#m78" class="link -txt -ancer -goAncer">도바</a></td>
+							<td><span class="tag b1b">M78</span></td>
+							<td><a href="#m91" class="link -txt -ancer -goAncer">우가타</a></td>
+							<td><span class="tag b1b">M91</span></td>
+						</tr>
+						<tr>
+							<td><a href="#m93" class="link -txt -ancer -goAncer">가시코지마</a></td>
+							<td><span class="tag b1b">M93</span></td>
+										<td><br></td>
+										<td><br></td>
+						</tr>
+								</tbody>
+							</table>
+						</div>
+						<div class="tableWrap">
+							<ul class="stationArea">
+								<li class="station01" id="a01">
+									<h4 class="c-title_sS -left -cBlk">오사카난바<span class="tag c22">A01</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>1</td>
+											<td>118</td>
+											<td>18</td>
+											<td>82</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/namba.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a02">
+									<h4 class="c-title_sS -left -cBlk">긴테쓰닛폰바시<span class="tag c22">A02</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+											<th>냉장</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>14</td>
+											<td>51(7)</td>
+											<td>19(6)</td>
+											<td>32(4)</td>
+											<td>4</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a03">
+									<h4 class="c-title_sS -left -cBlk">오사카우에혼마치<span class="tag c22">A03</span><span class="tag d43">D03</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+											<th>냉장</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>6</td>
+											<td>24(10)</td>
+											<td>34(8)</td>
+											<td>200(10)</td>
+											<td>4</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/uehommachi.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a04">
+									<h4 class="c-title_sS -left -cBlk">쓰루하시<span class="tag c22">A04</span><span class="tag d43">D04</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>3</td>
+											<td>11</td>
+											<td>12</td>
+											<td>19</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/tsuruhashi.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a06">
+									<h4 class="c-title_sS -left -cBlk">후세<span class="tag c22">A06</span><span class="tag d43">D06</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>2</td>
+											<td>10</td>
+											<td>8</td>
+											<td>85</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a12">
+									<h4 class="c-title_sS -left -cBlk">히가시하나조노<span class="tag c22">A12</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>2</td>
+											<td>4</td>
+											<td>14</td>
+											<td>55</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a17">
+									<h4 class="c-title_sS -left -cBlk">이코마<span class="tag c22">A17</span><span class="tag fc3">C27</span><span class="tag c22">G17</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>5</td>
+											<td>7</td>
+											<td>25</td>
+											<td>48</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a20">
+									<h4 class="c-title_sS -left -cBlk">가쿠엔마에<span class="tag c22">A20</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>1</td>
+											<td>10</td>
+											<td>5</td>
+											<td>54</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a26">
+									<h4 class="c-title_sS -left -cBlk">야마토사이다이지<span class="tag c22">A26</span><span class="tag e7a">B26</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>1</td>
+											<td>14</td>
+											<td>18</td>
+											<td>49</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/yamato_saidaiji.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="a28">
+									<h4 class="c-title_sS -left -cBlk">긴테쓰나라<span class="tag c22">A28</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>65</td>
+											<td>254</td>
+											<td>107</td>
+											<td>163</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/nara.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="b01">
+									<h4 class="c-title_sS -left -cBlk">교토<span class="tag e7a">B01</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>10</td>
+											<td>12</td>
+											<td>23</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/kyoto.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="b07">
+									<h4 class="c-title_sS -left -cBlk">긴테쓰탄바바시<span class="tag e7a">B07</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>0</td>
+											<td>3</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="b24">
+									<h4 class="c-title_sS -left -cBlk">다카노하라<span class="tag e7a">B24</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>0</td>
+											<td>3</td>
+											<td>24</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="b28">
+									<h4 class="c-title_sS -left -cBlk">니시노쿄<span class="tag e7a">B28</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>4</td>
+											<td>4</td>
+											<td>20</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="b39">
+									<h4 class="c-title_sS -left -cBlk">야마토야기<span class="tag e7a">B39</span><span class="tag d43">D39</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>4</td>
+											<td>15</td>
+											<td>34</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/yamato_yagi.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="b42">
+									<h4 class="c-title_sS -left -cBlk">가시하라진구마에<span class="tag e7a">B42</span><span class="tag f00">F42</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>1</td>
+											<td>10</td>
+											<td>19</td>
+											<td>80</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/kashiharajingumae.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="d25">
+									<h4 class="c-title_sS -left -cBlk">야마토타카다<span class="tag d43">D25</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>1</td>
+											<td>0</td>
+											<td>7</td>
+											<td>21</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="d45">
+									<h4 class="c-title_sS -left -cBlk">하이바라<span class="tag d43">D45</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>1</td>
+											<td>2</td>
+											<td>5</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="d48">
+									<h4 class="c-title_sS -left -cBlk">아카메구치<span class="tag d43">D48</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>2</td>
+											<td>3</td>
+											<td>10</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="d49">
+									<h4 class="c-title_sS -left -cBlk">나바리<span class="tag d43">D49</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>1</td>
+											<td>2</td>
+											<td>7</td>
+											<td>16</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="d50">
+									<h4 class="c-title_sS -left -cBlk">기쿄가오카<span class="tag d43">D50</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>0</td>
+											<td>3</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+<!--
+								<li class="station01" id="d57">
+									<h4 class="c-title_sS -left -cBlk">사카키바라온센구치<span class="tag d43">D57</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>0</td>
+											<td>3</td>
+											<td>20</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+-->
+								<li class="station01" id="e01">
+									<h4 class="c-title_sS -left -cBlk">긴테쓰나고야<span class="tag b3d">E01</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>49</td>
+											<td>27</td>
+											<td>77</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/nagoya.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="e13">
+									<h4 class="c-title_sS -left -cBlk">구와나<span class="tag b3d">E13</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>2</td>
+											<td>11</td>
+											<td>27</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="e21">
+									<h4 class="c-title_sS -left -cBlk">긴테쓰욧카이치<span class="tag b3d">E21</span><span class="tag b3d">K21</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>2</td>
+											<td>14</td>
+											<td>17</td>
+											<td>95</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="e31">
+									<h4 class="c-title_sS -left -cBlk">시로코<span class="tag b3d">E31</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>0</td>
+											<td>3</td>
+											<td>10</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/shiroko.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="e39">
+									<h4 class="c-title_sS -left -cBlk">쓰<span class="tag b3d">E39</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>6</td>
+											<td>15</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="e42">
+									<h4 class="c-title_sS -left -cBlk">히사이<span class="tag b3d">E42</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>1</td>
+											<td>4</td>
+											<td>11</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f01">
+									<h4 class="c-title_sS -left -cBlk">오사카아베노바시<span class="tag f00">F01</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>9</td>
+											<td>33</td>
+											<td>55</td>
+											<td>193</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/abenobashi.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f16">
+									<h4 class="c-title_sS -left -cBlk">후루이치<span class="tag f00">F16</span><span class="tag f00">O16</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>2</td>
+											<td>3</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f23">
+									<h4 class="c-title_sS -left -cBlk">샤쿠도<span class="tag f00">F23</span><span class="tag f00">P23</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>1</td>
+											<td>0</td>
+											<td>1</td>
+											<td>10</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f24">
+									<h4 class="c-title_sS -left -cBlk">다카다시<span class="tag f00">F24</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>0</td>
+											<td>3</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f44">
+									<h4 class="c-title_sS -left -cBlk">아스카<span class="tag f00">F44</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>1</td>
+											<td>4</td>
+											<td>1</td>
+											<td>15</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f52">
+									<h4 class="c-title_sS -left -cBlk">시모이치구치<span class="tag f00">F52</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>2</td>
+											<td>0</td>
+											<td>5</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="f57">
+									<h4 class="c-title_sS -left -cBlk">요시노<span class="tag f00">F57</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>2</td>
+											<td>0</td>
+											<td>5</td>
+											<td>18</td>
+										</tr>
+									</table>
+									<p style="text-aling : center;margin-top : 10px;">
+									(벚꽃 시즌에만 추가 증설)
+									</p>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>7</td>
+											<td>15</td>
+											<td>20</td>
+											<td>39</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/yoshino.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m64">
+									<h4 class="c-title_sS -left -cBlk">마쓰사카<span class="tag b1b">M64</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>2</td>
+											<td>6</td>
+											<td>10</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m73">
+									<h4 class="c-title_sS -left -cBlk">이세시<span class="tag b1b">M73</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>6</td>
+											<td>12</td>
+											<td>10</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m74">
+									<h4 class="c-title_sS -left -cBlk">우지야마다<span class="tag b1b">M74</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>11</td>
+											<td>47</td>
+											<td>36</td>
+											<td>151</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/ujiyamada.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m75">
+									<h4 class="c-title_sS -left -cBlk">이스즈가와<span class="tag b1b">M75</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>28</td>
+											<td>12</td>
+											<td>10</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m78">
+									<h4 class="c-title_sS -left -cBlk">도바<span class="tag b1b">M78</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>5</td>
+											<td>56</td>
+											<td>79</td>
+											<td>88</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/toba.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m91">
+									<h4 class="c-title_sS -left -cBlk">우가타<span class="tag b1b">M91</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>0</td>
+											<td>25</td>
+											<td>14</td>
+											<td>14</td>
+										</tr>
+									</table>
+									<ul class="end p-linkWrap">
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+								<li class="station01" id="m93">
+									<h4 class="c-title_sS -left -cBlk">가시코지마<span class="tag b1b">M93</span></h4>
+									<table class="tableColumn01">
+										<tr>
+											<th>사이즈</th>
+											<th>특대</th>
+											<th>대</th>
+											<th>중</th>
+											<th>소</th>
+										</tr>
+										<tr>
+											<th>개수</th>
+											<td>3</td>
+											<td>14</td>
+											<td>19</td>
+											<td>53</td>
+										</tr>
+									</table>
+									<ul class="p-linkWrap">
+										<li><a href="../about/station/yard/kashikojima.html" class="link -txt">역 구내도</a></li>
+										<li class="return01"><a href="#coinlocke02" class="link -txt -ancer -goTop">역명 일람으로 돌아가기</a></li>
+									</ul>
+								</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/" class="link -txt">홈</a></li>
+				<li>주요 역의 코인 로커 사이즈·개수</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(window).on("load", function () {
+			$(".c-picBox").heightLine();
+			$(".station01 tr >*").heightLine();
+		});
+	</script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Kyoto Cuisine and Tofu | Sightseeing Spots KYOTO | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="Unsurpisingly, Kyoto is home to some of the world's finest traditional Japanese cuisine. Don't leave without trying yudofu, a piping hot dish of delicate, sensitive aromas and flavor made with creamy tofu and pristine water often enjoyed in colder months. From bamboo shoots in spring, to hamo (pike conger) in summer, matsutake mushrooms in autumn, and crab in winter, the subtle flavors and visual artistry of Kyoto cuisine will delight in all seasons.">
+	<meta name="keywords" content="Osaka,Nara,Kyoto,Mie,Ise-Shima,Nagoya,Sightseeing,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">KYOTO</p>
+								<p class="category">Fine Dining</p>
+								<h1 class="c-title_sXL">Kyoto Cuisine and Tofu</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/kyoto/spot14/images/spot14_pic05.png" alt="&copy;Kyoto Media Support Center">
+								<figcaption class="caption ">
+									<p>&copy;Kyoto Media Support Center</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>Unsurpisingly, Kyoto is home to some of the world's finest traditional Japanese cuisine. Don't leave without trying yudofu, a piping hot dish of delicate, sensitive aromas and flavor made with creamy tofu and pristine water often enjoyed in colder months. From bamboo shoots in spring, to hamo (pike conger) in summer, matsutake mushrooms in autumn, and crab in winter, the subtle flavors and visual artistry of Kyoto cuisine will delight in all seasons.</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot14/images/spot14_pic01.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot14/images/spot14_pic02.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot14/images/spot14_pic03.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot14/images/spot14_pic04.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot14/images/spot14_pic05.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot14/images/spot14_pic06.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/en/en_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / kyoto
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/en/en_spot_fom_kyoto.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/">Sightseeing Spots</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/kyoto/">KYOTO</a></li>
+				<li>Kyoto Cuisine and Tofu</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

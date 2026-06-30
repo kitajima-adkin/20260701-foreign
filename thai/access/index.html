@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>การเดินทางมายังพื้นที่ให้บริการของรถไฟฟ้าคินเท็ตสึ | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="แนะนำการเดินทางจากสนามบิน / รถไฟชินคันเซ็นมายังรถไฟสายคินเท็ตสึ และระยะเวลาที่ใช้ในการเดินทางไปยังสถานที่ท่องเที่ยวหลักๆ เว็บไซต์ทางการของรถไฟฟ้าคินเท็ตสึ">
+	<meta name="keywords" content="สนามบิน,รถไฟชินคันเซ็น,การเดินทาง,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="th typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">การเดินทางมายังพื้นที่ให้บริการของรถไฟฟ้าคินเท็ตสึ</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<figure><img src="../../assets/access/images/thai/fig_map01.png" alt="map" usemap="#Map" class="indexMap">
+							<map name="Map">
+								<area shape="poly" coords="212,260" href="#">
+								<area shape="poly" coords="217,257" href="#">
+								<area shape="poly" coords="426,261" href="#">
+								<area shape="poly" coords="412,265,475,231,489,251,423,288" href="<?php echo $pathStr; ?>foreign/thai/access/superexpress.html">
+								<area shape="poly" coords="774,239,884,174,912,206,787,288,759,250" href="<?php echo $pathStr; ?>foreign/thai/access/superexpress.html">
+								<area shape="poly" coords="211,256,300,205,319,247,229,292" href="<?php echo $pathStr; ?>foreign/thai/access/superexpress.html">
+								<area shape="rect" coords="63,596,238,667" href="<?php echo $pathStr; ?>foreign/thai/access/kix.html">
+								<area shape="rect" coords="728,400,932,469" href="<?php echo $pathStr; ?>foreign/thai/access/ngo.html">
+							</map>
+						</figure>
+						<div class="innerWrap l-gridWrap -col02">
+							<div class="cardBox -horizontal elem">
+								<a href="kix.html">
+									<figure class="elemLeft c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic01.jpg">
+									</figure>
+									<div class="elemRight">
+										<h2 class="c-title_sS -left">จากสนามบินนานาชาติคันไซ</h2>
+									</div>
+								</a>
+							</div>
+							<div class="cardBox -horizontal elem">
+								<a href="ngo.html">
+									<figure class="elemLeft c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic02.jpg">
+									</figure>
+									<div class="elemRight">
+										<h2 class="c-title_sS -left">
+											จากสนามบินนานาชาติชูบุเซ็นแทร์ <br>
+											(นาโกย่า)
+										</h2>
+									</div>
+								</a>
+							</div>
+							<div class="cardBox -horizontal elem">
+								<a href="superexpress.html">
+									<figure class="elemLeft c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic03.jpg">
+									</figure>
+									<div class="elemRight">
+										<h2 class="c-title_sS -left">การเดินทางจากชินคันเซ็น</h2>
+									</div>
+								</a>
+							</div>
+							<div class="cardBox -horizontal elem">
+								<a href="major_sightseeing_spots.html">
+									<figure class="elemLeft c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic04.jpg">
+									</figure>
+									<div class="elemRight">
+										<h2 class="c-title_sS -left">การเดินทางไปพื้นที่ท่องเที่ยวที่สำคัญ</h2>
+									</div>
+								</a>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html" class="link -txt">หน้าหลัก</a></li>
+				<li>การเดินทางมายังพื้นที่ให้บริการของรถไฟฟ้าคินเท็ตสึ</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

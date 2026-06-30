@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>다도 체험 | 관광 명소 나라 | 긴테쓰 전차</title>
+	<meta name="description" content="유서 깊은 의식에 따라 차의 달인이 만들어주는 말차를 마시는 &apos;다회&apos;만큼 일본다운 체험은 없을지도 모릅니다. 그리고 다회에 참가하기에, 수많은 다실과 섬세하고 맛있는 화과자를 자랑하는 일본의 고도(古都) 나라만큼 최적의 장소는 없을 것입니다. 차 매너를 친절하게 영어로 설명해주는 시설도 있으니, 관광객도 안심하고 참가할 수 있습니다.">
+	<meta name="keywords" content="오사카,나라,교토,미에,이세시마,나고야,관광,긴테쓰,긴테쓰 전차">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">나라</p>
+								<p class="category">체험</p>
+								<h1 class="c-title_sXL">다도 체험</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nara/spot29/images/spot29_pic01.png" alt=""></figure>
+							<div class="c-lead">
+								<p>유서 깊은 의식에 따라 차의 달인이 만들어주는 말차를 마시는 &apos;다회&apos;만큼 일본다운 체험은 없을지도 모릅니다. 그리고 다회에 참가하기에, 수많은 다실과 섬세하고 맛있는 화과자를 자랑하는 일본의 고도(古都) 나라만큼 최적의 장소는 없을 것입니다. 차 매너를 친절하게 영어로 설명해주는 시설도 있으니, 관광객도 안심하고 참가할 수 있습니다.</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">포토 갤러리</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot29/images/spot29_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot29/images/spot29_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot29/images/spot29_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot29/images/spot29_pic04.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_spot_fom_nara.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/">홈</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/">관광 스폿</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/">나라</a></li>
+				<li>다도 체험</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-ko.html'); ?>
+</body>
+</html>

@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Plan your trip：2DAYS Everything Nara! Course | Kintetsu Railway Co.,Ltd.</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/planyourtrip/css/planyourtrip.css">
+</head>
+<body class="en typeBasic -other planyourtrip">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents plan2day">
+			<!-- plan 1day -->
+			<section class="kvArea">
+				<figure class="elem picArea"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot01/images/spot01_pic01.png" alt="Kasugataisha Shrine"></figure>
+				<div class="elem titleArea">
+					<p class="iconPass">2day PASS</p>
+					<h1 class="planTitle">2DAYS Everything Nara! Course</h1>
+					<h2 class="planLead">Experience the most of Nara's culture, history and nature!</h2>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section class="planArea">
+						<p class="dayTitle">Day 1</p>
+						<div class="planBoxWrap">
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_ag">A01</p>
+									<h3>Kintetsu Osaka-Namba Station</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means">
+										<span class="icon -train"></span>
+										Approx. 40 minutes(680 yen)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_ag">A28</p>
+									<h3>Kintetsu-Nara Station</h3>
+								</div>
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>Nara Kotsu bus Kintetsu-Nara Station bus stop</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means">
+										<span class="icon -bus"></span>
+										Approx. 8 minutes(250 yen)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>Nara Kotsu bus Kasugataisha-honden bus stop</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot01.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot01/images/spot01_pic11.png" alt="Kasugataisha Shrine"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Kasugataisha Shrine</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>Time of Stay</dt>
+														<dd>Approx. 1 hour</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS Benefit</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+<li>
+Admission fee for Kasugataisha Museum Adults: 500 yen → 400 yen <br>
+* For special exhibitions, admission fees are subject to change.
+</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">A World Heritage site, this venerable shrine will enchant visitors with its striking vermilion columns and stone lanterns set amidst a primeval forest as old as time. Thanks to a traditional rebuilding ceremony that takes place every twenty years, the buildings are in pristine condition over a millenia after the shrine's inception. A divine site that will truly take your breath away.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot20.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot20/images/spot20_pic01.png" alt="Nara Park"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Nara Park</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>Time of Stay</dt>
+														<dd>Approx. 30 minutes</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">Located in Nara City, Nara Park is a must-see tourist spot and takes pride in its many historical and cultural national treasures. The deer are said to be the gods’ messengers and roam freely around the city. This remarkable and charming sight awaits you.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot02.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot02/images/spot02_pic06.png" alt="Todaiji Temple"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Todaiji Temple</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>Time of Stay</dt>
+														<dd>Approx. 1 hour</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">One of Japan's most famous and historically significant temples, Todaiji houses the majestic Great Buddha, said to be one of the world's largest gilt bronze Buddha statues, along with a host of other National Treasures from mighty gates to striking guardian statues. Explore the temple's vast grounds and transport yourself back to the days when Nara was Japan's ancient capital.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="planBoxCont">
+										<!-- 交通手段 -->
+										<p class="means">
+											<span class="icon -foot"></span>
+											Approx. 12 minutes</p>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot03.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot03/images/spot03_pic04.png" alt="Nara National Museum"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Nara National Museum</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>Time of Stay</dt>
+														<dd>Approx. 40 minutes</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS Benefit</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+<li>
+Admission fee for the Exhibition from the Permanent Collection<br>
+Adults : 700 yen → 600 yen<br>
+University students: 350 yen → 300 yen
+</li>
+
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">Boasting one of Japan's largest collections of Buddhist art, this museum's permanent collection is a trove of sculptures, paintings, scrolls, ceremonial items and other historical treasures. In addition to the permanent exhibition, special exhibitions give visitors a look at a wide variety of relics, centered around masterworks of Buddhist artistry.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="planBoxCont">
+										<!-- 交通手段 -->
+										<p class="means">
+											<span class="icon -foot"></span>
+											Approx. 6 minutes</p>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot08.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot08/images/spot08_pic06.png" alt="Kohfukuji Temple"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Kohfukuji Temple</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>Time of Stay</dt>
+														<dd>Approx. 1 hour</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS Benefit</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>Admission fee for National Treasure Hall: 700 yen &rarr; 600 yen</li>
+																<li>Admission fee for Eastern Golden Hall: 300 yen &rarr; 250 yen</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">Located just beyond Nara Park, this World Heritage site boasts Japan's second-tallest five-story pagoda and a host of other national treasures, including a world-renowned lacquer statue of Ashura. Its Southern Round Hall (designated an Important Cultural Property) is particularly striking at sunset.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="planBoxCont">
+										<!-- 交通手段 -->
+										<p class="means">
+											<span class="icon -foot"></span>
+											Approx. 3 minutes</p>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot30.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot30/images/spot30_pic01.png" alt="Hiraso Nara"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Hiraso Nara</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>Time of Stay</dt>
+														<dd>Approx. 40 minutes</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="">30-1 Imamikado-cho, Nara-shi, Nara</p>
+														<p class="p-txt">You won't want to leave Nara without trying these two of the ancient capital's delicacies. Sushi is a familiar treat, but wrapped in a persimmon leaf which serves to impart its own delicate aroma to the rice, it becomes a whole new delicacy. Then there's chagayu, a porridge of rice and green tea with a sensitive flavor that embodies the spirit of simple is best.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="planBoxCont">
+										<!-- 交通手段 -->
+										<p class="means">
+											<span class="icon -foot"></span>
+											Approx. 4 minutes</p>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot14.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot14/images/spot14_pic06.png" alt="Gangoji Temple"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Gangoji Temple</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>Time of Stay</dt>
+														<dd>Approx. 30 minutes</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS Benefit</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>Adult admission fee: 500 yen &rarr; 400 yen</li>
+																<li>Adult admission fee for special exhibitions: 600 yen &rarr; 540 yen</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">Gangoji Temple originated as Asukadera Temple (Hoko-ji Temple), the first authentic temple in Japan, before being moved and rebuilt on its current site as part of the ancient capital of Heijo-kyo. Its Gokuraku-do Hall (Main Hall) and the Zen Room are designated as National Treasures, as is the five-storied pagoda in the Horinkan Hall—a site not to be missed. With flowers blooming year-round, the scenery of the temple can be enjoyed in all four seasons. It was designated a UNESCO World Heritage site in 1998.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="planBoxCont">
+										<!-- 交通手段 -->
+										<p class="means">
+											<span class="icon -foot"></span>
+											Approx. 3 minutes</p>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot27.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot27/images/spot27_pic01.png" alt="Naramachi (Old Nara Town)"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Naramachi (Old Nara Town)</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>Time of Stay</dt>
+														<dd>Approx. 2 hours</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">The city of Nara's historic central area is sure to charm visitors with the meticulously-preserved traditional townhouses and their charming tiled roofs found throughout the narrow lanes. Many of the former residences have been converted into museums, giving visitors a window into the lives of the Japanese in the Edo and Meiji Eras (17th- to 19th-century), alongside modern coffee shops, galleries, and boutiques.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot31.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot31/images/spot31_pic01.png" alt="Edogawa Naramachi Store"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Edogawa Naramachi Store</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>Time of Stay</dt>
+														<dd>Approx. 1 hour</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS Benefit</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>A glass of soft drink is offered to each person who orders a meal with a minimum of 1,500 yen (incl. tax)</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">At Edogawa in central Naramachi, feast on freshwater eel—one of the true delicacies of Japanese cuisine—in the exquisite setting of a 140-year-old, reformed former kimono shop. Other Japanese favorites like tempura, sashimi, and the local dish Asuka nabe (a type of hot pot) are available at reasonable prices. A perfect venue to enjoy lunch or dinner.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>Overnight stay in Nara</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means">
+										<span class="icon -none"></span>
+										<!-- Overnight stay -->&nbsp;</p>
+								</div>
+							</div>
+						</div>
+						<p class="dayTitle">Day 2</p>
+						<div class="planBoxWrap">
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_ag">A28</p>
+									<h3>Kintetsu-Nara Station<br>【Transfer: Kintetsu Yamato-Saidaiji Station (A26/B26)】 &rarr; 【Transfer: Kintetsu Kashiharajingu-mae Station (B42/F42)】</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means">
+										<span class="icon -train"></span>
+										Approx. 50 minutes(700 yen)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_fnop">F44</p>
+									<h3>Kintetsu Asuka Station</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot noLink">
+										<!-- スポット -->
+										<!-- <a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot00.html"> -->
+										<div class="inner">
+											<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/cycling_nara_pic01.jpg" alt="Cycling around Nara"></figure>
+											<div class="c-textBox">
+												<h3 class="spotName">Cycling around Nara</h3>
+												<dl class="spotStaytime">
+													<!-- 滞在時間 -->
+													<dt>Time of Stay</dt>
+													<dd>Approx. 3 hours</dd>
+												</dl>
+												<div class="spotInfo">
+													<p class="p-txt">Recommended course:Takamatsuzuka Tumulus &rarr; Kameishi (Tortoise Stone) &rarr; Nara Prefecture Complex of Man'yo Culture &rarr; Asukadera Temple &rarr; Ishibutai Tumulus</p>
+												</div>
+											</div>
+										</div>
+										<!-- </a> -->
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot25.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot25/images/spot25_pic01.png" alt="Takamatsuzuka Tumulus"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Takamatsuzuka Tumulus</h3>
+													<div class="spotInfo">
+														<p class="p-txt">A centerpiece among the many ancient wonders in Asuka village, this mighty burial tomb dates back to the turn of the 7th-8th centuries. Discovered in the 1960s by a local famer, the tomb⁠—believed to be a resting place for emperors or noblemen—housed brilliant fresco wall paintings which have been excavated and designated as National Treasures. Replicas of the tomb itself, its paintings and other relics can be admired at a gallery on the premises.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot24.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot24/images/spot24_pic01.png" alt="Kameishi (Tortoise Stone)"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Kameishi (Tortoise Stone)</h3>
+													<div class="spotInfo">
+														<p class="p-txt">One of the many enigmatic artifacts of Japan's distant past in Asuka village, this megalith has been carved with the face of a smiling turtle. A terrifying legend has it that the turtle once faced north, but now faces south, and if it ever faces west, all of Japan will be reduced to mud.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot15.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot15/images/spot15_pic01.png" alt="Nara Prefecture Complex of Man'yo Culture"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Nara Prefecture Complex of Man'yo Culture</h3>
+													<div class="spotInfo">
+														<p class="p-txt">Dating back to the 8th century, the Man'yōshū is the most ancient and famous anthology of classical Japanese tanka (tanka meaning short poems). This modern museum showcases these works with exhibits depicting life in the Asuka and Nara periods, the era when the poems originated. Take a unique look far back into Japan's cultural legacy. You also won't want to miss the exhibition of traditional Japanese-style paintings (nihonga).</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot11.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot11/images/spot11_pic03.png" alt="Asukadera Temple"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Asukadera Temple</h3>
+													<div class="spotInfo">
+														<p class="p-txt">Constructed shortly after Buddhism came to Japan, this temple houses the nation's oldest great Buddha statue, dating to the year 609. Though only a few buildings remain of the once-sprawling complex, the Korean and mainland-influenced structures and sculptures at this venerable worship site offer visitors a remarkable window into the Japanese Buddhism's earliest days.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot32.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot32/images/spot32_pic08.png" alt="Café Kotodama"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Café Kotodama</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>Time of Stay</dt>
+														<dd>Approx. 1 hour</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">Enjoy a tasteful and relaxing time at this café in Asuka set in a renovated former sake brewery almost 200 years old. Make a reservation for lunch and you'll be treated to a sumptuous course of local delicacies. After your meal, enjoy a drink as you take in the retro decor and feel yourself slipping back in time.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot23.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot23/images/spot23_pic02.png" alt="Ishibutai Kofun (Ishibutai Tumulus)"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Ishibutai Kofun (Ishibutai Tumulus)</h3>
+													<div class="spotInfo">
+														<p class="p-txt">Resembling a great stage carved of rock, this stone burial mound is believed to be the home of Soga no Umako, an influential figure in the promotion of Japanese Buddhism. A striking sight in any season, it is a particularly attractive destination in spring, when it plays home to cherry blossom-viewing events illuminated at night and live music concerts.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_fnop">F44</p>
+									<h3>Kintetsu Asuka Station</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means">
+										<span class="icon -train"></span>
+										Approx. 50 minutes(560 yen)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_fnop">F57</p>
+									<h3>Kintetsu Yoshino Station</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means">
+										<span class="icon -foot"></span>
+										Approx. 3 minutes</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>Yoshino Ropeway Senbonguchi Station (KINTETSU RAIL PASS not applicable)</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means">
+										<span class="icon -ropeway"></span>
+										Approx. 3 minutes</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>Yoshino Ropeway Yoshinoyama Station (KINTETSU RAIL PASS not applicable)</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means">
+										<span class="icon -foot"></span>
+										Approx. 10 minutes</p>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot09.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot09/images/spot09_pic02.png" alt="Kinpusen-ji Temple"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Kinpusen-ji Temple</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>Time of Stay</dt>
+														<dd>Approx. 1 hour</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS Benefit</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>
+Adults: 800 yen → 720 yen  Junior high school and high school students: 600 yen → 540 yen Children: 400 yen → 360 yen<br>
+* Different admission fees apply during special exhibitions.
+																</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">A key pilgrimage site for the Shugendo sect of mountain ascetics, Kinpusen-ji in the Yoshino region—sung of in poems for its cherry blossoms since medieval times—is a place of religious significance and striking natural beauty. Admire the fierce statues of the protector deity Zao Gongen, or take part in Shugendo workshops in your own quest for enlightenment.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means">
+										<span class="icon -foot"></span>
+										Approx. 4 minutes</p>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/spot19.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot19/images/spot19_pic01.png" alt="Yoshimizu-jinja Shrine"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">Yoshimizu-jinja Shrine</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>Time of Stay</dt>
+														<dd>Approx. 1 hour</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>KINTETSU RAIL PASS Benefit</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>Adults: 600 yen &rarr; 540 yen, Junior high school and high school students: 400 yen &rarr; 360 yen, Children: 300 yen &rarr; 270 yen </li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">Resting on the side of Mount Yoshino, a famed cherry blossom-viewing spot, lie historic shrines frequented by emperors and warlords throughout the centuries. One such place is Yoshimizu-jinja. Visit in spring to take in the sight of a thousand trees' worth of pink blossoms, just as Toyotomi Hideyoshi once did, or come in fall for spectacular autumn foliage in burning hues of red and gold.</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means">
+										<span class="icon -foot"></span>
+										Approx. 20 minutes</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>Yoshino Ropeway Yoshinoyama Station (KINTETSU RAIL PASS not applicable)</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means">
+										<span class="icon -ropeway"></span>
+										Approx. 3 minutes</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>Yoshino Ropeway Senbonguchi Station (KINTETSU RAIL PASS not applicable)</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means">
+										<span class="icon -foot"></span>
+										Approx. 3 minutes</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_fnop">F57</p>
+									<h3>Kintetsu Yoshino Station</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means">
+										<span class="icon -train"></span>
+										Approx. 1 hour 40 minutes(1,170 yen)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_fnop">F01</p>
+									<h3>Kintetsu Osaka-Abenobashi Station</h3>
+								</div>
+							</div>
+						</div>
+<!--
+						<div class="travelExpenses">
+							<div class="priceBox">
+								<dl class="list">
+									<dt>Transportation Expenses*</dt>
+									<dd>3,360 yen</dd>
+									<dt>KINTETSU RAIL PASS 2day</dt>
+									<dd>3,700 yen</dd>
+								</dl>
+								<dl class="list total">
+									<dt><span>Save</span></dt>
+									<dd><span>340 yen</span></dd>
+								</dl>
+							</div>
+							<ul class="p-listWrap -asterisk">
+								<li>Transportation expenses excluded from KINTETSU RAIL PASS not included</li>
+							</ul>
+							<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/english/ticket/krp_2day.html" class="link -btn -unique -sizeM -twoDay">KINTETSU RAIL PASS 2day</a></p>
+						</div>
+-->
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">HOME</a></li>
+				<li>Plan your trip：2DAYS Everything Nara! Course</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html> 

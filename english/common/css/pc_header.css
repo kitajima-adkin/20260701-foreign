@@ -1,0 +1,32 @@
+.resp_pc {
+  display: block!important;
+}
+
+.resp_sp {
+  display: none!important;
+}
+
+#breadcrumb {
+  margin: 27px auto 8px;
+  display: block!important;
+}
+
+.fotterArea {
+  width: 950px!important;
+  margin: 0px auto;
+  max-width: initial!important;
+}
+
+.sp {
+  display: none!important;
+}
+
+.fotterArea .foot_contents01 span{
+  margin-bottom: 0px!important;
+  display: inline-block!important;
+}
+
+p.pageTop {
+  margin: 0 auto 8px!important;
+  display: block!important;
+}

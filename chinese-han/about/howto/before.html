@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>搭乘電車之前 | 電車的乘坐方法 | 鐵道旅遊 | 近鐵電車</title>
+	<meta name="copyright" content="Copyright(C) Kintetsu Railway Co.,Ltd. All Right Reserved.">
+
+
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+		<style>
+	.l-gridWrap.-col02 > .elem:nth-of-type(2n+1) {
+  margin-right: 0;
+	}
+	.l-gridWrap.-col02 > .elem {
+  width: 50%;
+  }
+		
+@media only screen and  (min-width:769px){
+	.mLeft3{
+		margin-left: 3rem
+	}
+	.mLeft4{
+		margin-left: 4rem
+	}
+	.l-gridWrap.-col03.-pcCol06{
+		flex-wrap: nowrap;
+	}
+	.l-gridWrap.-col03.-pcCol06 .elem{
+		width: auto;
+	}
+	.l-gridWrap.-col03.-pcCol06 .elem img{
+		height: 192px;
+	}
+}
+	</style>
+</head>
+<body class="zh-TW typeBasic -other howto-before">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">
+						搭乘電車之前
+					</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="#cnt1" class="link -btn -line -ancer">購買車票之前</a></li>
+							<li class="elem"><a href="#cnt2" class="link -btn -line -ancer">購買車票</a></li>
+							<li class="elem"><a href="#cnt3" class="link -btn -line -ancer">有困擾時</a></li>
+						</ul>
+					</section>
+					<section id="cnt1">
+						<h2 class="c-title_sL -bgBlue">
+							購買車票之前
+						</h2>
+						<h3 class="c-title_sM -bgGray -left">
+							列車種類
+						</h3>
+						<p class="c-text">
+							近鐵電車分為用普通車票搭乘的「一般列車」及事先指定座位，舒適搭乘的「特急列車」2種。
+						</p>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left">
+								■ 一般列車
+							</h4>
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-1.jpg"
+										alt="只以普通車費">
+									</div>
+								</li>
+								<li class="elem">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-2.jpg"
+										alt="只以普通車費">
+									</div>
+								</li>
+								<li class="elem">
+									<p class="c-text">
+										<span class="c-cRed">只以普通車費</span><br>
+										即可乘坐。快速急行、急行、準急、普通等。
+									</p>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left">
+								■ 特急列車
+							</h4>
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-3.jpg"
+										alt="Trains requiring advance seat reservations ">
+									</div>
+								</li>
+								<li class="elem">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-4.jpg"
+										alt="Trains requiring advance seat reservations">
+									</div>
+								</li>
+								<li class="elem">
+									<p class="c-text">
+										<span class="c-cRed">乘坐時除普通車票以外還需要特急券。</span><br>
+										全車對號座，搭乘時一定有座位。車內設有可調式座椅、洗手間等特別設備，讓乘客舒適地享受旅程。
+									</p>
+								</li>
+							</ul>
+						</div>
+						<p class="p-linkWrap -sizeVariable -center">
+							<a href="../limited_express/" class="link -btn -line">
+								詳細說明
+							</a>
+						</p>
+					</section>
+					<section>
+						<h3 class="c-title_sM -bgGray -left">
+							車票的種類
+						</h3>
+						<ul class="l-gridWrap -col02">
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									乘車券
+								</h4>
+								<div class="c-picBox -wAuto -left">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-7.jpg"
+									alt="乘車券">
+								</div>
+							</li>
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									特急券
+								</h4>
+								<div class="c-picBox -wAuto -left">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-9.jpg"
+									alt="特急券">
+								</div>
+							</li>
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									包含乘車券在內的特急券
+								</h4>
+								<div class="c-picBox -wAuto -left">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-8.jpg"
+									alt="包含乘車券在內的特急券">
+								</div>
+							</li>
+						</ul>
+					</section>
+					<section>
+						<h3 class="c-title_sM -bgGray -left">
+							還有方便的車票
+						</h3>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left -decDot">
+								周遊券
+							</h4>
+							<ul class="l-gridWrap -grow_2t1 p-boxWrapLine">
+								<li class="elem -grow2 l-gridWrap -col02">
+									<div class="c-picBox elem">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-10.jpg"
+										alt="近鐵電車周遊券 1日券">
+										<p class="caption">
+											近鐵電車周遊券 1日券
+										</p>
+									</div>
+									<div class="c-picBox elem">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-10_2.jpg"
+										alt="近鐵電車周遊券 2日券">
+										<p class="caption">
+											近鐵電車周遊券 2日券
+										</p>
+									</div>
+								</li>
+								<li class="elem -grow1">
+									<p class=" c-text">
+										從大阪、京都到奈良旅遊就憑此券！
+									</p>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -grow_2t1 p-boxWrapLine">
+								<li class="elem -grow2 l-gridWrap -col02">
+									<div class="c-picBox elem">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-11.jpg"
+										alt="近鐵電車周遊券 5日券">
+										<p class="caption">
+											近鐵電車周遊券 5日券
+										</p>
+									</div>
+									<div class="c-picBox elem">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-11_2.jpg"
+										alt="近鐵電車周遊券 5日券plus">
+										<p class="caption">
+											近鐵電車周遊券 5日券plus
+										</p>
+									</div>
+								</li>
+								<li class="elem -grow1">
+									<p class=" c-text">
+										巡遊近鐵沿線的觀光景點就憑此券！
+									</p>
+								</li>
+							</ul>
+							<p class="p-linkWrap -sizeVariable -center">
+								<a href="../../ticket/" class="link -btn -line">
+									詳細說明
+								</a>
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left -decDot">
+								IC卡
+							</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-12.jpg"
+										alt="IC卡">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										近鐵線以外的電車和巴士也可憑這張卡乘坐！
+									</p>
+									<ul class="p-listWrap -asterisk">
+										<li>需要提前儲值。</li>
+									</ul>
+								</li>
+							</ul>
+						</div>
+<style>
+@media only screen and (max-width: 768px) {
+	#creditCard .l-gridWrap.-col03 .elem {
+		width: 50%;
+	}
+}
+</style>
+<div class="p-boxWrap" id="creditCard">
+	<h4 class="c-title_sM -left -decDot">
+		具有碰一下支付功能的卡片等
+	</h4>
+	<div class="c-picBox -wAuto"
+	style="text-align : center;display: block;padding-bottom: 20px;width: 100%;margin: 15px auto;max-width: 640px;">
+		<p style="display : inline-block;width : 49%;position: relative;right: auto;text-align: center;">
+			<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_card.webp"
+			alt="具有碰一下支付功能的卡片"
+			style="max-width: 300px;width: 100%;"><br>
+			具有碰一下支付功能的卡片
+		</p>
+		<p style="display : inline-block;width : 49%;position: relative;right: auto;text-align: center;">
+			<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_mobile.webp"
+			alt="智慧型手機等"
+			style="max-width: 300px;width: 100%;"><br>
+			智慧型手機等
+		</p>
+	</div>
+	<p class="p-linkWrap -sizeVariable -center">
+		<a href="../../contactless/" class="link -btn -line">
+			<span style="display : inline-block">
+				詳細說明
+			</span>
+		</a>
+	</p>
+</div>
+					</section>
+					<section id="cnt2">
+						<h3 class="c-title_sL -bgBlue">
+							購買車票
+						</h3>
+						<p class="c-text">
+							請在自動售票機或窗口購買車票。
+						</p>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -left -decDot">
+								購票時的結帳方法
+							</h3>
+							<ul class="p-listWrap -dot">
+								<li>
+									自動售票機：現金、IC卡
+								</li>
+								<li>
+									窗口：現金、信用卡※（可使用VISA、MasterCard、JCB、Amex、Diners Club信用卡）<br>
+									【營業時間】5:30～23:20（因車站窗口而異。）
+									
+								</li>
+								<li>
+									營業處：現金、信用卡<br>
+									&nbsp;&nbsp;※（可使用VISA、MasterCard、JCB、Amex、Diners Club信用卡）
+								</li>
+							</ul>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-1.jpg"
+										alt="">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										<span class="bold" style="width: 80px;display: inline-block;">[營業時間]</span>
+										平　　日：10:00～19:00<br>
+										<span style="width: 80px;display: inline-block;">&nbsp;</span>
+										週六假日：9:00～18:00<br>
+										&nbsp;&nbsp;* 部分車站<br>
+										&nbsp;&nbsp;  * 銀聯卡：<br>
+										大阪難波站、大阪上本町站、大阪阿倍野橋站、京都站、近鐵名古屋站、近鐵四日市站、白子站、津站、宇治山田站、伊勢中川站、鳥羽站
+									</p>
+									<style>
+										#setumei {
+											text-align: left;
+										}
+										@media only screen and (max-width: 768px) {
+											#setumei {
+												text-align: center;
+											}
+										}
+									</style>
+									<p id="setumei" class="p-linkWrap -sizeVariable">
+										<a href="../../../../foreign/chinese-han/about/ekikensaku/" class="link -btn -line">
+											詳細說明
+										</a>
+									</p>
+								</li>
+							</ul>
+						</div>
+						<ul class="p-listWrap -asterisk p-linkWrap">
+							<li>
+								也可在網路購買特急券<br>
+								<a href="../limited_express/ticket.html#ticket01" class="link -txt">
+									詳細說明
+								</a>
+							</li>
+							<li>
+								線上購票時可使用信用卡或PayPay付款。
+							</li>
+						</ul>
+						<div class="p-boxWrap ticketmachines">
+							<h3 class="c-title_sM -bgGray -left">
+								自動售票機的種類
+							</h3>
+							<p class="c-text">
+								可以購票的機器有數種。
+							</p>
+							<div class="tableWrap tblScroll01">
+								<table class="tableColumn01">
+									<tbody>
+										<tr>
+											<td>&nbsp;</td>
+										<!--<td class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-2.jpg" alt="Types of automatic ticket machines 1"></td>-->
+											<td class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-3.jpg" alt="Types of automatic ticket machines 2"></td>
+											<td class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-4.jpg" alt="Types of automatic ticket machines 3"></td>
+											<!-- 2308 add -->
+											<td class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-5.png" alt="Types of automatic ticket machines 4"></td><!-- //2308 add -->
+										</tr>
+										<tr>
+											<th class=" w140">IC卡</th>
+										<!--<td class="-tCent">-</td>-->
+											<td class="-tCent">有</td>
+											<td class="-tCent">有</td>
+											<!-- 2308 add -->
+											<td class="-tCent">有</td><!-- //2308 add -->
+										</tr>
+										<tr>
+											<th class=" w140">10,000日圓紙幣</th>
+										<!--<td class="-tCent">-</td>-->
+											<td class="-tCent">有</td>
+											<td class="-tCent">有</td>
+											<!-- 2308 add -->
+											<td class="-tCent">有</td><!-- //2308 add -->
+										</tr>
+										<tr>
+											<th class=" w140">5,000日圓紙幣 </th>
+										<!--<td class="-tCent">-</td>-->
+											<td class="-tCent">有</td>
+											<td class="-tCent">有</td>
+											<!-- 2308 add -->
+											<td class="-tCent">有</td><!-- //2308 add -->
+										</tr>
+										<tr>
+											<th class=" w140">1,000日圓紙幣 </th>
+										<!--<td class="-tCent">有</td>-->
+											<td class="-tCent">有</td>
+											<td class="-tCent">有</td>
+											<!-- 2308 add -->
+											<td class="-tCent">有</td><!-- //2308 add -->
+										</tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								購票方法
+							</h3>
+							<div class="c-flowBoxWrap">
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>
+										請在售票機頂上的票價表確認車票的金額。
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/chinese-han/cnt2-25.jpg" alt="">
+									</div>
+									<div style="text-align : center;margin-top : 10px;">
+										<div style="display:inline-block;text-align : left;">
+											可透過票價表的行動條碼或下列網站查詢票價。<br>
+											<p class="p-linkWrap -sizeVariable -center">
+												<a href="https://www.kintetsu.co.jp/gyoumu/qr/ld.html" target="_blank" class="link -btn -line">
+													路線/票價搜尋
+												</a>
+											</p>
+										</div>
+									</div>
+								</div>
+								<!-- 2308 modify -->
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>
+										請按一下按鈕選擇語言。
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img style="max-width : 800px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-7.png?20260127" alt="請按一下按鈕選擇語言。">
+										<p class="l-alR mLeft4" style="text-align:left;">
+											請按一下購買車票按鈕。
+										</p>
+									</div>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>
+										請選擇您希望購買的車票，把現金放進機器。使用IC卡支付時，請將IC卡放在托盤上。<br>
+										（部分機器可能需要插入IC卡。）
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-1.png" alt="選擇「近鐵線或其他公司線」按鈕。"></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													1.選擇「近鐵線或其他公司線」按鈕。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-2.png" alt="如果途中換乘其他公司線，選擇其他公司線。"></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													2.如果途中換乘其他公司線，選擇其他公司線。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-3.png" alt="選擇到目的地車站的金額按鈕。"></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													3.選擇到目的地車站的金額按鈕。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-4.png" alt="選擇人數。"></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													4.選擇人數。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-5.png" alt="請把所顯示的金額之現金放進機器。使用IC卡支付時，請將IC卡放在托盤上。"></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													5.請把所顯示的金額之現金放進機器。使用IC卡支付時，請將IC卡放在托盤上。
+												</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">4</span>
+										請拿取車票（IC卡）和找的零錢。
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img
+										style="max-width : 268px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-9.png"
+										alt="請拿取車票（IC卡）和找的零錢。">
+									</div>
+								</div>
+								<!-- //2308 modify -->
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								特急券的購買方法
+							</h3>
+							<p class="c-text">
+								可以購買特急券的機器只有一種。
+							</p>
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<div class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-10.jpg"
+										alt="可以購買特急券的機器只有一種。">
+									</div>
+								</li>
+								<li class="elem tableWrap">
+									<table class="tableColumn01">
+										<tbody>
+											<tr>
+												<th>IC卡</th>
+												<!-- 2308 modify -->
+												<td>有</td><!-- //2308 modify -->
+											</tr>
+											<tr>
+												<th>10,000日圓紙幣</th>
+												<td>有</td>
+											</tr>
+											<tr>
+												<th>5,000日圓紙幣</th>
+												<td>有</td>
+											</tr>
+											<tr>
+												<th>1,000日圓紙幣</th>
+												<td>有</td>
+											</tr>
+										</tbody>
+									</table>
+								</li>
+							</ul>
+							<div class="c-flowBoxWrap flow_let">
+								<!-- 2308 add -->
+								<div class="flowBox num01">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>
+										請按一下按鈕選擇語言。
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img
+										style="max-width : 800px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu15.png"
+										alt="請按一下按鈕選擇語言。">
+									</div>
+								</div><!-- //2308 add -->
+								<!-- 2308 modify -->
+								<div class="flowBox num02">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>
+										決定乘坐的特急列車。
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu01.png"
+												alt="切換語言後選擇「購買特急券」按鈕。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													1. 切換語言後選擇「購買特急券」按鈕。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu02.png"
+												alt="選擇「從這個車站立刻乘坐」按鈕。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													2. 選擇「從這個車站立刻乘坐」按鈕。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu03.png"
+												alt="選擇目的車站範圍。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													3. 選擇目的車站範圍。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu04.png"
+												alt="選擇目的車站。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													4. 選擇目的車站。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu05.png"
+												alt="選擇搭乘人數。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													5. 選擇搭乘人數。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu06.png"
+												alt="選擇搭乘人數後選擇「確認」按鈕。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													6. 選擇搭乘人數後選擇「確認」按鈕。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu07.png"
+												alt="選擇特急列車的時間。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													7. 選擇特急列車的時間。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu08.png"
+												alt="選擇座位的選擇方法。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													8. 選擇座位的選擇方法。
+												</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox num03">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>
+										購買特急券。
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu09.png"
+												alt="選擇購買票種。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													1. 選擇購買票種。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu10.png"
+												alt="確認乘車區間及座位、金額後選擇「確認」按鈕。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													2. 確認乘車區間及座位、金額後選擇「確認」按鈕。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu11.png"
+												alt="選擇結帳方式（付款方式）。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													3. 選擇結帳方式（付款方式）。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu12.png"
+												alt="請將【選擇現金時的畫面】所顯示的金額放進機器。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													4. 請將【選擇現金時的畫面】所顯示的金額放進機器。
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu13.png"
+												alt="選擇「確認」按鈕。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													5. 選擇「確認」按鈕。
+												</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox num04">
+									<h4 class="c-title_sM -left">
+										<span class="num">4</span>
+										請拿取特急券及找零。
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu14.png"
+												alt="請拿取特急券及找零。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													請拿取特急券及找零。
+												</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+							</div>
+							<!-- //2308 modify -->
+							<div class="p-boxWrapLine -ora">
+								<h4 class="c-title_sM -left">
+									近鐵特急券線上購買
+								</h4>
+								<ul class="p-listWrap -dot">
+									<li>特急券可事先在線上購買。</li>
+									<li>特急列車的所有座位均對號，沒有自由席。搭乘特急列車時，除了車票之外還需另購特急券。</li>
+								</ul>
+								<p class="p-linkWrap -sizeVariable -center">
+									<a href="../limited_express/ticket.html#ticket01" class="link -btn -line">
+										詳細說明
+									</a>
+								</p>
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								購買IC卡
+							</h3>
+							<p class="c-text">
+								可以購買IC卡的機器只有一種。
+							</p>
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<div class="c-picBox -wAuto">
+										<!-- 2308 modify -->
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-5.png"
+										alt="購買IC卡"><!-- //2308 modify -->
+									</div>
+								</li>
+								<li class="elem tableWrap">
+									<table class="tableColumn01">
+										<tbody>
+											<tr>
+												<th>IC卡</th>
+												<td>-</td>
+											</tr>
+											<tr>
+												<th>10,000日圓紙幣</th>
+												<td>有</td>
+											</tr>
+											<tr>
+												<th>5,000日圓紙幣</th>
+												<td>有</td>
+											</tr>
+											<tr>
+												<th>1,000日圓紙幣</th>
+												<td>有</td>
+											</tr>
+										</tbody>
+									</table>
+								</li>
+							</ul>
+							<div class="c-flowBoxWrap">
+								<!-- 2308 modify -->
+								<div class="flowBox num01">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>
+										請按一下按鈕選擇語言。
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img
+										style="max-width : 800px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca01.png?20260127"
+										alt="請按一下按鈕選擇語言。">
+										<p class="l-alR mLeft4" style="text-align:left;">
+											選擇「購買ＩＣＯＣＡ卡」。
+										</p>
+									</div>
+								</div>
+								<div class="flowBox num02">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>
+										請選擇您希望購買的IC卡，把現金放進機器。
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca02-1.png"
+												alt="選擇「2,000日圓」按鈕。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												1. 選擇「2,000日圓」按鈕。
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca02-2.png"
+												alt="選擇成人或兒童。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												2.選擇成人或兒童。
+											</p>
+											<ul class="p-listWrap -asterisk mLeft3">
+												<li>如果您選擇兒童，工作人員會指引您如何購買。此時，請準備好使用者的身分證明文件。</li>
+											</ul>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca02-3.png"
+												alt="請把所顯示的金額之現金放進機器。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												3.請把所顯示的金額之現金放進機器。
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox num03">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>
+										請拿取ICOCA卡和找的零錢。
+									</h4>
+									<ul class="l-gridWrap -col01">
+										<li class="elem" style="margin: auto;">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca03.png"
+												alt="請選擇收據的「有」「無」，並拿取IC卡和找的零錢。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												1.請選擇收據的「有」「無」，並拿取IC卡和找的零錢。
+											</p>
+										</li>
+									</ul>
+								</div><!-- //2308 modify -->
+							</div>
+						</div>
+						<!-- 2308 modify -->
+						<div class="p-boxWrap flow_iwm"><!-- //2308 modify -->
+							<h3 class="c-title_sM -bgGray -left">
+								IC卡的儲值方法
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								可使用的IC卡
+							</h4>
+							<p class="c-text">
+								ICOCA卡、Suica等。
+							</p>
+							<div class="c-picBox -wAuto">
+								<img
+								src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-17.jpg"
+								alt="可使用的IC卡">
+							</div>
+							<h4 class="c-title_sM -left -decDot">
+								應對機器
+							</h4>
+							<p class="c-text">
+								可以儲值的金額為1000日圓、2000日圓、3000日圓、5000日圓、10000日圓。<br>
+								最多可儲值至20000日圓。
+							</p>
+							<h5 class="c-title_sS -left">
+								&lt;應對售票機&gt;
+							</h5>
+							<!-- 2308 modify -->
+							<ul class="l-gridWrap -col03 -pcCol06"><!-- //2308 modify -->
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-3.jpg" alt="應對售票機1"></li>
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-4.jpg" alt="應對售票機2"></li>
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-20.jpg" alt="應對售票機3"></li>
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-10.jpg" alt=""></li>
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-10b.jpg" alt=""></li>
+								<!-- 2308 add -->
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-5.png" alt=""></li><!-- //2308 add -->
+							</ul>
+<style>
+	.p-posAbs .c-picBox{
+		height : auto;
+	}
+</style>
+							<!-- 2308 modify -->
+							<div class="c-flowBoxWrap">
+								<div class="flowBox num01">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>
+										請按一下按鈕選擇語言。
+									</h4>
+									<div class="c-picBox -wAuto ">
+										<img
+										style="max-width : 800px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-21.png?20260127"
+										alt="請按一下按鈕選擇語言。">
+										<p class="l-alR mLeft4" style="text-align:left;">
+											按一下儲值（存款）按鈕。
+										</p>
+									</div>
+								</div>
+								<div class="flowBox num02">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>
+										請將IC卡放在托盤上，選擇儲值金額，然後把現金放進機器。<br>（部分機器可能需要插入IC卡。）
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-22-1.png"
+												alt="請放上IC卡。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												1.請放上IC卡。
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-22-2.png"
+												alt="請選擇儲值金額按鈕。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												2.請選擇儲值金額按鈕。
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-22-3.png"
+												alt="請將顯示金額現金放進機器裡。">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												3.請將顯示金額現金放進機器裡。
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox num03">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>
+										請拿取ICOCA卡和找的零錢。
+									</h4>
+									<div class="c-picBox -wAuto ">
+										<img
+										style="max-width : 370px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-24.png"
+										alt="請拿取ICOCA卡和找的零錢。">
+									</div>
+								</div>
+							</div>
+							<!-- //2308 modify -->
+						</div>
+					</section>
+					<section id="cnt3">
+						<h3 class="c-title_sL -bgBlue">
+							有困擾時
+						</h3>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								誤購車票時
+							</h3>
+							<p>
+								如果在通過剪票口之前，請拿著車票告訴站務員「買錯車票了」。我們將退還車票的金額。
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								購票後放棄乘坐時
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								車票的退票
+							</h4>
+							<p>
+								在尚未通過剪票口且在有效期限以內時，我們將扣除手續費後退還差額。
+							</p>
+							<ul class="p-listWrap -asterisk">
+								<li>在旅行社購買的車票，請到購買的旅行社辦理退款。</li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">
+								特急電車的乘車變更
+							</h4>
+							<p>
+								在特急出發之前想變更時間或區間時，請到車站窗口辦理。
+							</p>
+							<ul class="p-listWrap -asterisk">
+								<li>請注意出發之後不能變更。</li>
+								<li>變更僅限一次。</li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">
+								乘車區間的變更
+							</h4>
+							<p>
+								途中變更乘車區間時，細算車費和費用。請告訴站務員或乘務員。<br>
+								此時，如金額不足則補收車費，但金額過多時不予退還。
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								車票遺失時
+							</h3>
+							<p>
+								不予補發。請重新購買。
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								其他
+							</h3>
+							<p>
+								我們提供購票和電車指南、周邊指南等服務。敬請放心。
+							</p>
+							<h4 class="c-title_sM -left -decDot">
+								車站禮賓
+							</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt3-1.jpg"
+										alt="車站禮賓">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										在車站剪票口付近有會說外語（主要為英語、中文）的工作人員。<br>
+										請隨意向他們詢問。<br>
+										【可利用的車站】<br>
+										大阪難波站、近鐵奈良站、京都站、近鐵名古屋站<br>
+										【服務時間】根據車站、平日及假日有所不同
+									</p>
+									<ul class="p-listWrap -asterisk">
+										<li>請注意，配置禮賓接待員的車站可能會因季節等而有所變更。</li>
+									</ul>
+								</li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">
+								站務員
+							</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt3-2.jpg"
+										alt="Station staff">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										活用平板電腦和電話以替代會說外語的人員。
+										透過翻譯APP、翻譯接線員的口譯進行指南，
+										並使用<a href="../../service/CommunicationCard.pdf" class="newLink" target="_blank">「交流卡」</a>.回答有關利用近鐵電車的詢問。<br>
+										【服務語言】<br>
+										英語、中文（簡体字、繁体字）、韓語、泰語
+									</p>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="howto.html" class="link -btn -line">乘車方法</a></li>
+							<li class="elem"><a href="intrain.html" class="link -btn -line">在電車內</a></li>
+							<li class="elem"><a href="getoff.html" class="link -btn -line">下車及下車後</a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">首頁</a></li>
+				<li><a href="../index.html">鐵道旅遊</a></li>
+				<li><a href="index.html">電車的乘坐方法</a></li>
+				<li>搭乘電車之前</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

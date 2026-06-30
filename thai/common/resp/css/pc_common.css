@@ -1,0 +1,482 @@
+@charset "utf-8";
+/* CSS Document */
+@media print,screen and (min-width:680px) {
+/* ----------------------------------------------------------------------------------------------------
+*  パンくずなび
+* --------------------------------------------------------------------------------------------------*/
+#breadcrumb {
+	width: 950px;
+	margin: 27px auto 8px;
+	color: #595758;
+	font-size: 10px;
+}
+#breadcrumb ul li {
+	float: left;
+	margin: 0 9px 0 0;
+}
+#breadcrumb ul li a {
+	color: #595758;
+}
+#breadcrumb ul li span {
+	padding: 0 0 0 8px;
+}
+/* ----------------------------------------------------------------------------------------------------
+*  ヘッダー
+* --------------------------------------------------------------------------------------------------*/
+#header {
+	width: 950px;
+	height: 61px;
+	margin: 0 auto;
+	position: relative;
+}
+#header h1 {
+	position: absolute;
+	top: 7px;
+}
+#header .language {
+	position: absolute;
+	top: 0px;
+	left: 625px;
+	width: 324px;
+	height: 45px;
+	padding: 0 0 0 1px;
+	background: transparent url(../images/pc/bg_language01.png) left top no-repeat;
+	overflow: hidden;
+}
+#header .language li {
+	float: left;
+	padding: 0 2px 3px 1px;
+	margin: 0 2px 0 0;
+}
+#header .language li.last {
+	margin: 0;
+}
+#header .language li a {
+	display: block;
+	padding: 0 0 2px 0;
+	width: 60px;
+	height: 39px;
+	background-repeat: no-repeat;
+	background-position: 0 0;
+	vertical-align: bottom;
+}
+#header .language #lng_menu_0 {
+	background-image: url(../../img/btn_language00_off.png);
+}
+#header .language #lng_menu_1 {
+	background-image: url(../../img/btn_language01_off.png);
+}
+#header .language #lng_menu_2 {
+	background-image: url(../../img/btn_language02_off.png);
+}
+#header .language #lng_menu_3 {
+	background-image: url(../../img/btn_language03_off.png);
+}
+#header .language #lng_menu_4 {
+	background-image: url(../../img/btn_language04_off.png);
+}
+#header .language #lng_menu_5 {
+	background-image: url(../../img/btn_language05_off.png);
+}
+/* setting:japanese */
+	/*#header .language #lng_menu_0 { display:none; }*/
+#header .language #lng_menu_5 {
+	margin: 0;
+}
+/* //setting:japanese */
+#header .hNavi {
+	position: absolute;
+	top: 24px;
+/*	left: 362px;*/
+	width: 200px;
+}
+#header .hNavi.faqNavi {
+	top: 13px;
+}
+#header .hNavi li {
+	float: left;
+	margin: 0 16px 0 0;
+	line-height: 100%;
+}
+#header .hNavi li a {
+	padding: 0 0 0 17px;
+	background: url(../../img/icon_arrow_header01.png) no-repeat left center;
+	color: #172a88;
+	font-size: 14px;
+}
+#header .jed {
+	display: block;
+	position: absolute;
+	top: 8px;
+	right: 2px;
+}
+#gnav {
+	width: 100%;
+	background-image: url(../../../images/gnav_bg.gif);
+	background-repeat: repeat-x;
+	background-position: left top;
+	padding: 14px 0 0 0;
+	text-align: center;
+	border-bottom: solid 1px #88888A;
+	overflow: visible;
+	z-index: 200;
+	/*-webkit-transform: translate3d(0, 0, 100px);
+ transform: translate3d(0, 0, 100px);*/
+	position: relative;
+}
+#gnav ul.gnav_all {
+	width: 950px;
+	margin: 0 auto;
+	text-align: left;
+	display: table;
+}
+#gnav ul.gnav_all li {
+	line-height: 18px;
+	font-size: 14px;
+}
+#gnav ul.gnav_all .first_level {
+	display: inline;
+	float: left;
+	position: relative;
+}
+#gnav ul.gnav_all .first_level a.first_link {
+	display: table-cell;
+	height: 65px;
+	vertical-align: middle;
+	text-align: center;
+	border-left: solid 1px #88888A;
+	width: 190px;
+	box-sizing: border-box;
+}
+#gnav ul.gnav_all .first_level.last {
+	border-right: solid 1px #88888A;
+	width: 189px;
+}
+#gnav ul.gnav_all .second_level {
+	position: absolute;
+	top: 65px;
+	left: 0;
+	display: none;
+	z-index: 200;
+	-webkit-transform: translate3d(0, 0, 100px);
+	transform: translate3d(0, 0, 100px);
+}
+#gnav ul.gnav_all .first_level a.first_link.on {
+	background-image: url(../../../images/gnav_line.jpg);
+	background-repeat: no-repeat;
+	background-position: center bottom;
+	text-decoration: none;
+}
+#gnav ul.gnav_all .second_level li {
+	width: 190px;
+}
+#gnav ul.gnav_all .last .second_level li {
+	width: 189px;
+}
+#gnav ul.gnav_all .second_level li a {
+	display: block;
+	border-bottom: solid 1px #97A6C7;
+	padding: 10px;
+	text-align: center;
+	color: #FFF;
+	background-image: url(../../../images/gnav_bg2.gif);
+	background-repeat: repeat;
+	background-position: left top;
+	position: relative;
+	top: 0;
+	left: 0;
+}
+#gnav ul.gnav_all .second_level li a {
+	color: #FFF;
+}
+#gnav ul.gnav_all .second_level li a:hover {
+	background-image: url(../../../images/gnav_bg2_hover.png);
+}
+/* ----------------------------------------------------------------------------------------------------
+*  ヘッダーメニュー
+* --------------------------------------------------------------------------------------------------*/
+#menu {
+	width: 950px;
+	margin: 0 auto 30px;
+}
+#breadcrumb {
+	color: #595758;
+	font-size: 10px;
+	margin: 27px auto 8px;
+	width: 950px;
+}
+#breadcrumb ul li {
+	float: left;
+	margin: 0 9px 0 0;
+}
+#breadcrumb {
+	color: #595758;
+	font-size: 10px;
+}
+#breadcrumb ul li a {
+	color: #595758;
+}
+#breadcrumb ul li span {
+	padding: 0 0 0 8px;
+}
+.gNavi li {
+	float: left;
+	margin: 0 2px 0 0;
+}
+.gNavi li.last {
+	margin: 0;
+}
+.gNavi li a {
+	display: block;
+	width: 124px;
+	height: 31px;
+	padding-top: 24px;
+	color: #8A8A8A;
+	font-size: 15px;
+}
+.gNavi li a:hover {
+	text-decoration: none;
+}
+.gNavi li a.select {
+	color: #DDDDDD;
+}
+.gNavi li.gNavi01 a {
+	width: 124px;
+	padding-left: 112px;
+	background: url(../../../../common/img/bg_gNavi01_off.png)
+}
+.gNavi li.gNavi02 a {
+	width: 174px;
+	padding-left: 62px;
+	background: url(../../../../common/img/bg_gNavi02_off.png);
+}
+.gNavi li.gNavi03 a {
+	width: 134px;
+	padding-left: 102px;
+	background: url(../../../../common/img/bg_gNavi03_off.png);
+}
+.gNavi li.gNavi04 a {
+	width: 154px;
+	padding-left: 82px;
+	background: url(../../../../common/img/bg_gNavi04_off.png);
+}
+.gNavi li.gNavi01 a.select {
+	background: url(../../../../common/img/bg_gNavi01_on.png);
+}
+.gNavi li.gNavi02 a.select {
+	background: url(../../../../common/img/bg_gNavi02_on.png);
+}
+.gNavi li.gNavi03 a.select {
+	background: url(../../../../common/img/bg_gNavi03_on.png);
+}
+.gNavi li.gNavi04 a.select {
+	background: url(../../../../common/img/bg_gNavi04_on.png);
+}
+.subNavi {
+	padding: 13px 0 13px 21px;
+	background-color: #595758;
+	overflow: hidden;
+}
+.subNavi li {
+	float: left;
+	margin: 0 30px 0 0;
+}
+.subNavi li.last {
+	margin: 0;
+}
+.subNavi li a {
+	padding: 0 0 0 15px;
+	background: url(../../../../common/img/icon_arrow_gNavi_off.png) left center no-repeat;
+	color: #fff;
+	font-size: 14px;
+}
+.subNavi li a.select {
+	background: url(../../../../common/img/icon_arrow_gNavi_on.png) left center no-repeat;
+	color: #ecac42;
+}
+#header .hNavi li {
+	float: left;
+	line-height: 100%;
+	margin: 0 16px 0 0;
+}
+#header .hNavi.faqNavi {
+	width: 206px;
+	top: 10px;
+  left: 330px;
+}
+#header .hNavi li {
+	float: left;
+	margin: 0 16px 0 0;
+}
+/* ----------------------------------------------------------------------------------------------------
+*  フッター
+* --------------------------------------------------------------------------------------------------*/
+
+#footer {
+	margin: 0px auto;
+	width: 950px;
+	background: none;
+}
+#footer ul li {
+	font-size: 12px;
+	margin-right: 25px;
+	float: left;
+}
+#footer p {
+	margin: 18px 0px 30px;
+	font-size: 12px;
+}
+#foot-wrapper {
+	border-top: 1px solid rgb(204, 204, 204);
+	background: #fff;
+	padding: 30px 0;
+	margin-top: 30px;
+}
+#bnrArea {
+	margin: 0;
+}
+#footer ul {
+	float: left;
+	display: block;
+	width: auto;
+	margin-right: 0px;
+}
+#footer ul li {
+	font-size: 12px;
+	clear: both;
+	margin-top: 15px;
+	margin-right: 25px;
+}
+#footer p {
+	display: block;
+	clear: both;
+	color: #fff;
+	text-align: center;
+	padding-top: 20px;
+}
+#line {
+	background: #24499A;
+	border-top: 2px solid #F3B93C;
+}
+#line p {
+	color: #fff;
+	padding: 10px 0;
+	text-align: center;
+	margin: 0;
+	font-size: 12px;
+}
+#footer li.sub {
+	background: url("../images/pc/list.png") no-repeat scroll 0 center;
+	padding-left: 12px;
+}
+#footer ul li a {
+	background: rgba(0, 0, 0, 0) none repeat scroll 0 0;
+	color: rgb(141, 141, 141);
+	padding-left: 0;
+}/*#footer ul li a {
+    background: none;
+}*/
+#footer ul li {
+	clear: both;
+	font-size: 11px;
+	margin-right: 30px;
+	margin-top: 15px;
+	width: 180px;
+}
+#footer li.sub {
+	display: inline;
+	max-width: 220px;
+}
+#footer .last-child li {
+	margin-right: 0px;
+}
+#footer ul {
+	float: left;
+	display: block;
+	width: auto;
+	margin-right: 0px;
+}
+#footer ul li {
+	font-size: 11px;
+	clear: both;
+	margin-top: 15px;
+	margin-right: 30px;
+	width: 180px;
+}
+#footer li.sub {
+	background: url(../../../../english/common/resp/top/images/list.png) 11px top no-repeat;
+	padding-left: 12px;
+}
+#footer ul li a {
+	background: none;
+	padding-left: 0;
+}
+#footer ul li.sub a {
+	padding-left: 11px;
+}
+#footer .first-child li {
+	width: 50px;
+}
+#footer .last-child li {
+	margin-right: 0px;
+}
+#footer ul {
+	float: left;
+	display: block;
+	width: auto;
+	margin-right: 0px;
+}
+#footer ul li {
+	font-size: 11px;
+	clear: both;
+	margin-top: 15px;
+	margin-right: 30px;
+	width: 180px;
+}
+#footer li.sub {
+    background: rgba(0, 0, 0, 0) url("../images/pc/list.png") no-repeat scroll 0 center;
+    padding-left: 12px;
+	background-position: 0px center !important;
+}
+#footer ul li a {
+	background: none;
+	padding-left: 0;
+}
+#footer ul li.sub a {
+	padding-left: 0px;
+}
+#footer .first-child li {
+	width: 50px;
+}
+#footer .last-child li {
+	margin-right: 0px;
+}
+/* ----------------------------------------------------------------------------------------------------
+*  #main
+* --------------------------------------------------------------------------------------------------*/
+
+#wrapper #main {
+	width: 950px;
+	margin: 0 auto;
+}
+p {
+	margin: 1em 0;
+	color: #231815;
+	font-size: 18px;
+	line-height: 1.5;
+}
+dl, dt, dd {
+	color: #231815;
+	font-size: 18px;
+	line-height: 1.5;
+}
+/* ----------------------------------------------------------------------------------------------------
+*  PC SP switch
+* --------------------------------------------------------------------------------------------------*/
+
+.pc {
+	display: block!important;
+}
+.sp {
+	display: none!important;
+}

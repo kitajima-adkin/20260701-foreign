@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Before boarding a train | How to get on a train | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="This page contains basic information for using Kintetsu Railway, including how to buy a ticket, how to go through a ticket gate, and information about train types. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Ticket,How to get on a train,Kintetsu,Kintetsu Railway">
+	<meta name="copyright" content="Copyright(C) Kintetsu Railway Co.,Ltd. All Right Reserved.">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+		<style>
+	.l-gridWrap.-col02 > .elem:nth-of-type(2n+1) {
+  margin-right: 0;
+	}
+	.l-gridWrap.-col02 > .elem {
+  width: 50%;
+  }
+		
+@media only screen and  (min-width:769px){
+	.mLeft3{
+		margin-left: 3rem
+	}
+	.mLeft4{
+		margin-left: 4rem
+	}
+	.l-gridWrap.-col03.-pcCol06{
+		flex-wrap: nowrap;
+	}
+	.l-gridWrap.-col03.-pcCol06 .elem{
+		width: auto;
+	}
+	.l-gridWrap.-col03.-pcCol06 .elem img{
+		height: 192px;
+	}
+}
+	</style>
+</head>
+<body class="en typeBasic -other howto-before">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">
+						Before Boarding a Train
+					</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="#cnt1" class="link -btn -line -ancer">Before purchasing your ticket</a></li>
+							<li class="elem"><a href="#cnt2" class="link -btn -line -ancer">Purchasing your ticket</a></li>
+							<li class="elem"><a href="#cnt3" class="link -btn -line -ancer">When you have a problem</a></li>
+						</ul>
+					</section>
+					<section id="cnt1">
+						<h2 class="c-title_sL -bgBlue">
+							Before purchasing your ticket
+						</h2>
+						<h3 class="c-title_sM -bgGray -left">
+							Train types
+						</h3>
+						<p class="c-text">
+							Kintetsu trains are divided into two types: regular trains, which passengers can board with a basic fare ticket; and Limited Express trains, where passengers can travel comfortably by reserving a seat in advance.
+						</p>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left">
+								■ Regular trains
+							</h4>
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-1.jpg"
+										alt="only basic fare tickets.">
+									</div>
+								</li>
+								<li class="elem">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-2.jpg"
+										alt="only basic fare tickets.">
+									</div>
+								</li>
+								<li class="elem">
+									<p class="c-text">
+										Regular trains, including Rapid Express, Express, Semi-Express and Local trains, require<br>
+										<span class="c-cRed">only basic fare tickets.</span>
+									</p>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left">
+								■ Limited Express trains
+							</h4>
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-3.jpg"
+										alt="Trains requiring advance seat reservations ">
+									</div>
+								</li>
+								<li class="elem">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-4.jpg"
+										alt="Trains requiring advance seat reservations">
+									</div>
+								</li>
+								<li class="elem">
+									<p class="c-text">
+										<span class="c-cRed">To board a Limited Express train, a Limited Express ticket is required in addition to a basic fare ticket.</span><br>
+										All seats are reserved, so seating is guaranteed.Special onboard facilities, such as reclining seats and restrooms, ensure a comfortable journey.
+									</p>
+								</li>
+							</ul>
+						</div>
+						<p class="p-linkWrap -sizeVariable -center">
+							<a href="../limited_express/" class="link -btn -line">
+								For details, click here
+							</a>
+						</p>
+					</section>
+					<section>
+						<h3 class="c-title_sM -bgGray -left">
+							Ticket types
+						</h3>
+						<ul class="l-gridWrap -col02">
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									Basic fare ticket
+								</h4>
+								<div class="c-picBox -wAuto -left">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-7.jpg"
+									alt="Basic fare ticket">
+								</div>
+							</li>
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									Limited Express ticket
+								</h4>
+								<div class="c-picBox -wAuto -left">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-9.jpg"
+									alt="Limited Express ticket">
+								</div>
+							</li>
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									Limited Express ticket with a basic fare ticket
+								</h4>
+								<div class="c-picBox -wAuto -left">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-8.jpg"
+									alt="Limited Express ticket with a basic fare ticket">
+								</div>
+							</li>
+						</ul>
+					</section>
+					<section>
+						<h3 class="c-title_sM -bgGray -left">
+							Various types of tickets are available.
+						</h3>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left -decDot">
+								Excursion ticket
+							</h4>
+							<ul class="l-gridWrap -grow_2t1 p-boxWrapLine">
+								<li class="elem -grow2 l-gridWrap -col02">
+									<div class="c-picBox elem">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-10.jpg"
+										alt="KINTETSU RAIL PASS 1day">
+										<p class="caption">
+											KINTETSU RAIL PASS 1day
+										</p>
+									</div>
+									<div class="c-picBox elem">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-10_2.jpg"
+										alt="KINTETSU RAIL PASS 2day">
+										<p class="caption">
+											KINTETSU RAIL PASS 2day
+										</p>
+									</div>
+								</li>
+								<li class="elem -grow1">
+									<p class=" c-text">
+										These tickets are ideal for traveling between Osaka, Kyoto, and Nara!
+									</p>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -grow_2t1 p-boxWrapLine">
+								<li class="elem -grow2 l-gridWrap -col02">
+									<div class="c-picBox elem">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-11.jpg"
+										alt="KINTETSU RAIL PASS">
+										<p class="caption">
+											KINTETSU RAIL PASS
+										</p>
+									</div>
+									<div class="c-picBox elem">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-11_2.jpg"
+										alt="KINTETSU RAIL PASS plus">
+										<p class="caption">
+											KINTETSU RAIL PASS plus
+										</p>
+									</div>
+								</li>
+								<li class="elem -grow1">
+									<p class=" c-text">
+										These tickets are ideal for traveling around tourist spots in the Kintetsu area!
+									</p>
+								</li>
+							</ul>
+							<p class="p-linkWrap -sizeVariable -center">
+								<a href="../../ticket/" class="link -btn -line">
+									For details, click here
+								</a>
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left -decDot">
+								IC card
+							</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-12.jpg"
+										alt="IC card">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										You need only this card to use Kintetsu and other railway lines, as well as bus services!
+									</p>
+									<ul class="p-listWrap -asterisk">
+										<li>Charge your IC card with money beforehand.</li>
+									</ul>
+								</li>
+							</ul>
+						</div>
+<style>
+@media only screen and (max-width: 768px) {
+	#creditCard .l-gridWrap.-col03 .elem {
+		width: 50%;
+	}
+}
+</style>
+<div class="p-boxWrap" id="creditCard">
+	<h4 class="c-title_sM -left -decDot">
+		Contactless payment
+	</h4>
+	<div class="c-picBox -wAuto"
+	style="text-align : center;display: block;padding-bottom: 20px;width: 100%;margin: 15px auto;max-width: 640px;">
+		<p style="display : inline-block;width : 49%;position: relative;right: auto;text-align: center;">
+			<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_card.webp"
+			alt="Contactless cards"
+			style="max-width: 300px;width: 100%;"><br>
+			Contactless cards
+		</p>
+		<p style="display : inline-block;width : 49%;position: relative;right: auto;text-align: center;">
+			<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_mobile.webp"
+			alt="Smart devices"
+			style="max-width: 300px;width: 100%;"><br>
+			Smart devices
+		</p>
+	</div>
+	<p class="p-linkWrap -sizeVariable -center">
+		<a href="../../contactless/" class="link -btn -line">
+			<span style="display : inline-block">
+				For details, click here
+			</span>
+		</a>
+	</p>
+</div>
+					</section>
+					<section id="cnt2">
+						<h3 class="c-title_sL -bgBlue">
+							Purchasing your ticket
+						</h3>
+						<p class="c-text">
+							Purchase your ticket on a ticket machine or at a ticket counter.
+						</p>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -left -decDot">
+								How to pay for your ticket
+							</h3>
+							<ul class="p-listWrap -dot">
+								<li>
+									At a ticket machine: By cash or IC card
+								</li>
+								<li>
+									At a ticket counter: By cash or credit card *(Accepted cards: VISA, Mastercard, JCB, American Express, and Diners Club)<br>
+									&nbsp;&nbsp;&nbsp;[Business hours]5:30-23:20(Business hours vary according to the station ticket counter.)
+									
+								</li>
+								<li>
+									At a Kintetsu travel information desk: By cash or credit card<br>
+									&nbsp;&nbsp;*(Accepted cards: VISA, Mastercard, JCB, American Express, and Diners Club)
+								</li>
+							</ul>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-1.jpg"
+										alt="">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										<span style="width: 115px;display: inline-block;" class="bold">[Business hours]</span>
+										Weekdays:10:00-19:00<br>
+										<span style="width: 115px;display: inline-block;">&nbsp;</span>
+										Weekends and holidays:9:00-18:00<br>
+										&nbsp;&nbsp;* At some stations<br>
+										&nbsp;&nbsp; * China UnionPay cards are accepted at:<br>
+										Osaka-Namba, Osaka-Namba, Osaka-Uehommachi, Osaka-Abenobashi, Kyoto, Kintetsu-Nagoya, Kintetsu-Yokkaichi, Shiroko, Tsu, Ujiyamada, Ise-Nakagawa, and Toba Stations
+									</p>
+									<style>
+										#setumei{
+											text-align:left;
+										}
+									@media only screen and (max-width: 768px){
+										#setumei{
+											text-align:center;
+										}
+									}
+									</style>
+									<p id="setumei" class="p-linkWrap -sizeVariable">
+										<a href="../../../../station/en_index.html" class="link -btn -line">
+											For details, click here
+										</a>
+									</p>
+								</li>
+							</ul>
+						</div>
+						<ul class="p-listWrap -asterisk p-linkWrap">
+							<li>
+								Limited Express tickets can be purchased through the internet.<br>
+								<a href="../limited_express/ticket.html#ticket01" class="link -txt">
+									For details, click here
+								</a>
+							</li>
+							<li>
+								For online purchases, payment can be made by credit cards or PayPay.
+							</li>
+						</ul>
+						<div class="p-boxWrap ticketmachines">
+							<h3 class="c-title_sM -bgGray -left">
+								Types of ticket machines
+							</h3>
+							<p class="c-text">
+								Stations have several types of machines vending basic fare tickets.
+							</p>
+							<div class="tableWrap tblScroll01">
+								<table class="tableColumn01">
+									<tbody>
+										<tr>
+											<td>&nbsp;</td>
+										<!--<td class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-2.jpg" alt="Types of automatic ticket machines 1"></td>-->
+											<td class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-3.jpg" alt="Types of automatic ticket machines 2"></td>
+											<td class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-4.jpg" alt="Types of automatic ticket machines 3"></td>
+											<!-- 2308 add -->
+											<td class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-5.png" alt="Types of automatic ticket machines 4"></td><!-- //2308 add -->
+										</tr>
+										<tr>
+											<th class=" w140">IC card</th>
+										<!--<td class="-tCent">-</td>-->
+											<td class="-tCent">◯</td>
+											<td class="-tCent">◯</td>
+											<!-- 2308 add -->
+											<td class="-tCent">◯</td><!-- //2308 add -->
+										</tr>
+										<tr>
+											<th class=" w140">10,000 yen bill</th>
+										<!--<td class="-tCent">-</td>-->
+											<td class="-tCent">◯</td>
+											<td class="-tCent">◯</td>
+											<!-- 2308 add -->
+											<td class="-tCent">◯</td><!-- //2308 add -->
+										</tr>
+										<tr>
+											<th class=" w140">5,000 yen bill</th>
+										<!--<td class="-tCent">-</td>-->
+											<td class="-tCent">◯</td>
+											<td class="-tCent">◯</td>
+											<!-- 2308 add -->
+											<td class="-tCent">◯</td><!-- //2308 add -->
+										</tr>
+										<tr>
+											<th class=" w140">1,000 yen bill</th>
+										<!--<td class="-tCent">◯</td>-->
+											<td class="-tCent">◯</td>
+											<td class="-tCent">◯</td>
+											<!-- 2308 add -->
+											<td class="-tCent">◯</td><!-- //2308 add -->
+										</tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								Steps to purchase your basic fare ticket
+							</h3>
+							<div class="c-flowBoxWrap">
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>
+										Confirm your basic fare with the Regular Ticket Fares posted above the ticket machines.
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/english/cnt2-25.jpg" alt="">
+									</div>
+									<div style="text-align : center;margin-top : 10px;">
+										<div style="display:inline-block;text-align : left;">
+											You can search for fares using QR codes on the fare table or at the following site.<br>
+											<p class="p-linkWrap -sizeVariable -center">
+												<a href="https://www.kintetsu.co.jp/gyoumu/qr/ld.html" target="_blank" class="link -btn -line">
+													Route/Fare Search
+												</a>
+											</p>
+										</div>
+									</div>
+								</div>
+								<!-- 2308 modify -->
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>
+										Press the button to select the language.
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img style="max-width : 800px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-7.png?20260127" alt="Press the button to select the language.">
+										<p class="l-alR mLeft4" style="text-align:left;">
+											Press the “Purchase ticket” button.
+										</p>
+									</div>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>
+										Select the desired type of ticket and insert cash into the machine or place your IC card on the tray when using it for payment. <br>
+										(For some machines, you may need to insert your IC card.)
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-1.png" alt="Touch the “Kintetsu Line or other line” button."></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													1. Touch the “Kintetsu Line or other line” button.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-2.png" alt="If you are transferring to another line, select the line."></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													2. If you are transferring to another line, select the line.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-3.png" alt="Select the button for the fare to your destination station."></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													3. Select the button for the fare to your destination station.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-4.png" alt="Select the number of passengers."></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													4. Select the number of passengers.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-5.png" alt="Insert cash for the amount shown on the machine. When using your IC card for payment, place it on the tray."></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													5. Insert cash for the amount shown on the machine. When using your IC card for payment, place it on the tray.
+												</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">4</span>
+										Take the ticket. Do not forget to take your change or IC card.
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img
+										style="max-width : 268px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-9.png"
+										alt="Take the ticket. Do not forget to take your change or IC card.">
+									</div>
+								</div>
+								<!-- //2308 modify -->
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								Steps to purchase your Limited Express tickets
+							</h3>
+							<p class="c-text">
+								The ticket machine that vends Limited Express tickets.
+							</p>
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<div class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-10.jpg"
+										alt="The ticket machine that vends Limited Express tickets.">
+									</div>
+								</li>
+								<li class="elem tableWrap">
+									<table class="tableColumn01">
+										<tbody>
+											<tr>
+												<th>IC card</th>
+												<!-- 2308 modify -->
+												<td>◯</td><!-- //2308 modify -->
+											</tr>
+											<tr>
+												<th>10,000 yen bill</th>
+												<td>◯</td>
+											</tr>
+											<tr>
+												<th>5,000 yen bill</th>
+												<td>◯</td>
+											</tr>
+											<tr>
+												<th>1,000 yen bill</th>
+												<td>◯</td>
+											</tr>
+										</tbody>
+									</table>
+								</li>
+							</ul>
+							<div class="c-flowBoxWrap flow_let">
+								<!-- 2308 add -->
+								<div class="flowBox num01">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>
+										Press the button to select the language.
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img
+										style="max-width : 800px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu15.png"
+										alt="Press the button to select the language.">
+									</div>
+								</div><!-- //2308 add -->
+								<!-- 2308 modify -->
+								<div class="flowBox num02">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>
+										Select the desired Limited Express train.
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu01.png"
+												alt="After switching the language to English, press the “Purchase Limited Express ticket” button.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													1. After switching the language to English, press the “Purchase Limited Express ticket” button.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu02.png"
+												alt="Press the“Take train immediately from this station” button.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													2. Press the“Take train immediately from this station” button.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu03.png"
+												alt="Select the destination area.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													3. Select the destination area.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu04.png"
+												alt="Select the destination station.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													4. Select the destination station.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu05.png"
+												alt="Select the number of passengers.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													5. Select the number of passengers.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu06.png"
+												alt="After selecting the number of passengers, press the “Confirm” button.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													6. After selecting the number of passengers, press the “Confirm” button.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu07.png"
+												alt="Select the Limited Express train departure time.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													7. Select the Limited Express train departure time.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu08.png"
+												alt="Select how to choose your seat(s).">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													8. Select how to choose your seat(s).
+												</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox num03">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>
+										Purchasing your Limited Express ticket(s)
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu09.png"
+												alt="Select whether to purchase one or more basic fare ticket(s) together.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													1. Select whether to purchase one or more basic fare ticket(s) together.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu10.png"
+												alt="After confirming the travel section(s), seat type(s) and amount, press the “Confirm” button.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													2. After confirming the travel section(s), seat type(s) and amount, press the “Confirm” button.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu11.png"
+												alt="Select the payment method.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													3. Select the payment method.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu12.png"
+												alt="[If selecting “Cash”] Insert the amount into the machine.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													4. [If selecting “Cash”] Insert the amount into the machine.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu13.png"
+												alt="Press the “Issue” button.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													5. Press the “Issue” button.
+												</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox num04">
+									<h4 class="c-title_sM -left">
+										<span class="num">4</span>
+										Receive your Limited Express ticket(s) and change.
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu14.png"
+												alt="Receive your Limited Express ticket(s) and change.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													Receive your Limited Express ticket(s) and change.
+												</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+							</div>
+							<!-- //2308 modify -->
+							<div class="p-boxWrapLine -ora">
+								<h4 class="c-title_sM -left">
+									Purchase Kintetsu Limited Express Tickets Online
+								</h4>
+								<ul class="p-listWrap -dot">
+									<li>Limited Express tickets can be purchased online in advance.</li>
+									<li>All seats in a Limited Express train are reserved seats. To use a Limited Express train, you will need a Limited Express ticket in addition to a basic fare ticket.</li>
+								</ul>
+								<p class="p-linkWrap -sizeVariable -center">
+									<a href="../limited_express/ticket.html#ticket01" class="link -btn -line">
+										For details, click here
+									</a>
+								</p>
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								How to purchase an IC card
+							</h3>
+							<p class="c-text">
+								Ticket machine vending IC cards.
+							</p>
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<div class="c-picBox -wAuto">
+										<!-- 2308 modify -->
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-5.png"
+										alt="How to purchase an IC card"><!-- //2308 modify -->
+									</div>
+								</li>
+								<li class="elem tableWrap">
+									<table class="tableColumn01">
+										<tbody>
+											<tr>
+												<th>IC card</th>
+												<td>-</td>
+											</tr>
+											<tr>
+												<th>10,000 yen bill</th>
+												<td>◯</td>
+											</tr>
+											<tr>
+												<th>5,000 yen bill</th>
+												<td>◯</td>
+											</tr>
+											<tr>
+												<th>1,000 yen bill</th>
+												<td>◯</td>
+											</tr>
+										</tbody>
+									</table>
+								</li>
+							</ul>
+							<div class="c-flowBoxWrap">
+								<!-- 2308 modify -->
+								<div class="flowBox num01">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>
+										Press the button to select the language.
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img
+										style="max-width : 800px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca01.png?20260127"
+										alt="Press the button to select the language.">
+										<p class="l-alR mLeft4" style="text-align:left;">
+											Press the “Purchase ICOCA” button.
+										</p>
+									</div>
+								</div>
+								<div class="flowBox num02">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>
+										Select the desired type of IC card and insert cash into the machine.
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca02-1.png"
+												alt="Press the “2,000yen” button.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												1. Press the “2,000yen” button.
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca02-2.png"
+												alt="Touch the “Adult” or “Child” button.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												2. Touch the “Adult” or “Child” button.
+											</p>
+											<ul class="p-listWrap -asterisk mLeft3">
+												<li>Note: If you touch the "Child" button, the station staff will assist you with the purchase of an IC card for children. Please have the child's ID ready.</li>
+											</ul>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca02-3.png"
+												alt="Insert cash for the amount shown on the machine.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												3. Insert cash for the amount shown on the machine.
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox num03">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>
+										Take the ICOCA card. Do not forget to take your change.
+									</h4>
+									<ul class="l-gridWrap -col01">
+										<li class="elem" style="margin: auto;">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca03.png"
+												alt="Select either “With receipt” or “Without receipt.” Do not forget to take your IC card and change.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												1. Select either “With receipt” or “Without receipt.” Do not forget to take your IC card and change.
+											</p>
+										</li>
+									</ul>
+								</div><!-- //2308 modify -->
+							</div>
+						</div>
+						<!-- 2308 modify -->
+						<div class="p-boxWrap flow_iwm"><!-- //2308 modify -->
+							<h3 class="c-title_sM -bgGray -left">
+								How to charge your IC card with money
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								IC cards you can use on the Kintetsu Lines
+							</h4>
+							<p class="c-text">
+								ICOCA, Suica, etc.
+							</p>
+							<div class="c-picBox -wAuto">
+								<img
+								src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-17.jpg"
+								alt="IC cards you can use on the Kintetsu Lines">
+							</div>
+							<h4 class="c-title_sM -left -decDot">
+								Machines available for charging IC cards
+							</h4>
+							<p class="c-text">
+								Amounts you can charge on your IC card at once are 1,000 yen, 2,000 yen, 3,000 yen, 5,000 yen, or 10,000 yen.
+								The maximum amount that can be charged on an IC card is 20,000 yen.
+							</p>
+							<h5 class="c-title_sS -left">
+								&lt;Ticket machines available for charging IC cards&gt;
+							</h5>
+							<!-- 2308 modify -->
+							<ul class="l-gridWrap -col03 -pcCol06"><!-- //2308 modify -->
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-3.jpg" alt="Machines available for charging IC cards 1"></li>
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-4.jpg" alt="Machines available for charging IC cards 2"></li>
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-20.jpg" alt="Machines available for charging IC cards 3"></li>
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-10.jpg" alt=""></li>
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-10b.jpg" alt=""></li>
+								<!-- 2308 add -->
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-5.png" alt=""></li><!-- //2308 add -->
+							</ul>
+<style>
+	.p-posAbs .c-picBox{
+		height : auto;
+	}
+</style>
+							<!-- 2308 modify -->
+							<div class="c-flowBoxWrap">
+								<div class="flowBox num01">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>
+										Press the button to select the language.
+									</h4>
+									<div class="c-picBox -wAuto ">
+										<img
+										style="max-width : 800px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-21.png?20260127"
+										alt="Press the button to select the language.">
+										<p class="l-alR mLeft4" style="text-align:left;">
+											Press the “Recharge” button.
+										</p>
+									</div>
+								</div>
+								<div class="flowBox num02">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>
+										Place your IC card on the tray, select the amount you wish to add, and insert cash into the machine.<br>(For some machines, you may need to insert your IC card.)
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-22-1.png"
+												alt="Place your IC card on the tray.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												1.Place your IC card on the tray.
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-22-2.png"
+												alt="Select the amount you wish to charge.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												2. Select the amount you wish to charge.
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-22-3.png"
+												alt="Insert cash for the amount shown on the machine.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												3. Insert cash for the amount shown on the machine.
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox num03">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>
+										Take the IC card. Do not forget to take your change.
+									</h4>
+									<div class="c-picBox -wAuto ">
+										<img
+										style="max-width : 370px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-24.png"
+										alt="Take the IC card. Do not forget to take your change.">
+									</div>
+								</div>
+							</div>
+							<!-- //2308 modify -->
+						</div>
+					</section>
+					<section id="cnt3">
+						<h3 class="c-title_sL -bgBlue">
+							When you have a problem
+						</h3>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								If you have purchased the wrong ticket
+							</h3>
+							<p>
+								If you encounter the problem before going through a gate, notify one of the station staff that you have purchased the wrong ticket, and show the ticket. The fare will be refunded to you.
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								When canceling or changing an already purchased ticket
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								Ticket refund
+							</h4>
+							<p>
+								When you are still outside the gates, and the ticket has not yet expired, the fare excluding the handling charge will be refunded to you.
+							</p>
+							<ul class="p-listWrap -asterisk">
+								<li>The fares of tickets purchased at travel agencies will be refunded at the travel agencies.</li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">
+								Changing a Limited Express ticket
+							</h4>
+							<p>
+								If you change the time or route of your Limited Express train before the train departs, notify the staff at a station counter.
+							</p>
+							<ul class="p-listWrap -asterisk">
+								<li>Please note that you cannot change your Limited Express ticket after the train has departed.</li>
+								<li>You can change your Limited Express ticket only once.</li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">
+								Changing your train travel route
+							</h4>
+							<p>
+								When you change your train travel route on the way, the basic fare and Limited Express charge will be adjusted. Notify one of the train staff or a conductor.
+								Please note that while you will be surcharged on a shortfall, any surplus amount you have paid will not be refunded.
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								If you lose your ticket
+							</h3>
+							<p>
+								Lost tickets are not reissued. Please purchase your ticket again.
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								Other
+							</h3>
+							<p>
+								Our staff can give you support by helping you purchase your tickets and by providing useful information about trains and Kintetsu Railway areas.
+							</p>
+							<h4 class="c-title_sM -left -decDot">
+								Station concierge
+							</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt3-1.jpg"
+										alt="Station concierge">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										We have a Station Concierge who can speak foreign languages (mainly English and Chinese) near station gates.<br>
+										[Stations that have station concierges]<br>
+										Osaka-Namba, Kintetsu-Nara, Kyoto and Kintetsu-Nagoya Stations<br>
+										[Service hours]<br>
+										Vary according to the station, and whether a weekday or weekend/national holiday.
+									</p>
+									<ul class="p-listWrap -asterisk">
+										<li>Please note that stations with a Station Concierge are subject to change depending on the season and other factors.</li>
+									</ul>
+								</li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">
+								Station staff
+							</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt3-2.jpg"
+										alt="Station staff">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										They can provide non-Japanese-speaking passengers with information using translation apps on their tablet,
+										PC or with the help of interpreters by phone, instead of speaking the language themselves.
+										Also, they are able to answer inquiries about use of the Kintetsu Railway using <a href="../../service/CommunicationCard.pdf" class="newLink" target="_blank">Communication Cards</a>. <br>
+										<span class="bold">[Service offered in the following languages]</span><br>
+										English; Chinese (simplified &amp; traditional); Korean; Thai
+									</p>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="howto.html" class="link -btn -line">Boarding a Train</a></li>
+							<li class="elem"><a href="intrain.html" class="link -btn -line">In the Train Car</a></li>
+							<li class="elem"><a href="getoff.html" class="link -btn -line">Getting Off the Train and Afterwards</a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">HOME</a></li>
+				<li><a href="../index.html">Travel by Train</a></li>
+				<li><a href="index.html">How to Get on a Train</a></li>
+				<li>Before Boarding a Train</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>購入に関する案内 | お得なきっぷ | 近畿日本鉄道</title>
+	<meta name="description" content="KINTETSU RAIL PASSの購入方法を紹介します。近畿日本鉄道の公式サイトです。">
+	<meta name="keywords" content="KINTETSU RAIL PASS,近鉄電車周遊券,お得なきっぷ,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<link rel="stylesheet" href="../../../foreign/japanese/common/css/eticket.css">
+</head>
+</head>
+
+<body class="jp typeBasic -other">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">購入に関する案内<br>
+						<span class="sub">お得なきっぷ</span>
+					</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<h2 class="c-title_sL -left">
+							KINTETSU RAIL PASSは以下の方法でご購入いただけます。
+						</h2>
+						<div>
+							<p style="color:red;text-align : left;display : inline-block;font-size: 115%;">
+								「KINTETSU RAIL PASS」のみの利用では、特急へはご乗車いただけません。<br>
+								特急ご乗車の際は、別途特急券をお買い求めください。
+							</p>
+						</div>
+						<div class="c-textBox">
+							<h3 class="c-title_sM -bgGray">1. インターネットで購入（購入は外部サイトになります）</h3>
+							<p><a href="https://ars-kintetsu.linktivity.io/activity?lang=en" target="_blank" class="link -btn -line"><img src="<?php echo $pathStr; ?>foreign/assets/ticket/get/images/japanese/pic_get_01.jpg" alt="購入はこちら"></a></p>
+							<!--
+							<div class="p-accordionArea01 accoTitle">
+								<h3 class="accoTitle" style="text-align: center;font-size: 1.2em;">KINTETSU RAIL PASS<br class="-spOnly">価格改定のお知らせ</h3>
+								<div class="accoCont">
+									<p class="c-title_sS" style="margin-top: 10px;">2024年4月1日にKINTETSU RAIL PASSの価格を改定します。<br>新旧の価格は以下の通りです。</p>
+									<div class="tblScroll01 tableWrap">
+										<table class="tableColumn01" style="width: 100%;table-layout: auto;">
+											<tr>
+												<th>&nbsp;</th>
+												<th>1day PASS</th>
+												<th>2day PASS</th>
+												<th>5day PASS</th>
+												<th>5day plus PASS</th>
+											</tr>
+											<tbody>
+												<tr>
+													<th class="c-nowrap">2024年3月31日23:59<br>までにご購入の場合</th>
+													<td class="c-nowrap">1,500円<br class="-spOnly">（750円）</td>
+													<td class="c-nowrap">2,500円<br class="-spOnly">（1,250円）</td>
+													<td class="c-nowrap">国内<br>3,900円（1,950円）<br>国外<br>3,700円（1,850円）</td>
+													<td class="c-nowrap">国内<br>5,100円（2,550円）<br>国外<br>4,900円（2,450円）</td>
+												</tr>
+												<tr>
+													<th class="c-nowrap">2024年4月1日00:00<br>以降にご購入の場合</th>
+													<td class="c-nowrap">1,800円<br class="-spOnly">（900円）</td>
+													<td class="c-nowrap">3,000円<br class="-spOnly">（1,500円）</td>
+													<td class="c-nowrap">国内<br>4,700円（2,350円）<br>国外<br>4,500円（2,250円）</td>
+													<td class="c-nowrap">国内<br>5,900円（2,950円）<br>国外<br>5,700円（2,850円）</td>
+												</tr>
+											</tbody>
+										</table>
+									</div>
+									<ul class="p-listWrap -asterisk"><li>各日時は日本時間での設定となります。</li><li>ご購入とは、各購入サイトでのご決済完了を指します。</li><li>システムの切り替え時に一時的にご購入いただけない可能性があります。その場合しばらく時間をおいてからお試しください。</li><li>（ ）内はこども料金です。</li></ul>
+								</div>
+								<script>
+									$(document).ready(function () {
+									function_accordion();
+									});
+								</script>
+							</div>
+-->
+						</div>
+						<div class="c-textBox">
+							<h3 class="c-title_sM -bgGray">2. 各国の旅行会社で購入</h3>
+							<p class="c-text">KINTETSU RAIL PASSを取り扱っている各国の旅行会社で購入いただけます。<br>詳細は旅行会社にお尋ねください。</p>
+						</div>
+						<!--<div class="c-textBox">
+							<h3 class="c-title_sM -bgGray">3. 日本到着後の購入</h3>
+							<p class="c-text">各空港、近鉄駅などでKINTETSU RAIL PASSを購入いただけます。</p>
+							<p>※デジタルきっぷではありません。価格はデジタルきっぷと異なります。</p>
+						</div>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/assets/ticket/krp/pdf/ticketcounter.pdf" target="_blank" class="link -btn -line">販売箇所</a></p>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/japanese/access/kix.html" target="_blank" class="link -btn -line">関西国際空港のフロア図</a></p>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/japanese/access/ngo.html" target="_blank" class="link -btn -line">中部国際空港のフロア図</a></p>
+						-->
+					</section>
+
+					<section class="innerWrap" id="">
+						<h2 class="c-title_sM -bgBlue">ご購入の前に</h2>
+						<h3 class="c-title_sS -left">● 利用者ご自身のスマホでの購入がおすすめ</h3>
+						<p class="note c-fwN indent2">1人1端末1予約を推奨しますが、端末をお持ちでない場合など1予約で複数枚購入する場合は、代表者が使用する一つの端末でご利用ください。</p>
+						<h3 class="c-title_sS -left">● 1予約につきご購入は4枚まで</h3>
+					</section>
+					<section class="innerWrap" id="">
+						<h2 class="c-title_sM -bgBlue">ご利用の前に</h2>
+						<ul class="p-listWrap -check c-fwBold">
+							<li class="checkOra"><span class="c-cRed">必ず「利用開始日」に「利用開始」ボタンを押してください。</span><br><span class="c-fwN">取り消しはできません。</span></li>
+							<li>ブラウザの自動翻訳機能を閉じてください。</li>
+							<li>ダークモードは解除してください。</li>
+							<li>端末の自動回転機能をOFFにしてください。</li>
+							<li>QRコードのスクリーンショットでは入出場できません。</li>
+							<li>初めてチケットを表示させた環境と異なる環境からアクセスをした場合、ワンタイムパスワードが要求されます。</li>
+							<li>お使いになれない場合は、以下の利用推奨環境を満たしているかをご確認ください。
+								<p class="note c-fwN">【デジタル券の利用推奨環境】<br>
+									iOS 15以上/Safari（最新版）、Android 10.0以上/Chrome（最新版）<br>
+									※推奨閲覧環境においても、お使いの端末やご使用環境によってはご利用いただけない場合がございます。</p>
+							</li>
+						</ul>
+						<p class="p-linkWrap -sizeVariable"><a href="eticket.html" class="link -btn -line">デジタル券の使い方</a></p>
+						<p class="p-linkWrap -sizeVariable"><a href="../faq/index.html" class="link -btn -line">よくあるご質問</a></p>
+					</section>
+					<section class="innerWrap" id="">
+						<h2 class="c-title_sM -bgBlue">一緒におすすめ！　手荷物配送サービス</h2>
+						<ul class="p-listWrap -check c-fwBold">
+							<li>
+								大阪、京都間のホテル、またはホテルから関西空港まで、手荷物を運べる配送サービスが便利です。<br>身軽に観光を楽しもう！
+							</li>
+						</ul>
+						<p class="p-linkWrap -sizeVariable mgt25"><a href="https://airporter.co.jp/ja/" target="_blank" class="link -btn -line">Airporter</a></p>
+					</section>
+					<section class="innerWrap" id="">
+						<p><small>QRコードは（株）デンソーウェーブの登録商標です。</small></p>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/" class="link -txt">トップ</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/ticket/" class="link -txt">お得なきっぷ</a></li>
+				<li>購入に関する案内</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+
+</html>

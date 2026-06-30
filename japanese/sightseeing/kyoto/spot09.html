@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>祇園 | 観光スポット 京都 | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="京都の代表的な繁華街である祇園は、芸者(京都では「芸姑」と言います)、お茶屋、料亭の街です。町家や提灯、柳の木が並ぶ石畳の道を、昔ながらの町並みに浸っていると、まるで別の時代にタイムスリップした気分になります。京都の夏の風物詩である「祇園祭」が開催される八坂神社と、美しい枝垂れ桜で有名な円山公園も観光客を魅了してくれます。運がよければ、散歩の途中で、美しい着物姿の芸姑さんか舞妓さん(芸姑の見習い)を見かけることがあるかもしれません。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,観光,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">京都</p>
+								<p class="category">街歩き&nbsp;ショッピング</p>
+								<h1 class="c-title_sXL">祇園</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic06.png" alt="&copy;京都市メディア支援センター">
+								<figcaption class="caption ">
+									<p>&copy;京都市メディア支援センター</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>京都の代表的な繁華街である祇園は、芸者(京都では「芸姑」と言います)、お茶屋、料亭の街です。町家や提灯、柳の木が並ぶ石畳の道を、昔ながらの町並みに浸っていると、まるで別の時代にタイムスリップした気分になります。京都の夏の風物詩である「祇園祭」が開催される八坂神社と、美しい枝垂れ桜で有名な円山公園も観光客を魅了してくれます。運がよければ、散歩の途中で、美しい着物姿の芸姑さんか舞妓さん(芸姑の見習い)を見かけることがあるかもしれません。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic01.png" alt="&copy;京都市メディア支援センター">
+											<figcaption class="caption">&copy;京都市メディア支援センター</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic02.png" alt="&copy;京都市メディア支援センター">
+											<figcaption class="caption">&copy;京都市メディア支援センター</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic03.png" alt="&copy;京都市メディア支援センター">
+											<figcaption class="caption">&copy;京都市メディア支援センター</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic04.png" alt="&copy;京都市メディア支援センター">
+											<figcaption class="caption">&copy;京都市メディア支援センター</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic05.png" alt="&copy;Graphic Co., Ltd.">
+											<figcaption class="caption">&copy;Graphic Co., Ltd.</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic06.png" alt="&copy;京都市メディア支援センター">
+											<figcaption class="caption">&copy;京都市メディア支援センター</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">DATA</p>
+							<h3 class="c-title_sM">祇園</h3>
+							<p class="area">京都</p>
+							<table class="p-table">
+								<tr>
+									<th>アクセス</th>
+									<td>近鉄「<strong>近鉄丹波橋駅(B07)</strong>」で京阪線乗り換え、「<strong>祇園四条駅(KH39)</strong>」から徒歩約5分</td>
+								</tr>
+								<tr>
+									<th>住所</th>
+									<td>京都府京都市東山区</td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/jp/jp_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / kyoto
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/jp/jp_spot_fom_kyoto.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/">観光スポット</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/kyoto/">京都</a></li>
+				<li>祇園</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

@@ -1,0 +1,309 @@
+@charset "utf-8";
+
+/* HTML */
+html {
+	height: auto;
+}
+
+/* BODY */
+body {
+	font:12px/1.5 "ＭＳ Ｐゴシック", "Tahoma", "Lucida Grande", "ヒラギノ丸ゴ Pro W4", "Hiragino Kaku Gothic Pro","Osaka",  sans-serif;
+	margin:0;
+	padding:0;
+}
+
+/* zoom */
+* {zoom: 1;}
+* li {zoom: normal;}
+
+
+/* for IE7 */
+*+html body {
+	font-family:'ＭＳ Ｐゴシック';
+	font-size:75%;
+}
+
+/* for IE6 */
+* html body {
+	font-family:'ＭＳ Ｐゴシック';
+	font-size:75%;
+} 
+
+
+/* OTHER TAGS */
+a {
+}
+
+a img, img {
+	border:0;
+}
+
+abbr, acronym {
+	border:0;
+}
+
+address, caption, cite, code, dfn, em, th, var {
+	font-style:normal;
+	font-weight:normal;
+}
+
+blockquote, dd, div, dl, dt,
+	h1, h2, h3, h4, h5, h6,
+	li, ol, p, pre, span, td, th, ul {
+	margin:0;
+	padding:0;
+}
+
+img{
+	vertical-align:bottom;
+}
+
+caption, th {
+	text-align:left;
+}
+
+code, kbd, pre, samp, tt {
+	font-family:monospace;
+	line-height:100%;
+}
+
+/* for IE7 */
+*+html code, kbd, pre, samp, tt {
+	font-size:108%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-size:100%;
+	font-weight:normal;
+}
+
+ol, ul, li {
+	list-style:none;
+	margin: 0px;
+	padding: 0px;
+}
+
+q:before, q:after {
+	content:'';
+}
+
+/* form */
+button, fieldset, form, input, label, legend, select, textarea {
+	font-family:inherit;
+	font-size:100%;
+	font-style:inherit;
+	font-weight:inherit;
+	margin:0;
+	padding:0;
+	vertical-align:baseline;
+}
+
+/* tables still need 'cellspacing="0"' */
+table {
+	border-collapse:collapse;
+	border-spacing:0;
+	font-size:100%;
+}
+
+/* exlude MacIE5 \*/
+
+* html .clearfix {
+ height:1%;
+}
+.clearfix {
+ display:block;
+}
+
+/* end MacIE5 */
+
+.clearfix + *{
+    clear: both;
+}
+
+/* clear */
+.clear {clear: both;}
+.clear_l {clear: left;}
+.clear_r {clear: right;} 
+
+
+
+/* iepngfix */
+* html .iepngfix{
+behavior: expression(IEPNGFIX.fix(this));
+}
+
+/* f_small */
+.f_small{
+	font-size:10px;
+}
+.f_large{
+	font-size:14px;
+}
+
+/* t_ind */
+.t_ind{
+	padding-left:1em;
+	text-indent:-1em;
+}
+
+/* t_center */
+.t_center{
+	text-align:center;
+}
+.t_left{
+	text-align:left;
+}
+.t_right{
+	text-align:right;
+}
+
+/* float */
+.f_right{
+	float:right;
+}
+.f_left{
+	float:left;
+}
+
+
+/* imgalpha */
+a.imgalpha:hover img{
+	filter:alpha(opacity=70);
+	-moz-opacity: 0.7;
+	opacity: 0.7;
+}
+a:hover img.imgalpha{
+	filter:alpha(opacity=70);
+	-moz-opacity: 0.7;
+	opacity: 0.7;
+}
+
+
+/* margin */
+.m0 {margin: 0px;}
+.mt0 {margin-top: 0px;}
+.ml0 {margin-left: 0px;}
+.mr0 {margin-right: 0px;}
+.mb0 {margin-bottom: 0px;}
+
+.m5 {margin: 5px;}
+.mt5 {margin-top: 5px;}
+.ml5 {margin-left: 5px;}
+.mr5 {margin-right: 5px;}
+.mb5 {margin-bottom: 5px;}
+
+.m10 {margin: 10px;}
+.mt10 {margin-top: 10px;}
+.ml10 {margin-left: 10px;}
+.mr10 {margin-right: 10px;}
+.mb10 {margin-bottom: 10px;}
+
+.m15 {margin: 15px;}
+.mt15 {margin-top: 15px;}
+.ml15 {margin-left: 15px;}
+.mr15 {margin-right: 15px;}
+.mb15 {margin-bottom: 15px;}
+
+.m20 {margin: 20px;}
+.mt20 {margin-top: 20px;}
+.ml20 {margin-left: 20px;}
+.mr20 {margin-right: 20px;}
+.mb20 {margin-bottom: 20px;}
+
+.m25 {margin: 25px;}
+.mt25 {margin-top: 25px;}
+.ml25 {margin-left: 25px;}
+.mr25 {margin-right: 25px;}
+.mb25 {margin-bottom: 25px;}
+
+.m30 {margin: 30px;}
+.mt30 {margin-top: 30px;}
+.ml30 {margin-left: 30px;}
+.mr30 {margin-right: 30px;}
+.mb30 {margin-bottom: 30px;}
+
+.m35 {margin: 35px;}
+.mt35 {margin-top: 35px;}
+.ml35 {margin-left: 35px;}
+.mr35 {margin-right: 35px;}
+.mb35 {margin-bottom: 35px;}
+
+.m40 {margin: 40px;}
+.mt40 {margin-top: 40px;}
+.ml40 {margin-left: 40px;}
+.mr40 {margin-right: 40px;}
+.mb40 {margin-bottom: 40px;}
+
+.m45 {margin: 45px;}
+.mt45 {margin-top: 45px;}
+.ml45 {margin-left: 45px;}
+.mr45 {margin-right: 45px;}
+.mb45 {margin-bottom: 45px;}
+
+.m50 {margin: 50px;}
+.mt50 {margin-top: 50px;}
+.ml50 {margin-left: 50px;}
+.mr50 {margin-right: 50px;}
+.mb50 {margin-bottom: 50px;}
+
+/* padding */
+.p5 {padding: 5px;}
+.pt5 {padding-top: 5px;}
+.pl5 {padding-left: 5px;}
+.pr5 {padding-right: 5px;}
+.pb5 {padding-bottom: 5px;}
+
+.p10 {padding: 10px;}
+.pt10 {padding-top: 10px;}
+.pl10 {padding-left: 10px;}
+.pr10 {padding-right: 10px;}
+.pb10 {padding-bottom: 10px;}
+
+.p15 {padding: 15px;}
+.pt15 {padding-top: 15px;}
+.pl15 {padding-left: 15px;}
+.pr15 {padding-right: 15px;}
+.pb15 {padding-bottom: 15px;}
+
+.p20 {padding: 20px;}
+.pt20 {padding-top: 20px;}
+.pl20 {padding-left: 20px;}
+.pr20 {padding-right: 20px;}
+.pb20 {padding-bottom: 20px;}
+
+.p25 {padding: 25px;}
+.pt25 {padding-top: 25px;}
+.pl25 {padding-left: 25px;}
+.pr25 {padding-right: 25px;}
+.pb25 {padding-bottom: 25px;}
+
+.p30 {padding: 30px;}
+.pt30 {padding-top: 30px;}
+.pl30 {padding-left: 30px;}
+.pr30 {padding-right: 30px;}
+.pb30 {padding-bottom: 30px;}
+
+.p35 {padding: 35px;}
+.pt35 {padding-top: 35px;}
+.pl35 {padding-left: 35px;}
+.pr35 {padding-right: 35px;}
+.pb35 {padding-bottom: 35px;}
+
+.p40 {padding: 40px;}
+.pt40 {padding-top: 40px;}
+.pl40 {padding-left: 40px;}
+.pr40 {padding-right: 40px;}
+.pb40 {padding-bottom: 40px;}
+
+.p45 {padding: 45px;}
+.pt45 {padding-top: 45px;}
+.pl45 {padding-left: 45px;}
+.pr45 {padding-right: 45px;}
+.pb45 {padding-bottom: 45px;}
+
+.p50 {padding: 50px;}
+.pt50 {padding-top: 50px;}
+.pl50 {padding-left: 50px;}
+.pr50 {padding-right: 50px;}
+.pb50 {padding-bottom: 50px;}
+

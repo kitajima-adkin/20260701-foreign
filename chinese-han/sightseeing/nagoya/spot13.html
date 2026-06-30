@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>箕子麵| 觀光景點 名古屋 | 近鐵電車</title>
+	<meta name="description" content="拉麵、蕎麥麵、烏龍麵，日本毫無疑問是愛麵族的天堂，而說到名古屋特有的麵食，箕子麵當之無愧。麵湯是採用鰹魚湯底烹煮，上菜時把菠菜、魚糕、油豆腐等傳統的配菜一起加在用小麥麵粉製做成類似烏龍麵的寬扁麵條上。熱煮或涼拌麵條皆宜，的確是一道好吃的名古屋鄉土料理。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,觀光,近鐵,近鐵電車">
+	<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW sightseeing -spot">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">名古屋</p>
+								<p class="category">美食</p>
+								<h1 class="c-title_sXL">箕子麵</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nagoya/spot13/images/spot13_pic01.png" alt=""></figure>
+							<div class="c-lead">
+								<p>拉麵、蕎麥麵、烏龍麵，日本毫無疑問是愛麵族的天堂，而說到名古屋特有的麵食，箕子麵當之無愧。麵湯是採用鰹魚湯底烹煮，上菜時把菠菜、魚糕、油豆腐等傳統的配菜一起加在用小麥麵粉製做成類似烏龍麵的寬扁麵條上。熱煮或涼拌麵條皆宜，的確是一道好吃的名古屋鄉土料理。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">圖片庫</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot13/images/spot13_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot13/images/spot13_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot13/images/spot13_pic03.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_rail-pass.html'); ?>
+					</section>
+					<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_spot_fom_nagoya.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/">觀光景點</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/nagoya/">名古屋</a></li>
+				<li>箕子麵</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot-zh-tw.html'); ?>
+</body>
+
+</html>

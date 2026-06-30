@@ -1,0 +1,81 @@
+	<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>车站结构图 | 京都站 | 车站服务和设备 | 铁道之旅 | 近铁电车</title>
+	<meta name="description" content="This page contains information about テンプレ for foreign travelers. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Discount ticket,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN typeBasic -other station-yard">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">车站结构图</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section>
+						<div class="innerWrap">
+							<div class="cardBox">
+								<p class="c-alR">为截至2026年3月14日的信息</p>
+								<figure class="p-boxWrapLine c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/yard/images/chinese-kan/kyoto.png" alt="map">
+								</figure>
+								<ul class="p-boxWrapLine">
+									<h3>换乘指南</h3>
+									<li>站台 → 近铁检票口 → JR(新干线中央口) 4分钟</li>
+									<li>站台 → 近铁检票口 → JR(在来线西口) 5分钟</li>
+									<li>站台 → 近铁检票口 → 地铁(鸟丸线) 8分钟</li>
+									<small style="color: #666;">
+										<p class="p-indent pdt10">※此处表示的是从站台中间部分到其他公司线路最近检票口的标准时间</p>
+									</small>
+								</ul>
+								<div class="mapIframeBox">
+									<p>[ Google Street View ]</p>
+									<iframe src="https://www.google.com/maps/embed?pb=!1m0!3m2!1sja!2sjp!4v1491965420601!6m8!1m7!1si37bzFzmAoKRPrmJglHllg!2m2!1d34.98459178971105!2d135.7581681444136!3f266.90184024169644!4f-2.6854160369343986!5f0.7820865974627469" frameborder="0" style="border:0" allowfullscreen></iframe>
+								</div>
+								<figure class="p-boxWrapLine c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/yard/images/chinese-kan/img_legend.png" alt="map">
+								</figure>
+								<p class="p-linkWrap -center"><a href="/station/station_info/kan_station05005.html" class="link -btn -line -sizeM">车站服务和设备</a></p>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/">首页</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/">铁道之旅</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/ekikensaku/">车站服务和设备</a></li>
+				<li><a href="/station/station_info/kan_station05005.html">京都站</a></li>
+				<li>车站结构图</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

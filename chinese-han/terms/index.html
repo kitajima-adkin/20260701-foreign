@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>關於網站的使用 | 近鐵電車</title>
+	<meta name="description" content="關於網站的使用 | 近鐵電車">
+	<meta name="keywords" content="">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW typeBasic -other">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">關於網站的使用</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<p class="c-text">關於本網站，請詳讀下列注意事項並同意後進行使用。另外，本網站的使用說明可能在無預告之情況下進行變更，敬請諒解。</p>
+					</section>
+					<section>
+						<ul class="p-indListWrap">
+							<li class="elem">
+								<h3 class="c-title_sM -left">1. 本網站對於個人相關資料的處理</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										關於本網站內的個人相關資料處理，除下列規定外，尚根據本公司的「個人資料保護方針」處理個人相關資料。
+									</p>
+								</div>
+								<dl class="p-indentList">
+									<dt>(1)</dt>
+									<dd>個人相關資料是指包含「個人資料保護方針」中所定之個人資料，具體指以下資料。
+										<dl class="p-indentList">
+											<dt>[a]</dt>
+											<dd>姓名、住址、郵遞區號、電子信箱、性別、購買履歷等，通過客戶登錄會員等而取得之資料</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[b]</dt>
+											<dd>cookie資料（※）、IP位址、網路契約人與智慧型手機的固定ID等識別資訊及位置資訊、瀏覽紀錄等使用網路的相關記錄資料
+												<ul class="p-listWrap -asterisk">
+													<li>cookie為瀏覽本網站時，從網站傳送至瀏覽器，並被存取的小型文字檔案。<br>
+														另外，即使本公司取得顧客[a]及[b]資料，也會將[a]及[b]資料分別處理，不會將兩者相互連結運用。
+													</li>
+												</ul>
+											</dd>
+										</dl>
+									</dd>
+								</dl>
+								<dl class="p-indentList">
+									<dt>(2)</dt>
+									<dd>
+										本公司僅將顧客的個人相關資料使用於為達成下列使用目的之範圍。
+										<dl class="p-indentList">
+											<dt>[a]</dt>
+											<dd>爲本公司與顧客簽訂契約時，確定對方是契約當事人並履行契約</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[b]</dt>
+											<dd>爲回覆顧客咨詢之問題或寄送顧客委託之各種印刷品、商品
+											</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[c]</dt>
+											<dd>為確定加入者並提供於本公司及本公司集團企業所實施之服務（包含各種會員制服務。）</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[d]</dt>
+											<dd>爲透過電子信件、郵件、電話等傳遞本公司及本公司集團企業所實施之服務相關資訊</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[e]</dt>
+											<dd>為確定本公司及本公司集團企業主辦之比賽、懸賞等活動參加者並與參加者聯絡</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[f]</dt>
+											<dd>進行本公司及本公司集團企業提供之服務相關問卷、調查、收集意見等，為獲取幫助改善服務的具體資料</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[g]</dt>
+											<dd>為收集、紀錄、分析顧客造訪本網站之情況</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[h]</dt>
+											<dd>為在網頁的廣告媒體上顯示、介紹、宣傳本公司及本公司集團企業所提供之服務</dd>
+										</dl>
+									</dd>
+								</dl>
+								<dl class="p-indentList">
+									<dt>(3)</dt>
+									<dd>
+										本公司為進行廣告、宣傳、市場調查（※）可能提供除姓名、住址等可直接確定個人的識別資料外的個人相關資料給近鐵集團各公司、廣告傳播業者、數據分析業者等第三者（包含外國之第三者。）
+										<ul class="p-listWrap -asterisk">
+											<li>
+												除收集、紀錄、分析顧客造訪本網站之情況外，也包含在網頁的廣告媒體上顯示、介紹、宣傳本公司及本公司集團企業所提供之服務。
+											</li>
+										</ul>
+									</dd>
+								</dl>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">2. 關於刊載資訊</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										本網站所刊載之資訊可能在無預告情況下進行變更、追加、中止，敬請諒解。
+									</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">3. 關於著作權</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										本網站所提供的任何資料均無法在未經著作權人許可下，於著作權法規定之私人使用範圍外使用。
+									</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">4. 免責事項</h3>
+								<div class="c-textBox">
+									<dl class="p-indentList">
+										<dt>(1)</dt>
+										<dd>本公司不對本網站之資訊的完全性、正確性、有用性等做任何保證。</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(2)</dt>
+										<dd>如因使用或無法使用本網站內容而造成使用者損害時，本公司概不負責。</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(3)</dt>
+										<dd>本公司可能在無預告之情況下中斷或中止本網站之運用。</dd>
+									</dl>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">5. 關於鏈接</h3>
+								<div class="c-textBox">
+									<dl class="p-indentList">
+										<dt>(1)</dt>
+										<dd>「近畿日本鐵道主頁」可自由連結，但原則上網站鏈接請用本網站主頁（<a href="https://www.kintetsu.co.jp/foreign/chinese-han/">https://www.kintetsu.co.jp/foreign/chinese-han/</a>）。</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(2)</dt>
+										<dd>請勿使用視框鏈接等易讓人誤認資訊出處之方式。</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(3)</dt>
+										<dd>如有不當連結「近畿日本鐵道主頁」之情形，本公司將會要求解除鏈接，敬請見諒。
+											下列內容之網站禁止與本網站連結。
+											<ul class="p-listWrap -dot">
+												<li>違反公共秩序與善良風俗之內容</li>
+												<li>侵犯隱私權之內容</li>
+												<li>對本網站造成不利或損害的內容</li>
+												<li>違反法律、法令、條例之內容</li>
+												<li>成人內容</li>
+												<li>經本公司判斷不適當之內容</li>
+											</ul>
+										</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(4)</dt>
+										<dd>如因連結本網站而造成損害，本公司概不負責，敬請見諒。
+										</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(5)</dt>
+										<dd>鏈接banner請從下列3種樣式選擇。另外，請勿做鏈接以外之用途或修改banner（變形、變更、修正等）做使用。
+											<div class="p-boxWrapLine">
+												<ul class="l-gridWrap -col03 -noneBreak">
+													<li class="elem">
+														<h4 class="c-title_sS -left -decDot">W88 x H31 pixel(文件大小 7.97KB)</h4>
+														<figure class="c-picBox -wAuto -left">
+															<img src="<?php echo $pathStr; ?>foreign/assets/terms/images/english/bnr_88x31.jpg" alt="banner">
+														</figure>
+													</li>
+													<li class="elem">
+														<h4 class="c-title_sS -left -decDot">W120 x H60 pixel(文件大小 14.9KB)</h4>
+														<figure class="c-picBox -wAuto -left">
+															<img src="<?php echo $pathStr; ?>foreign/assets/terms/images/english/bnr_120x60.jpg" alt="banner">
+														</figure>
+													</li>
+													<li class="elem">
+														<h4 class="c-title_sS -left -decDot">W234 x H60 pixel(文件大小 24.9KB)</h4>
+														<figure class="c-picBox -wAuto -left">
+															<img src="<?php echo $pathStr; ?>foreign/assets/terms/images/english/bnr_234x60.jpg" alt="banner">
+														</figure>
+													</li>
+												</ul>
+											</div>
+										</dd>
+									</dl>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">6. 建議瀏覽系統環境</h3>
+								<div class="c-textBox">
+									<p>瀏覽本網站時，建議使用下列瀏覽系統環境。</p>
+									<div class="detaBox">
+										<dl class="-normal">
+											<dt>瀏覽器:</dt>
+											<dd>Microsoft Edge(Windows) <br>Safari(Macintosh/iPhone) <br>Chrome(Windows/Android) <br>Firefox(Windows)</dd>
+										</dl>
+										<dl class="-normal">
+											<dt>版本:</dt>
+											<dd>最新版本</dd>
+										</dl>
+										<dl class="-normal">
+											<dt>畫面尺寸:</dt>
+											<dd>個人電腦 1024×768pixel以上<br>
+												智慧型手機 960×640pixel以上
+											</dd>
+										</dl>
+									</div>
+									<p>使用非建議瀏覽系統環境瀏覽或即使使用建議瀏覽系統環境，也可能因瀏覽器個人設定之因素，造成無法瀏覽網站或是無法正確顯示的情況。</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">7. 關於存取與關閉cookie資料</h3>
+								<div class="c-textBox">
+									<dl class="p-indentList">
+										<dt>(1)</dt>
+										<dd>本網站可能為提高顧客方便性、服務品質及廣告傳播之目的收集cookie資料。cookie資料將使用於可收集、紀錄、分析顧客造訪本網站之情況並進行解析的服務系統，但本公司不會將這些資料與顧客姓名、住址、電話號碼、電子信箱、購買履歷等做連結。</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(2)</dt>
+										<dd>如不希望cookie資料被存取，請於下列商業合作網站進行關閉cookie（opt-out）之手續。關閉之後，利用cookie資料對顧客顯示的廣告將會無效，但如有變更瀏覽器、刪除cookie資料等或更換新電腦等情況則需再次進行關閉手續。</dd>
+									</dl>
+									<p>【合作網站名及opt-out手續】</p>
+									<div class="detaBox">
+										<dl class="-normal">
+											<dt class="-sizeL">Google</dt>
+											<dd><a href="https://adssettings.google.com/authenticated?hl=ja" target="_blank">https://adssettings.google.com/authenticated?hl=ja</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeL">Google Analytics</dt>
+											<dd><a href="https://tools.google.com/dlpage/gaoptout?hl=en" target="_blank">https://tools.google.com/dlpage/gaoptout?hl=en</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeL">Google Ads</dt>
+											<dd><a href="https://support.google.com/ads/answer/2662922?hl=en" target="_blank">https://support.google.com/ads/answer/2662922?hl=en</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeL">VPON</dt>
+											<dd><a href="http://opt.vpadn.com/cookie/" target="_blank">http://opt.vpadn.com/cookie/</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeL">Yahoo</dt>
+											<dd><a href="https://accounts.yahoo.co.jp/privacy/optout/ads?.done=https%3A%2F%2Fwww.yahoo.co.jp" target="blank">https://accounts.yahoo.co.jp/privacy/optout/ads?.done=https%3A%2F%2Fwww.yahoo.co.jp</a></dd>
+										</dl>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">首頁</a></li>
+				<li>關於網站的使用</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(window).on("load", function () {
+			$(".l-gridWrap.-col03 .c-picBox").heightLine();
+		});
+	</script>
+</body>
+
+</html>

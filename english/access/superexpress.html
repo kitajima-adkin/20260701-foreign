@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Access From JR Shinkansen | Access to Kintetsu Area | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="This page contains access information from the JR Shinkansen to the Kintetsu Line. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Shinkansen,Access,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">Access From JR Shinkansen</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+<!--						<h2 class="c-title_sL -left">Access From JR Shinkansen</h2>-->
+						<figure class="c-picBox -wAuto -mapping"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/english/super_map_fig01.png" alt="Access to ŌSAKA-NAMBA Sta. on the KINTETSU Line From CHUBU CENTRAIR INTERNATIONAL AIRPORT" usemap="#map">
+                          <map name="map">
+                            <area shape="rect" coords="356,90,452,161" href="#acces_kyoto">
+                            <area shape="rect" coords="154,173,273,228" href="#acces_osaka-namba">
+                            <area shape="rect" coords="149,246,278,303" href="#acces_osaka-abenobashi">
+                            <area shape="rect" coords="312,216,421,286" href="#acces_kintetsu-tsuruhashi">
+                            <area shape="rect" coords="656,89,749,160" href="#acces_kintetsu-nagoya">
+                            <area shape="rect" coords="505,90,609,162" href="#acces_shinkansen">
+                          </map>						
+					  </figure>
+						<ul class="p-listWrap -asterisk">
+							<li>Click each KINTETSU station or Shinkansen to view its access information.</li>
+						</ul>
+					</section>
+					<section id="acces_osaka-namba">
+						<h3 class="c-title_sM -bgGray">From the Shinkansen station to Osaka-Namba Sta. on the KINTETSU Line</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/english/about/station/yard/namba.html" class="link -txt">Click here for an interior map of Osaka-Namba Station</a></p>
+						<h4 class="c-title_sS -left">How to Transfer</h4>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/english/super_flow_osaka-namba_fig01.png" alt=""></figure>
+						<ul class="p-listWrap -asterisk">
+							<li>The time required is about 37 minutes.</li>
+						</ul>
+					</section>
+					<section id="acces_kyoto">
+						<h3 class="c-title_sM -bgGray">From the Shinkansen station to Kyoto Sta. on the KINTETSU Line</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/english/about/station/yard/kyoto.html" class="link -txt">Click here for an interior map of Kyoto Station</a></p>
+						<h4 class="c-title_sS -left">How to Transfer</h4>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/english/super_flow_kyoto_fig01.png" alt=""></figure>
+						<ul class="p-listWrap -asterisk">
+							<li>The time required is about 10 minutes.</li>
+						</ul>
+					</section>
+					<section id="acces_kintetsu-nagoya">
+						<h3 class="c-title_sM -bgGray">From the Shinkansen station to Kintestu-Nagoya Sta. on the KINTETSU Line</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/english/about/station/yard/nagoya.html" class="link -txt">Click here for an interior map of Kintestu-Nagoya Station</a></p>
+						<h4 class="c-title_sS -left">How to Transfer</h4>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/english/super_flow_kintetsu-nagoya_fig01.png" alt=""></figure>
+						<ul class="p-listWrap -asterisk">
+							<li>The time required is about 15 minutes.</li>
+						</ul>
+					</section>
+					<section id="acces_osaka-abenobashi">
+						<h3 class="c-title_sM -bgGray">From the Shinkansen station to Osaka-Abenobashi Sta. on the KINTETSU Line</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/english/about/station/yard/abenobashi.html" class="link -txt">Click here for an interior map of Osaka-Abenobashi Station</a></p>
+						<h4 class="c-title_sS -left">How to Transfer</h4>
+						<div class="p-indListWrap">
+							<div class="elem">
+								<h5>【Via Subway(Midosuji Line)】</h5>
+								<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/english/super_flow_osaka-abenobashi_fig01.png" alt=""></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>The time required is about 43 minutes.</li>
+								</ul>
+							</div>
+							<div class="elem">
+								<h5>【Via JR Lines】</h5>
+								<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/english/super_flow_osaka-abenobashi_fig02.png" alt=""></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>The time required is about 49 minutes.</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section id="acces_kintetsu-tsuruhashi">
+						<h3 class="c-title_sM -bgGray">From the Shinkansen station to Tsuruhashi Sta. on the KINTETSU Line</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/english/about/station/yard/tsuruhashi.html" class="link -txt">Click here for an interior map of Tsuruhashi Station</a></p>
+						<h4 class="c-title_sS -left">How to Transfer</h4>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/english/super_flow_tsuruhashi_fig01.png" alt=""></figure>
+						<ul class="p-listWrap -asterisk">
+							<li>The time required is about 39 minutes.</li>
+						</ul>
+					</section>
+					<section id="acces_shinkansen">
+						<h3 class="c-title_sM -bgGray">How to ride the Shinkansen from Kintetsu Line</h3>
+						<div class="p-indListWrap">
+							<div class="elem">
+								<h4 class="c-title_sS -left">Osaka-Namba Sta. on the KINTETSU Line → JR Shin‐Osaka</h4>
+								<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/english/super_flow_osaka-namba02_fig01.png" alt=""></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>The time required is about 37 minutes.</li>
+								</ul>
+							</div>
+							<div class="elem">
+								<h4 class="c-title_sS -left">Kyoto Sta. → JR Kyoto Sta.</h4>
+								<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/english/super_flow_kyoto02_fig01.png" alt=""></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>The time required is about 10 minutes.</li>
+								</ul>
+							</div>
+							<div class="elem">
+								<h4 class="c-title_sS -left">Kintetsu-Nagoya Sta. → JR Nagoya Sta.</h4>
+								<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/english/super_flow_kintetsu-nagoya02_fig01.png" alt=""></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>The time required is about 15 minutes.</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/access/">Access to Kintetsu Area</a></li>
+				<li>Access From JR Shinkansen</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>To Major Sightseeing Areas | Access to Kintetsu Area | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="This page contains access information to major sightseeing areas and approximate time required. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Sightseeing area,Approximate time required,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">To Major Sightseeing Areas</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						
+						<figure class="c-picBox -wAuto -mapping"><img src="<?php echo $pathStr; ?>foreign/assets/access/major_sightseeing_spots/images/english/mss_map_fig01.jpg" alt="To Major Sightseeing Areas" usemap="#map">
+                        <map name="map">
+                          <area shape="rect" coords="349,66,444,145" href="#access_kyoto">
+                          <area shape="rect" coords="129,227,254,283" href="#access_namba">
+                          <area shape="rect" coords="261,274,378,341" href="#access_abenobashi">
+                          <area shape="rect" coords="635,63,740,149" href="#access_nagoya">
+                        </map>
+						</figure>
+						<ul class="p-listWrap -asterisk">
+							<li>Click each KINTETSU station or Shinkansen to view its access information.</li>
+						</ul>
+					</section>
+					<section id="access_namba">
+						<h2 class="c-title_sL">Approximate time required to each tourist spot</h2>
+						<h3 class="c-title_sM -bgGray">Osaka-Namba Sta.</h3>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/major_sightseeing_spots/images/english/mss_time_osaka.png" alt=""></figure>
+					</section>
+					<section id="access_kyoto">
+						<h3 class="c-title_sM -bgGray">Kyoto Sta.</h3>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/major_sightseeing_spots/images/english/mss_time_kyoto.png" alt=""></figure>
+					</section>
+					<section id="access_nagoya">
+						<h3 class="c-title_sM -bgGray">Kintetsu-Nagoya Sta.</h3>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/major_sightseeing_spots/images/english/mss_time_nagoya.png" alt=""></figure>
+					</section>
+					<section id="access_abenobashi">
+						<h3 class="c-title_sM -bgGray">Osaka-Abenobashi Sta.</h3>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/major_sightseeing_spots/images/english/mss_time_abeno.png" alt=""></figure>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/access/">Access to Kintetsu Area</a></li>
+				<li>To Major Sightseeing Areas</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

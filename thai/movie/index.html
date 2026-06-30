@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>รวมคลิปวิดีโอ | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="แนะนำข้อมูลการท่องเที่ยวในโอซาก้า นารา เกียวโต มิเอะ (อิเซะชิมะ) และนาโกย่า เว็บไซต์ทางการของรถไฟฟ้าคินเท็ตสึ">
+	<meta name="keywords" content="โอซาก้า,นารา,เกียวโต,มิเอะ,อิเซะชิมะ,นาโกย่า,การท่องเที่ยว,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+			<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/movie/css/movie.css">
+</head>
+
+<body class="th movie -index">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea">
+				<div class="mvMovie">
+     <video width="100%" poster="../../assets/movie/images/movie_mv.jpg" muted autoplay webkit-playsinline playsinline loop>
+          <source src="<?php echo $pathStr; ?>foreign/assets/top/video/kintetsu_30sec.mp4"
+            type="video/mp4"></video>
+				</div>
+				<div class="c-titleArea">
+					<h1><span>รวมคลิปวิดีโอ</span>ชมบรรยากาศตลอดสองข้างทางของรถไฟ<br class="-spOnly">คินเท็ตสึ</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="seasonalMovie">
+					<h2 class="c-title -center">สัมผัสฤดูกาลที่ผันเปลี่ยน</h2>
+					<div class="spring">
+					<h3><span>ฤดูใบไม้ผลิ</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="azSwH4aoVwk"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_spring_img01.jpg" alt=""/></button></div>
+							<p>ใช้เวลาเดินทางเพียงเล็กน้อยจากตัวเมือง เพื่อสัมผัสกับบรรยากาศตลอดสองข้างทางของรถไฟคินเท็ตสึในฤดูใบไม้ผลิ มีจุดชมดอกซากุระสวยงามขึ้นชื่อหลายแห่งที่จะทำให้คุณลืมไม่ลง นอกจากนี้ เราขอแนะนำวัดวาอารามและอาหารแสนอร่อยที่ขาดไม่ได้สำหรับการท่องเที่ยวอีกด้วย</p>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_spring_img_s01.jpg" alt=""/></figure>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_spring_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					<div class="summer cont_r">
+					<h3><span>ฤดูร้อน</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="I6Ms1RsH_Tk"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_summer_img01.jpg" alt=""/></button></div>
+							<p>ขอแนะนำสถานที่ท่องเที่ยวในนาราและมิเอะที่น่าไปเยือนในช่วงฤดูร้อน เช่น วัดญี่ปุ่นที่โอบล้อมด้วยธรรมชาติเขียวขจี แม่น้ำและทะเลอันแสนสวยงาม ที่นี่คุณจะได้พบกับอะมะ (นักดำน้ำหญิง) ชาวญี่ปุ่นดั้งเดิมที่<br class="-spOnly">ดำดิ่งลงสู่ท้องทะเลเพื่อจับอาหารทะเลอีกด้วย</p>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_summer_img_s01.jpg" alt=""/></figure>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_summer_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					<div class="autumn">
+					<h3><span>ฤดูใบไม้ร่วง</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="wy11yp-R0dA"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_autumn_img01.jpg" alt=""/></button></div>
+							<p>แวะชมใบไม้เปลี่ยนสีที่เปลี่ยนเป็นสีสันสดใส <br class="-pcOnly">ศาลเจ้า และวัดวาอารามตลอดสองข้างทางของรถไฟคินเท็ตสึในสภาพอากาศที่เหมาะแก่การออกไปเที่ยวเล่นข้างนอก ไม่ลองมาเพลิดเพลินกับทัศนียภาพที่พบได้เฉพาะในฤดูกาลนี้กันดูสักครั้งหรือ</p>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_autumn_img_s01.jpg" alt=""/></figure>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_autumn_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					<div class="winter cont_r">
+					<h3><span>ฤดูหนาว</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="M5CxzNVDau0"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_winter_img01.jpg" alt=""/></button></div>
+							<p>มีสถานที่ท่องเที่ยวหลายแห่งตลอดสองข้างทางของรถไฟคินเท็ตสึที่ให้คุณได้เพลิดเพลินกับฤดูหนาว ใช้เวลาเดินทางสั้น ๆ <br class="-pcOnly">จากสถานีคินเท็ตสึนาโกย่า <br class="-pcOnly">มุ่งหน้าสู่ยุโนะยามะออนเซ็นและภูเขาโกะไซโชะในจังหวัดมิเอะ คุณจะได้สัมผัสกับทิวทัศน์ที่ปกคลุมไปด้วยหิมะและออนเซ็น รวมทั้งลองเก็บ<br class="-pcOnly">สตรอว์เบอร์รีสด ๆ ด้วยตัวเองได้อีกด้วย</p>
+							<figure class="img02" style="top: 260px;"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_winter_img_s01.jpg" alt=""/></figure>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_winter_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					</section>
+					<section class="trainMovie">
+						<div class="innerWrap">
+						<h3>สู่จุดหมายด้วยรถไฟที่สร้างสีสันให้กับการเดินทางของคุณ</h3>
+						<ul>
+							<li><h4><span><span>รถด่วนพิเศษเพื่อการท่องเที่ยว</span><br>"Shimakaze"(ชิมะคาเสะ)</span><a href="<?php echo $pathStr; ?>foreign/english/shimakaze/" target="_blank">รายละเอียดเพิ่มเติมที่นี่</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="f4qra-mkDzw"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_shimakaze.jpg" alt=""></button></p></li>
+							<li><h4><span><span>รถด่วนพิเศษเพื่อการท่องเที่ยว</span><br>"Blue Symphony"(บลูซิมโฟนี่)</span><a href="<?php echo $pathStr; ?>foreign/english/blue_symphony/" target="_blank">รายละเอียดเพิ่มเติมที่นี่</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="ah-oj2iZBZM"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_bluesymphony.jpg" alt=""/></button></p></li>
+							<li><h4><span><span>รถด่วนพิเศษเพื่อการท่องเที่ยว</span><br>"AONIYOSHI"</span><a href="<?php echo $pathStr; ?>foreign/thai/aoniyoshi/" target="_blank">รายละเอียดเพิ่มเติมที่นี่</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="Z1ZbVy5FLXA"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_aoniyoshi.jpg" alt=""/></button></p></li>
+							<li><h4><span><span>ด่วนพิเศษ</span><br>"HINOTORI"(ฮิโนโทริ)</span><a href="<?php echo $pathStr; ?>foreign/thai/hinotori/" target="_blank">รายละเอียดเพิ่มเติมที่นี่</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="8kl4a4pRGAU"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_hinotori.jpg" alt=""/></button></p></li>
+						</ul>
+						</div>
+					</section>
+					
+					<!-- 202308 add -->
+					<section class="recommend">
+						<div class="innerWrap">
+							<div class="recommend01">
+							<div class="titleArea">
+							<div class="txt">
+							<h3>เดินทางได้อย่างสะดวกสบายระหว่างนาโกย่า-โอซาก้า</h3>
+								<p>นาโกย่า เมืองที่ได้รับเลือกให้เป็น "สถานที่ที่ยอดเยี่ยมที่สุดในโลก" โดยนิตยสาร Time ฉบับปี 2023<br>โอซาก้าเป็นเมืองที่มีทุกอย่างตั้งแต่ชีวิตชีวาที่มีทั้งอาหาร<br>และประวัติศาสตร์ไปจนถึงแหล่งช้อปปิ้ง</p>
+								<p>ซึ่งทั้งสองเมืองนี้สามารถเดินทางได้โดยรถไฟฟ้าคินเท็ตสึ<br>เริ่มต้นและเพลิดเพลินไปกับการเดินทางด้วยรถไฟฟ้าด่วนสายฮิโนะโทริ(HINOTORI)</p>
+							</div>
+								<figure><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/thai/movie_recommend_map01.png" alt=""/></figure>
+							</div>
+							<figure class="img"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_img01.png" alt=""/></figure>
+							<div class="movieBox">
+								<button class="js-modal-button" data-video-id="yR9dOy_WdJg"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_thumb01.jpg" alt=""></button>
+							</div>
+							</div><!-- //.recommend01 -->
+							<div class="recommend02">
+							<div class="titleArea reverse">
+							<div class="txt">
+							<h3>จากโอซาก้าและเกียวโตไปยังสวนสาธารณะนาราโดยรถไฟฟ้าคินเท็ตสึ</h3>
+								<p>บริเวณโดยรอบสวนสาธารณะนารา มีจุดที่มีเสน่ห์หลายๆอย่าง เช่น กวาง และพระพุทธรูปขนาดใหญ่ จากสถานีคินเท็ตสึนาราไปยังสวนสาธารณะนาราใช้เวลาเดินเพียง 5 นาที</p>
+								<p>การเดินทางด้วยรถไฟฟ้าคินเท็ตสึจากเกียวโตหรือโอซาก้า(นัมบะ)ไปยังสถานีคินเท็ตสึนารานั้นมีความสะดวกเพราะสถานีเชื่อมต่อกันโดยตรง</p>
+							</div>
+								<figure><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/thai/movie_recommend_map02.png" alt=""/></figure>
+							</div>
+							<figure class="img" style="margin-top:20px;"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_img02.jpg" alt=""/></figure>
+							<div class="movieBox">
+								<button class="js-modal-button" data-video-id="4EodHhsax7Y"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_thumb02.jpg" alt=""></button>
+							</div>
+							<dl>
+							<dt>ขอความร่วมมือเกี่ยวกับกวางในนารา</dt>
+							<dd><ul>
+							<li>・โปรดใช้ความระมัดระวังเป็นพิเศษหากคุณเดินทางพร้อมเด็กเล็ก เนื่องจากกวางเป็นสัตว์ป่าจึงอาจโดนโจมตีได้</li>
+							<li>・กรุณาอย่าป้อนอาหารอย่างอื่นนอกเหนือจากเซมเบ้ เนื่องจากจะนำไปสู่การเจ็บป่วยหรือเกิดอุบัติเหตุ</li>
+							<li>・กรุณาอย่าทิ้งขยะ เนื่องจากกวางอาจจะกินจึงทำให้เป็นสาเหตุของการเจ็บป่วย</li>
+							<li>・กรุณาอย่าไล่ตีหรือไล่จับกวาง</li>
+							</ul></dd>
+							</dl>
+							</div><!-- //.recommend02 -->
+						</div>
+					</section>
+					<!-- 202308 modify --><p class="p-linkWrap -center"><a href="https://www.youtube.com/channel/UCNxx9LwvDDcfUcY2Quva02g/videos" target="_blank" class="link -btn -line">ไปที่ช่อง Youtube</a></p><!-- //202308 modify -->
+					<section class="innerWrap">
+						<p class="krpBnr"><a href="<?php echo $pathStr; ?>foreign/thai/ticket/"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/link_railpass_bnr_img01.png" alt=""/><span class="p-bnrBtn -picBg">KINTETSU RAIL PASS</span></a></p>
+					</section>
+					<!-- //202308 add -->
+					
+					<section class="innerWrap footLink">
+						<ul class="list">
+						<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/" class="link -btn">สถานที่ท่องเที่ยว</a></li>
+						<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/thai/ticket/" class="link -btn">ตั๋วราคาพิเศษ</a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/">บ้าน</a></li>
+				<li>สถานที่ท่องเที่ยว</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+			<link rel="stylesheet" type="text/css" href="<?php echo $pathStr; ?>foreign/assets/movie/css/modal-video.min.css">
+		<script src="<?php echo $pathStr; ?>foreign/assets/movie/js/jquery-modal-video.min.js"></script>
+		<script>$(function() {$('.js-modal-button').modalVideo();});</script>
+</body>
+
+</html>

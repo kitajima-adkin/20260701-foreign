@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Tanzan-Jinja Shrine | Sightseeing Spots NARA | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="Home to a unique 13-story pagoda—the only one of its kind in Japan—and famed for its gorgeous autumn foliage, Tanzan-Jinja enshrines fujiwara Kamatari, an influential statesman in the Asuka period. Climb the 130-step staircase beyond the torii gate to the main hall, and gaze out from the prayer hall with its traditional tōrō hanging lanterns for a stunning sight.">
+	<meta name="keywords" content="Osaka,Nara,Kyoto,Mie,Ise-Shima,Nagoya,Sightseeing,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">NARA</p>
+								<p class="category">History and Traditional Culture</p>
+								<h1 class="c-title_sXL">Tanzan-Jinja Shrine</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -twoDay">2day PASS</li>
+									<li class="elem -fiveDay">5day PASS</li>
+									<li class="elem -fiveDayPlus">5day plus PASS</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nara/spot17/images/spot17_pic01.png" alt="">
+							</figure>
+							<div class="c-lead">
+								<p>
+									Home to a unique 13-story pagoda—the only one of its kind in Japan—and famed for its gorgeous autumn foliage,
+									Tanzan-Jinja enshrines Fujiwara Kamatari, an influential statesman in the Asuka period.
+									Climb the 130-step staircase beyond the torii gate to the main hall, and gaze out from the prayer hall with its traditional toro hanging lanterns for a stunning sight.
+								</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot17/images/spot17_pic01.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot17/images/spot17_pic02.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot17/images/spot17_pic03.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot17/images/spot17_pic04.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot17/images/spot17_pic05.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot17/images/spot17_pic06.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot17/images/spot17_pic07.png" alt="">
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">DATA</p>
+							<h3 class="c-title_sM">Tanzan-Jinja Shrine</h3>
+							<p class="area">NARA</p>
+							<table class="p-table">
+								<tr>
+									<th>Access</th>
+									<td>From Kintetsu <strong>Sakurai Station (D42)</strong>, take the Nara Kotsu bus to the Tanzanjinja bus stop, and walk approx. 5 minutes.</td>
+								</tr>
+								<tr>
+									<th>Address</th>
+									<td>319 Tonomine, Sakurai-shi, Nara</td>
+								</tr>
+								<tr>
+									<th>WEB</th>
+									<td class="p-linkWrap"><a href="http://www.tanzan.or.jp/english/" target="_blank" class="link">http://www.tanzan.or.jp/english/</a></td>
+								</tr>
+							<!--<tr>
+									<th>KINTETSU RAIL PASS Benefit</th>
+									<td>
+										<ul class="p-listWrap -dot">
+											<li>Adults: 600 yen &rarr; 550 yen, Children: 300 yen &rarr; 250 yen</li>
+										</ul>
+									</td>
+								</tr>-->
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/en/en_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / nara
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/en/en_spot_fom_nara.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/">Sightseeing Spots</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/nara/">NARA</a></li>
+				<li>Tanzan-Jinja Shrine</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

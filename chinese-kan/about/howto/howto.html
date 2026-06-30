@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>乘坐列车时 | 列车的乘坐方法 | 铁道之旅 | 近铁电车</title>
+
+
+	<meta name="copyright" content="Copyright(C) Kintetsu Railway Co.,Ltd. All Right Reserved.">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN typeBasic -other howto-howto">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">
+						乘坐列车时
+					</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="#cnt1" class="link -btn -line -ancer">通过检票口</a></li>
+							<li class="elem"><a href="#cnt2" class="link -btn -line -ancer">乘坐列车</a></li>
+						</ul>
+					</section>
+					<section id="cnt1">
+						<h2 class="c-title_sL -bgBlue">
+							通过检票口
+						</h2>
+						<p class="c-text">
+							请利用自动检票口进入车站。
+						</p>
+						<ul class="l-gridWrap -col03">
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									车票，磁卡，IC卡<br>
+									应对自动检票机
+								</h4>
+								<div class="c-picBox -wAuto">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt1-1.jpg"
+									alt="车票，磁卡，IC卡 应对自动检票机">
+								</div>
+							</li>
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									IC卡专用自动检票机
+								</h4>
+								<div class="c-picBox -wAuto">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt1-2.jpg"
+									alt="IC卡专用自动检票机">
+								</div>
+							</li>
+<li class="elem">
+	<h4 class="c-title_sM -left -decDot">
+		支持碰一下支付的自动检票机
+	</h4>
+	<div class="c-picBox -wAuto">
+		<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_kaisatsuki.v2.webp"
+		alt="支持碰一下支付的自动检票机"
+		style="max-width: 224px;">
+	</div>
+</li>
+						</ul>
+						<div class="p-boxWrap p-posAbs tomc">
+							<h3 class="c-title_sM -bgGray -left">
+								如是车票，磁卡
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								车票，磁卡
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt1-3.jpg"
+								alt="如是车票，磁卡">
+								<p class="c-text">
+									请放入自动检票口的车票插口。<br>
+									请注意不要忘记取走车票。
+								</p>
+							</div>
+						</div>
+						<div class="p-boxWrap p-posAbs ic">
+							<h3 class="c-title_sM -bgGray -left">
+								如使用QR码（数字车票）
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								QR码（数字车票）
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/japanese/cnt1-5.jpg"
+								alt="">
+								<p class="c-text" style="width: 250px;text-align: left;">
+									请使用智能手机等终端设备显示QR码，扫描自动检票机的QR码读码器。
+								</p>
+							</div>
+							<p class="c-text">
+								※QR码为株式会社DENSO WAVE的注册商标。
+							</p>
+						</div>
+						<div class="p-boxWrap p-posAbs ic">
+							<h3 class="c-title_sM -bgGray -left">
+								如是IC卡
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								IC卡（ICOCA，Suica等）
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt1-4.jpg"
+								alt="IC卡（ICOCA，Suica等）">
+								<p class="c-text">
+									请将卡接触IC卡读取部分。
+								</p>
+							</div>
+						</div>
+<div class="p-boxWrap p-posAbs ic">
+	<h3 class="c-title_sM -bgGray -left">
+		支持碰一下支付的卡片等的情况
+	</h3>
+	<h4 class="c-title_sM -left -decDot">
+		支持碰一下支付的卡片（信用卡、借记卡、预付卡）或设置了卡片的智能手机等
+	</h4>
+	<div class="c-picBox -wAuto">
+		<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_howto_touch.webp?250226"
+		alt="支持碰一下支付的卡片（信用卡、借记卡、预付卡）或设置了卡片的智能手机等">
+		<p class="c-text"style="width: 275px;">
+
+		</p>
+	</div>
+</div>
+					</section>
+					<section id="cnt2">
+						<h2 class="c-title_sL -bgBlue">
+							乘坐列车
+						</h2>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								确认列车种类和月台
+							</h3>
+							<p class="c-text">
+								根据列车种类，将会停在不同车站。<br>
+								乘坐目的列车时，请参考导向标志和综合列车班次显示屏。
+							</p>
+							<h4 class="c-title_sM -left -decDot">
+								检票口附近
+							</h4>
+							<h5 class="c-title_sS -left">
+								&lt;导向标志&gt;
+							</h5>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-0.jpg"
+								alt="导向标志">
+							</div>
+							<h5 class="c-title_sS -left">
+								&lt;综合列车班次显示屏&gt;
+							</h5>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-1.jpg"
+								alt="综合列车班次显示屏">
+							</div>
+							<h4 class="c-title_sM -left -decDot">
+								月台附近
+							</h4>
+							<h5 class="c-title_sS -left">
+								&lt;列车班次显示屏&gt;
+							</h5>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-2.jpg"
+								alt="列车班次显示屏">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								列车的辨别方法
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								普通列车
+							</h4>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-3.jpg"
+								alt="普通列车">
+							</div>
+							<h5 class="c-title_sS -left">
+								&lt;其他的列车种类&gt;
+							</h5>
+							<ul class="l-gridWrap -col04 c-picBox -wAuto">
+								<li class="elem"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-4.jpg" alt="Ujiyamada"></li>
+								<li class="elem"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-5.jpg" alt="Nagano"></li>
+								<li class="elem"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-6.jpg" alt="Aoyamacho"></li>
+								<li class="elem"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-7.jpg" alt="Kashiharajingu-mae"></li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">
+								特快列车
+							</h4>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-8.jpg"
+								alt="特快列车">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								确认停靠车站
+							</h3>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/osaka_teisya_72ppi.png" alt="确认停靠车站 " style="width: 100%;">
+							</div>
+							<p class="p-linkWrap -sizeVariable -center">
+								<a href="../station/route_map/" class="link -btn -line">
+									点击查看详情
+								</a>
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								在月台的乘车方法
+							</h3>
+							<p class="c-text">
+								列车到达之前，请依次排队，以便大家都能够享受安全舒适之旅。<br>
+								还有，请不要在即将发车前冲进列车，以免发生危险。
+							</p>
+							<ul class="p-linkWrap l-gridWrap -col02">
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										请大家站在黄线外等待。
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-10.jpg"
+										alt="请大家站在黄线外等待。">
+									</div>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										请大家不要冲进列车
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-11.jpg"
+										alt="请大家不要冲进列车">
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								在车站的礼仪
+							</h3>
+							<p class="c-text">
+								请遵守以下礼仪，以便大家在站内都能够享受舒适之旅。
+							</p>
+							<ul class="p-linkWrap l-gridWrap -col03">
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										手机
+									</h4>
+									<div class="c-picBox -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-12.jpg" alt="手机">
+									</div>
+									<p class="c-text">
+										乘坐列车之前请将手机设为静音模式。<br>
+										请不要一边操作手机一边行走，以免发生危险。
+									</p>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										行李箱和随身行李的携带
+									</h4>
+									<div class="c-picBox -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-13.jpg"
+										alt="行李箱和随身行李的携带">
+									</div>
+									<p class="c-text">
+										请注意在上下台阶或乘坐扶手电梯时不要落下行李箱和随身行李。
+										移动时，请为周边的乘客着想。
+									</p>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										吸烟
+									</h4>
+									<div class="c-picBox -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/chinese-kan/cnt2-14.jpg"
+										alt="吸烟">
+									</div>
+									<p class="c-text">
+										车站内和列车里禁烟。
+										请在指定的地方吸烟。
+									</p>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="before.html"  class="link -btn -line">乘坐列车之前</a></li>
+							<li class="elem"><a href="intrain.html" class="link -btn -line">在列车里</a></li>
+							<li class="elem"><a href="getoff.html"  class="link -btn -line">下车以后</a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">首页</a></li>
+				<li><a href="../index.html">铁道之旅</a></li>
+				<li><a href="index.html">列车的乘坐方法</a></li>
+				<li>乘坐列车时</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

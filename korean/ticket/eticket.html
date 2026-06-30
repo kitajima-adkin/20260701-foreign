@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>디지털 티켓 사용법 | 실속 승차권 | 긴테쓰 전차</title>
+	<meta name="description" content="KINTETSU RAIL PASS 구매와 이용 조건에 관해 소개합니다. 긴테쓰 전차 공식 사이트입니다.">
+	<meta name="keywords" content="KINTETSU RAIL PASS,긴테쓰 전차 주유권,실속 승차권,긴테쓰,긴테쓰 전차,긴테츠,킨테츠">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/korean/common/css/eticket.css">
+</head>
+<body class="ko typeBasic -other eticket">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+
+<div class="container">
+	<div class="contents">
+		<div class="contents">
+			<section class="kvArea -min">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">디지털 티켓 사용법</h1>
+					<h2 class="sub">KINTETSU RAIL PASS는 오사카, 나라, 교토, 나고야, 미에(이세시마)로 가는 저렴하고 편리한 디지털 티켓입니다.<br>
+					이 페이지에서는 KINTETSU RAIL PASS 사용법을 설명합니다.</h2>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+
+					<section class="innerWrap">
+						<h2 class="c-title_sM -cBlk">디지털 티켓 사용법을 알 수 있는 동영상은 여기로</h2>
+					</section>
+
+					<div class="eticketImgs">
+						<button class="js-modal-button" data-video-id="WNzZS8MBkJI"><img src="../../../foreign/assets/ticket/krp/images/thumbnail_howto_krp.jpg" alt=""></button>
+					</div>
+					<ul class="p-linkWrap l-gridWrap -col02">
+						<li class="elem"><a href="#eticket01" class="link -btn -line -ancer">구매하시기 전에</a></li>
+						<li class="elem"><a href="#eticket02" class="link -btn -line -ancer">사용하시기 전에</a></li>
+						<li class="elem"><a href="#eticket03" class="link -btn -line -ancer">사용법~이용 개시 때~</a></li>
+						<li class="elem"><a href="#eticket04" class="link -btn -line -ancer">사용법 ~긴테쓰 전차·케이블카를 탈 때~</a></li>
+						<li class="elem"><a href="#eticket05" class="link -btn -line -ancer">사용법 ~이가 철도·버스·시설 이용~</a></li>
+						<li class="elem"><a href="#otp" class="link -btn -line -ancer">일회용 비밀번호(OTP)를 요청 받았을 때는</a></li>
+					</ul>
+
+					<section id="eticket01">
+						<h2 class="c-title_sM -bgBlue">구매하시기 전에</h2>
+						<h3 class="c-title_sS -left">사용하시는 본인의 스마트폰으로 구매하기를 추천합니다.</h3>
+						<p>1인 1기 1번 예약을 권장합니다만, 기기가 없으신 경우 등 1번의 예약으로 여러 장을 구매하시는 경우에는 대표자가 사용하시는 1개의 기기로 사용해 주십시오.</p>
+						<h3 class="c-title_sS -left">1번 예약 시 4장까지만 구매하실 수 있습니다.</h3>
+					</section>
+					<section id="eticket02">
+						<h2 class="c-title_sM -bgBlue">사용하시기 전에</h2>
+						<ul class="p-listWrap -check c-fwBold">
+							<li class="checkOra"><span class="-colorOra">반드시 ‘이용 개시일’에 ’이용 개시‘ 버튼을 눌러 주십시오.</span><br><span class="c-fwN">취소는 되지 않습니다.</span></li>
+							<li>브라우저의 자동 번역 기능을 꺼주십시오</li>
+							<li>다크 모드는 꺼주십시오.</li>
+							<li>기기 자동회전기능을 꺼주십시오.</li>
+							<li>QR코드 스크린샷으로는 입장·퇴장하실 수 없습니다.</li>
+							<li>처음 티켓을 표시한 환경과 다른 환경에서 접속한 경우 일회용 비밀번호가 요구됩니다.</li>
+							<li>사용이 불가능한 경우에는 '디지털 티켓 사용 권장
+환경' 조건을 충족하는지 확인해 주십시오.
+								<p class="c-fwN note">【디지털 티켓 사용 권장 환경】<br>
+									iOS 15 이상/Safari(최신 버전), Android 10.0이상/
+Chrome(최신 버전)<br>
+									※권장 열람 환경이어도 사용하시는 기기나 사용 환경에 따라 사용이 불가능할 수 있습니다.</p>
+							</li>
+						</ul>
+					</section>
+					<section id="eticket03">
+						<h2 class="c-title_sM -bgBlue">사용법~이용 개시 때~</h2>
+						<ul class="p-listWrap -check c-fwBold">
+							<li class="checkOra -colorOra">반드시 ‘이용 개시일’에 ’이용 개시‘ 버튼을 눌러 주십시오.
+							</li>
+						</ul>
+						<div class="stepSliderWrap">
+							<div class="stepSlider">
+								<div class="slick-slide step01">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_01.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step1</span></h3>
+											<p>구매 시 발송된 메일 또는 바우처의 URL에서 디지털 티켓을 표시합니다</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step02">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_02.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step2</span></h3>
+											<p>사용 언어로 변경합니다.</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step03">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_03.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step3</span></h3>
+											<p>티켓이 표시됩니다.</p>
+											<p class="c-fwN">※티켓이 표시된 브라우저를 닫은 경우에도 다시 ①에서 사용한 URL에 접속하면 마지막으로 조작한 상태의 디지털 티켓을 표시할 수 있습니다.</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step04">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_04.png" alt="" />
+											<figcaption>예 : 긴테쓰 전차 미니 티켓</figcaption>
+										</figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step4</span></h3>
+											<p>사용하고 싶은 미니 티켓을 탭한 후 이용 개시를 누르십시오.</p>
+											<p class="-colorOra">※‘이용 개시’는 이용하는 당일, 이용하기 직전에 누르십시오.<br>어느 것이든 미니 티켓 하나를 이용 개시하면 자동으로 모든 미니 티켓이 이용 개시됩니다.<br>※ 이용 개시 후에는 취소·환불이 불가능합니다.</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step05">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_05.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step5</span></h3>
+											<p>이용 개시하면 티켓 목록이 초록색으로 변합니다.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div><!--/stepSliderWrap-->
+
+					</section>
+					<section id="eticket04">
+						<h2 class="c-title_sM -bgBlue">사용법<br class="-spOnly">~긴테쓰 전차·케이블카를 탈 때~</h2>
+						<div class="stepSliderWrap">
+							<div class="stepSlider">
+								<div class="slick-slide step01">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_04.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step1</span></h3>
+											<p>이용을 원하시는 미니 티켓을 누른 뒤, 이용 개시를 누르십시오.(첫 승차시만)</p>
+											<p class="c-fwN">※이용 개시는 이용하기 직전에 누르십시오.<br>
+어느 것이든 미니 티켓 하나를 이용 개시하면<br>
+자동으로 모든 미니 티켓이 이용 개시됩니다.<br>
+※이용 개시 후에는 취소·환불이 불가능합니다.</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step02">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_06.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step2</span></h3>
+											<p> ‘긴테쓰 자유 승차권'의 미니 티켓을 탭한 후
+QR 코드를 표시해 주십시오.</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step03">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_06.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step3</span></h3>
+											<p>QR 코드를 개찰기의 QR 코드 리더에 가져다댄 뒤
+승하차 해주십시오.</p>
+											<p class="c-fwN">※케이블카를 이용하실 때는 ‘긴테쓰 자유 승차권'의 미니 티켓을 역무원에게 보여 주십시오.<br>
+※QR코드는 5분마다 업데이트됩니다. 인터넷이 연결된 상태에서 이용해 주십시오.<br>
+※오랜 시간 티켓을 표시하고 있으면 긴테쓰 전차의 개찰 출입 시 오류가 발생할 수 있습니다. 그런 경우에는 티켓을 표시하고 있는 브라우저를 새로 고침 해주십시오.</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step04">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_07.png" alt="" />
+											<figcaption>예 : 성인 2명, 어린이 1명 총 3명분의 티켓을 구매한 경우</figcaption>
+										</figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step4</span></h3>
+											<p>1번의 예약으로 여러 장을 구매한 경우</p>
+											<p class="c-fwN">화면을 밀면 구매 매수 만큼의 QR코드가 표시됩니다.<br>
+												기기 소지자가 개찰구의 QR코드 리더에 QR코드를
+1장씩 가져다대고 동행인부터 순서대로 개찰구를
+통과해 주십시오.</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step05">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_07.png" alt="" /></figure>
+										<div class="txts">
+											<p>1. QR코드를 개찰구에 가져다댄다 <br>
+												2. 동행인①이 개찰구를 통과한다<br>
+												3. 2장째 QR코드를 개찰구에 가져다댄다<br>
+												4. 동행인②가 개찰구를 통과한다<br>
+												5. ～인원수만큼 반복한다～<br>
+												 6. 마지막 QR코드를 개찰구에 가져다댄다<br>
+												7. 기기 소지자가 개찰구를 통과한다</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div><!--/stepSliderWrap-->
+
+					</section>
+					<section id="eticket05">
+						<h2 class="c-title_sM -bgBlue" style="padding: 5px 0px;">사용법 <br class="-spOnly">~이가 철도·버스·시설 이용~</h2>
+						<div class="stepSliderWrap">
+							<div class="stepSlider">
+								<div class="slick-slide step01">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_08.png" alt="" />
+											<figcaption>※표시되는 이미지는 예고 없이 변경될 수 있습니다.</figcaption>
+										</figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step1</span></h3>
+											<p>이용을 원하시는 미니 티켓을 탭한 후 화면을표시해 주십시오.</p>
+											<p>이가 철도·버스 승차 또는 하차 시, 시설 우대 이용시에 이미지를 역무원에게 보여 주십시오.</p>
+											<p>1번의 예약으로 여러 장 구매 시, 인원수가 이미지
+하단에 표시됩니다. 역무원에게 이미지를 보여 주십시오.</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step02">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_09.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step2</span></h3>
+											<p>1번의 예약으로 여러 장 구매 시, 인원수가 이미지하단에 표시됩니다. 역무원에게 이미지를 보여 주십시오.</p>
+											<p class="c-fwN">※인터넷이 연결된 상태에서 보여 주십시오.
+스크린샷이 아닌지 확인합니다</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div><!--/stepSliderWrap-->
+
+					</section>
+					<section id="otp">
+						<h2 class="c-title_sM">일회용 비밀번호(OTP)를 요청 받았을 때는</h2>
+						<p class="-colorBlue c-fwBold">티켓 표시 화면에서는 처음 티켓을 표시한 환경과다른 환경에서 접속 시, 일회용 비밀번호를 입력해야합니다. 화면의 지시에 따라 진행해주세요.</p>
+						<p class="example">예1 : PC로 표시를 확인하고, 실제로 사용할 때에는 핸드폰에서 표시한 경우<br>
+예2 : 티켓을 표시한 핸드폰을 변경한 경우<br>
+예3 : 같은 핸드폰이어도 다른 브라우저로 티켓을 표시한 경우</p>
+						<div class="stepSliderWrap">
+							<div class="stepSlider">
+								<div class="slick-slide step01">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_10.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step1</span></h3>
+											<p>메일주소를 등록합니다.</p>
+											<p class="c-fwN">※틀릴 경우 수정이 불가능하므로 주의하시기 바랍니다.<br>
+※인증 후에는 메일주소를 변경할 수 없습니다.</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step02">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_11.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step2</span></h3>
+											<p>메일이 전송됩니다.</p>
+											<p class="c-fwN">※메일을 찾을 수 없는 경우, 스펨메일함에을 확인해 주십시오.</p>
+										</div>
+									</div>
+								</div>
+								<div class="slick-slide step03">
+									<div class="l-gridWrap stepbox">
+										<figure class="imgs"><img class="resize" src="../../assets/ticket/images/korean/screen_12.png" alt="" /></figure>
+										<div class="txts">
+											<h3 class="c-title_sS -left"><span>Step3</span></h3>
+											<p>메일에 기재된 일회용 비밀번호를 입력합니다.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div><!--/stepSliderWrap-->
+					</section>
+					<section>
+					<ul class="p-linkWrap l-gridWrap -col02">
+						<li class="elem"><a href="../faq/index.html" class="link -btn -line">자주 찾는 질문과 답변(FAQ)</a></li>
+						<li class="elem"><a href="../../../foreign/assets/ticket/eticket/pdf/pdf_rule_eticket.pdf?250422" class="link -btn -line" target="_blank">디지털 티켓 취급 규정</a></li>
+					</ul>
+					</section>
+					<section>
+						<p><small>QR 코드는 (주) 덴소웹의 등록상표입니다.</small></p>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+</div>
+<p class="p-linkWrap -center"><a href="#otp" class="-fixedBtn"><span class="link -btn">일회용 비밀번호(OTP)를<br class="-spOnly">요청 받았을 때는</span></a></p>
+
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/" class="link -txt">홈</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/ticket/" class="link -txt">실속 승차권</a></li>
+				<li>구매와 이용 조건에 관하여</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+<script>
+	$(function(){
+	  $('.stepSlider').slick({
+		  slidesToShow: 1, 
+		  slidesToScroll: 1, 
+		 autoplay: false,
+		 dots: true, 
+	  arrows: true, 
+	   infinite: false
+	});
+	});
+	   //
+			floatingMenu = $(".-fixedBtn");
+			eveTimer = null;
+			floatingMenu_fadeSpeed = 300;
+			floatingMenuHeight = $(".-fixedBtn").outerHeight(); // フッターの高さ
+			footHeight = $("footer").innerHeight() + floatingMenuHeight + 35; // フッターの高さ
+			scrollHeight = $(document).innerHeight();
+			scrollPosition = $(window).innerHeight() + $(window).scrollTop(); // ウィンドウの高さ+スクロールし
+			$(window).scroll(function (e) {
+				scrollHeight = $(document).innerHeight();
+				scrollPosition = $(window).innerHeight() + $(window).scrollTop(); // ウィンドウの高さ+スクロールした高さ→ 現在のトップからの位置
+				//		footAreaBottomHeight = $(".footer_area-bottom").innerHeight() - 30;
+				if (scrollHeight - scrollPosition <= footHeight) {
+					$(floatingMenu).css({
+						position: "initial"
+					});
+				} else {
+					$(floatingMenu).css({
+						position: "fixed"
+					});
+				}
+			});
+		//
+	$(function(){
+	   floatingMenu.parent().css({
+						height: floatingMenuHeight + "px"
+					});
+	});
+</script>
+<link rel="stylesheet" type="text/css" href="../../../foreign/assets/movie/css/modal-video.min.css">
+<script src="../../../foreign/assets/movie/js/jquery-modal-video.min.js"></script>
+<script>$(function() {$('.js-modal-button').modalVideo();});</script>
+</body>
+</html>

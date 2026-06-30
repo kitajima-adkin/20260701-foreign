@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>신칸센으로부터의 접근 | 긴테쓰전차와 노선 지역까지의 접속방법 | 긴테쓰 전차</title>
+	<meta name="description" content="신칸센에서 긴테쓰선으로 가는 법을 소개합니다. 긴테쓰 전차 공식 사이트입니다.">
+	<meta name="keywords" content="신칸센,교통편,긴테쓰,긴테쓰 전차,긴테츠,킨테츠">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="ko typeBasic -other">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">신칸센으로부터의 접근</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<figure class="c-picBox -wAuto -mapping"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/korean/super_map_fig01.png" alt="Access to ŌSAKA-NAMBA Sta. on the KINTETSU Line From CHUBU CENTRAIR INTERNATIONAL AIRPORT" usemap="#map">
+							<map name="map">
+								<area shape="rect" coords="356,90,452,161" href="#acces_kyoto">
+								<area shape="rect" coords="154,173,273,228" href="#acces_osaka-namba">
+								<area shape="rect" coords="149,246,278,303" href="#acces_osaka-abenobashi">
+								<area shape="rect" coords="312,216,421,286" href="#acces_kintetsu-tsuruhashi">
+								<area shape="rect" coords="656,89,749,160" href="#acces_kintetsu-nagoya">
+								<area shape="rect" coords="505,90,609,162" href="#acces_shinkansen">
+							</map>
+						</figure>
+						<ul class="p-listWrap -asterisk">
+							<li>각 긴테쓰 전차 역, 신칸센을 클릭하시면 교통 정보를 보실 수 있습니다.</li>
+						</ul>
+					</section>
+					<section id="acces_osaka-namba">
+						<h3 class="c-title_sM -bgGray">신칸센 역에서 긴테쓰오사카난바 역으로 간다</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/korean/about/station/yard/namba.html" class="link -txt">역 구내도</a></p>
+						<h4 class="c-title_sS -left">환승 방법</h4>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/korean/img_express01.png" alt="">
+						</figure>
+						<ul class="p-listWrap -asterisk">
+							<li>소요시간은 약 37분입니다</li>
+						</ul>
+					</section>
+					<section id="acces_kyoto">
+						<h3 class="c-title_sM -bgGray">신칸센 역에서 교토 역으로 간다</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/korean/about/station/yard/kyoto.html" class="link -txt">역 구내도</a></p>
+						<h4 class="c-title_sS -left">환승 방법</h4>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/korean/img_express02.png" alt="">
+						</figure>
+						<ul class="p-listWrap -asterisk">
+							<li>소요시간은 약 10분입니다</li>
+						</ul>
+					</section>
+					<section id="acces_kintetsu-nagoya">
+						<h3 class="c-title_sM -bgGray">신칸센 역에서 긴테쓰나고야 역으로 간다</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/korean/about/station/yard/nagoya.html" class="link -txt">역 구내도</a></p>
+						<h4 class="c-title_sS -left">환승 방법</h4>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/korean/img_express03.png" alt="">
+						</figure>
+						<ul class="p-listWrap -asterisk">
+							<li>소요시간은 약 15분입니다</li>
+						</ul>
+					</section>
+					<section id="acces_osaka-abenobashi">
+						<h3 class="c-title_sM -bgGray">신칸센 역에서 오사카아베노바시 역으로 간다</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/korean/about/station/yard/abenobashi.html" class="link -txt">역 구내도</a></p>
+						<h4 class="c-title_sS -left">환승 방법</h4>
+						<div class="p-indListWrap">
+							<div class="elem">
+								<h5>【지하철 미도스지선 이용】</h5>
+								<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/korean/img_express04.png" alt=""></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>소요시간은 약 43분입니다</li>
+								</ul>
+							</div>
+							<div class="elem">
+								<h5>【JR선 이용】</h5>
+								<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/korean/img_express05.png" alt=""></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>소요시간은 약 49분입니다</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section id="acces_kintetsu-tsuruhashi">
+						<h3 class="c-title_sM -bgGray">신칸센 역에서 긴테쓰 쓰루하시 역으로 간다</h3>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/korean/about/station/yard/tsuruhashi.html" class="link -txt">역 구내도</a></p>
+						<h4 class="c-title_sS -left">환승 방법</h4>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/korean/img_express06.png" alt="">
+						</figure>
+						<ul class="p-listWrap -asterisk">
+							<li>소요시간은 약 39분입니다</li>
+						</ul>
+					</section>
+					<section id="acces_shinkansen">
+						<h3 class="c-title_sM -bgGray">
+							긴테쓰 전차에서 신칸센을 탄다
+						</h3>
+						<div class="p-indListWrap">
+							<div class="elem">
+								<h4 class="c-title_sS -left">
+									긴테쓰 오사카난바 역→JR신오사카 역
+								</h4>
+								<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/korean/img_express07.png" alt=""></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>소요시간은 약 37분입니다</li>
+								</ul>
+							</div>
+							<div class="elem">
+								<h4 class="c-title_sS -left">긴테쓰교토 역→JR 교토 역</h4>
+								<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/korean/img_express08.png" alt=""></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>소요시간은 약 10분입니다</li>
+								</ul>
+							</div>
+							<div class="elem">
+								<h4 class="c-title_sS -left">긴테쓰나고야 역→JR 나고야 역</h4>
+								<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/korean/img_express09.png" alt=""></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>소요시간은 약 15분입니다</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/" class="link -txt">홈</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/access/">긴테쓰 선으로 가시는 법</a></li>
+				<li>신칸센으로부터의 접근</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+
+</html>                                                        

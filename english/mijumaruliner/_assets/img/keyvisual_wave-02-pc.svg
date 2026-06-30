@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2500" height="66" viewBox="0 0 2500 66">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="長方形_753" data-name="長方形 753" width="2500" height="66" transform="translate(-993 -580)" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <rect id="長方形_750" data-name="長方形 750" width="2898.928" height="1181.229" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <path id="パス_9700" data-name="パス 9700" d="M70.782,1185.443c120.738-.016,120.736-37.969,241.474-37.984S433,1185.4,553.736,1185.379s120.736-37.968,241.475-37.984,120.742,37.936,241.481,37.919,120.737-37.968,241.476-37.984,120.74,32.382,241.477,32.366,120.737-32.415,241.476-32.431h.154v1c116.033,47.3,121.769,37.2,242.507,37.181s120.736-37.969,241.474-37.984,120.741,37.936,241.48,37.92,120.736-37.968,241.475-37.984,120.742,37.936,241.481,37.919l.017-1142.131c-120.737.016-120.739-37.936-241.477-37.92S2607.5,43.231,2486.757,43.248,2366.016,5.312,2245.278,5.328c-.4,0-.785,0-1.183.006-119.547.266-119.958,37.962-240.3,37.978-4.908,0-9.607-.152-14.15-.416C1882.558,40.31,1877.435,5.661,1763.762,5.147c-.874,0-1.733-.013-2.62-.013C1640.4,5.151,1640.405,43.1,1519.666,43.119S1398.925,5.183,1278.185,5.2s-120.736,37.968-241.476,37.984S915.97,5.247,795.232,5.263,674.5,43.231,553.757,43.248,433.016,5.312,312.278,5.328,191.537,43.3,70.794,43.312Z" transform="translate(-70.782 -5.134)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="-0.024" y1="0.997" x2="-0.024" y2="0.997" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#c7e5de"/>
+      <stop offset="0.494" stop-color="#a6f2f5"/>
+      <stop offset="0.651" stop-color="#a3edf2"/>
+      <stop offset="0.823" stop-color="#9de0ec"/>
+      <stop offset="0.999" stop-color="#93cbe3"/>
+      <stop offset="1" stop-color="#93cbe3"/>
+    </linearGradient>
+  </defs>
+  <g id="マスクグループ_4" data-name="マスクグループ 4" transform="translate(993 580)" clip-path="url(#clip-path)">
+    <g id="グループ_1029" data-name="グループ 1029" transform="translate(-1169.493 -574.87)" opacity="0.5">
+      <g id="グループ_1028" data-name="グループ 1028">
+        <g id="グループ_1027" data-name="グループ 1027" clip-path="url(#clip-path-2)">
+          <g id="グループ_1026" data-name="グループ 1026" transform="translate(0 0.004)">
+            <g id="グループ_1025" data-name="グループ 1025" clip-path="url(#clip-path-3)">
+              <rect id="長方形_749" data-name="長方形 749" width="2898.927" height="1190.429" transform="translate(0 0)" fill="url(#linear-gradient)"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

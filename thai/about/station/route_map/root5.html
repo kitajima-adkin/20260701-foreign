@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+	<title>ข้อมูลสถานีที่หยุดจอด（สถานีโอซาก้าอะเบะโนะบาชิ－สถานีโยชิโนะ、สถานีโดเมียวจิ－สถานีคาชิวาระ、สถานีฟุรุอิฉิ－สถานีคาวาฉินากาโนะ、สถานีชาคุโดะ－สถานีคินเท็ตสึโกเซะ） | แผนที่เส้นทางรถไฟ | แผนที่เส้นทางรถไฟ | ท่องเที่ยวด้วยรถไฟฟ้า | รถไฟฟ้าคินเท็ตสึ</title>
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/_original/common/css/common.css" media="all">
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/_original/about/station/route_map/css/root.css" media="all">
+</head>
+<body class="th typeBasic -other routemap-root">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">แผนที่เส้นทางรถไฟ</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<h2 class="c-title_sL">ข้อมูลสถานีที่หยุดจอด</h2>
+						<div class="rootWrap">
+							<div id="root1" class="bd-box">
+								<img class="list"  src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/list5-1.png">
+								<h4 class="cf root5-1"><span>สถานีโอซาก้าอะเบะโนะบาชิ</span><img src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/allow.png"><span>สถานีโยชิโนะ</span></h4>
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root5/images/thai/img_root01.png" alt="สถานีโอซาก้าอะเบะโนะบาชิ－สถานีโยชิโนะ" usemap="#Yoshinoroot01">
+								<map name="Yoshinoroot01" id="Yoshinoroot01">
+		<area shape="rect" coords="170,79,666,97" href="/station/station_info/en_station07005.html">
+		<area shape="rect" coords="170,102,666,120" href="/station/station_info/en_station07006.html">
+		<area shape="rect" coords="170,127,666,145" href="/station/station_info/en_station07007.html">
+		<area shape="rect" coords="170,151,666,169" href="/station/station_info/en_station07008.html">
+		<area shape="rect" coords="170,174,666,192" href="/station/station_info/en_station07009.html">
+		<area shape="rect" coords="170,199,666,217" href="/station/station_info/en_station07010.html">
+		<area shape="rect" coords="170,223,666,241" href="/station/station_info/en_station07011.html">
+		<area shape="rect" coords="170,247,666,265" href="/station/station_info/en_station07012.html">
+		<area shape="rect" coords="170,269,666,287" href="/station/station_info/en_station07013.html">
+								</map>
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root5/images/thai/img_root01-2.png" alt="สถานีโอซาก้าอะเบะโนะบาชิ－สถานีโยชิโนะ" usemap="#Yoshinoroot01-2">
+								<map name="Yoshinoroot01-2" id="Yoshinoroot01-2">
+		<area shape="rect" coords="170,5,666,23" href="/station/station_info/en_station07014.html">
+		<area shape="rect" coords="170,29,666,47" href="/station/station_info/en_station07015.html">
+		<area shape="rect" coords="170,53,666,71" href="/station/station_info/en_station07016.html">
+		<area shape="rect" coords="170,76,666,94" href="/station/station_info/en_station07017.html">
+		<area shape="rect" coords="170,101,666,119" href="/station/station_info/en_station07018.html">
+		<area shape="rect" coords="170,125,666,143" href="/station/station_info/en_station07019.html">
+		<area shape="rect" coords="170,149,666,167" href="/station/station_info/en_station07020.html">
+		<area shape="rect" coords="170,172,666,190" href="/station/station_info/en_station07021.html">
+		<area shape="rect" coords="170,197,666,215" href="/station/station_info/en_station07022.html">
+		<area shape="rect" coords="170,221,666,239" href="/station/station_info/en_station07023.html">
+		<area shape="rect" coords="170,243,666,261" href="/station/station_info/en_station07024.html">
+								</map>
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root5/images/thai/img_root01-3.png" alt="สถานีโอซาก้าอะเบะโนะบาชิ－สถานีโยชิโนะ" usemap="#Yoshinoroot01-3">
+								<map name="Yoshinoroot01-3" id="Yoshinoroot01-3">
+		<area shape="rect" coords="170,5,666,23" href="/station/station_info/en_station07025.html">
+		<area shape="rect" coords="170,29,666,47" href="/station/station_info/en_station07026.html">
+		<area shape="rect" coords="170,53,666,71" href="/station/station_info/en_station07027.html">
+		<area shape="rect" coords="170,77,666,95" href="/station/station_info/en_station07028.html">
+		<area shape="rect" coords="170,101,666,119" href="/station/station_info/en_station07029.html">
+		<area shape="rect" coords="170,125,666,143" href="/station/station_info/en_station07030.html">
+		<area shape="rect" coords="170,149,666,167" href="/station/station_info/en_station07031.html">
+		<area shape="rect" coords="170,173,666,191" href="/station/station_info/en_station07032.html">
+		<area shape="rect" coords="170,197,666,215" href="/station/station_info/en_station08006.html">
+		<area shape="rect" coords="170,221,666,239" href="/station/station_info/en_station08007.html">
+		<area shape="rect" coords="170,245,666,263" href="/station/station_info/en_station08008.html">
+								</map>
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root5/images/thai/img_root01-4.png" alt="สถานีโอซาก้าอะเบะโนะบาชิ－สถานีโยชิโนะ" usemap="#Yoshinoroot01-4">
+								<map name="Yoshinoroot01-4" id="Yoshinoroot01-4">
+		<area shape="rect" coords="170,3,666,21" href="/station/station_info/en_station08009.html">
+		<area shape="rect" coords="170,27,666,45" href="/station/station_info/en_station08010.html">
+		<area shape="rect" coords="170,51,666,69" href="/station/station_info/en_station08011.html">
+		<area shape="rect" coords="170,75,666,93" href="/station/station_info/en_station08012.html">
+		<area shape="rect" coords="170,99,666,117" href="/station/station_info/en_station08013.html">
+		<area shape="rect" coords="170,123,666,141" href="/station/station_info/en_station08014.html">
+		<area shape="rect" coords="170,147,666,165" href="/station/station_info/en_station08015.html">
+		<area shape="rect" coords="170,171,666,189" href="/station/station_info/en_station08016.html">
+		<area shape="rect" coords="170,195,666,213" href="/station/station_info/en_station08017.html">
+		<area shape="rect" coords="170,219,666,237" href="/station/station_info/en_station08018.html">
+		<area shape="rect" coords="170,243,666,261" href="/station/station_info/en_station08019.html">
+		<area shape="rect" coords="170,266,666,284" href="/station/station_info/en_station08020.html">
+								</map>
+							</div>
+							<div id="root2" class="bd-box">
+								<img class="list"  src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/list5-2.png">
+								<h4 class="cf root5-2"><span>สถานีโดเมียวจิ</span><img src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/allow.png"><span>สถานีคาชิวาระ</span></h4>
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root5/images/thai/img_root02.png" alt="สถานีโดเมียวจิ－สถานีคาชิวาระ" usemap="#Domyoji">
+								<map name="Domyoji" id="Domyoji">
+		<area shape="rect" coords="247,33,666,51" href="/station/station_info/en_station07019.html">
+		<area shape="rect" coords="247,57,666,75" href="/station/station_info/en_station14006.html">
+		<area shape="rect" coords="247,80,666,98" href="/station/station_info/en_station14007.html">
+								</map>
+							</div>
+							<div id="root3" class="bd-box">
+								<img class="list"  src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/list5-3.png">
+								<h4 class="cf root5-3"><span>สถานีฟุรุอิฉิ</span><img src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/allow.png"><span>สถานีคาวาฉินากาโนะ</span></h4>
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root5/images/thai/img_root03.png" alt="สถานีฟุรุอิฉิ－สถานีคาวาฉินากาโนะ" usemap="#Nagano">
+								<map name="Nagano" id="Nagano">
+		<area shape="rect" coords="247,42,666,60" href="/station/station_info/en_station07020.html">
+		<area shape="rect" coords="247,66,666,84" href="/station/station_info/en_station16006.html">
+		<area shape="rect" coords="247,90,666,108" href="/station/station_info/en_station16007.html">
+		<area shape="rect" coords="247,114,666,132" href="/station/station_info/en_station16008.html">
+		<area shape="rect" coords="247,139,666,157" href="/station/station_info/en_station16009.html">
+		<area shape="rect" coords="247,163,666,181" href="/station/station_info/en_station16010.html">
+		<area shape="rect" coords="247,187,666,205" href="/station/station_info/en_station16011.html">
+		<area shape="rect" coords="247,210,666,228" href="/station/station_info/en_station16012.html">
+								</map>
+							</div>
+							<div id="root4" class="bd-box">
+								<img class="list"  src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/list5-4.png">
+								<h4 class="cf root5-4"><span>สถานีชาคุโดะ</span><img src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/allow.png"><span>สถานีคินเท็ตสึโกเซะ</span></h4>
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root5/images/thai/img_root04.png" alt="สถานีชาคุโดะ－สถานีคินเท็ตสึโกเซะ" usemap="#Gose">
+								<map name="Gose" id="Gose">
+		<area shape="rect" coords="247,43,666,61" href="/station/station_info/en_station07027.html">
+		<area shape="rect" coords="247,67,666,85" href="/station/station_info/en_station15006.html">
+		<area shape="rect" coords="247,91,666,109" href="/station/station_info/en_station15007.html">
+		<area shape="rect" coords="247,115,666,133" href="/station/station_info/en_station15008.html">
+								</map>
+							</div>
+						</div>
+						<p class="p-linkWrap -sizeVariable -center"><a href="./index.html" class="link -btn -line">แผนที่เส้นทางรถไฟ</a></p>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../../index.html">หน้าหลัก</a></li>
+				<li><a href="../../../about/">ท่องเที่ยวด้วยรถไฟฟ้า</a></li>
+				<li><a href="index.html">ท่องเที่ยวด้วยรถไฟฟ้า</a></li>
+				<li class="mt5">ข้อมูลสถานีที่หยุดจอด（สถานีโอซาก้าอะเบะโนะบาชิ－สถานีโยชิโนะ、สถานีโดเมียวจิ－สถานีคาชิวาระ、สถานีฟุรุอิฉิ－สถานีคาวาฉินากาโนะ、สถานีชาคุโดะ－สถานีคินเท็ตสึโกเซะ）</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

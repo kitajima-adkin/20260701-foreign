@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Boarding a Train | How to get on a train | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="This page contains basic information for using Kintetsu Railway, including how to buy a ticket, how to go through a ticket gate, and information about train types. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Ticket,How to get on a train,Kintetsu,Kintetsu Railway">
+	<meta name="copyright" content="Copyright(C) Kintetsu Railway Co.,Ltd. All Right Reserved.">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en typeBasic -other howto-howto">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">
+						Boarding a Train
+					</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="#cnt1" class="link -btn -line -ancer">Going through the gate</a></li>
+							<li class="elem"><a href="#cnt2" class="link -btn -line -ancer">Finding your train and boarding it</a></li>
+						</ul>
+					</section>
+					<section id="cnt1">
+						<h2 class="c-title_sL -bgBlue">
+							Going through the gate
+						</h2>
+						<p class="c-text">
+							Go through the gate into the platform area.
+						</p>
+						<ul class="l-gridWrap -col03">
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									Gate accepting tickets,<br>
+									magnetic cards, and IC cards
+								</h4>
+								<div class="c-picBox -wAuto">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt1-1.jpg"
+									alt="Gate accepting tickets, magnetic cards, and IC cards">
+								</div>
+							</li>
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									Gate accepting only IC cards
+								</h4>
+								<div class="c-picBox -wAuto">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt1-2.jpg"
+									alt="Gate accepting only IC cards">
+								</div>
+							</li>
+<li class="elem">
+	<h4 class="c-title_sM -left -decDot">
+		Contactless automatic fare gates
+	</h4>
+	<div class="c-picBox -wAuto">
+		<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_kaisatsuki.v2.webp"
+		alt="Contactless automatic fare gates"
+		style="max-width: 224px;">
+	</div>
+</li>
+						</ul>
+						<div class="p-boxWrap p-posAbs tomc">
+							<h3 class="c-title_sM -bgGray -left">
+								When you have a ticket or magnetic card
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								Ticket・Magnetic card
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt1-3.jpg"
+								alt="When you have a ticket or magnetic card">
+								<p class="c-text">
+									Insert your ticket or magnetic card into the slot on the gate.
+									Be sure not to leave your ticket or magnetic card behind.
+								</p>
+							</div>
+						</div>
+						<div class="p-boxWrap p-posAbs ic">
+							<h3 class="c-title_sM -bgGray -left">
+								When you have QR code (digital ticket)
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								QR code (digital ticket)
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/japanese/cnt1-5.jpg"
+								alt="">
+								<p class="c-text" style="width: 250px;text-align: left;">
+									Display the QR code on your smartphone or other device and hold it over the QR code reader at the automated ticket gate.
+								</p>
+							</div>
+							<p class="c-text">
+								*QR Code is a registered trademark of DENSO WAVE INCORPORATED.
+							</p>
+						</div>
+						<div class="p-boxWrap p-posAbs ic">
+							<h3 class="c-title_sM -bgGray -left">
+								When you have an IC card
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								IC card (ICOCA, Suica, etc.)
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt1-4.jpg"
+								alt="IC card (ICOCA, Suica, etc.)">
+								<p class="c-text">
+									Touch your IC card on the IC card reader on the gate.
+								</p>
+							</div>
+						</div>
+<div class="p-boxWrap p-posAbs ic">
+	<h3 class="c-title_sM -bgGray -left">
+		When you have contactless payment
+	</h3>
+	<h4 class="c-title_sM -left -decDot">
+		Contactless cards (credit, debit, or prepaid) or smart devices with a card set up
+	</h4>
+	<div class="c-picBox -wAuto">
+		<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_howto_touch.webp?250226"
+		alt="Contactless cards (credit, debit, or prepaid) or smart devices with a card set up">
+		<p class="c-text"style="width: 275px;">
+
+		</p>
+	</div>
+</div>
+					</section>
+					<section id="cnt2">
+						<h2 class="c-title_sL -bgBlue">
+							Finding your train and boarding it
+						</h2>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								Confirming the train type and platform
+							</h3>
+							<p class="c-text">
+								Different types of trains stop at different stations.<br>
+								To board your train, refer to the signs and departure guide.
+							</p>
+							<h4 class="c-title_sM -left -decDot">
+								Near the gates
+							</h4>
+							<h5 class="c-title_sS -left">
+								&lt;Signs&gt;
+							</h5>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-0.jpg"
+								alt="Signs">
+							</div>
+							<h5 class="c-title_sS -left">
+								&lt;Departure guide&gt;
+							</h5>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-1.jpg"
+								alt="Departure guide">
+							</div>
+							<h4 class="c-title_sM -left -decDot">
+								Near the platforms
+							</h4>
+							<h5 class="c-title_sS -left">
+								&lt;Departure guide&gt;
+							</h5>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-2.jpg"
+								alt="Departure guide">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								How to distinguish trains
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								Regular trains
+							</h4>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-3.jpg"
+								alt="Regular trains">
+							</div>
+							<h5 class="c-title_sS -left">
+								&lt;Train types other than local trains&gt;
+							</h5>
+							<ul class="l-gridWrap -col04 c-picBox -wAuto">
+								<li class="elem"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-4.jpg" alt="Ujiyamada"></li>
+								<li class="elem"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-5.jpg" alt="Nagano"></li>
+								<li class="elem"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-6.jpg" alt="Aoyamacho"></li>
+								<li class="elem"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-7.jpg" alt="Kashiharajingu-mae"></li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">
+								Limited Express trains
+							</h4>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-8.jpg"
+								alt="Limited express trains">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								Confirm the stations where your train stops.
+							</h3>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/osaka_teisya_72ppi.png" alt="Confirm the stations where your train stops. " style="width: 100%;">
+							</div>
+							<p class="p-linkWrap -sizeVariable -center">
+								<a href="../station/route_map/" class="link -btn -line">
+									For details, click here
+								</a>
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								How to wait for and board your train on the platform
+							</h3>
+							<p class="c-text">
+								For a safe and comfortable journey, please line up on the platform until your train arrives.<br>
+								Also, for your safety, do not rush for your train.
+							</p>
+							<ul class="p-linkWrap l-gridWrap -col02">
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										Stay behind the yellow line.
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-10.jpg"
+										alt="Stay behind the yellow line.">
+									</div>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										Do not rush for boarding your train.
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-11.jpg"
+										alt="Do not rush for your train.">
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								Manners at stations
+							</h3>
+							<p class="c-text">
+								For the safety and convenience of all passengers, including yourself, follow the directions given below at stations.
+							</p>
+							<ul class="p-linkWrap l-gridWrap -col03">
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										Using mobile phones
+									</h4>
+									<div class="c-picBox -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-12.jpg" alt="Using mobile phones">
+									</div>
+									<p class="c-text">
+										Set your mobile phone to silent mode before boarding the train. Please refrain from using a mobile phone while walking.
+									</p>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										Handling suitcases and other baggage
+									</h4>
+									<div class="c-picBox -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-13.jpg"
+										alt="Handling suitcases and other baggage">
+									</div>
+									<p class="c-text">
+										Be careful not to drop your suitcase or other baggage down stairs or escalators.
+										Also, be careful of the passengers near you while walking with your suitcase and baggage.
+									</p>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										Smoking
+									</h4>
+									<div class="c-picBox -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt2-14.jpg"
+										alt="Smoking">
+									</div>
+									<p class="c-text">
+										Smoking is prohibited in stations and on trains except in designated smoking areas.
+									</p>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="ForPassengersUsingWheelchairs">
+						<h2 class="c-title_sL -bgBlue">
+							For passengers using wheelchairs
+						</h2>
+						<ul class="p-listWrap -dot">
+							<li>The station staff will escort you to the platform and help you get on and off the train.</li>
+							<li>Arrangements with the station staff will need to be made in advance. As such, we ask that you contact Kintetsu Railway in advance in order to ensure that your travels proceed smoothly.</li>
+							<li>It may be necessary for passengers to wait due to such factors as over-crowded trains and service interruptions, as well as during certain times of the day. We ask for your understanding and cooperation.</li>
+							<li>If you use a wheelchair, you may not be able to board the train depending on the type of wheelchair you use, the train you wish to ride and the station.</li>
+							<li>Wheelchairs that are no longer or taller than 120 cm and no wider than 70 cm can be taken onto the train.</li>
+							<li>It is necessary for passengers using electric wheelchairs to drive slowly (below 2km/h) in the station.</li>
+						</ul>
+						<p class="c-text">
+							Example of a wheelchair that may not able to board a Limited Express train
+						</p>
+						<div class="c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/img_wheelchair.png"
+							alt="">
+						</div>
+						<p class="c-text">
+							(An electric wheelchair with a handlebar to control the direction or one with a similar structure)
+						</p>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="before.html"  class="link -btn -line">Before Bording a Train</a></li>
+							<li class="elem"><a href="intrain.html" class="link -btn -line">In the Train Car</a></li>
+							<li class="elem"><a href="getoff.html"  class="link -btn -line">Getting Off the Train and Afterwards</a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">HOME</a></li>
+				<li><a href="../index.html">Travel by Train</a></li>
+				<li><a href="index.html">How to Get on a Train</a></li>
+				<li>Boarding a Train</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>网站地图 | 近铁电车</title>
+	<meta name="description" content="This page contains information about SITEMAP for foreign travelers. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Discount ticket,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+				<section class="kvArea -min -noPic">
+					<div class="c-titleArea">
+						<h1 class="c-title_sXL">网站地图</h1>
+					</div>
+				</section>
+				<main>
+					<article>
+						<section>
+							<div class="innerWrap l-gridWrap -col02">
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../about/" class="link -txt">铁道之旅</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../about/modal.html" class="link -txt" rel="shadowbox">路线／票价搜索</a></li>
+										<li><a href="https://eki.kintetsu.co.jp/english/T1" class="link -txt">时间表</a></li>
+										<li><a href="/station/en_index.html" class="link -txt">车站服务和设备</a></li>
+										<li><a href="../about/station/route_map/" class="link -txt">路线图</a></li>
+										<li><a href="../about/howto/" class="link -txt">列车的乘坐方法</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../about/limited_express/" class="link -txt">特快指南</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../about/limited_express/ticket.html" class="link -txt">关于特快车票</a></li>
+										<li><a href="../about/limited_express/type.html" class="link -txt">特快列车的种类</a></li>
+										<li><a href="../about/limited_express/network.html" class="link -txt">特快路线图</a></li>
+										<li><a href="../about/limited_express/ticket.html#ticket01" class="link -txt">線上購買特急券</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../ticket/" class="link -txt">优惠票</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../ticket/krp_1day.html" class="link -txt">近铁周游券 1日券</a></li>
+										<li><a href="../ticket/krp_2day.html" class="link -txt">近铁周游券 2日券</a></li>
+										<li><a href="../ticket/krp_5day.html" class="link -txt">近铁周游券 5日券</a></li>
+										<li><a href="../ticket/krp_5dayplus.html" class="link -txt">近铁周游券 5日券plus</a></li>
+									<!--<li><a href="https://www.nankai.co.jp/contents/3-3-sun/zh-cn/index.html" class="link -txt" target="_blank">大阪~名古屋电子周游券</a></li>-->
+										<li><a href="../ticket/get.html" class="link -txt">购买指南</a></li>
+										<li><a href="../ticket/conditions.html" class="link -txt">关于购买和利用的条件</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../sightseeing/index.html" class="link -txt">观光信息</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../planyourtrip/index.html"  class="link -txt">经典路线一览</a></li>
+										<li><a href="../sightseeing/osaka/index.html" class="link -txt">大阪地区旅游资讯</a></li>
+										<li><a href="../sightseeing/nara/index.html" class="link -txt">奈良地区旅游资讯</a></li>
+										<li><a href="../sightseeing/kyoto/index.html" class="link -txt">京都地区旅游资讯</a></li>
+										<li><a href="../sightseeing/mie/index.html" class="link -txt">三重地区旅游资讯(伊勢志摩)</a></li>
+										<li><a href="../sightseeing/nagoya/index.html" class="link -txt">名古屋地区旅游资讯</a></li>
+										<li><a href="../movie/index.html" class="link -txt">视频集锦</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../access/index.html" class="link -txt">前往近铁地区的交通方式</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../access/kix.html" class="link -txt">从关西国际机场出发</a></li>
+										<li><a href="../access/ngo.html" class="link -txt">从中部国际机场（新特丽亚）出发</a></li>
+										<li><a href="../access/superexpress.html" class="link -txt">从新干线站出发</a></li>
+										<li><a href="../access/major_sightseeing_spots.html" class="link -txt">前往主要观光地区的交通指南</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../wifi/index.html" class="link -txt">Free Wi-Fi的指南</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../service/index.html" class="link -txt">铁道指南 服务</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../faq/index.html" class="link -txt">常见问题与解答（FAQ）</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../links/index.html" class="link -txt">链接</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../terms/index.html" class="link -txt">网站使用条款</a></h2>
+								</div>
+							</div>
+						</section>
+					</article>
+				</main>
+			</div>
+		</div>
+		<div class="breadCrumbs" itemscope itemtype="">
+			<div class="innerWrap">
+				<ul class="links">
+					<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/" class="link -txt">首页</a></li>
+					<li>网站地图</li>
+				</ul>
+			</div>
+		</div>
+			<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+				<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	</body>
+</html>

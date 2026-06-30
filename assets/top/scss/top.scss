@@ -1,0 +1,339 @@
+@charset "UTF-8";
+
+@import "../../../assets/common/scss/settings/mixin";
+@import "../../../assets/common/scss/settings/fonts";
+
+body.top .kvArea {
+    position: relative;
+
+    .c-title {
+        position: absolute;
+        bottom: 50px;
+        left: 0;
+        right: 0;
+        z-index: 2;
+        text-align: center;
+        padding: 10px;
+        color: $color-wh;
+
+        h2 {
+            @include min-screen($breakpoint-content) {
+                font-size: 5.0rem;
+            }
+        }
+
+        a {
+            min-width: 250px;
+            color: $color-wh;
+            font-size: 2rem;
+        }
+    }
+
+    .slick-slide {
+        @include max-screen($breakpoint-content) {
+            height: 400px;
+        }
+
+        figure {
+            position: relative;
+            display: block;
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+
+            img {
+                display: block;
+                width: 100%;
+
+                @include max-screen($breakpoint-content) {
+                    height: 100%;
+                    width: auto;
+                    position: absolute;
+                    left: 0;
+                }
+            }
+        }
+
+        &.kvSlide_elem01 {
+            img {
+                @include max-screen($breakpoint-sp) {
+                    left: -120%;
+                }
+            }
+        }
+
+        &.kvSlide_elem03 {
+            img {
+                @include max-screen($breakpoint-sp) {
+                    left: -40%;
+                }
+            }
+        }
+    }
+
+
+}
+
+
+.sightseeingBtn {
+    display: table;
+    width: 100%;
+    margin-top: 0;
+    padding: 20px 40px 20px 20px;
+    line-height: 1.2;
+    position: relative;
+    font-weight: bold;
+    background: url(/foreign/assets/common/images/link_sightseeing_bg01.png) no-repeat top -60px left 0;
+    min-height: 260px;
+    background-size: 100% auto;
+
+
+    @include max-screen($breakpoint-content) {
+        background: url(/foreign/assets/common/images/link_sightseeing_bg01.png) no-repeat top 0 left 0/100%;
+        min-height: 160px;
+    }
+
+    .p-linkWrap {
+        display: table-cell;
+        vertical-align: middle;
+
+        .-transparent {
+            padding: 15px 60px;
+            font-size: 1.8rem;
+        }
+    }
+}
+
+
+.footLink {
+    margin-top: 40px;
+
+    a {
+        font-weight: bold;
+    }
+
+    ul {
+        @include min-screen($breakpoint-content) {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        >li+li {
+            @include min-screen($breakpoint-content) {
+                margin-top: 0 !important;
+            }
+        }
+    }
+
+    .btn {
+        @include min-screen($breakpoint-content) {
+            justify-content: space-between;
+            margin-top: 40px;
+
+            li {
+                margin: 0;
+                width: 48%;
+            }
+        }
+
+        >li+li {
+            margin-top: 20px;
+        }
+
+        .link {
+            text-align: left;
+        }
+    }
+
+    .list {
+        margin-top: 20px;
+        border-top: 1px solid #C5C5C5;
+
+        @include min-screen($breakpoint-content) {
+            border-top: none;
+            margin-top: 40px;
+        }
+
+        .p-linkWrap {
+            border-bottom: 1px solid $color-gra;
+
+            @include min-screen($breakpoint-content) {
+                border-top: 1px solid $color-gra;
+                width: 32%;
+            }
+
+            .link.-btn {
+                text-align: left;
+                padding: 20px 0;
+                padding-right: 50px;
+            }
+
+            *+& {
+                margin-top: 0;
+            }
+
+            &+.p-linkWrap {
+                margin-top: 0;
+            }
+
+            a {
+                margin-bottom: 0;
+            }
+        }
+    }
+
+    .bnr {
+        margin-top: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+
+        @include min-screen($breakpoint-content) {
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        a {
+            @include max-screen($breakpoint-content) {
+                display: block;
+                width: 100%;
+
+                img {
+                    width: 100%;
+                }
+            }
+        }
+
+
+        li {
+            width: 48%;
+            display: inline-block;
+            text-align: center;
+
+            @include min-screen($breakpoint-content) {
+                width: 20%;
+
+                &:not(:last-of-type) {
+                    padding-right: 5px;
+                }
+            }
+
+            &:nth-of-type(n+3) {
+                margin-top: 10px;
+            }
+
+            a {
+                display: block;
+                box-sizing: border-box;
+
+                &.-border {
+                    border: 1px solid $color-gra_bri;
+                }
+
+            }
+        }
+    }
+
+    .fbLink {
+        text-align: center;
+        margin: auto;
+        margin-top: 40px;
+
+        a {
+            display: block;
+            // display: flex;
+            // flex-wrap: wrap;
+            // justify-content: space-between;
+            // padding: 12px;
+            // border: 2px solid #395494;
+
+            img {
+                // width: 30px;
+            }
+        }
+
+
+    }
+}
+
+.floatingMenu {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: 999;
+    box-shadow: 0 0 6px 1px rgba($color-blk, .4);
+
+    ul {
+        display: flex;
+        width: 100%;
+        align-items: stretch;
+        justify-content: space-between;
+        // border-top: 1px solid $color-blk;
+
+        li {
+            background: $color-wh;
+            width: calc(100% / 3);
+            border-right: 1px solid $color-wh;
+
+            &:last-of-type {
+                border-right: none;
+            }
+
+            a {
+                padding: 10px;
+                background: $color-blu;
+                color: $color-wh;
+                display: block;
+                text-align: center;
+                font-weight: bold;
+                font-size: 1.4rem;
+                line-height: 1.2;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                text-align: center;
+                justify-content: center;
+
+                @include max-screen($breakpoint-content) {
+                    padding: 15px 10px;
+                }
+
+                @include max-screen($breakpoint-tab) {
+
+                    font-size: 1.2rem;
+                }
+
+                &:before {
+                    font-weight: normal;
+                    display: inline-block;
+                    margin-right: 10px;
+                    line-height: 1;
+
+                    @include max-screen($breakpoint-content) {
+                        display: none;
+                    }
+                }
+
+                &.icon-search01:before {
+                    font-size: 2.6rem;
+                }
+
+                &.icon-pass01:before {
+                    font-size: 5rem;
+                }
+
+                &.icon-reserve01:before {
+                    font-size: 2.6rem;
+                }
+
+                &:hover {
+                    cursor: pointer;
+                    opacity: 0.7;
+                    transition: all 0.4s;
+                }
+            }
+        }
+    }
+}

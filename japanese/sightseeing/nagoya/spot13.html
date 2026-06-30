@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>きしめん | 観光スポット 名古屋 | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="ラーメンに蕎麦、そしてうどん。日本は麺好きの天国であるのは間違いないが、名古屋ならではの麺料理といえば、それはきしめんです。太くて平たいうどんのような小麦粉の麺は香ばしい鰹出汁のスープで、ほうれん草やかまぼこや油揚げなどといった伝統的なトッピングと一緒に提供される。温かいものでも、冷たいものでも楽しめる、まさに名古屋のソウルフードです。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,観光,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">名古屋</p>
+								<p class="category">グルメ</p>
+								<h1 class="c-title_sXL">きしめん</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nagoya/spot13/images/spot13_pic01.png" alt="">
+							</figure>
+							<div class="c-lead">
+								<p>ラーメンに蕎麦、そしてうどん。日本は麺好きの天国であるのは間違いないが、名古屋ならではの麺料理といえば、それはきしめんです。太くて平たいうどんのような小麦粉の麺は香ばしい鰹出汁のスープで、ほうれん草やかまぼこや油揚げなどといった伝統的なトッピングと一緒に提供される。温かいものでも、冷たいものでも楽しめる、まさに名古屋のソウルフードです。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot13/images/spot13_pic01.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot13/images/spot13_pic02.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot13/images/spot13_pic03.png" alt="">
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/jp/jp_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / nagoya
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/jp/jp_spot_fom_nagoya.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/">観光スポット</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/nagoya/">名古屋</a></li>
+				<li>きしめん</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

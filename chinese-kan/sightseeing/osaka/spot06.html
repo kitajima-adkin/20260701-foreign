@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>乌冬面，乌冬面火锅 | 观光景点 大阪 | 近铁电车</title>
+	<meta name="description" content="乌冬面在日本全国都是很受欢迎的食物，而大阪风格的乌冬面又是大阪特有的美食，大阪风格乌冬面汤的汤汁比东京的颜色淡，而且汤味浓厚是它的特征之一。还有一种大阪特产就是乌冬面火锅，大量放入乌冬面，肉类，鱼贝类，蔬菜等，是最适于温暖身心的美味佳肴，等待着旅客到来品尝。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊势志摩）,名古屋,观光,近铁,近铁电车">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">大阪</p>
+								<p class="category">美食</p>
+								<h1 class="c-title_sXL">乌冬面，乌冬面火锅</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/osaka/spot06/images/spot06_pic01.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption ">
+									<p>&copy;Osaka Convention &amp; Tourism Bureau</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>乌冬面在日本全国都是很受欢迎的食物，而大阪风格的乌冬面又是大阪特有的美食，大阪风格乌冬面汤的汤汁比东京的颜色淡，而且汤味浓厚是它的特征之一。还有一种大阪特产就是乌冬面火锅，大量放入乌冬面，肉类，鱼贝类，蔬菜等，是最适于温暖身心的美味佳肴，等待着旅客到来品尝。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">图片库</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot06/images/spot06_pic01.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption">&copy;Osaka Convention &amp; Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot06/images/spot06_pic02.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption">&copy;Osaka Convention &amp; Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot06/images/spot06_pic03.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption">&copy;Osaka Convention &amp; Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot06/images/spot06_pic04.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption">&copy;Osaka Convention &amp; Tourism Bureau</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_spot_fom_osaka.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/">首页</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/">观光景点</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/osaka/">大阪</a></li>
+				<li>乌冬面，乌冬面火锅</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-zh-cn.html'); ?>
+</body>
+</html>

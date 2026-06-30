@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Oasis 21 | สถานที่ท่องเที่ยวในนาโกย่า | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="Oasis 21 ศูนย์การค้าที่มีลักษณะเฉพาะตัวซึ่งเป็นที่ชื่นชอบของนักท่องเที่ยวต่างชาติ มีจุดเด่นอยู่ที่ Spaceship Aqua ซึ่งเป็นโครงสร้างกระจกรูปวงรีขนาดมหึมาที่อยู่เหนือพื้น 14 เมตร นักท่องเที่ยวสามารถเดินเล่นในบริเวณขอบด้านนอกเหมือนอยู่กลางอากาศด้วยความรู้สึกประหลาดใจกับสายน้ำที่ไหลอยู่บนพื้นผิวด้านบน สวน Field of Green ที่อยู่ระดับเดียวกับพื้นดินเป็นบริเวณที่ยอดเยี่ยมสำหรับการพักผ่อนท่ามกลางต้นไม้ที่เขียวชอุ่มตลอดทั้งปี และมีร้านค้าที่หลากหลายที่ชั้นใต้ดิน">
+	<meta name="keywords" content="โอซาก้า,นารา,เกียวโต,มิเอะ,อิเซะชิมะ,นาโกย่า,การท่องเที่ยว,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?></head>
+<body class="th sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">นาโกย่า</p>
+								<p class="category">สวนสนุก และสถานที่ให้ความบันเทิง</p>
+								<h1 class="c-title_sXL">Oasis 21</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic06.png" alt=""></figure>
+							<div class="c-lead">
+								<p>Oasis 21 ศูนย์การค้าที่มีลักษณะเฉพาะตัวซึ่งเป็นที่ชื่นชอบของนักท่องเที่ยวต่างชาติ มีจุดเด่นอยู่ที่ Spaceship Aqua ซึ่งเป็นโครงสร้างกระจกรูปวงรีขนาดมหึมาที่อยู่เหนือพื้น 14 เมตร นักท่องเที่ยวสามารถเดินเล่นในบริเวณขอบด้านนอกเหมือนอยู่กลางอากาศด้วยความรู้สึกประหลาดใจกับสายน้ำที่ไหลอยู่บนพื้นผิวด้านบน สวน Field of Green ที่อยู่ระดับเดียวกับพื้นดินเป็นบริเวณที่ยอดเยี่ยมสำหรับการพักผ่อนท่ามกลางต้นไม้ที่เขียวชอุ่มตลอดทั้งปี และมีร้านค้าที่หลากหลายที่ชั้นใต้ดิน</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">อัลบั้มรูปภาพ</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic04.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic05.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic06.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">ข้อมูล</p>
+							<h3 class="c-title_sM">Oasis 21</h3>
+							<p class="area">นาโกย่า</p>
+							<table class="p-table">
+								<tr>
+									<th>วิธีไป</th>
+									<td>
+										นั่งรถไฟใต้ดินนาโกย่าซิตี้จาก<strong>สถานีคินเท็ตสึ-นาโกย่า (E01)</strong> รถไฟคินเท็ตสึ ไปลงที่<strong>สถานีซะกะเอะ (H10/M06)</strong>
+									</td>
+								</tr>
+								<tr>
+									<th>ที่อยู่</th>
+									<td>1-11-1 ฮิงะชิซะกุระ ฮิงะชิ-กุ นาโงะยะ-ชิ ไอชิ</td>
+								</tr>
+								<tr>
+									<th>เว็บไซต์</th>
+									<td class="p-linkWrap"><a href="https://www.sakaepark.co.jp/en/" target="_blank" class="link">https://www.sakaepark.co.jp/en/</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/th/th_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/th/th_spot_fom_nagoya.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/">บ้าน</a></li><li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/">สถานที่ท่องเที่ยว</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/nagoya/">นาโกย่า</a></li>
+				<li>Oasis 21</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-th.html'); ?>
+</body>
+</html>

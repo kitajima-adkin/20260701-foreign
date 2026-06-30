@@ -1,0 +1,603 @@
+@charset "UTF-8";
+
+@import "../../../assets/common/scss/settings/mixin";
+@import "../../../assets/common/scss/settings/fonts";
+
+body.stationInfo {
+  main {
+    padding: 0 0 60px 0;
+  }
+
+  .infoHead {
+    padding: 20px 0;
+    margin: auto;
+    border: 4px solid $color-gra;
+    max-width: 800px;
+
+    .staName {
+      display: block;
+      text-align: center;
+      border-bottom: 15px solid $color-blk;
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+      line-height: 1.4;
+
+      .base {
+        font-size: 3.4rem;
+      }
+
+      .-en {
+        font-size: 2.8rem;
+      }
+    }
+
+    .staNumber {
+      // display: block;
+      // text-align: center;
+      // position: relative;
+      display: flex;
+      text-align: center;
+      position: relative;
+      justify-content: center;
+      align-items: center;
+
+      > li {
+        display: inline-block;
+        margin: 0 5px;
+      }
+    }
+  }
+
+  .staNumber {
+    display: block;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+
+    .icon {
+      display: inline-block;
+      padding: 5px 10px;
+      background: $color-blk;
+      color: $color-wh;
+      border-radius: 3px;
+      text-align: center;
+      font-size: 2rem;
+      font-weight: bold;
+      line-height: 1;
+      position: relative;
+      transition: all 0.4s;
+      &::before {
+        content: "";
+        display: inline-block;
+        padding: 5px 10px;
+        background: $color-wh;
+        color: $color-wh;
+        border-radius: 3px;
+        text-align: center;
+        font-size: 2rem;
+        font-weight: bold;
+        line-height: 1;
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+      }
+
+      @include min-screen($breakpoint-content) {
+        min-width: 50px;
+      }
+
+      /*路線*/
+      // // 難波線・奈良線・生駒線	A,G
+      // $color-line_ag: #D21544;
+      // // 京都線・橿原線・天理線・田原本線	B,H,I
+      // $color-line_bhi: #FAB202;
+      // // けいはんな線	C
+      // $color-line_c: #30CD32;
+      // // 大阪線・信貴線	D,J
+      // $color-line_dj: #4694D1;
+      // // 名古屋線・湯の山線・鈴鹿線	E,K,L
+      // $color-line_ekl: #143F97;
+      // // 南大阪線・吉野線・道明寺線・長野線・御所線	F,N,O,P
+      // $color-line_fnop: #008E46;
+      // // 山田線・鳥羽線・志摩線	M
+      // $color-line_m: #00B3C1;
+      // // 生駒鋼索線・西信貴鋼索線	Y,Z
+      // $color-line_yz: #DC9965;
+      &.-line_ag {
+        background-color: $color-line_ag;
+      }
+
+      &.-line_bhi {
+        background-color: $color-line_bhi;
+      }
+
+      &.-line_c {
+        background-color: $color-line_c;
+      }
+
+      &.-line_dj {
+        background-color: $color-line_dj;
+      }
+
+      &.-line_ekl {
+        background-color: $color-line_ekl;
+      }
+
+      &.-line_fnop {
+        background-color: $color-line_fnop;
+      }
+
+      &.-line_m {
+        background-color: $color-line_m;
+      }
+
+      &.-line_yz {
+        background-color: $color-line_yz;
+      }
+
+      &.-lineOther {
+        border-radius: 100px;
+
+        &.-kyotoSubway,
+        &.-c22 {
+          background-color: $color-wh;
+          color: #128100;
+          border: 1px solid #128100;
+        }
+
+        &.-osakaSubway,
+        &.-k14,
+        &.-k15 {
+          background-color: $color-wh;
+          color: #00af5c;
+          border: 1px solid #00af5c;
+        }
+
+        &.-hanshinNamba,
+        &.-hs41,
+        &.-hs42 {
+          background-color: $color-wh;
+          color: #396db2;
+          border: 1px solid #396db2;
+        }
+      }
+
+      // .fsSml {
+      //     font-size: 1.0rem;
+      // }
+    }
+  }
+
+  .infoBoard_lineGroup {
+    &.-line_ag .station::before {
+      background-color: $color-line_ag;
+    }
+
+    &.-line_bhi .station::before {
+      background-color: $color-line_bhi;
+    }
+
+    &.-line_c .station::before {
+      background-color: $color-line_c;
+    }
+
+    &.-line_dj .station::before {
+      background-color: $color-line_dj;
+    }
+
+    &.-line_ekl .station::before {
+      background-color: $color-line_ekl;
+    }
+
+    &.-line_fnop .station::before {
+      background-color: $color-line_fnop;
+    }
+
+    &.-line_m .station::before {
+      background-color: $color-line_m;
+    }
+
+    &.-line_yz .station::before {
+      background-color: $color-line_yz;
+    }
+
+    .station.-left.-lineOther::before {
+      background-color: $color-gra;
+    }
+  }
+
+  .staName {
+    display: block;
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 1.4;
+    font-weight: bold;
+
+    span {
+      display: block;
+    }
+
+    .-en {
+      font-size: 1rem;
+    }
+  }
+
+  .infoBoardCont {
+    // padding: 20px 0;
+
+    .c-title_sM {
+      position: relative;
+      margin-top: 0;
+
+      // &::before {
+      //     @include iconFontSet();
+      //     content: "\e909";
+      //     display: inline-block;
+      //     position: absolute;
+      //     top: 0;
+      //     left: 0;
+      //     transform: scale(-1, 1);
+      // }
+
+      // &::after {
+      //     @include iconFontSet();
+      //     content: "\e909";
+      //     display: inline-block;
+      //     position: absolute;
+      //     top: 0;
+      //     right: 0;
+      // }
+    }
+
+    .routeName {
+      position: relative;
+      margin-bottom: 10px;
+      padding: 5px 10px;
+      background: $color-gra_bri;
+      text-align: center;
+      line-height: 1.4;
+
+      @include max-screen($breakpoint-tab) {
+        width: auto;
+      }
+    }
+
+    .infoBoard_lineGroupArea {
+      margin-top: 20px;
+
+      .inner {
+        position: relative;
+      }
+
+      .direction {
+        width: 100%;
+        margin-bottom: 10px;
+
+        @include min-screen($breakpoint-tab) {
+          position: absolute;
+          top: 3px;
+        }
+
+        li {
+          width: 50%;
+
+          @include min-screen($breakpoint-tab) {
+            width: 28%;
+            max-width: 180px;
+          }
+        }
+
+        .-left {
+          float: left;
+
+          @include min-screen($breakpoint-tab) {
+            text-align: right;
+          }
+        }
+
+        .-right {
+          float: right;
+          text-align: right;
+
+          @include min-screen($breakpoint-tab) {
+            text-align: left;
+          }
+        }
+      }
+    }
+
+    .infoBoard_lineGroup {
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      position: relative;
+      width: 400px;
+      margin: auto;
+
+      @include max-screen($breakpoint-tab) {
+        width: 100%;
+        align-items: center;
+      }
+
+      & + .infoBoard_lineGroup {
+        margin-top: 20px;
+      }
+
+      > .station {
+        width: 33%;
+        z-index: 2;
+
+        @include max-screen($breakpoint-tab) {
+          width: 40%;
+        }
+
+        &.-left .icon,
+        &.-right .icon {
+          font-size: 1.8rem;
+
+          @include max-screen($breakpoint-tab) {
+            font-size: 1.4rem;
+          }
+        }
+
+        &.-center {
+          position: relative;
+          z-index: 3;
+
+          @include max-screen($breakpoint-tab) {
+            width: 20%;
+          }
+
+          .icon {
+            font-size: 1.4rem;
+
+            @include max-screen($breakpoint-tab) {
+              font-size: 1.2rem;
+            }
+          }
+        }
+
+        &.-left::before {
+          content: "";
+          display: block;
+          width: 50%;
+          height: 5px;
+          position: absolute;
+          top: 11px;
+          left: 0;
+          z-index: 0;
+          transition: all 0.4s;
+
+          @include max-screen($breakpoint-tab) {
+            top: 18px;
+            width: 60%;
+            left: -10%;
+          }
+        }
+
+        &.-right::before {
+          content: "";
+          display: block;
+          width: 50%;
+          height: 5px;
+          position: absolute;
+          top: 11px;
+          right: 0;
+          z-index: 0;
+          transition: all 0.4s;
+
+          @include max-screen($breakpoint-tab) {
+            top: 18px;
+            width: 60%;
+            right: -10%;
+          }
+        }
+
+        a {
+          display: block;
+          align-items: center;
+          transition: all 0.4s;
+
+          &:hover {
+            // opacity: 0.7;
+            transition: all 0.4s;
+            .icon {
+              &:before {
+                opacity: 0.5;
+                transition: all 0.4s;
+              }
+            }
+          }
+
+          .staName {
+            @include max-screen($breakpoint-tab) {
+              // display: none;
+              margin-left: 5px;
+            }
+          }
+
+          > .inner {
+            @include max-screen($breakpoint-tab) {
+              display: flex;
+              align-items: center;
+              position: relative;
+              z-index: 4;
+              background: #fff;
+              border: 2px solid #ddd;
+              padding: 5px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .updateDay {
+    text-align: right;
+    margin-bottom: 10px;
+  }
+
+  .facilitiesCheckArea {
+    &.-tourist {
+      th {
+        width: 50%;
+      }
+    }
+
+    @include max-screen($breakpoint-tab) {
+      .tableWrap:not(.tblScroll01) .tableColumn01 th,
+      .tableWrap:not(.tblScroll01) .tableColumn01 td {
+        padding: 15px;
+      }
+
+      .-spConnectCell {
+        border-bottom: 1px dashed $color-gra;
+      }
+    }
+
+    dl {
+      display: flex;
+      align-items: center;
+
+      & + dl {
+        margin-top: 15px;
+      }
+
+      dt {
+        padding-right: 10px;
+      }
+
+      dd {
+        .icon,
+        .title {
+          display: inline-block;
+          vertical-align: middle;
+        }
+
+        .icon {
+          width: 30px;
+          opacity: 0.5;
+
+          @at-root {
+            .facilitiesCheckArea .checkItem.-on .icon {
+              opacity: 1;
+            }
+          }
+        }
+
+        .link {
+          display: inline-block;
+          padding: 3px 10px;
+          background: $color-wh;
+          border: 1px solid $color-blu;
+          color: $color-blk;
+          border-radius: 100px;
+          vertical-align: middle;
+          margin-left: 10px;
+          font-size: 1.2rem;
+          transition: all 0.4s;
+
+          @include max-screen($breakpoint-tab) {
+            margin: 5px 0 0;
+          }
+
+          &:hover {
+            cursor: pointer;
+            opacity: 0.6;
+            transition: all 0.4s;
+          }
+        }
+      }
+    }
+
+    .infoText {
+      padding: 10px;
+      background: $color-wh;
+      border-radius: 5px;
+    }
+
+    th.-plusInfo {
+      .inner {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      dl {
+        width: 48%;
+      }
+
+      .infoText {
+        display: flex;
+        align-items: center;
+        font-weight: normal;
+        font-size: 1.4rem;
+        line-height: 1.4;
+        width: 48%;
+      }
+
+      @include max-screen($breakpoint-tab) {
+      }
+    }
+  }
+
+  .facilitiesCheck {
+    position: relative;
+
+    &:before {
+      content: "";
+      display: block;
+    }
+
+    &:after {
+      content: "";
+      display: block;
+      position: absolute;
+    }
+
+    &:before {
+      width: 30px;
+      height: 30px;
+      background: $color-wh;
+      border: 1px solid $color-gra;
+      left: 0;
+      top: 0;
+    }
+
+    @at-root {
+      .checkItem.-on .facilitiesCheck:after {
+        border-left: 2px solid $color-red;
+        border-bottom: 2px solid $color-red;
+        width: 16px;
+        height: 8px;
+        -webkit-transform: rotate(-45deg);
+        transform: rotate(-45deg);
+        left: 6px;
+        top: 9px;
+      }
+    }
+  }
+
+  .stationMap {
+    a {
+      display: block;
+      overflow: hidden;
+      height: 200px;
+      border: 1px solid $color-gra;
+      box-sizing: border-box;
+      transition: all 0.4s;
+
+      &:hover {
+        opacity: 0.7;
+        transition: all 0.4s;
+      }
+
+      .c-picBox {
+      }
+    }
+  }
+}

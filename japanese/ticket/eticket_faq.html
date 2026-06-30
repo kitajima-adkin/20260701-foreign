@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>よくあるご質問 | デジタル券の使い方 | お得なきっぷ | 近畿日本鉄道</title>
+	<meta name="description" content="KINTETSU RAIL PASS デジタル券の使い方について紹介します。近畿日本鉄道の公式サイトです。">
+	<meta name="keywords" content="KINTETSU RAIL PASS,近鉄電車周遊券,お得なきっぷ,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/japanese/common/css/eticket.css">
+</head>
+<body class="jp typeBasic -other eticket">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">よくあるご質問<br>
+						<span class="sub">デジタル券の使い方</span></h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<!--section>
+						<ul class="p-linkWrap l-gridWrap -col02">
+							<li class="elem"><a href="" class="link -btn -line" target="_blank">KINTETSU RAIL PASS　について</a></li>
+						</ul>
+					</section-->
+					
+					<section>
+						<h2 class="c-title_sM -bgBlue">KINTETSU RAIL PASS　について</h2>
+						<div class="p-accordionArea01">
+							<div class="accoTitle"><p class="accordion_icon"><span></span><span></span></p><span class="faq_icon">Q.</span>KINTETSU RAIL PASS で、すべての近鉄電車に乗ることができますか？</div>
+							<div class="accoCont" style="display: none;">
+								<p class="c-text"><span class="faq_icon">A.</span>KINTETSU RAIL PASS は、それぞれに定められたエリア内でのみ近鉄電車に乗車できます。<br>
+また、特急への乗車には別途特急券の購入が必要です。<a href="../about/limited_express/">こちら</a>、または駅窓口にてお買い求めください。</p>
+							</div>
+						</div>
+      <div class="p-accordionArea01">
+							<div class="accoTitle"><p class="accordion_icon"><span></span><span></span></p><span class="faq_icon">Q.</span>KINTETSU RAIL PASS で、相互直通している他社線に乗ることはできますか？</div>
+							<div class="accoCont" style="display: none;">
+								<p class="c-text"><span class="faq_icon">A.</span>近鉄電車では、改札を通らなくても大阪メトロ(地下鉄)、京都市交通局(地下鉄)、阪神電車のエリアへも行くことができますが、これらの区間ではKINTETSU RAIL PASSを使用することができません。近鉄電車の終点(長田駅、大阪難波駅、竹田駅)までKINTETSU RAIL PASSをご利用のうえ、各社線のきっぷを改めてお買い求めいただくか、乗車する近鉄電車の駅から通常のきっぷをお買い求めのうえ、ご乗車いただく必要があります。</p>
+							</div>
+						</div>
+						<div class="p-accordionArea01">
+							<div class="accoTitle"><p class="accordion_icon"><span></span><span></span></p><span class="faq_icon">Q.</span>KINTETSU RAIL PASS には使用期限がありますか？</div>
+							<div class="accoCont" style="display: none;">
+								<p class="c-text"><span class="faq_icon">A.</span>購入日から180日以内に利用開始してください。<br>
+(例) KRP 5day の場合: 購入日から180日後に、1日目として利用開始することは可能。</p>
+							</div>
+						</div>
+      <div class="p-accordionArea01">
+							<div class="accoTitle"><p class="accordion_icon"><span></span><span></span></p><span class="faq_icon">Q.</span>近鉄電車での入出場でエラーが出ます。</div>
+							<div class="accoCont" style="display: none;">
+								<p class="c-text"><span class="faq_icon">A.</span>チケットを表示しているブラウザをリフレッシュしてください。<br>それでも解決しない場合は、近鉄の職員に画面を見せてください。</p>
+								<figure class="c-picBox -wAuto"><img src="../../assets/ticket/images/digitalticket_faq_img01.png" alt=""/></figure>
+							</div>
+						</div>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col02">
+							<li class="elem"><a href="eticket.html" class="link -btn -line">デジタル券の使い方</a></li>
+							<li class="elem"><a href="../../../foreign/assets/ticket/eticket/pdf/pdf_rule_eticket.pdf?250422" class="link -btn -line" target="_blank">デジタル券取扱規程</a></li>
+						</ul>
+						<ul class="p-linkWrap l-gridWrap">
+							<li class="elem"><a href="index.html" class="link -btn -line">KINTETSU RAIL PASS　について</a></li>
+						</ul>
+					</section>
+					<section>
+						<p><small>QRコードは（株）デンソーウェーブの登録商標です。</small></p>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	
+	<p class="p-linkWrap -center"><a href="./eticket.html#otp" class="-fixedBtn"><span class="link -btn">ワンタイムパスワード(OTP)が<br class="-spOnly">求められたときは</span></a></p>
+  
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/" class="link -txt">トップ</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/" class="link -txt">お得なきっぷ</a></li>
+				<li>デジタル券の使い方　よくあるご質問</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+  
+  <script>
+		floatingMenu = $(".-fixedBtn");
+		eveTimer = null;
+		floatingMenu_fadeSpeed = 300;
+		footHeight = $("footer").innerHeight() + 100; // フッターの高さ
+		floatingMenuHeight = $(".-fixedBtn").height(); // フッターの高さ
+		scrollHeight = $(document).innerHeight();
+		scrollPosition = $(window).innerHeight() + $(window).scrollTop(); // ウィンドウの高さ+スクロールし
+		$(window).scroll(function (e) {
+			scrollHeight = $(document).innerHeight();
+			scrollPosition = $(window).innerHeight() + $(window).scrollTop(); // ウィンドウの高さ+スクロールした高さ→ 現在のトップからの位置
+			//		footAreaBottomHeight = $(".footer_area-bottom").innerHeight() - 30;
+			if (scrollHeight - scrollPosition <= footHeight) {
+				$(floatingMenu).css({
+					position: "initial"
+				});
+			} else {
+				$(floatingMenu).css({
+					position: "fixed"
+				});
+			}
+		});
+	
+  </script>
+</body>
+</html>

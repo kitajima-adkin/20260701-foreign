@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>特快指南 | 近铁电车</title>
+	<meta name="description" content="近铁特快列车的利用指南页面。介绍特快的种类，以及路线图，停靠站，特快车票的信息。也可在线预约。近铁电车的官方网站。">
+	<meta name="keywords" content="特快,近铁,近铁电车">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN typeBasic -other about">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">特快指南</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="l-gridWrap -col02">
+							<li class="elem">
+								<a href="ticket.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/chinese-kan/title01.gif" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/chinese-kan/info01-1.jpg" alt="">
+									</div>
+								</a>
+							</li>
+							<li class="elem">
+								<a href="type.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/chinese-kan/title02.gif" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/chinese-kan/info02-1.jpg" alt="">
+									</div>
+								</a>
+							</li>
+							<li class="elem">
+								<a href="network.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/chinese-kan/title03.gif" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/chinese-kan/info03-1.jpg" alt="">
+									</div>
+								</a>
+							</li>
+							<li class="elem">
+								<a href="ticket.html#ticket01" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/chinese-kan/info04.jpg" alt="">
+								</a>
+							</li>
+						</ul>
+						<p class="c-text">近铁特快快速便捷地将大阪，奈良，京都，伊势志摩和名古屋的观光地连接起来。<br> 近铁特快所有座席均为对号入座。如想要坐上座席并舒适地前往目的地旅行，那么近铁特快很方便。
+							<br> 乘坐近铁特快，除了普通票价，另需支付特快票价。请追加购买特快券。
+						</p>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">首页</a></li>
+				<li>特快指南</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

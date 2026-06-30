@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>긴테쓰 선으로 가시는 법 | 긴테쓰 전차</title>
+	<meta name="description" content="공항/신칸센에서 긴테쓰선으로 가는 법과 주요관광지로 가는 소요시간 등을 소개합니다. 긴테쓰 전차 공식 사이트입니다.">
+	<meta name="keywords" content="공항,신칸센,교통편,긴테쓰,긴테쓰 전차,긴테츠,킨테츠">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+				<section class="kvArea -min -noPic">
+					<div class="c-titleArea">
+						<h1 class="c-title_sXL">긴테쓰 선으로 가시는 법</h1>
+					</div>
+				</section>
+				<main>
+					<article>
+						<section class="innerWrap">
+							<figure><img src="../../assets/access/images/korean/fig_map01.png" alt="map" usemap="#Map" class="indexMap">
+								<map name="Map">
+									<area shape="poly" coords="212,260" href="#">
+									<area shape="poly" coords="217,257" href="#">
+									<area shape="poly" coords="426,261" href="#">
+									<area shape="poly" coords="412,265,475,229,489,251,423,288" href="<?php echo $pathStr; ?>foreign/korean/access/superexpress.html">
+									<area shape="poly" coords="774,239,884,174,912,206,787,288,759,250" href="<?php echo $pathStr; ?>foreign/korean/access/superexpress.html">
+									<area shape="poly" coords="205,258,294,207,313,249,223,294" href="<?php echo $pathStr; ?>foreign/korean/access/superexpress.html">
+									<area shape="rect" coords="63,596,212,667" href="<?php echo $pathStr; ?>foreign/korean/access/kix.html">
+									<area shape="rect" coords="728,400,932,469" href="<?php echo $pathStr; ?>foreign/korean/access/ngo.html">
+								</map>
+							</figure>
+							<div class="innerWrap l-gridWrap -col02">
+								<div class="cardBox -horizontal elem">
+									<a href="kix.html">
+										<figure class="elemLeft c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic01.jpg">
+										</figure>
+										<div class="elemRight">
+											<h2 class="c-title_sS -left">간사이국제공항으로부터</h2>
+										</div>
+									</a>
+								</div>
+								<div class="cardBox -horizontal elem">
+									<a href="ngo.html">
+										<figure class="elemLeft c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic02.jpg">
+										</figure>
+										<div class="elemRight">
+											<h2 class="c-title_sS -left">주부국제공항(센트레아)으로부터</h2>
+										</div>
+									</a>
+								</div>
+								<div class="cardBox -horizontal elem">
+									<a href="superexpress.html">
+										<figure class="elemLeft c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic03.jpg">
+										</figure>
+										<div class="elemRight">
+											<h2 class="c-title_sS -left">신칸센으로부터의 접근</h2>
+										</div>
+									</a>
+								</div>
+								<div class="cardBox -horizontal elem">
+									<a href="major_sightseeing_spots.html">
+										<figure class="elemLeft c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic04.jpg">
+										</figure>
+										<div class="elemRight">
+											<h2 class="c-title_sS -left">주요 관광지역까지의 접근</h2>
+										</div>
+									</a>
+								</div>
+							</div>
+						</section>
+					</article>
+				</main>
+			</div>
+		</div>
+		<div class="breadCrumbs" itemscope itemtype="">
+			<div class="innerWrap">
+				<ul class="links">
+					<li><a href="<?php echo $pathStr; ?>foreign/korean/" class="link -txt">홈</a></li>
+					<li>긴테쓰 선으로 가시는 법</li>
+				</ul>
+			</div>
+		</div>
+			<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+				<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	</body>
+</html>

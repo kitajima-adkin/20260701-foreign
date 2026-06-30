@@ -1,0 +1,147 @@
+@media screen and (max-width: 680px) {
+
+
+
+/*.bx-wrapper .bx-controls .bx-next {
+	background:url(../../images/arrow_next.png) no-repeat scroll 0 0;
+    display: block;
+    float: right;
+    height: 77px;
+    text-indent: -10000px;
+    width: auto;
+}
+
+
+.bx-wrapper .bx-controls .bx-prev {
+    background:url(../../images/arrow_prev.png) no-repeat scroll 0 0;
+    display: block;
+    float: left;
+    height: 77px;
+    text-indent: -10000px;
+    width: auto;
+}*/
+
+
+
+#mainVisual {
+    margin: 0 auto 0px;
+}
+
+.w13{
+	margin-top:13px;
+	}
+
+/*.....cnt1.....*/
+#contents-area {
+    margin: 0 auto;
+	}
+
+/*#cnt1 #service-info{
+display:block;
+width:100%;
+background:url(../images/service-info.png) left top no-repeat;
+background-size:100% auto ;
+	}
+*/
+
+#cnt1 {
+    background:none;
+    text-align: left;
+}
+
+#cnt1 #service-info{
+    background: none;
+    height: auto;
+    width: auto;
+	}
+	
+#cnt1 #service-info{
+	position: relative;
+	}
+	
+#cnt1 #service-info{
+	background:#fff;
+	text-align:left;		
+	}
+	
+
+#cnt1 span {
+    line-height: 1.5em;
+    padding-left: 0px;
+	padding:2.5%  5%;
+	display:block;
+}
+	
+#cnt1 #service-info em{
+	display:block;
+	padding:6px 5%;
+	font-size:1.2em;
+	font-weight:bold;
+	background:#385FAB;
+	color:#fff;
+	}	
+
+/*.....cnt4.....*/
+
+#cnt4 #area li{
+	width:48%;
+	display:block;
+	margin:  0 0 20px 1%!important;
+	}
+	
+#cnt4 #area li{
+	display:inline-block;
+	margin:0 ;
+	}
+
+
+#bnrArea ul li img/*,
+#bnrArea.resp_sp ul li.mR0 a img*/{
+	margin: 15px 0 5px  0!important;
+	float:left;
+	width: auto;
+	}
+	
+html body div#bnrArea.resp_sp ul li{
+	margin:0 10% ;
+}
+	
+.mR0 {
+    margin-right: 10%!important;
+}
+
+html body div#bnrArea.resp_sp ul li .mBtm5{
+	height: 18px!important;
+	}
+
+#bnrArea ul li a img{
+	width:100%;
+	height: auto;
+	}
+	
+/*.....foot.....*/
+
+#bnrArea ul{
+   width: 100%;
+	text-align:center;
+	margin-bottom: 0;
+	padding-bottom: 30px;
+	}
+
+
+#bnrArea ul li {
+    float: none;
+    margin-right: 0;
+}
+
+#bnrArea {
+    background:url(../../images/back.jpg) repeat scroll left top;
+    border-bottom: medium none;
+    height: auto;
+    margin: 0;
+}
+
+
+	
+
+}

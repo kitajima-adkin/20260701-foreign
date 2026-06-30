@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>電車の乗り方 | 鉄道での旅 | 近畿日本鉄道</title>
+	<meta name="description" content="近鉄電車の乗り方のご案内ページです。きっぷの買い方や改札の通り方、電車の種類等、近鉄電車に乗車するための基本的な情報を紹介します。近畿日本鉄道の公式サイトです。">
+	<meta name="keywords" content="きっぷ,乗り方,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">電車の乗り方</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="before.html">電車に乗る前に</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/before.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/japanese/btn-1.jpg" alt="きっぷを買う前に"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/before.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/japanese/btn-2.jpg" alt="きっぷの購入"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/before.html#cnt3" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/japanese/btn-3.jpg" alt="困ったときには"></a></li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/howto.html">電車に乗るには</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/howto.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/japanese/btn-4.jpg" alt="改札を通ろう"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/howto.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/japanese/btn-5.jpg" alt="電車に乗ろう"></a></li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/intrain.html">電車の中で</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/intrain.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/japanese/btn-6.jpg" alt="電車の設備   "></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/intrain.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/japanese/btn-7.jpg" alt="乗車マナーの案内"></a></li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/getoff.html">電車を降りてから</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/getoff.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/japanese/btn-8.jpg" alt="電車を降りる"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/getoff.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/japanese/btn-9.jpg" alt="改札口（出口）を探す"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/japanese/about/howto/getoff.html#cnt3" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/japanese/btn-10.jpg" alt="改札を通ろう"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/japanese/coinlocker/index.html" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/japanese/btn-12.jpg" alt="主な駅のコインロッカーのサイズ・個数"></a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">トップ</a></li>
+				<li><a href="../index.html">鉄道での旅</a></li>
+				<li>電車の乗り方</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

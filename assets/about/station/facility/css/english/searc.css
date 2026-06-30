@@ -1,0 +1,498 @@
+@charset "utf-8";
+/* CSS Document */
+
+p {
+	color: #585656;
+}
+
+* {
+	color: #585656;
+}
+
+/* ----------------------------------------------------------------------------------------------------
+*  ヘッダーメニュー
+* --------------------------------------------------------------------------------------------------*/
+#menu {
+	width: 950px;
+	margin: 0 auto 30px;
+}
+
+
+#breadcrumb {
+	color: #595758;
+	font-size: 10px;
+	margin: 27px auto 8px;
+	width: 950px;
+}
+
+#breadcrumb ul li {
+	float: left;
+	margin: 0 9px 0 0;
+}
+
+#breadcrumb {
+	color: #595758;
+	font-size: 10px;
+}
+
+#breadcrumb ul li a {
+	color: #595758;
+}
+
+#breadcrumb ul li span {
+	padding: 0 0 0 8px;
+}
+
+.gNavi li {
+	float: left;
+	margin: 0 2px 0 0;
+}
+
+.gNavi li.last {
+	margin: 0;
+}
+
+.gNavi li a {
+	display: block;
+	width: 124px;
+	height: 31px;
+	padding-top: 24px;
+	color: #8A8A8A;
+	font-size: 15px;
+}
+
+.gNavi li a:hover {
+	text-decoration: none;
+}
+
+.gNavi li a.select {
+	color: #DDDDDD;
+}
+
+.gNavi li.gNavi01 a {
+	width: 124px;
+	padding-left: 112px;
+	background: url(../../../common/img/bg_gNavi01_off.png)
+}
+
+.gNavi li.gNavi02 a {
+	width: 174px;
+	padding-left: 62px;
+	background: url(../../../common/img/bg_gNavi02_off.png);
+}
+
+.gNavi li.gNavi03 a {
+	width: 134px;
+	padding-left: 102px;
+	background: url(../../../common/img/bg_gNavi03_off.png);
+}
+
+.gNavi li.gNavi04 a {
+	width: 154px;
+	padding-left: 82px;
+	background: url(../../../common/img/bg_gNavi04_off.png);
+}
+
+.gNavi li.gNavi01 a.select {
+	background: url(../../../common/img/bg_gNavi01_on.png);
+}
+
+.gNavi li.gNavi02 a.select {
+	background: url(../../../common/img/bg_gNavi02_on.png);
+}
+
+.gNavi li.gNavi03 a.select {
+	background: url(../../../common/img/bg_gNavi03_on.png);
+}
+
+.gNavi li.gNavi04 a.select {
+	background: url(../../../common/img/bg_gNavi04_on.png);
+}
+
+.subNavi {
+	padding: 13px 0 13px 21px;
+	background-color: #595758;
+	overflow: hidden;
+}
+
+.subNavi li {
+	float: left;
+	margin: 0 30px 0 0;
+}
+
+.subNavi li.last {
+	margin: 0;
+}
+
+.subNavi li a {
+	padding: 0 0 0 15px;
+	background: url(../../../common/img/icon_arrow_gNavi_off.png) left center no-repeat;
+	color: #fff;
+	font-size: 14px;
+}
+
+.subNavi li a.select {
+	background: url(../../../common/img/icon_arrow_gNavi_on.png) left center no-repeat;
+	color: #ecac42;
+}
+
+
+/* ----------------------------------------------------------------------------------------------------
+*  コンテンツエリア
+* --------------------------------------------------------------------------------------------------*/
+/*・・・・・共通・・・・・*/
+#contents-area p {
+	color: #595757;
+	/* font-size: 13px; */
+}
+
+#contents-area #cnt1 .leftBox>div>p a {
+	font-weight: bold;
+	text-decoration: underline;
+}
+
+#contents-area #cnt1 .leftBox>div>p a:hover {
+	text-decoration: none;
+}
+
+/*・・・・・/共通・・・・・*/
+
+/*・・・・・ #cnt1・・・・・*/
+#contents-area {
+	font-size: 18px;
+	width: 950px;
+	margin: 0 auto;
+	color: #585656;
+}
+
+
+#contents-area .cnt {
+	border: 1px solid rgb(204, 204, 204);
+	margin-top: 20px;
+	padding: 20px 0;
+	font-size: 14px;
+}
+
+
+.leftBox,
+.rightBox {
+	width: 434px;
+	float: left;
+	margin: 0 20px;
+}
+
+#contents-area .cnt h2 {
+	/* font-size: 20px; */
+	margin-bottom: 15px;
+}
+
+#contents-area .cnt h2 span {
+	font-size: 25px;
+	color: #24489E;
+	margin-right: 3px;
+}
+
+
+#contents-area .border {
+	display: block;
+	border: 5px solid #a8b7d8;
+	margin-top: 15px;
+	padding: 26px 15px;
+}
+
+
+#contents-area #cnt1 .leftBox form {
+	margin-bottom: 23px;
+	padding-bottom: 27px;
+}
+
+#contents-area #cnt1 .leftBox form .txt {
+	border: 0;
+	font-size: 1em;
+	color: #aaa;
+	border: 1px solid rgb(204, 204, 204);
+	border-radius: 5px;
+	border-radius: 3px;
+	height: 24px;
+	padding: 15px;
+	margin-top: 2px;
+	width: 268px;
+	margin-right: 0px;
+	vertical-align: top;
+}
+
+/*#contents-area #cnt1 .leftBox form .button{
+	}*/
+
+
+#contents-area #cnt1 .leftBox>div>p img {
+	float: left;
+	padding-right: 20px;
+}
+
+#contents-area #cnt1 .leftBox>div>p {
+	/* font-size: 13px; */
+}
+
+#contents-area #cnt1 .leftBox>div>p a {
+	color: #1889c9;
+}
+
+#contents-area #cnt1 .rightBox ul {
+	/* width: 370px; */
+	padding: 25px 28px;
+	margin: 15px auto 15px auto;
+}
+
+#contents-area #cnt1 .rightBox ul li {
+	font-size: 20px;
+	display: inline-block;
+	margin: 8px 4px;
+	padding: 0 14px;
+}
+
+#contents-area #cnt1 .rightBox ul li.true a {
+	text-decoration: underline;
+}
+
+#contents-area #cnt1 .rightBox ul li.true a:hover {
+	color: #1889c9;
+}
+
+#contents-area #cnt1 .rightBox>p.attention {
+	font-size: 11.5px;
+	line-height: 1.6em;
+
+	color: rgb(141, 141, 141);
+}
+
+#contents-area #cnt1 .rightBox>p.attention span {
+	font-size: 11px;
+	color: rgb(141, 141, 141);
+}
+
+/*・・・・・#result・・・・・*/
+#contents-area #result {
+	padding: 20px;
+}
+
+#contents-area #result .red {
+	/* font-size: 13px; */
+	color: #C7012C;
+}
+
+
+#contents-area #result #resultList .resCnt {
+	border-bottom: 3px dotted #A8B7D8;
+	width: 854px;
+	display: block;
+
+}
+
+#contents-area #result #resultList .resCnt th {
+	padding: 30px 20px;
+}
+
+
+#contents-area #result #resultList .resCnt.last-child {
+	border-bottom: none;
+}
+
+#contents-area #result #resultList .resCnt .station {
+	font-size: 18px;
+	font-weight: bold;
+	display: inline-block;
+	width: 420px;
+	text-align: left;
+	vertical-align: middle;
+}
+
+#contents-area #result #resultList .resCnt .station a {
+	color: rgb(51, 51, 51);
+}
+
+#contents-area #result #resultList .resCnt .line {
+	color: rgb(51, 51, 51);
+	display: inline-block;
+	width: 370px;
+	vertical-align: middle;
+}
+
+#contents-area #result #resultList .resCnt a:hover {
+	color: #1889c9;
+}
+
+
+#contents-area #result #resultList .resCnt .station .station_name {
+	float: left;
+	height: 21px;
+	padding: 3px 0;
+}
+
+#contents-area #result #resultList .resCnt .station .stationNumber {
+	float: left;
+	margin-left: 5px;
+	height: 21px;
+	padding: 3px 0;
+}
+
+#contents-area #result #resultList .resCnt .stationNumber p.wh {
+	color: #fff !important;
+	float: left;
+	font-weight: 700 !important;
+	margin-right: 5px;
+}
+
+#contents-area #result #resultList .resCnt .stationNumber p.lineColor,
+p.lineColor_s {
+	border-radius: 5px;
+	text-align: center;
+}
+
+#contents-area #result #resultList .resCnt .stationNumber p.lineColor {
+	width: 44px;
+}
+
+#contents-area #result #resultList .resCnt .stationNumber p.lineColor_s {
+	font-size: 16px;
+	height: 28px;
+	margin: 0 !important;
+	padding-top: 4px;
+	width: 60px;
+}
+
+.lineColor01 {
+	background-color: #e20826;
+}
+
+.lineColor02 {
+	background-color: #2e89d9;
+}
+
+.lineColor03 {
+	background-color: #e7a61a;
+}
+
+.lineColor04 {
+	background-color: #00843b;
+}
+
+.lineColor05 {
+	background-color: #1b3db0;
+}
+
+.lineColor06 {
+	background-color: #0099cc;
+}
+
+.lineColor07 {
+	background-color: #70c03a;
+}
+
+.lineColor08 {
+	background-color: #cd863f;
+}
+
+.dic-443 {
+	background-color: #909ab8;
+}
+
+
+
+#contents-area ul.pager {
+	text-align: center;
+	margin-top: 40px;
+}
+
+#contents-area ul.pager li {
+	font-size: 18px;
+	display: inline-block;
+	border: 1px solid #24489E;
+}
+
+
+#contents-area ul.pager li a {
+	color: #24489E;
+	display: block;
+	vertical-align: middle;
+
+}
+
+#contents-area ul.pager li a,
+#contents-area ul.pager li.applicable {
+	padding: 7px 10px;
+}
+
+#contents-area ul.pager li.applicable,
+#contents-area ul.pager li:hover {
+	text-decoration: none;
+	background-color: #24489E;
+}
+
+#contents-area ul.pager li.applicable,
+#contents-area ul.pager li:hover a {
+	color: #fff;
+	text-decoration: none;
+}
+
+/* ----------------------------------------------------------------------------------------------------
+*  フッター
+* --------------------------------------------------------------------------------------------------*/
+
+p.pageTop {
+	margin: 0 auto 8px;
+	margin-top: 40px;
+	text-align: right;
+	width: 866px;
+	line-height: 150%;
+}
+
+p.pageTop a {
+	background: rgba(0, 0, 0, 0) url("../../../common/img/icon_arrow_pageTop01.png")no-repeat scroll right center;
+	color: #898989;
+	font-size: 15px;
+	padding: 0 15px 0 0;
+}
+
+
+/*#footer{
+	width:100%!important;
+	background-color:#005bac;
+}
+#footer .footerIn{
+	width:950px;
+	margin:0 auto;
+	padding:15px 0 12px 12px;
+	position:relative;
+}
+#footer p{
+	margin:0;
+	color:#fff;
+	font-size:13px;
+}
+#footer .fNavi{
+	overflow:hidden;
+	position:absolute;
+	top:16px;
+	right:6px;
+	font-size:12px;
+}
+#footer .fNavi li{
+	float:left;
+	margin:0 0 0 9px;
+}
+#footer .fNavi li a{
+	color:#fff;
+}
+#footer .fNavi li span{
+	color:#fff;
+	padding:0 0 0 9px;
+}
+*/
+/* ----------------------------------------------------------------------------------------------------
+*  サーチメニュー
+* --------------------------------------------------------------------------------------------------*/
+#ui-id-1 {
+	max-height: 200px;
+	overflow: auto;
+}

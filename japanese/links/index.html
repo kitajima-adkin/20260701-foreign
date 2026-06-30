@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>リンク | 近畿日本鉄道</title>
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -other">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+				<section class="kvArea -min -noPic">
+					<div class="c-titleArea">
+						<h1 class="c-title_sXL">リンク</h1>
+					</div>
+				</section>
+				<main>
+					<article class="innerWrap">
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">観光協会</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://osaka-info.jp/" target="_blank" class="link -txt -other">大阪観光局（大阪観光コンベンション協会）</a></li>
+								<li><a href="https://www.visitnara.jp/" target="_blank" class="link -txt -other">Visit Nara</a></li>
+								<li><a href="https://narashikanko.or.jp/" target="_blank" class="link -txt -other">奈良市観光協会</a></li>
+								<li><a href="http://www.kyototourism.org/en/" target="_blank" class="link -txt -other">京都府観光連盟</a></li>
+								<li><a href="https://kyoto.travel/en/" target="_blank" class="link -txt -other">京都観光Navi</a></li>
+								<li><a href="https://www.kankomie.or.jp/" target="_blank" class="link -txt -other">観光三重</a></li>
+								<li><a href="https://www.toba.gr.jp/" target="_blank" class="link -txt -other">伊勢志摩国立公園鳥羽市観光情報</a></li>
+								<li><a href="https://ise-kanko.jp/" target="_blank" class="link -txt -other">伊勢市観光協会</a></li>
+								<li><a href="https://www.nagoya-info.jp/" target="_blank" class="link -txt -other">名古屋観光コンベンションビューロー</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">旅行会社の海外向け商品情報</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.knt.co.jp/area/kansai/" target="_blank" class="link -txt -other">KNT（近畿日本ツーリスト）</a></li>
+								<li><a href="https://www.jtbgmt.com/jp/" target="_blank" class="link -txt -other">JTB Global Marketing &amp; Travel</a></li>
+								<li><a href="http://www.ntainbound.com/" target="_blank" class="link -txt -other">日本旅行</a></li>
+								<li><a href="https://www.club-t.com/" target="_blank" class="link -txt -other">クラブツーリズム</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">沿線のホテル</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.miyakohotels.ne.jp/j/index.html/" target="_blank" class="link -txt -other">都ホテルズ＆リゾーツ</a></li>
+								<li><a href="https://www.miyakohotels.ne.jp/yokkaichi/index.html" target="_blank" class="link -txt -other">都ホテル 四日市</a></li>
+								<li><a href="https://www.miyakohotels.ne.jp/shima/index.html" target="_blank" class="link -txt -other">志摩観光ホテル クラシック</a></li>
+								<li><a href="https://www.miyakohotels.ne.jp/shima/index.html" target="_blank" class="link -txt -other">志摩観光ホテル ベイスイート</a></li>
+								<li><a href="https://www.parque-net.com/hotel/" target="_blank" class="link -txt -other">ホテル志摩スペイン村</a></li>
+								<li><a href="https://www.miyakohotels.ne.jp/westinkyoto/index.html/" target="_blank" class="link -txt -other">ウェスティン都ホテル京都</a></li>
+								<li><a href="https://www.miyakohotels.ne.jp/kyoto-station/" target="_blank" class="link -txt -other">都シティ 近鉄京都駅</a></li>
+								<li><a href="https://www.miyakohotels.ne.jp/kyoto-hachijo/" target="_blank" class="link -txt -other">都ホテル 京都八条</a></li>
+								<li><a href="https://www.miyakohotels.ne.jp/osaka/" target="_blank" class="link -txt -other">シェラトン都ホテル大阪</a></li>
+								<li><a href="https://www.miyakohotels.ne.jp/osaka-m-miyako/" target="_blank" class="link -txt -other">大阪マリオット都ホテル</a></li>
+								<li><a href="https://www.miyakohotels.ne.jp/tennoji/" target="_blank" class="link -txt -other">都シティ 大阪天王寺</a></li>
+								<li><a href="https://www.miyakohotels.ne.jp/hotel-kintetsu/" target="_blank" class="link -txt -other">ホテル近鉄 ユニバーサル・シティ</a></li>
+								<li><a href="https://www.miyakohotels.ne.jp/amagasaki/" target="_blank" class="link -txt -other">都ホテル 尼崎</a></li>
+								<li><a href="https://www.miyakohotels.ne.jp/bayside-terrace/" target="_blank" class="link -txt -other">都リゾート 志摩 ベイサイドテラス</a></li>
+								<li><a href="https://www.hojoen.com/" target="_blank" class="link -txt -other">賢島宝生苑</a></li>
+								<li><a href="https://www.tobaseasidehotel.co.jp/" target="_blank" class="link -txt -other">鳥羽シーサイドホテル</a></li>
+								<li><a href="https://www.miyakohotels.ne.jp/aqua-forest/" target="_blank" class="link -txt -other">都リゾート 奥志摩 アクアフォレスト</a></li>
+								<li><a href="http://www.naramikasa.com/" target="_blank" class="link -txt -other">奈良　万葉若草の宿　三笠</a></li>
+								<li><a href="http://www.nara-ryoutei.com/tsukihitei/" target="_blank" class="link -txt -other">奈良·春日奥山　月日亭</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">遊園地</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.parque-net.com/index.html" target="_blank" class="link -txt -other">志摩スペイン村</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">商業施設</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.abenoharukas-300.jp/index.html" target="_blank" class="link -txt -other">あべのハルカス</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">買い物</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://abenoharukas.d-kintetsu.co.jp/" target="_blank" class="link -txt -other">近鉄百貨店</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">乗り物</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.kintetsu-bus.co.jp/" target="_blank" class="link -txt -other">近鉄バス</a></li>
+								<li><a href="https://www.narakotsu.co.jp/" target="_blank" class="link -txt -other">奈良交通</a></li>
+								<li><a href="http://www.sanco.co.jp/" target="_blank" class="link -txt -other">三重交通バス</a></li>
+								<li><a href="https://www.gozaisho.co.jp/" target="_blank" class="link -txt -other">御在所ロープウエイ</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">関係交通機関</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://top.meitetsu.co.jp/" target="_blank" class="link -txt -other">名鉄（名古屋鉄道）</a></li>
+								<li><a href="http://www.nankai.co.jp/" target="_blank" class="link -txt -other">南海（南海電気鉄道）</a></li>
+								<li><a href="https://www.kate.co.jp/" target="_blank" class="link -txt -other">空港リムジン（関西空港交通）</a></li>
+								<li><a href="https://www.westjr.co.jp/" target="_blank" class="link -txt -other">JR西日本（西日本旅客鉄道）</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">空港</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.kansai-airport.or.jp/" target="_blank" class="link -txt -other">関西国際空港</a></li>
+								<li><a href="https://www.centrair.jp/index.html" target="_blank" class="link -txt -other">中部国際空港</a></li>
+							</ul>
+						</section>
+					</article>
+				</main>
+			</div>
+		</div>
+		<div class="breadCrumbs" itemscope itemtype="">
+			<div class="innerWrap">
+				<ul class="links">
+					<li><a href="<?php echo $pathStr; ?>foreign/japanese/" class="link -txt">トップ</a></li>
+					<li>リンク</li>
+				</ul>
+			</div>
+		</div>
+		<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+		<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

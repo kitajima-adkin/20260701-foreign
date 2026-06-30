@@ -1,0 +1,699 @@
+@charset "UTF-8";
+
+
+@media print, screen and (min-width: 769px) {
+	.is_sp{
+		display: none;
+	}
+}
+@media only screen and (max-width: 768px) {
+	.is_pc{
+		display: none;
+	}
+}
+
+/*    movie
+--------------------------------------------------------------------------------*/
+.movie main{
+	padding: 0;
+}
+
+
+
+/*--------- MV ---------*/
+.mvMovie{
+ line-height: 0;
+}
+.c-titleArea{
+	position: relative;
+	top: 32% !important;
+}
+.c-titleArea::after{
+	content: "";
+	background: #fff;
+	width: 720px;
+	height: 1px;
+	position: absolute;
+	left: 0;
+	top: 95px;
+}
+.c-titleArea h1{
+	font-size: 6.3rem;
+	padding: 35px 0 115px 30px !important;
+	width: 960px;
+	line-height: 1;
+	margin-left: auto;
+	margin-right: auto;
+	position: relative;
+	text-align: left !important;
+	text-shadow: 0px 0px 5px rgba(0, 0, 0, 0.8);
+}
+.c-titleArea h1 span{
+	display: block;
+	font-size: 3.5rem;
+	padding-bottom: 30px;
+}
+.c-titleArea h1::before{
+	content: "";
+	background: #fff;
+	width: 1px;
+	height: 100%;
+	position: absolute;
+	left: 0;
+	top: 0;
+}
+.btnScroll{
+	position: absolute;
+	bottom: 1px;
+	right: 0;
+}
+.btnScroll span{
+	background: rgba(0, 91, 172, 0.5);
+	color: #fff;
+	display: block;
+	padding: 15px 95px 15px 21px;
+	position: relative;
+}
+.btnScroll span::after{
+	content: "";
+	border: 0;
+	border-top: solid 1px #fff;
+	border-left: solid 1px #fff;
+	display: inline-block;
+	transform: rotate(-135deg);
+	width: 10px;
+	height: 10px;
+	position: absolute;
+	top: calc(50% - 7px);
+	right: 70px;
+}
+@media only screen and (max-width: 768px) {
+.c-titleArea{
+	top: 50% !important;
+}
+.c-titleArea::before {
+	left: 10px;
+}
+.c-titleArea::after {
+	top: 70px;
+}
+.c-titleArea h1{
+	font-size: 4rem;
+}
+.c-titleArea h1 span{
+	font-size: 2rem;
+	padding-bottom: 10px;
+}
+.btnScroll span{
+	padding: 10px 55px 10px 15px;
+}
+.btnScroll span::after {
+	right: 20px;
+}
+}
+
+/*--------- seasonalMovie ---------*/
+.seasonalMovie{
+	background: url("../../../../foreign/assets/movie/images/movie_season_bg01.jpg") repeat-x left top;
+	background-size: 100%;
+	padding-top: 60px;
+}
+.seasonalMovie h2{
+	font-family: YuMincho, "Yu Mincho", "Hiragino Mincho ProN", "serif";
+	font-size: 5rem;
+	font-weight: 400;
+	color: #000;
+	letter-spacing: 0.15em;
+	line-height: 1;
+	margin-bottom: 40px;
+}
+.zh-CN .seasonalMovie h2{
+ font-family: 宋体, Arial, Helvetica, sans-serif;
+}
+.seasonalMovie h3{
+	font-family: YuMincho, "Yu Mincho", "Hiragino Mincho ProN", "serif";
+	font-size: 8rem;
+	font-weight: 400;
+	line-height: 1.1;
+	margin-bottom: 25px;
+	position: relative;
+}
+.seasonalMovie h3::after{
+	content: "";
+	background: #ea7092;
+	width: 100%;
+	height: 1px;
+	position: absolute;
+	right: 46%;
+	bottom: -3px;
+}
+.seasonalMovie .cont_r h3::after{
+	right: 0;
+	left: 46%;
+}
+.seasonalMovie h3 span{
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+.seasonalMovie .detailArea{
+	display: flex;
+  flex-wrap: wrap;
+	justify-content: space-between;
+	position: relative;
+}
+.seasonalMovie .detailArea p{
+	font-size: 1.83rem;
+	line-height: 1.7;
+}
+.seasonalMovie .cont_r h3{
+	text-align: right;
+}
+.seasonalMovie .cont_r .detailArea{
+	flex-direction: row-reverse;
+}
+.seasonalMovie .spring{
+	background: url("../../../../foreign/assets/movie/images/movie_spring_bg01.jpg") no-repeat left bottom / 716px;
+}
+.seasonalMovie .spring h3{
+	color: #ea7092;
+}
+.seasonalMovie .summer{
+	background: url("../../../../foreign/assets/movie/images/movie_summer_bg01.jpg") no-repeat 36% 7px / 184px, url("../../../../foreign/assets/movie/images/movie_summer_bg02.jpg") no-repeat right bottom / 655px;
+	padding-top: 15px;
+}
+.seasonalMovie .summer h3{
+	color: #4faebc;
+}
+.seasonalMovie .summer h3::after{
+	background: #4eadbb;
+}
+.seasonalMovie .autumn{
+	background: url("../../../../foreign/assets/movie/images/movie_autumn_bg01.jpg") no-repeat 58% top / 281px, url("../../../../foreign/assets/movie/images/movie_autumn_bg02.jpg") no-repeat left bottom / 474px;
+}
+.seasonalMovie .autumn h3{
+	color: #d99935;
+}
+.seasonalMovie .autumn h3::after{
+	background: #d99935;
+}
+.seasonalMovie .winter{
+	background: url("../../../../foreign/assets/movie/images/movie_winter_bg01.jpg") no-repeat 34% 20px / 295px, url("../../../../foreign/assets/movie/images/movie_winter_bg02.jpg") no-repeat right bottom / 668px;
+	padding-top: 70px;
+}
+.seasonalMovie .winter h3{
+	color: #4675bb;
+}
+.seasonalMovie .winter h3::after{
+	background: #4675bb;
+}
+@media print, screen and (min-width: 960px) {
+.seasonalMovie h3 span{
+	width: 960px;
+}
+.seasonalMovie .detailArea{
+	position: relative;
+}
+.seasonalMovie .detailArea .movieBox{
+	width: 540px;
+}
+.seasonalMovie .spring .detailArea .movieBox{
+	margin-bottom: 295px;
+}
+.seasonalMovie .summer .detailArea .movieBox{
+	margin-bottom: 338px;
+}
+.seasonalMovie .autumn .detailArea .movieBox,
+.seasonalMovie .winter .detailArea .movieBox{
+	margin-bottom: 235px;
+}
+.seasonalMovie .detailArea p{
+	margin-top: 55px;
+	width: 370px;
+}
+.seasonalMovie .detailArea figure{
+	position: absolute;
+}
+.seasonalMovie .detailArea .img01{
+	width: 324px;
+	top: 222px;
+	left: 636px;
+}
+.seasonalMovie .detailArea .img02{
+	width: 270px;
+	top: 353px;
+	left: 353px;
+}
+.seasonalMovie .cont_r .detailArea .img01{
+	top: 353px;
+	left: 285px;
+}
+.seasonalMovie .cont_r .detailArea .img02{
+	top: 222px;
+	left: 0;
+}
+}
+@media only screen and (max-width: 960px) {
+.seasonalMovie h3::after{
+	right: 0;
+}
+.seasonalMovie .cont_r h3::after{
+	left: 0;
+}
+.seasonalMovie h3 span{
+	width: calc(100% - 40px);
+}
+.seasonalMovie > div{
+	padding-bottom: 60px;
+}
+.seasonalMovie .summer{
+	background: url("../../../../foreign/assets/movie/images/movie_summer_bg01.jpg") no-repeat 70% top / 184px, url("../../../../foreign/assets/movie/images/movie_summer_bg02.jpg") no-repeat right bottom / 655px;
+}
+.seasonalMovie .autumn{
+	background: url("../../../../foreign/assets/movie/images/movie_autumn_bg01.jpg") no-repeat 20% top / 281px, url("../../../../foreign/assets/movie/images/movie_autumn_bg02.jpg") no-repeat left bottom / 474px;
+}
+.seasonalMovie .winter{
+	background: url("../../../../foreign/assets/movie/images/movie_winter_bg01.jpg") no-repeat 70% top / 295px, url("../../../../foreign/assets/movie/images/movie_winter_bg02.jpg") no-repeat right bottom / 668px;
+}
+.seasonalMovie .detailArea .movieBox{
+	margin-bottom: 30px;
+}
+.seasonalMovie .detailArea p{
+	margin-bottom: 30px;
+	width: 100%;
+}
+.seasonalMovie .detailArea .img01,
+.seasonalMovie .detailArea .img02{
+	width: 48%;
+}
+}
+@media only screen and (max-width: 768px) {
+.seasonalMovie{
+	padding-top: 35px;
+}
+.seasonalMovie h2{
+	font-size: 2.8rem;
+	letter-spacing: 0.07em;
+	margin-bottom: 30px;
+}
+.seasonalMovie h3{
+	font-size: 6rem;
+}
+.seasonalMovie .detailArea .movieBox{
+	margin-bottom: 10px;
+}
+.seasonalMovie .detailArea .img01,
+.seasonalMovie .detailArea .img02{
+	margin-bottom: 15px;
+	width: 100%;
+}
+.seasonalMovie > div{
+	padding-bottom: 20px;
+}
+.seasonalMovie .spring{
+	background: url("../../../../foreign/assets/movie/images/movie_spring_bg01.jpg") no-repeat left 180px / 358px;
+}
+.seasonalMovie .summer{
+	background: url("../../../../foreign/assets/movie/images/movie_summer_bg01.jpg") no-repeat 65% top / 92px, url("../../../../foreign/assets/movie/images/movie_summer_bg02.jpg") no-repeat right 290px / 327px;
+}
+.seasonalMovie .autumn{
+	background: url("../../../../foreign/assets/movie/images/movie_autumn_bg01.jpg") no-repeat 28% top / 141px, url("../../../../foreign/assets/movie/images/movie_autumn_bg02.jpg") no-repeat left 250px / 237px;
+}
+.seasonalMovie .winter{
+	background: url("../../../../foreign/assets/movie/images/movie_winter_bg01.jpg") no-repeat 76% top / 147px, url("../../../../foreign/assets/movie/images/movie_winter_bg02.jpg") no-repeat right 80px / 334px;
+	padding-top: 0;
+}
+ .seasonalMovie .detailArea p{
+	font-size: 1.6rem;
+	line-height: 1.6;
+}
+}
+
+/*--------- trainMovie ---------*/
+.trainMovie{
+	background: url("../../../../foreign/assets/movie/images/movie_train_bg.jpg");
+	background-size: 100%;
+	padding: 75px 0 55px;
+}
+.trainMovie h3{
+	color: #005bac;
+	font-size: 4.6rem;
+	letter-spacing: 0.6rem;
+	line-height: 1;
+	margin-bottom: 15px;
+}
+.trainMovie ul{
+	display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.trainMovie ul li{
+	background: #fff;
+	margin-bottom: 20px;
+	padding: 12px;
+	width: 47%;
+}
+.trainMovie ul li h4{
+	margin-bottom: 12px;
+	display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+	align-items: center;
+}
+.trainMovie ul li h4 > span{
+	font-size: 2.1rem;
+	line-height: 1.3;
+}
+.trainMovie ul li h4 > span span{
+	font-size: 1.6rem;
+}
+.trainMovie ul li h4 a{
+	background: #000;
+	border-radius: 18px;
+	color: #fff;
+	display: inline-block;
+	font-size: 1.4rem;
+	margin-left: 15px;
+	padding: 8px 40px 8px 35px;
+	position: relative;
+}
+.trainMovie ul li h4 a::after{
+	content: "\e900";
+  font-size: 1.4rem;
+	color: #fff;
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+	font-family: "icomoon" !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: inline-block;
+}
+.trainMovie ul li h4 a:hover{
+	background: #005bac;
+}
+/*-- thai only --*/
+.th .trainMovie ul li h4 a{
+	margin-left: 5px;
+	padding-left: 8px;
+	padding-right: 15px;
+}
+.th .trainMovie ul li h4 a::after{
+	right: 2px;
+}
+/*-- /thai only --*/
+.trainMovie .p-linkWrap .link.-btn.-line{
+	padding: 14px 80px 14px 70px;
+	font-size: 2.1rem;
+}
+@media only screen and (max-width: 768px) {
+.trainMovie{
+	margin-top: 0 !important;
+	padding: 45px 0;
+}
+.trainMovie h3{
+	font-size: 2.8rem;
+	letter-spacing: 0.07em;
+	margin-bottom: 20px;
+	text-align: center;
+}
+.trainMovie ul{
+	display: block;
+}
+.trainMovie ul li{
+	width: 100%;
+}
+.trainMovie .p-linkWrap .link.-btn.-line{
+	padding: 10px 40px 10px 20px;
+	font-size: 1.85rem;
+}
+ .trainMovie ul li h4{
+  display: block;
+ }
+ .trainMovie ul li h4 > span{
+  display: block;
+ }
+.trainMovie ul li h4 a{
+	margin-left: 5px;
+	padding: 8px 30px 8px 25px;
+}
+.trainMovie ul li h4 a::after {
+	right: 12px;
+}
+}
+
+/*--------- footLink ---------*/
+.movie .footLink{
+	margin-top: 50px;
+	margin-bottom: 50px;
+}
+.movie .footLink .list .p-linkWrap {
+	border-top: 1px solid #BBBBBB;
+	margin-top: 0 !important;
+}
+.movie .footLink .list .p-linkWrap .link.-btn{
+	font-size: 1.85rem;
+	font-weight: bold;
+	padding: 20px 50px 20px 0;
+	text-align: left;
+}
+@media print, screen and (min-width: 960px) {
+.movie .footLink .list{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+}
+.movie .footLink .list .p-linkWrap {
+	border-bottom: 1px solid #BBBBBB;
+	width: 49%; 
+}
+}
+@media only screen and (max-width: 960px) {
+.movie .footLink .list .p-linkWrap:last-child{
+	border-bottom: 1px solid #BBBBBB;
+}
+}
+
+/*--------- 202308 add ---------*/
+.recommend {
+	margin-top: 113px;
+	margin-bottom: 70px;
+}
+.recommend .titleArea{
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+.recommend .titleArea figure{
+	margin-left: -8px;
+	margin-top: -80px;
+	width: 406px;
+}
+body.en .recommend .titleArea figure{
+	margin-top: -10px;
+}
+body.zh-CN .recommend .titleArea figure,
+body.zh-TW .recommend .titleArea figure{
+margin-left: -26px;
+margin-top: -60px;
+}
+
+body.th .recommend .titleArea figure {
+  margin-left: -8px;
+  margin-top: 0;
+}
+.recommend .titleArea .txt{
+	width: 562px;
+}
+
+body.zh-CN .recommend .titleArea .txt,
+body.zh-TW .recommend .titleArea .txt{
+  width: 580px;
+}
+.recommend .titleArea h3{
+	border-bottom: 1px solid #005bac;
+	color: #005bac;
+	font-size: 40px;
+	margin-bottom: 20px;
+	padding-bottom: 15px;
+}
+.recommend .titleArea p{
+	font-size: 16px;
+	line-height: 1.7;
+	padding-right: 20px;
+}
+.recommend .titleArea p:not(:last-child){
+	margin-bottom: 30px;
+}
+.recommend .img{
+	margin-top: -20px;
+}
+.recommend .recommend02 .img{
+	margin-top: -30px;
+}
+.recommend .movieBox{
+	background: url("../../../../foreign/assets/movie/images/movie_train_bg.jpg");
+	background-size: 164%;
+	margin: 37px auto 0;
+	padding: 0 195px;
+}
+.recommend .recommend01{
+	margin-bottom: 107px;
+}
+.recommend .titleArea.reverse{
+	flex-direction: row-reverse;
+}
+.recommend .titleArea.reverse .txt{
+	margin-left: -10px;
+}
+.recommend .titleArea.reverse h3,
+.recommend .titleArea.reverse p{
+	padding-left: 55px;
+}
+.recommend .titleArea.reverse figure{
+	margin-left: 0;
+	margin-top: -30px;
+}
+.recommend dl{
+	margin-top: 35px;
+}
+.recommend dl dt{
+	border-bottom: 1px solid #000;
+	margin-bottom: 10px;
+	padding-bottom: 5px;
+}
+.recommend dl dd ul li:not(:last-child){
+	margin-bottom: 5px;
+}
+.krpBnr{
+	background-image: linear-gradient(0deg, rgba(229, 238, 248, 1), rgba(255, 255, 255, 1));
+	border: 1px solid #005bac;
+	margin-top: 35px;
+	padding: 20px 0 0 15px;
+}
+.krpBnr img{
+	max-width: 610px;
+	vertical-align: middle;
+}
+.krpBnr .p-bnrBtn.-picBg{
+	color: #000;
+	display: inline-block;
+	font-size: 2.7rem;
+	font-weight: 700;
+	padding: 0 35px 0 15px;
+	letter-spacing: -0.01em;
+}
+.krpBnr .p-bnrBtn.-picBg::after{
+	right: 0;
+}
+@media only screen and (max-width: 768px) {
+	.recommend {
+  margin-top: 60px;
+	}
+	.recommend .titleArea{
+		position: relative;
+		width: 100%;
+		flex-direction:column-reverse;
+	}
+	.recommend .titleArea.reverse{
+		flex-direction:column-reverse;
+	}
+	.recommend .titleArea h3{
+		font-size: 2.8rem;
+		width: auto;
+		padding-right: 20px;
+	}
+	.recommend .titleArea p{
+		padding-right: 0;
+		width: 100%;
+	}
+	.recommend .titleArea figure,
+	body.th .recommend .titleArea figure,
+	body.zh-CN .recommend .titleArea figure, 
+	body.zh-TW .recommend .titleArea figure{
+		/*position: absolute;
+		top: 0;
+		right: 0;
+		width: 53%;
+		margin: -65px -10px 0 0;*/
+		margin: 0 5%;
+		width: 90%;
+	}
+	.recommend .titleArea .txt,
+	body.zh-CN .recommend .titleArea .txt, 
+	body.zh-TW .recommend .titleArea .txt{
+		margin-left: 0;
+		width: 100%;
+	}
+	.recommend .titleArea.reverse figure {
+  margin-left: 0;
+  /*margin-top: -30px;*/
+}
+	.recommend .titleArea.reverse h3{
+		padding-left: 0;
+		/*position: relative;
+		left: 39%;
+		padding-left: 40px;
+		padding-right: 0;*/
+	}
+	.recommend .titleArea.reverse p{
+		padding-left: 0;
+	}
+	.recommend .titleArea.reverse figure{
+		/*left: -10px;*/
+			margin: 0 5%;
+	}
+	.recommend .img,
+	.recommend .recommend02 .img{
+		margin-top: 32px;
+	}
+	.recommend .movieBox{
+		margin-top: 30px;
+		padding: 20px 0;
+	}
+	.recommend dl dd ul li{
+		margin-left: 0.5em;
+		text-indent: -0.5em;
+	}
+	.krpBnr{
+		padding-bottom: 10px;
+	}
+	.krpBnr img{
+		margin-bottom: 2px;
+		max-width: calc(100% - 15px);
+	}
+}
+/*--------- //202308 add ---------*/
+
+/*--------------------------------------------
+									foreign
+---------------------------------------------*/
+.en .c-titleArea::after { width: 1050px;}
+.en .seasonalMovie .spring h3{ padding-bottom: 5px;}
+.zh-CN .c-titleArea::after { width: 760px;}
+.zh-TW .c-titleArea::after { width: 580px;}
+.ko .c-titleArea::after { width: 870px;}
+.th .c-titleArea::after { width: 1180px;}
+.th .seasonalMovie h3{ padding-bottom: 10px;}
+@media only screen and (max-width: 768px) {
+.zh-CN .c-titleArea::after,.zh-TW .c-titleArea::after,.ko .c-titleArea::after,.th .c-titleArea::after { width: 95%;}
+.en .c-titleArea::after,.zh-CN .c-titleArea h1,.zh-TW .c-titleArea h1{ width: 100%;}
+.en .c-titleArea h1,.th .c-titleArea h1{ width: 100%; padding-bottom: 50px !important;}
+.ko .c-titleArea h1{ width: 100%; padding-bottom: 90px !important;}
+}
+@media print, screen and (min-width: 960px){
+.en .seasonalMovie .detailArea p{ margin-top: 5px;}
+.en .seasonalMovie .autumn .detailArea p{ margin-top: 40px;}
+.en .seasonalMovie .winter .detailArea p,
+.th .seasonalMovie .winter .detailArea p{ margin-top: -10px;}
+.zh-CN .seasonalMovie .winter .detailArea p,
+.ko .seasonalMovie .winter .detailArea p { margin-top: 30px;}
+.th .seasonalMovie .detailArea p{margin-top: 10px;}
+}

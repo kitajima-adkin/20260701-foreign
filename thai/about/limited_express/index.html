@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>คู่มือรถไฟฟ้าด่วนพิเศษ | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="เว็บไซต์หน้านี้จะแนะนำการใช้บริการรถไฟด่วนพิเศษของคินเท็ตสึ ซึ่งคุณสามารถตรวจสอบประเภทของรถไฟด่วนพิเศษ รวมถึงแผนที่เส้นทางเดินรถ สถานีที่หยุดจอด และตั๋วโดยสารของรถไฟด่วนพิเศษได้ นอกจากนี้ยังสามารถจองตั๋วออนไลน์ได้อีกด้วย เว็บไซต์ทางการของรถไฟฟ้าคินเท็ตสึ">
+	<meta name="keywords" content="รถไฟด่วนพิเศษ,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="th typeBasic -other about">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">คู่มือรถไฟฟ้าด่วนพิเศษ</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="l-gridWrap -col02">
+							<li class="elem"><a href="ticket.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/thai/title01.gif" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/thai/info01-1.jpg" alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="type.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/thai/title02.gif" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/thai/info02-1.jpg" alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="network.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/thai/title03.gif" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/thai/info03-1.jpg" alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="ticket.html#ticket01" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/thai/info04.jpg" alt="">
+								</a></li>
+						</ul>
+						<p class="c-text">รถด่วนพิเศษคินเท็ตสึจะทำให้ท่านสามารถเดินทางไปยังสถานที่ท่องเที่ยวต่างๆในโอซาก้า นารา เกียวโต อิเซะชิมะ และนาโกย่าได้อย่างรวดเร็วและสะดวกสบาย<br>
+ ที่นั่งในรถด่วนพิเศษคินเท็ตสึทุกที่นั่งจะเป็นที่นั่งแบบจองทั้งหมด หากท่านต้องการนั่งรถไฟเพื่อเดินทางสู่ที่หมายได้อย่างสะดวกสบายแล้วล่ะก็ รถด่วนพิเศษคินเท็ตสึคือคำตอบสำหรับท่าน<br>
+ ในการขึ้นรถด่วนพิเศษคินเท็ตสึ ท่านจำเป็นต้องจ่ายค่าโดยสารรถไฟและค่าโดยสารของรถด่วนพิเศษอีกต่างหาก<br>
+ ดังนั้น กรุณาซื้อตั๋วของรถด่วนพิเศษเพิ่มเติม</p>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">หน้าหลัก</a></li>
+				<li>คู่มือรถไฟฟ้าด่วนพิเศษ</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

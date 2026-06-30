@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>伏見稲荷大社 | 観光スポット 京都 | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="山道に無数の鮮やかな朱色の鳥居が並ぶことで有名な伏見稲荷大社はTripAdvisorにて何年も連続で、外国人が行ってよかった日本の観光スポット1位に選ばれました。現実世界とは思えないほどの美しさを誇る名所です。お塚や、稲荷大神のお使いである白狐の像などが、不思議な雰囲気を醸し出しており、特に夕方に訪れると、その神秘的な空間に浸ることができます。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,観光,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">京都</p>
+								<p class="category">歴史・伝統文化</p>
+								<h1 class="c-title_sXL">伏見稲荷大社</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/kyoto/spot03/images/spot03_pic04.png" alt="">
+							</figure>
+							<div class="c-lead">
+								<p>山道に無数の鮮やかな朱色の鳥居が並ぶことで有名な伏見稲荷大社はTripAdvisorにて何年も連続で、外国人が行ってよかった日本の観光スポット1位に選ばれました。現実世界とは思えないほどの美しさを誇る名所です。お塚や、稲荷大神のお使いである白狐の像などが、不思議な雰囲気を醸し出しており、特に夕方に訪れると、その神秘的な空間に浸ることができます。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot03/images/spot03_pic01.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot03/images/spot03_pic02.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot03/images/spot03_pic03.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot03/images/spot03_pic04.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot03/images/spot03_pic05.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot03/images/spot03_pic06.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot03/images/spot03_pic07.png" alt="">
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">DATA</p>
+							<h3 class="c-title_sM">伏見稲荷大社</h3>
+							<p class="area">京都</p>
+							<table class="p-table">
+								<tr>
+									<th>アクセス</th>
+									<td>近鉄「<strong>京都駅(B01)</strong>」もしくは「<strong>竹田駅(B05)</strong>」より京都市営バス「稲荷大社前」からすぐ</td>
+								</tr>
+								<tr>
+									<th>住所</th>
+									<td>京都府京都市伏見区深草薮之内町68</td>
+								</tr>
+								<tr>
+									<th>WEB</th>
+									<td class="p-linkWrap"><a href="http://inari.jp/" target="_blank" class="link">http://inari.jp/</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/jp/jp_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / kyoto
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/jp/jp_spot_fom_kyoto.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/">観光スポット</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/kyoto/">京都</a></li>
+				<li>伏見稲荷大社</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

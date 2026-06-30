@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>祗園 | 觀光景點 京都 | 近鐵電車</title>
+	<meta name="description" content="祗園位於京都具代表性的繁華街區，也是藝妓(在京都稱為「藝姑」)、茶屋、料亭林立的街道。遊客走在店家、燈籠、柳樹林立的石板路上，就會沉浸在懷舊的街景中，讓人感覺彷彿穿越時空到了另一個時代。八坂神社舉行的京都夏季風景詩「祗園祭」、以及圓山公園知名的美麗垂枝櫻樹都會使觀光客深深著迷。如果遊客的運氣好，散步途中或許能看到穿著漂亮和服的藝姑與舞妓(學藝階段的藝姑)。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,觀光,近鐵,近鐵電車">
+	<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW sightseeing -spot">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">京都</p>
+								<p class="category">逛街與購物</p>
+								<h1 class="c-title_sXL">祗園</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic06.png" alt="&copy;Kyoto Media Support Center">
+								<figcaption class="caption ">
+									<p>&copy;Kyoto Media Support Center</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>祗園位於京都具代表性的繁華街區，也是藝妓(在京都稱為「藝姑」)、茶屋、料亭林立的街道。遊客走在店家、燈籠、柳樹林立的石板路上，就會沉浸在懷舊的街景中，讓人感覺彷彿穿越時空到了另一個時代。八坂神社舉行的京都夏季風景詩「祗園祭」、以及圓山公園知名的美麗垂枝櫻樹都會使觀光客深深著迷。如果遊客的運氣好，散步途中或許能看到穿著漂亮和服的藝姑與舞妓(學藝階段的藝姑)。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">圖片庫</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic01.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic02.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic03.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic04.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic05.png" alt="&copy;Graphic Co., Ltd.">
+											<figcaption class="caption">&copy;Graphic Co., Ltd.</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot09/images/spot09_pic06.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">資料</p>
+							<h3 class="c-title_sM">祗園</h3>
+							<p class="area">京都</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>請在近鐵「<strong>近鐵丹波橋站(B07)</strong>」換乘京阪線，再從京阪本線「<strong>祗園四條站(KH39)</strong>」下車，然後步行約5分鐘可抵的目的地。</td>
+								</tr>
+								<tr>
+									<th>地址</th>
+									<td>京都府京都市東山區</td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_rail-pass.html'); ?>
+					</section>
+					<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_spot_fom_kyoto.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/">觀光景點</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/kyoto/">京都</a></li>
+				<li>祗園</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot-zh-tw.html'); ?>
+</body>
+
+</html>

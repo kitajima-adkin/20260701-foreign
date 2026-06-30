@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>foreign menu | Kintetsu Railway Co.,Ltd.</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<!--foreign menu-->
+	<link rel="stylesheet" href="assets/menu/css/style.css" />
+</head>
+<body class="en typeBasic -other menu">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+
+<header class="l-header">
+	<div class="menuWrap">
+		<div class="logo">
+			<p>
+				<a href="../../foreign/english/"><img src="../../foreign/assets/common/images/logo_kintetsu01.png" alt=""></a>
+			</p>
+		</div>
+		<nav class="l-navigation">
+			<div class="navigationWrap">
+			</div>
+		</nav>
+	</div>
+</header>
+
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">KINTETSU RAIL PASS GUIDE</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section class="to_foreignpage">
+						<p><a href="english/index.html"><img src="<?php echo $pathStr; ?>foreign/assets/menu/images/menu_01.png" alt=""></a></p>
+						<p><a href="chinese-han/index.html"><img src="<?php echo $pathStr; ?>foreign/assets/menu/images/menu_02.png" alt=""></a></p>
+						<p><a href="chinese-kan/index.html"><img src="<?php echo $pathStr; ?>foreign/assets/menu/images/menu_03.png" alt=""></a></p>
+						<p><a href="korean/index.html"><img src="<?php echo $pathStr; ?>foreign/assets/menu/images/menu_04.png" alt=""></a></p>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+	</div>
+
+<footer class="l-footer" style="padding: 10px 0 35px 0;">
+	<a href="" class="backToTop">backToTop</a>
+	<div class="innerWrap">
+		<small class="copy">&copy; Kintetsu Railway Co.,Ltd. All Rights Reserved.</small>
+	</div>
+</footer>
+<!--
+<script>
+	window.addEventListener("load", function () {
+		window.cookieconsent.initialise({
+			"palette": {
+				"popup": {
+					"background": "#000"
+				},
+				"button": {
+					"background": "#ffffff"
+				}
+			},
+			"theme": "classic",
+			"position": "bottom-left",
+			"content": {
+				"message": "This website uses cookies to ensure you get the best experience on our website.",
+				"dismiss": "OK",
+				"link": "read more",
+				"href": "/privacy/"
+			}
+		})
+	});
+</script>
+-->
+
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

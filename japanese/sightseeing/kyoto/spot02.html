@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>平等院 | 観光スポット 京都 | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="千年の歴史を誇る世界遺産である宇治の平等院は、鳳凰堂の美しさで知られており、庭園を含めたその姿はまるでこの世に存在する極楽浄土(いわゆる仏教の楽園)に似ているという。阿彌陀佛の仏像やその他の宝物が鳳凰堂内とミュージアム鳳翔館に収納されています。立派な建築物である「鳳凰堂」を鑑賞したり、茶房「藤花」で宇治の有名な抹茶を堪能したり、神聖な場所で至福なひとときを味わうことができます。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,観光,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">京都</p>
+								<p class="category">歴史・伝統文化</p>
+								<h1 class="c-title_sXL">平等院</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/kyoto/spot02/images/spot02_pic04.png" alt="&copy;平等院">
+								<figcaption class="caption ">
+									<p>&copy;平等院</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>千年の歴史を誇る世界遺産である宇治の平等院は、鳳凰堂の美しさで知られており、庭園を含めたその姿はまるでこの世に存在する極楽浄土(いわゆる仏教の楽園)に似ているという。阿彌陀佛の仏像やその他の宝物が鳳凰堂内とミュージアム鳳翔館に収納されています。立派な建築物である「鳳凰堂」を鑑賞したり、茶房「藤花」で宇治の有名な抹茶を堪能したり、神聖な場所で至福なひとときを味わうことができます。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot02/images/spot02_pic01.png" alt="&copy;平等院">
+											<figcaption class="caption">&copy;平等院</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot02/images/spot02_pic02.png" alt="&copy;平等院">
+											<figcaption class="caption">&copy;平等院</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot02/images/spot02_pic03.png" alt="&copy;平等院">
+											<figcaption class="caption">&copy;平等院</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot02/images/spot02_pic04.png" alt="&copy;平等院">
+											<figcaption class="caption">&copy;平等院</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot02/images/spot02_pic05.png" alt="&copy;平等院">
+											<figcaption class="caption">&copy;平等院</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot02/images/spot02_pic06.png" alt="&copy;平等院">
+											<figcaption class="caption">&copy;平等院</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot02/images/spot02_pic07.png" alt="&copy;平等院">
+											<figcaption class="caption">&copy;平等院</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">DATA</p>
+							<h3 class="c-title_sM">平等院</h3>
+							<p class="area">京都</p>
+							<table class="p-table">
+								<tr>
+									<th>アクセス</th>
+									<td>近鉄「<strong>近鉄丹波橋駅(B07)</strong>」で京阪線乗り換え、京阪「<strong>宇治駅(KH77)</strong>」から徒歩約10分</td>
+								</tr>
+								<tr>
+									<th>住所</th>
+									<td>京都府宇治市宇治蓮華116</td>
+								</tr>
+								<tr>
+									<th>WEB</th>
+									<td class="p-linkWrap"><a href="https://www.byodoin.or.jp" target="_blank" class="link">https://www.byodoin.or.jp</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/jp/jp_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / kyoto
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/jp/jp_spot_fom_kyoto.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/">観光スポット</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/kyoto/">京都</a></li>
+				<li>平等院</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>Kintetsu&nbsp;Railway&nbsp;Co.,Ltd. -車站服務和設備-</title>
+	<meta http-equiv="Cache-Control" content="max-age=1">
+	<link rel="stylesheet" href="css/smart.css" media="all">
+	<script src="./rosen/sp/jquery-1.11.3.min.js"></script>
+	<script src="./rosen/sp/jquery-ui.min.js"></script>
+	<script src="./rosen/sp/jquery.ui.touch-punch.min.js"></script>
+</head>
+<body>
+	<!-- Google Tag Manager -->
+	<noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-PT9RQF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<script>
+		(function (w, d, s, l, i) {
+			w[l] = w[l] || [];
+			w[l].push({
+				'gtm.start': new Date().getTime(),
+				event: 'gtm.js'
+			});
+			var f = d.getElementsByTagName(s)[0],
+				j = d.createElement(s),
+				dl = l != 'dataLayer' ? '&l=' + l : '';
+			j.async = true;
+			j.src = '//www.googletagmanager.com/gtm.js?id=' + i + dl;
+			f.parentNode.insertBefore(j, f);
+		})(window, document, 'script', 'dataLayer', 'GTM-PT9RQF');
+	</script>
+	<!-- End Google Tag Manager -->
+	<style>
+		body {
+			background: _rgba(0, 91, 172, 0.5);
+			padding-top: 10px;
+		}
+		#wraper {
+			background: white;
+			width: 800px;
+			margin: 10px auto 0 auto;
+		}
+		#main_wraper,
+		#img_popup {
+			font-family: Helvetica Neue, Helvetica, Arial, STHeiti, Microsoft JhengHei, 微軟正黑體, sans-serif;
+			background: white;
+		}
+		#wrapper_map {
+			width: 780px;
+			margin: 0px auto;
+		}
+		#main_wraper {
+			padding: 0;
+			margin-bottom: 10px;
+		}
+		#main_wraper h2 {
+			padding: 8px 0 8px 15px;
+			background-color: #005bac;
+			color: #fff;
+			font-size: 28px;
+			font-weight: bold;
+			margin: 0 auto;
+		}
+		#main_wraper h3 {
+			padding: 8px 0 8px 25px;
+			border-bottom: 1px solid #005bac;
+			color: #231815;
+			font-size: 18px;
+			margin: 0 auto 8px;
+			background: white;
+		}
+		#main_wraper #msg {
+			margin: 0 auto;
+			padding: 0 18px;
+			font-size: 14px;
+		}
+		.menuLink a {
+			text-decoration: none;
+			font-weight: normal;
+			color: white;
+		}
+		.menuLink a:hover {
+			color: yellow;
+		}
+		@media screen and (max-width: 800px) {
+			#wraper {
+				width: 94%;
+			}
+			#wrapper_map {
+				width: 98%;
+			}
+			#main_wraper {
+				background: #ffffff;
+				padding: 0;
+				border-bottom: 3px double white;
+				margin-bottom: 20px;
+			}
+		}
+	</style>
+	<script>
+		function setData(theData) {
+			while (theData.length < 5) {
+				theData = "0" + theData;
+			}
+			window.location.href = "/station/station_info/han_station" + theData + ".html";
+			return false;
+		}
+		function pre_setData(theData) {
+			var buf = theData.replace(/ /g, "");
+			setData(buf);
+		}
+		var lst_eki_info = [
+			["reset", "", "-1000", "-1000"],
+			["大阪難波", "01005", "848", "1155", "1"],
+			["近鐵日本橋", "01006", "888", "1155"],
+			["大阪上本町", "02005", "924", "1155", "1"],
+			["鶴橋", "02006", "972", "1155", "1"],
+			["今里", "02007", "1011", "1155"],
+			["布施", "02008", "1064", "1155", "1"],
+			["俊德道", "02009", "1105", "1200"],
+			["長瀨", "02010", "1105", "1247"],
+			["彌刀", "02011", "1105", "1296"],
+			["久寶寺口", "02012", "1105", "1342"],
+			["近鐵八尾", "02013", "1105", "1389"],
+			["河內山本", "02014", "1107", "1438"],
+			["高安", "02015", "1134", "1470"],
+			["恩智", "02016", "1166", "1502"],
+			["法善寺", "02017", "1197", "1538"],
+			["堅下", "02018", "1229", "1572"],
+			["安堂", "02019", "1261", "1605"],
+			["河內國分", "02020", "1292", "1639"],
+			["大阪教育大前", "02021", "1326", "1676"],
+			["關屋", "02022", "1370", "1676"],
+			["二上", "02023", "1416", "1676"],
+			["近鐵下田", "02024", "1462", "1676"],
+			["五位堂", "02025", "1506", "1676"],
+			["築山", "02026", "1552", "1676"],
+			["大和高田", "02027", "1604", "1676", "1"],
+			["松塚", "02028", "1657", "1676"],
+			["真菅", "02029", "1701", "1676"],
+			["大和八木", "02030", "1752", "1676", "1"],
+			["耳成", "02031", "1792", "1676"],
+			["大福", "02032", "1826", "1676"],
+			["櫻井", "02033", "1860", "1676"],
+			["大和朝倉", "02034", "1894", "1676"],
+			["長谷寺", "02035", "1927", "1676"],
+			["榛原", "02036", "1968", "1676", "1"],
+			["室生口大野", "02037", "2008", "1676"],
+			["三本松", "02038", "2042", "1676"],
+			["赤目口", "02039", "2074", "1676"],
+			["名張", "02040", "2116", "1676", "1"],
+			["桔梗丘", "02041", "2163", "1676", "1"],
+			["美旗", "02042", "2203", "1676"],
+			["伊賀神戶", "02043", "2244", "1676", "1"],
+			["青山町", "02044", "2284", "1676"],
+			["伊賀上津", "02045", "2318", "1676"],
+			["西青山", "02046", "2352", "1676"],
+			["東青山", "02047", "2386", "1676"],
+			["榊原溫泉口", "02048", "2425", "1676", "1"],
+			["大三", "02049", "2466", "1676"],
+			["伊勢石橋", "02050", "2501", "1676"],
+			["川合高岡", "02051", "2533", "1676"],
+			["伊勢中川", "02052", "2611", "1676", "1"],
+			["伊勢中原", "18006", "2649", "1676"],
+			["松崎", "18007", "2679", "1676"],
+			["松阪", "18008", "2715", "1676", "1"],
+			["東松阪", "18009", "2754", "1676"],
+			["櫛田", "18010", "2784", "1676"],
+			["漕代", "18011", "2814", "1676"],
+			["齋宮", "18012", "2846", "1676"],
+			["明星", "18013", "2876", "1676"],
+			["明野", "18014", "2906", "1676"],
+			["小俁", "18015", "2936", "1676"],
+			["宮町", "18016", "2967", "1676"],
+			["伊勢市", "18017", "3004", "1676", "1"],
+			["宇治山田", "18018", "3048", "1676", "1"],
+			["五十鈴川", "19006", "3091", "1676", "1"],
+			["朝熊", "19007", "3129", "1676"],
+			["池之浦", "19008", "3153", "1703"],
+			["鳥羽", "19009", "3184", "1736", "1"],
+			["中之鄉", "20006", "3213", "1767"],
+			["志摩赤崎", "20007", "3238", "1792"],
+			["船津", "20008", "3260", "1820"],
+			["加茂", "20009", "3260", "1857"],
+			["松尾", "20010", "3260", "1896"],
+			["白木", "20011", "3260", "1933"],
+			["五知", "20012", "3260", "1972"],
+			["沓掛", "20013", "3260", "2010"],
+			["上之鄉", "20014", "3260", "2048"],
+			["志摩磯部", "20015", "3260", "2093", "1"],
+			["穴川", "20016", "3260", "2138"],
+			["志摩橫山", "20017", "3260", "2177"],
+			["鵜方", "20018", "3260", "2222", "1"],
+			["志摩神明", "20019", "3260", "2266"],
+			["賢島", "20020", "3260", "2311", "1"],
+			["河內永和", "03006", "1108", "1155"],
+			["河內小阪", "03007", "1145", "1155"],
+			["八戶之里", "03008", "1181", "1155"],
+			["若江岩田", "03009", "1217", "1155"],
+			["河內花園", "03010", "1254", "1155"],
+			["東花園", "03011", "1290", "1155"],
+			["瓢簞山", "03012", "1326", "1155"],
+			["枚岡", "03013", "1362", "1155"],
+			["額田", "03014", "1398", "1155"],
+			["石切", "03015", "1435", "1155"],
+			["生駒", "03016", "1488", "1155", "1"],
+			["東生駒", "03017", "1540", "1155"],
+			["富雄", "03018", "1586", "1155"],
+			["學園前", "03019", "1638", "1155", "1"],
+			["菖蒲池", "03020", "1689", "1155"],
+			["大和西大寺", "03021", "1740", "1166", "1"],
+			["新大宮", "03022", "1786", "1180"],
+			["近鐵奈良", "03023", "1832", "1180", "1"],
+			["長田", "04005", "1165", "1041"],
+			["荒本", "04006", "1245", "1041"],
+			["吉田", "04007", "1326", "1041"],
+			["新石切", "04008", "1406", "1041"],
+			["白庭台", "04009", "1562", "1080"],
+			["學研北生駒", "04010", "1606", "1080"],
+			["學研奈良登美丘", "04011", "1649", "1080"],
+			["京都", "05005", "1724", "369", "1"],
+			["東寺", "05006", "1724", "407"],
+			["十條", "05007", "1724", "437"],
+			["上鳥羽口", "05008", "1724", "467"],
+			["竹田", "05009", "1724", "498"],
+			["伏見", "05010", "1724", "527"],
+			["近鐵丹波橋", "05011", "1724", "564", "1"],
+			["桃山御陵前", "05012", "1724", "601"],
+			["向島", "05013", "1724", "630"],
+			["小倉", "05014", "1724", "661"],
+			["伊勢田", "05015", "1724", "691"],
+			["大久保", "05016", "1724", "721"],
+			["久津川", "05017", "1724", "751"],
+			["寺田", "05018", "1724", "781"],
+			["富野莊", "05019", "1724", "811"],
+			["新田邊", "05020", "1724", "841"],
+			["興戶", "05021", "1724", "870"],
+			["三山木", "05022", "1724", "901"],
+			["近鐵宮津", "05023", "1724", "932"],
+			["狛田", "05024", "1724", "962"],
+			["新祝園", "05025", "1724", "993"],
+			["木津川台", "05026", "1724", "1022"],
+			["山田川", "05027", "1724", "1053"],
+			["高之原", "05028", "1724", "1088", "1"],
+			["平城", "05029", "1724", "1126"],
+			["尼辻", "06006", "1752", "1214"],
+			["西之京", "06007", "1752", "1259", "1"],
+			["九條", "06008", "1752", "1305"],
+			["近鐵郡山", "06009", "1752", "1345"],
+			["筒井", "06010", "1752", "1384"],
+			["平端", "06011", "1752", "1424"],
+			["家庭公園前", "06012", "1752", "1463"],
+			["結崎", "06013", "1752", "1503"],
+			["石見", "06014", "1752", "1542"],
+			["田原本", "06015", "1752", "1576"],
+			["笠縫", "06016", "1752", "1607"],
+			["新之口", "06017", "1752", "1637"],
+			["八木西口", "06019", "1752", "1721"],
+			["畝傍御陵前", "06020", "1752", "1757"],
+			["大阪阿部野橋", "07005", "864", "1274", "1"],
+			["河堀口", "07006", "864", "1321"],
+			["北田邊", "07007", "864", "1360"],
+			["今川", "07008", "864", "1400"],
+			["針中野", "07009", "864", "1440"],
+			["矢田", "07010", "864", "1479"],
+			["河內天美", "07011", "864", "1519"],
+			["布忍", "07012", "888", "1547"],
+			["高見之里", "07013", "912", "1574"],
+			["河內松原", "07014", "937", "1600"],
+			["惠我之莊", "07015", "960", "1626"],
+			["高鷲", "07016", "985", "1654"],
+			["藤井寺", "07017", "1008", "1681"],
+			["土師之里", "07018", "1033", "1707"],
+			["道明寺", "07019", "1057", "1735"],
+			["古市", "07020", "1088", "1765", "1"],
+			["駒谷", "07021", "1154", "1765"],
+			["上之太子", "07022", "1214", "1765"],
+			["二上山", "07023", "1274", "1765"],
+			["二上神社口", "07024", "1335", "1765"],
+			["當麻寺", "07025", "1395", "1765"],
+			["磐城", "07026", "1455", "1765"],
+			["尺土", "07027", "1519", "1765", "1"],
+			["高田市", "07028", "1574", "1765", "1"],
+			["浮孔", "07029", "1622", "1765"],
+			["坊城", "07030", "1664", "1765"],
+			["橿原神宮西口", "07031", "1706", "1765"],
+			["橿原神宮前", "07032", "1752", "1802", "1"],
+			["岡寺", "08006", "1779", "1837"],
+			["飛鳥", "08007", "1779", "1876", "1"],
+			["壺阪山", "08008", "1779", "1922", "1"],
+			["市尾", "08009", "1779", "1962"],
+			["葛", "08010", "1779", "1994"],
+			["吉野口", "08011", "1779", "2034", "1"],
+			["藥水", "08012", "1779", "2074"],
+			["福神", "08013", "1779", "2113", "1"],
+			["大阿太", "08014", "1779", "2152"],
+			["下市口", "08015", "1809", "2181", "1"],
+			["越部", "08016", "1841", "2207"],
+			["六田", "08017", "1871", "2231", "1"],
+			["大和上市", "08018", "1919", "2231", "1"],
+			["吉野神宮", "08019", "1965", "2231", "1"],
+			["吉野", "08020", "2012", "2231", "1"],
+			["二階堂", "10006", "1798", "1424"],
+			["前裁", "10007", "1835", "1424"],
+			["天理", "10008", "1872", "1424"],
+			["王寺", "11005", "1488", "1499"],
+			["信貴山下", "11006", "1488", "1468"],
+			["勢野北口", "11007", "1488", "1438"],
+			["龍田川", "11008", "1488", "1408"],
+			["平群", "11009", "1488", "1377"],
+			["元山上口", "11010", "1488", "1345"],
+			["東山", "11011", "1488", "1315"],
+			["萩之台", "11012", "1488", "1285"],
+			["南生駒", "11013", "1488", "1254"],
+			["一分", "11014", "1488", "1223"],
+			["菜畑", "11015", "1488", "1192"],
+			["西田原本", "12012", "1715", "1576"],
+			["黑田", "12011", "1682", "1576"],
+			["但馬", "12010", "1650", "1576"],
+			["箸尾", "12009", "1616", "1576"],
+			["池部", "12008", "1583", "1576"],
+			["佐味田川", "12007", "1555", "1555"],
+			["大輪田", "12006", "1527", "1533"],
+			["新王寺", "12005", "1527", "1500"],
+			["服部川", "13006", "1146", "1439"],
+			["信貴山口", "13007", "1183", "1439"],
+			["柏原南口", "14006", "1101", "1690"],
+			["柏原", "14007", "1139", "1650"],
+			["近鐵新庄", "15006", "1519", "1813"],
+			["忍海", "15007", "1519", "1852"],
+			["近鐵御所", "15008", "1519", "1891"],
+			["喜志", "16006", "1086", "1810"],
+			["富田林", "16007", "1086", "1847"],
+			["富田林西口", "16008", "1086", "1884"],
+			["川西", "16009", "1086", "1920"],
+			["瀧谷不動", "16010", "1086", "1957"],
+			["汐之宮", "16011", "1086", "1993"],
+			["河內長野", "16012", "1086", "2029"],
+			["高安山", "26006", "1233", "1439"],
+			["鳥居前", "27005", "1452", "1190"],
+			["寶山寺", "27006", "1421", "1224"],
+			["梅屋敷", "27007", "1392", "1257"],
+			["霞丘", "27008", "1361", "1289"],
+			["生駒山上", "27009", "1331", "1323"],
+			["桃園", "17006", "2574", "1646"],
+			["久居", "17007", "2600", "1620", "1"],
+			["南丘", "17008", "2624", "1592"],
+			["津新町", "17009", "2643", "1568"],
+			["津", "17010", "2666", "1537", "1"],
+			["江戶橋", "17011", "2689", "1508"],
+			["高田本山", "17012", "2709", "1485"],
+			["白塚", "17013", "2729", "1462"],
+			["豐津上野", "17014", "2748", "1436"],
+			["千里", "17015", "2766", "1412"],
+			["磯山", "17016", "2786", "1387"],
+			["鼓浦", "17017", "2804", "1364"],
+			["白子", "17018", "2825", "1334", "1"],
+			["千代崎", "17019", "2850", "1308"],
+			["伊勢若松", "17020", "2869", "1282"],
+			["箕田", "17021", "2888", "1260"],
+			["長太之浦", "17022", "2907", "1235"],
+			["楠", "17023", "2926", "1214"],
+			["北楠", "17024", "2945", "1187"],
+			["鹽濱", "17025", "2963", "1164"],
+			["海山道", "17026", "2982", "1140"],
+			["新正", "17027", "3001", "1116"],
+			["近鐵四日市", "17028", "3024", "1087", "1"],
+			["川原町", "17029", "3049", "1057"],
+			["阿倉川", "17030", "3069", "1032"],
+			["霞浦", "17031", "3088", "1007"],
+			["近鐵富田", "17032", "3107", "982"],
+			["川越富洲原", "17033", "3107", "941"],
+			["伊勢朝日", "17034", "3107", "900"],
+			["益生", "17035", "3107", "859"],
+			["桑名", "17036", "3107", "811", "1"],
+			["近鐵長島", "17037", "3138", "780"],
+			["近鐵彌富", "17038", "3162", "752"],
+			["佐古木", "17039", "3186", "726"],
+			["富吉", "17040", "3210", "700"],
+			["近鐵蟹江", "17041", "3234", "673"],
+			["戶田", "17042", "3258", "647"],
+			["伏屋", "17043", "3282", "620"],
+			["近鐵八田", "17044", "3307", "594"],
+			["烏森", "17045", "3330", "568"],
+			["黃金", "17046", "3354", "541"],
+			["米野", "17047", "3378", "515"],
+			["近鐵名古屋", "17048", "3410", "482", "1"],
+			["中川原", "22006", "2997", "1058"],
+			["伊勢松本", "22007", "2975", "1035"],
+			["伊勢川島", "22008", "2954", "1011"],
+			["高角", "22009", "2934", "987"],
+			["櫻", "22010", "2912", "963"],
+			["菰野", "22011", "2892", "940"],
+			["中菰野", "22012", "2870", "915"],
+			["大羽根園", "22013", "2849", "892"],
+			["湯之山溫泉", "22014", "2828", "868"],
+			["柳", "25006", "2845", "1261"],
+			["鈴鹿市", "25007", "2823", "1236"],
+			["三日市", "25008", "2800", "1212"],
+			["平田町", "25009", "2777", "1187"],
+			["", "", "", ""]
+		];
+		var ini_body_top;
+		var ini_body_left;
+		var mini_map_width;
+		var mini_map_height;
+		$(function () {
+			var areaOffset = "";
+			var offsetTop = "";
+			var offsetLeft = "";
+			var base_map = $('#wrapper_map #img_map').width();
+			var aspect = base_map / $('#wrapper_map #img_map').height();
+			$("#img_map_mini").css("width", "100%").css("height", "auto");;
+			mini_map_width = $("#img_map_mini").width();
+			mini_map_height = mini_map_width / aspect;
+			$("#wrapper_map").css("height", mini_map_height);
+			var buf_btn_size = mini_map_width / 2;
+			if (buf_btn_size > 200) {
+				buf_btn_size = 200
+			}
+			$("#btn_small").css("width", (buf_btn_size) + "px");
+			$("#btn_small").css("height", ((buf_btn_size) * 40 / 189) + "px");
+			$("#btn_small img").css("width", (buf_btn_size) + "px");
+			$("#btn_small img").css("height", ((buf_btn_size) * 40 / 189) + "px");
+			$("#btn_small").css("bottom", (10) + "px").css("right", (10) + "px");
+			var bairitu = base_map / mini_map_width;
+			var sp_bairitsu = 0.7;
+			$(window).bind("resize", function () {
+				review();
+			});
+			function review() {
+				$("#img_map_mini").css("width", "100%").css("height", "auto");
+				if ($("#img_map_mini").width() != 0) {
+					mini_map_width = $("#img_map_mini").width()
+				};
+				if ($("#img_map_mini").height() != 0) {
+					mini_map_height = $("#img_map_mini").height()
+				};
+				$("#wrapper_map").css("height", mini_map_height);
+				bairitu = base_map / mini_map_width;
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=0.5, maximum-scale=0.5');
+				var buf_btn_size = mini_map_width / 2;
+				if (buf_btn_size > 200) {
+					buf_btn_size = 200
+				}
+				$("#btn_small").css("width", (buf_btn_size) + "px");
+				$("#btn_small").css("height", ((buf_btn_size) * 40 / 189) + "px");
+				$("#btn_small img").css("width", (buf_btn_size) + "px");
+				$("#btn_small img").css("height", ((buf_btn_size) * 40 / 189) + "px");
+				$("#btn_small").css("bottom", (10) + "px").css("right", (10) + "px");
+				bairitu = base_map / mini_map_width;
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=1, maximum-scale=2');
+				return false;
+			}
+			review();
+			var info_click = "0";
+			var info_zoom = "0";
+			var target_eki = "0";
+			var f_pop = "0";
+			var f_move = "0";
+			var f_anime = "0";
+			var f_clk_tasen = "0";
+			var animation_speed = 300;
+			ini_body_top = 0;
+			ini_body_left = 0;
+			$('#wrapper_map #img_map').draggable({
+				start: function () {
+					f_move = 1;
+					$('#wrapper_map #img_map_mini').css("display", "none");
+				}
+			});
+			$('#wrapper_map #img_map').draggable({
+				drag: function () {
+					f_move = 1;
+					var popup_left = ($('#wrapper_map #img_map').position().left - lst_eki_info[info_click][2] * (-1) * sp_bairitsu) - (135) + "px";
+					var popup_top = ($('#wrapper_map #img_map').position().top - lst_eki_info[info_click][3] * (-1) * sp_bairitsu) - (115) + "px";
+					$("#img_popup").css("display", "block").css("left", popup_left).css("top", popup_top);
+					//			var popup_leftx = ( $('#wrapper_map #img_map').position().left - lst_eki_info[info_click][2] * (-1) * sp_bairitsu ) -24 * sp_bairitsu + "px";
+					//			var popup_topx = ( $('#wrapper_map #img_map').position().top - lst_eki_info[info_click][3] * (-1) * sp_bairitsu ) -24 * sp_bairitsu + "px";
+					//			$("#img_circle").css("display","block").css("left", popup_leftx).css("top", popup_topx );	//デバッグコード
+					target_eki = info_click;
+				}
+			});
+			$('#wrapper_map #img_map').draggable({
+				stop: function () {
+					f_move = 1;
+					//$('#wrapper_map #img_map_mini' ).fadeIn();
+					var limit_top = ($('#wrapper_map #img_map').height());
+					var limit_left = ($('#wrapper_map #img_map').width());
+					var base_top = ($('#wrapper_map').height());
+					var base_left = ($('#wrapper_map').width());
+					areaOffset = $('#wrapper_map #img_map').position();
+					offsetTop = (areaOffset.top) * (-1) + base_top;;
+					offsetLeft = (areaOffset.left) * (-1) + base_left;
+					if ((offsetTop > limit_top + 30) && (offsetLeft > limit_left + 30)) {
+						$('#wrapper_map #img_map').animate({
+							top: limit_top * (-1) + base_top,
+							left: limit_left * (-1) + base_left
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop > limit_top + 30) && (offsetLeft > base_left)) {
+						$('#wrapper_map #img_map').animate({
+							top: limit_top * (-1) + base_top
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop > limit_top + 30) && (offsetLeft < base_left - 30)) {
+						$('#wrapper_map #img_map').animate({
+							top: limit_top * (-1) + base_top,
+							left: 0
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop > base_top) && (offsetLeft > limit_left + 30)) {
+						$('#wrapper_map #img_map').animate({
+							left: limit_left * (-1) + base_left
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop < base_top - 30) && (offsetLeft > limit_left + 30)) {
+						$('#wrapper_map #img_map').animate({
+							top: 0,
+							left: limit_left * (-1) + base_left
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop < base_top - 30) && (offsetLeft > base_left)) {
+						$('#wrapper_map #img_map').animate({
+							top: 0
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop > base_top) && (offsetLeft < base_left - 30)) {
+						$('#wrapper_map #img_map').animate({
+							left: 0
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop < base_top - 30) && (offsetLeft < base_left - 30)) {
+						$('#wrapper_map #img_map').animate({
+							top: 0,
+							left: 0
+						}, 200);
+						resetPopup();
+					}
+				}
+			});
+			function resetPopup() {
+				info_click = 0;
+				$("#img_popup").css("display", "none");
+				$("#img_circle").css("display", "none");
+			};
+			$('#wrapper_map #img_map').draggable('disable');
+			$('#wrapper_map #img_map').css("display", "none");
+			$('#wrapper_map #img_map_mini').bind("mouseup", function (e) {
+				f_move = 0;
+				if (f_anime == 0) {
+					f_anime = 1;
+					info_zoom = 1;
+					resetPopup();
+					$('#wrapper_map #img_map').draggable('enable');
+					areaOffset = $('#wrapper_map').offset();
+					offsetTop = ((e.pageY) - (areaOffset.top));
+					offsetLeft = ((e.pageX) - (areaOffset.left));
+					var buf_width = $('#wrapper_map #img_map_mini').width() * bairitu;
+					var buf_height = $('#wrapper_map #img_map_mini').height() * bairitu;
+					$('#wrapper_map #img_map_mini').stop().animate({
+						width: buf_width,
+						height: buf_height,
+						top: (offsetTop + ($("body").offset().top - ini_body_top)) * (bairitu - 1) * (-1),
+						left: (offsetLeft + ($("body").offset().left - ini_body_left)) * (bairitu - 1) * (-1)
+					}, animation_speed, function () {
+						f_anime = 0;
+						$('#wrapper_map #img_map').fadeIn("fast");
+						$('#wrapper_map #img_map').css({
+							top: (((offsetTop + ($("body").offset().top - ini_body_top)) * (bairitu - 1) * (-1))),
+							left: (((offsetLeft + ($("body").offset().left - ini_body_left)) * (bairitu - 1) * (-1)))
+						});
+					});
+					//				$("#btn_small").fadeIn("1000");
+				}
+			});
+			$('#wrapper_map').bind("mouseup", function (e) {
+				if (info_zoom == 0) {
+					f_move = 0;
+					if (f_anime == 0) {
+						f_anime = 1;
+						info_zoom = 1;
+					}
+				} else {
+					var mapArea = $('#wrapper_map #img_map').offset();
+					var mapTop = ((e.pageY) - (mapArea.top)) + ($("body").offset().top - ini_body_top); //地図画像上のポイント座標。
+					var mapLeft = ((e.pageX) - (mapArea.left)) + ($("body").offset().left - ini_body_left); //地図画像上のポイント座標。
+					var img_width = $('#wrapper_map').width(); //表示部の中心点
+					var img_height = $('#wrapper_map').height(); //表示部の中心点
+					var img_left = $('#wrapper_map').position().left; //表示部の左上
+					var img_top = $('#wrapper_map').position().top; //表示部の左上
+					var moveToLeft = $('#wrapper_map #img_map').position().left - ((e.pageX) - (img_left + img_width / 2));
+					var moveToTop = $('#wrapper_map #img_map').position().top - ((e.pageY) - (img_top + img_height / 2));
+					var f_eki = 0;
+					var num_lst = lst_eki_info.length;
+					//$("#info").html($("#wrapper_map").scrollLeft()).css("text-align","center");
+					for (var i = 1; i < num_lst; i++) {
+						var x = (lst_eki_info[i][2] * sp_bairitsu - mapLeft);
+						var y = (lst_eki_info[i][3] * sp_bairitsu - mapTop);
+						var senser_Area = 17 * sp_bairitsu;
+						if ((x > senser_Area * (-1) && x < senser_Area) && (y > senser_Area * (-1) && y < senser_Area)) {
+							f_eki = i;
+							break;
+						}
+					}
+					if (f_eki == 0) {
+						if (f_clk_tasen == 0) {
+							target_eki = 0;
+							if (f_pop == 0) {
+								if (f_move == 0) {
+									if (f_anime == 0) {
+										//resetMap();
+									}
+								}
+							} else {}
+							f_pop = 0;
+							f_move = 0;
+						}
+						f_clk_tasen = 0;
+					} else {
+						f_move = 0;
+						info_click = f_eki;
+						$("#img_popup p").html('<span style="line-height : 1.3;font-size : 20px;font-weight : bold; color : red;text-decoration : underline">' + lst_eki_info[info_click][0] + '</span> 站，<br>請點擊此處。');
+						var popup_left = ($('#wrapper_map #img_map').position().left - lst_eki_info[info_click][2] * (-1) * sp_bairitsu) - (135) + "px";
+						var popup_top = ($('#wrapper_map #img_map').position().top - lst_eki_info[info_click][3] * (-1) * sp_bairitsu) - (115) + "px";
+						$("#img_popup").css("display", "block").css("left", popup_left).css("top", popup_top);
+						var popup_leftx = ($('#wrapper_map #img_map').position().left - lst_eki_info[info_click][2] * (-1) * sp_bairitsu) - 24 * sp_bairitsu + "px";
+						var popup_topx = ($('#wrapper_map #img_map').position().top - lst_eki_info[info_click][3] * (-1) * sp_bairitsu) - 24 * sp_bairitsu + "px";
+						//					$("#img_circle").css("display","block").css("left", popup_leftx).css("top", popup_topx );	//デバッグコード
+						$("#img_circle").css("display", "none"); //デバッグコード
+						target_eki = info_click;
+						if (f_pop == 0) {
+							f_pop = 1;
+						} else {
+							f_pop = 0;
+						}
+					}
+				}
+				f_move = 0;
+			});
+			function resetMap() {
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=0.5, maximum-scale=0.5');
+				resetPopup();
+				f_anime = 1;
+				info_zoom = 0;
+				$('#wrapper_map #img_map').draggable('disable');
+				$('#wrapper_map #img_map').fadeOut("fast", function () {
+					f_anime = 0;
+				});
+				$('#wrapper_map #img_map_mini').css({
+					width: mini_map_width,
+					height: mini_map_height,
+					top: 0,
+					left: 0
+				}).css("display", "block");
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=1, maximum-scale=2');
+				$("#btn_small").css("display", "none");
+			}
+			$("#img_map").mousemove(
+				function (e) {
+					if (info_zoom == 1) {
+						var mapArea = $('#wrapper_map #img_map').offset();
+						var mapTop = ((e.pageY) - (mapArea.top)) + ($("body").offset().top - ini_body_top); //地図画像上のポイント座標。
+						var mapLeft = ((e.pageX) - (mapArea.left)) + ($("body").offset().left - ini_body_left); //地図画像上のポイント座標。
+						var f_eki = 0;
+						var num_lst = lst_eki_info.length;
+						for (var i = 1; i < num_lst; i++) {
+							var x = (lst_eki_info[i][2] * sp_bairitsu - mapLeft);
+							var y = (lst_eki_info[i][3] * sp_bairitsu - mapTop);
+							var senser_Area = 17 * sp_bairitsu;
+							if ((x > senser_Area * (-1) && x < senser_Area) && (y > senser_Area * (-1) && y < senser_Area)) {
+								f_eki = i;
+								break;
+							}
+						}
+						if (f_eki == 0) {
+							$(this).css("cursor", "auto");
+							$("#img_circle").css("display", "none"); //デバッグコード
+						} else {
+							$(this).css("cursor", "pointer");
+							var popup_leftx = ($('#wrapper_map #img_map').position().left - lst_eki_info[f_eki][2] * (-1) * sp_bairitsu) - 24 * sp_bairitsu + "px";
+							var popup_topx = ($('#wrapper_map #img_map').position().top - lst_eki_info[f_eki][3] * (-1) * sp_bairitsu) - 24 * sp_bairitsu + "px";
+							if (lst_eki_info[f_eki][4]) {
+								$("#img_circle_mini").css("border", "0 #8789e9 outset");
+								$("#img_circle").css("border", "2px #8789e9 outset");
+							} else {
+								$("#img_circle").css("border", "0 #8789e9 outset");
+								$("#img_circle_mini").css("border", "2px #8789e9 outset");
+							}
+							$("#img_circle").css("display", "block").css("left", popup_leftx).css("top", popup_topx); //デバッグコード
+						}
+					}
+				}
+			);
+			$("#img_popup p").bind("mousedown", function (e) {
+				pre_setData(lst_eki_info[info_click][1]);
+				return false;
+			});
+			$("#img_close").click(function () {
+				resetPopup();
+				return false;
+			});
+			$(".btn_ret").click(function () {
+				pre_setData("");
+				review();
+			});
+			$("#btn_small").click(function () {
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=0.5, maximum-scale=0.5');
+				f_anime = 1;
+				info_zoom = 0;
+				$('#wrapper_map #img_map').draggable('disable');
+				$('#wrapper_map #img_map').fadeOut("fast", function () {
+					f_anime = 0;
+				});
+				$('#wrapper_map #img_map_mini').css({
+					width: mini_map_width,
+					height: mini_map_height,
+					top: 0,
+					left: 0
+				}).css("display", "block");
+				f_pop = 0;
+				f_move = 0;
+				f_clk_tasen = 0;
+				$("#btn_small").fadeOut("slow");
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=1, maximum-scale=2');
+				resetPopup();
+			});
+			$("#top_close .btn").click(function () {
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=0.5, maximum-scale=0.5');
+				f_anime = 1;
+				info_zoom = 0;
+				$('#wrapper_map #img_map').draggable('disable');
+				$('#wrapper_map #img_map').fadeOut("fast", function () {
+					f_anime = 0;
+				});
+				$('#wrapper_map #img_map_mini').css({
+					width: mini_map_width,
+					height: mini_map_height,
+					top: 0,
+					left: 0
+				}).css("display", "block");
+				f_pop = 0;
+				f_move = 0;
+				f_clk_tasen = 0;
+				$("#btn_small").fadeOut("slow");
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=1, maximum-scale=2');
+				resetPopup();
+			});
+		});
+	</script>
+	<style>
+		#top_close {
+			position: fixed;
+			top: 20px;
+			text-align: center;
+			width: 100%;
+			z-index: 1000;
+			padding: 15px 0;
+		}
+		#top_close .btn {
+			border-radius: 20px;
+			-moz-border-radius: 20px;
+			-webkit-border-radius: 20px;
+			text-shadow: 1px 1px 3px #666666;
+			font-family: Arial;
+			color: #000000;
+			font-size: 16px;
+			background: #f2f2f2;
+			padding: 10px 20px 10px 20px;
+			text-decoration: none;
+			border: 1px solid #4d4d4d;
+			;
+		}
+		#top_close .btn:hover {}
+		#wrapper_map {
+			cursor: auto;
+			border: 3px solid white;
+			box-sizing: border-box;
+		}
+		#wrapper_map:hover {
+			cursor: pointer;
+			border: 3px outset #d75787;
+			box-sizing: border-box;
+		}
+		#img_map_mini {
+			opacity: 1;
+		}
+		#img_map_mini:hover {
+			opacity: 0.7;
+		}
+	</style>
+	<div id="top_close"><a href="#" class="btn">全貌圖</a></div>
+	<div id="wraper">
+		<div id="main_wraper" style="font-family:Helvetica Neue,Helvetica,Arial,STHeiti,Microsoft JhengHei,微軟正黑體,sans-serif;" lang="zh-tw">
+			<h2>車站指南</h2>
+			<h3>車站服務和設備</h3>
+			<p id="msg">點擊路線圖就會擴大顯示。點擊車站編號後再點擊顯示出的車站名稱，有關車站的資訊就會顯示出來。</p>
+			<!--<p id="info"></p>-->
+			<div id="wrapper_map" style="overflow:hidden;position:relative;">
+				<img id="img_map_mini" src="./rosen/sp/images/mini_timetable_pc.png" style="position:absolute;top:0;left : 0;">
+				<div id="img_map" style="width:2580px; height:1820px; position:absolute;line-height: 0;">
+					<table width="2580" height="1820" border="0" cellpadding="0" cellspacing="0" style="user-select:none;-webkit-user-select:none;-moz-user-select:none;-khtml-user-select:none;-webkit-user-drag:none;-khtml-user-drag:none;line-height: 0">
+						<tr>
+							<td><img src="./rosen/sp/images/img_timetbl_01.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_02.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_03.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_04.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_05.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_06.png" width="430" height="303"></td>
+						</tr>
+						<tr>
+							<td><img src="./rosen/sp/images/img_timetbl_07.png" width="430" height="304"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_08.png" width="430" height="304"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_09.png" width="430" height="304"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_10.png" width="430" height="304"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_11.png" width="430" height="304"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_12.png" width="430" height="304"></td>
+						</tr>
+						<tr>
+							<td><img src="./rosen/sp/images/img_timetbl_13.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_14.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_15.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_16.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_17.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_18.png" width="430" height="303"></td>
+						</tr>
+						<tr>
+							<td><img src="./rosen/sp/images/img_timetbl_19.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_20.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_21.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_22.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_23.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_24.png" width="430" height="303"></td>
+						</tr>
+						<tr>
+							<td><img src="./rosen/sp/images/img_timetbl_25.png" width="430" height="304"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_26.png" width="430" height="304"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_27.png" width="430" height="304"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_28.png" width="430" height="304"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_29.png" width="430" height="304"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_30.png" width="430" height="304"></td>
+						</tr>
+						<tr>
+							<td><img src="./rosen/sp/images/img_timetbl_31.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_32.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_33.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_34.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_35.png" width="430" height="303"></td>
+							<td><img src="./rosen/sp/images/img_timetbl_36.png" width="430" height="303"></td>
+						</tr>
+					</table>
+				</div>
+				<div id="btn_small" style="display:none;"><img src="./rosen/sp/images/icn_small.png"></div>
+				<div id="img_popup" style="position:absolute;display:none;width:313px;height:114px;background:url(./rosen/sp/images/icn_popup_wide.png) no-repeat;z-index:1000;user-select:none;-webkit-user-select:none;-moz-user-select:none;-khtml-user-select:none;-webkit-user-drag:none;-khtml-user-drag:none;">
+					<div id="img_close" style="position: absolute;right: 65px;bottom: 35px;font-size: 16px;font-weight: bold;">Ｘ</div>
+					<p style="display:block;padding-bottom :5px;margin:20px 24px 0px auto;font-weight:bold;letter-spacing:1px;word-wrap:break-word;text-align:center;font-size: 18px;line-height: 1.2;"></p>
+				</div>
+				<div id="img_circle" style="position:absolute;display:none;width:30px;height:30px;z-index:1000;-moz-border-radius: 15px/15px;-webkit-border-radius: 15px 15px;border-radius: 15px/15px;border : 2px #8789e9 outset;">
+					<div id="img_circle_mini" style="margin : 4px 5px;width:20px;height:20px;-moz-border-radius: 10px/10px;-webkit-border-radius: 10px 10px;border-radius: 10px/10px;border : 2px #8789e9 outset;"><br></div>
+				</div>
+			</div>
+		</div>
+		<div class="menuLink" style="font-size : 14px;width: 140px;background: #23499c;border: 1px solid #DDD;border-radius: 20px;-moz-border-radius: 20px;-webkit-border-radius: 20px;padding: 10px 0;margin : 0 auto 10px auto;">
+			<a href="../">返回前一頁</a><br />
+		</div>
+		<center style="font-size : 12px;">Copyright&copy; Kintetsu Corporation. All Rights Reserved.</center>
+	</div>
+</body>
+</html>

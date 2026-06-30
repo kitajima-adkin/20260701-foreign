@@ -1,0 +1,280 @@
+@charset "UTF-8";
+/*================================================================================
+
+media query mixin
+
+================================================================================*/
+/* common color
+----------------------------------------------------------------------------*/
+/*路線*/
+/*    google font on web
+--------------------------------------------------------------------------------*/
+@font-face {
+  font-family: 'Source Sans Pro';
+  font-style: normal;
+  font-weight: 400;
+  src: local("Source Sans Pro"), local("SourceSansPro-Regular"), url(//themes.googleusercontent.com/static/fonts/sourcesanspro/v7/ODelI1aHBYDBqgeIAH2zlNzbP97U9sKh0jjxbPbfOKg.ttf) format("truetype"); }
+@font-face {
+  font-family: 'Source Sans Pro';
+  font-style: normal;
+  font-weight: 600;
+  src: local("Source Sans Pro Semibold"), local("SourceSansPro-Semibold"), url(//themes.googleusercontent.com/static/fonts/sourcesanspro/v7/toadOcfmlt9b38dHJxOBGNNE-IuDiR70wI4zXaKqWCM.ttf) format("truetype"); }
+/*    google font on server
+--------------------------------------------------------------------------------*/
+/*    icomoon
+--------------------------------------------------------------------------------*/
+@font-face {
+  font-family: 'icomoon';
+  src: url("fonts/icomoon.eot?g5brci");
+  src: url("fonts/icomoon.eot?g5brci#iefix") format("embedded-opentype"), url("fonts/icomoon.ttf?g5brci") format("truetype"), url("fonts/icomoon.woff?g5brci") format("woff"), url("fonts/icomoon.svg?g5brci#icomoon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block; }
+[class^="icon-"],
+[class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; }
+
+.icon-search01:before {
+  content: "\e90b"; }
+
+.icon-reserve01:before {
+  content: "\e90a"; }
+
+.icon-arrow02:before {
+  content: "\e909"; }
+
+.icon-another01:before {
+  content: "\e908"; }
+
+.icon-arrow01:before {
+  content: "\e900"; }
+
+.icon-language01:before {
+  content: "\e901"; }
+
+.icon-logomark01:before {
+  content: "\e902"; }
+
+.icon-pass01:before {
+  content: "\e903"; }
+
+.icon-pdf01:before {
+  content: "\e904"; }
+
+.icon-share01:before {
+  content: "\e905"; }
+
+.icon-train01:before {
+  content: "\e906"; }
+
+.icon-wifi01:before {
+  content: "\e907"; }
+
+/*    custom
+--------------------------------------------------------------------------------*/
+body.top .kvArea {
+  position: relative; }
+  body.top .kvArea .c-title {
+    position: absolute;
+    bottom: 50px;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    text-align: center;
+    padding: 10px;
+    color: #ffffff; }
+    @media print, screen and (min-width: 960px) {
+      body.top .kvArea .c-title h2 {
+        font-size: 5.0rem; } }
+    body.top .kvArea .c-title a {
+      min-width: 250px;
+      color: #ffffff;
+      font-size: 2rem; }
+  @media only screen and (max-width: 960px) {
+    body.top .kvArea .slick-slide {
+      height: 400px; } }
+  body.top .kvArea .slick-slide figure {
+    position: relative;
+    display: block;
+    height: 100%;
+    width: 100%;
+    overflow: hidden; }
+    body.top .kvArea .slick-slide figure img {
+      display: block;
+      width: 100%; }
+      @media only screen and (max-width: 960px) {
+        body.top .kvArea .slick-slide figure img {
+          height: 100%;
+          width: auto;
+          position: absolute;
+          left: 0; } }
+  @media only screen and (max-width: 480px) {
+    body.top .kvArea .slick-slide.kvSlide_elem01 img {
+      left: -120%; } }
+  @media only screen and (max-width: 480px) {
+    body.top .kvArea .slick-slide.kvSlide_elem03 img {
+      left: -40%; } }
+
+.sightseeingBtn {
+  display: table;
+  width: 100%;
+  margin-top: 0;
+  padding: 20px 40px 20px 20px;
+  line-height: 1.2;
+  position: relative;
+  font-weight: bold;
+  background: url(/foreign/assets/common/images/link_sightseeing_bg01.png) no-repeat top -420px left 0/100%;
+  min-height: 260px; }
+  @media only screen and (max-width: 960px) {
+    .sightseeingBtn {
+      background: url(/foreign/assets/common/images/link_sightseeing_bg01.png) no-repeat top 0 left 0/100%; } }
+  .sightseeingBtn .p-linkWrap {
+    display: table-cell;
+    vertical-align: middle; }
+    .sightseeingBtn .p-linkWrap .-transparent {
+      padding: 15px 60px;
+      font-size: 1.8rem; }
+
+.footLink {
+  margin-top: 40px; }
+  .footLink a {
+    font-weight: bold;
+    display: block;
+    border: 1px solid #ededed; }
+  @media print, screen and (min-width: 960px) {
+    .footLink ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between; } }
+  @media print, screen and (min-width: 960px) {
+    .footLink ul > li + li {
+      margin-top: 0 !important; } }
+  @media print, screen and (min-width: 960px) {
+    .footLink .btn {
+      justify-content: space-between;
+      margin-top: 40px; }
+      .footLink .btn li {
+        margin: 0;
+        width: 48%; } }
+  .footLink .btn > li + li {
+    margin-top: 20px; }
+  .footLink .btn .link {
+    text-align: left; }
+  .footLink .list {
+    margin-top: 20px;
+    border-top: 1px solid #C5C5C5; }
+    @media print, screen and (min-width: 960px) {
+      .footLink .list {
+        border-top: none;
+        margin-top: 40px; } }
+    .footLink .list .p-linkWrap {
+      border-bottom: 1px solid #BBBBBB; }
+      @media print, screen and (min-width: 960px) {
+        .footLink .list .p-linkWrap {
+          border-top: 1px solid #BBBBBB;
+          width: 32%; } }
+      .footLink .list .p-linkWrap .link.-btn {
+        text-align: left;
+        padding: 20px 0;
+        padding-right: 50px; }
+      * + .footLink .list .p-linkWrap {
+        margin-top: 0; }
+      .footLink .list .p-linkWrap + .p-linkWrap {
+        margin-top: 0; }
+      .footLink .list .p-linkWrap a {
+        margin-bottom: 0; }
+  .footLink .bnr {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; }
+    @media print, screen and (min-width: 960px) {
+      .footLink .bnr {
+        justify-content: center;
+        margin-top: 40px; } }
+    .footLink .bnr li {
+      width: 48%;
+      display: inline-block;
+      text-align: center; }
+      @media print, screen and (min-width: 960px) {
+        .footLink .bnr li {
+          width: 20%; } }
+      .footLink .bnr li:nth-of-type(n+3) {
+        margin-top: 10px; }
+  .footLink .fbLink {
+    text-align: center;
+    margin: auto;
+    margin-top: 40px;
+    width: 320px; }
+    .footLink .fbLink a {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      padding: 12px;
+      border: 2px solid #395494; }
+      .footLink .fbLink a img {
+        width: 30px; }
+
+.floatingMenu {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  z-index: 999;
+  box-shadow: 0 0 6px 1px rgba(0, 0, 0, 0.4); }
+  .floatingMenu ul {
+    display: flex;
+    width: 100%;
+    align-items: stretch;
+    justify-content: space-between; }
+    .floatingMenu ul li {
+      background: #ffffff;
+      width: calc(100% / 3);
+      border-right: 1px solid #ffffff; }
+      .floatingMenu ul li:last-of-type {
+        border-right: none; }
+      .floatingMenu ul li a {
+        padding: 10px;
+        background: #005BAC;
+        color: #ffffff;
+        display: block;
+        text-align: center;
+        font-weight: bold;
+        font-size: 1.4rem;
+        line-height: 1.2;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        text-align: center;
+        justify-content: center; }
+        @media only screen and (max-width: 960px) {
+          .floatingMenu ul li a {
+            padding: 15px 10px; } }
+        .floatingMenu ul li a:before {
+          font-weight: normal;
+          display: inline-block;
+          margin-right: 10px;
+          line-height: 1; }
+          @media only screen and (max-width: 960px) {
+            .floatingMenu ul li a:before {
+              display: none; } }
+        .floatingMenu ul li a.icon-search01:before {
+          font-size: 2.6rem; }
+        .floatingMenu ul li a.icon-pass01:before {
+          font-size: 5rem; }
+        .floatingMenu ul li a.icon-reserve01:before {
+          font-size: 2.6rem; }
+        .floatingMenu ul li a:hover {
+          cursor: pointer;
+          opacity: 0.7;
+          transition: all 0.4s; }

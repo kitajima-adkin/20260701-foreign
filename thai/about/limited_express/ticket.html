@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>ตั๋ข้อมูลเกี่ยวกับตั๋วรถด่วนพิเศษ | คู่มือรถไฟฟ้าด่วนพิเศษ | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="เว็บไซต์หน้านี้จะแนะนำข้อมูลเกี่ยวกับตั๋วรถไฟด่วนพิเศษซึ่งเป็นสิ่งจำเป็นสำหรับผู้ที่จะใช้บริการรถไฟด่วนพิเศษของคินเท็ตสึ โดยคุณสามารถตรวจสอบวิธีการซื้อและวิธีการดูตั๋วรถไฟด่วนพิเศษได้ นอกจากนี้ยังสามารถจองตั๋วออนไลน์ได้อีกด้วย เว็บไซต์ทางการของรถไฟฟ้าคินเท็ตสึ">
+	<meta name="keywords" content="รถไฟด่วนพิเศษ,ตั๋วรถไฟด่วนพิเศษ,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="th typeBasic -other limitedexpress-ticket">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">ข้อมูลเกี่ยวกับตั๋วรถด่วนพิเศษ</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-listWrap -dot">
+							<li>รถด่วนพิเศษเป็นที่นั่งแบบจองล่วงหน้าทั้งหมด ไม่มีที่นั่งแบบอิสระ ในการใช้บริการรถด่วนพิเศษ นอกจากตั๋วโดยสารแล้วกรุณาซื้อตั๋วด่วนพิเศษด้วย</li>
+							<li>ตั๋วด่วนพิเศษจะใช้ได้กับรถไฟขบวนที่ระบุไว้ในตั๋วเท่านั้น</li>
+							<li>เจ้าหน้าที่ประจำรถไฟอาจขอตรวจตั๋วโดยสารและตั๋วด่วนพิเศษระหว่างโดยสารอยู่บนรถไฟ</li>
+						</ul>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col02">
+							<li class="elem"><a href="#ticket01" class="link -btn -line -ancer">วิธีซื้อตั๋วด่วนพิเศษ</a></li>
+							<li class="elem"><a href="#ticket02" class="link -btn -line -ancer">การเปลี่ยนตั๋วและขอคืนตั๋วด่วนพิเศษ</a></li>
+							<li class="elem"><a href="#ticket03" class="link -btn -line -ancer">วิธีดูตั๋วด่วนพิเศษ</a></li>
+							<li class="elem"><a href="#ticket04" class="link -btn -line -ancer">การเปลี่ยนรถด่วนพิเศษไปต่อขบวนอื่น</a></li>
+						</ul>
+					</section>
+					<section id="ticket01">
+						<h2 class="c-title_sL -bgBlue -left">วิธีซื้อตั๋วด่วนพิเศษ</h2>
+						<h3 class="c-title_sM -left">วิธีการซื้อตั๋วผ่านทางอินเทอร์เน็ต</h3>
+						<ul class="l-gridWrap -grow_2t1 -sizeS">
+							<li class="elem -grow1">
+								<div class="c-picBox -wAuto">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/icon_e-ticket.png" alt="Excursion ticket1">
+								</div>
+							</li>
+							<li class="elem -grow2">
+								<p class="c-text">ท่านสามารถซื้อตั๋วรถด่วนพิเศษทางอินเทอร์เน็ตโดยใช้สมาร์ทโฟนหรือคอมพิวเตอร์ได้<br>
+								ทำการจองและซื้อพร้อมกัน</p>
+							</li>
+						</ul>
+						<div class="howtobuyinternet">
+							<div>
+								<h4 class="c-title_sS -left -decDot">การซื้อเฉพาะตั๋วขบวนด่วนพิเศษ
+</h4>
+								<p class="c-text">*จำเป็นต้องซื้อตั๋วโดยสารแยกต่างหาก (ตั๋วสุดคุ้ม เช่น Kintetsu Rail Pass, IC Card, การจ่ายเงินแบบแตะ, ตั๋วโดยสารต่าง ๆ ที่ซื้อที่สถานี เป็นต้น) 
+</p>
+								<ul class="p-listWrap -dot">
+									<li>รองรับเฉพาะภาษาอังกฤษ
+</li>
+									<li>สามารถระบุที่นั่งและช่วงเส้นทางได้อย่างละเอียด
+</li>
+									<li>สามารถเปลี่ยนขบวนรถได้สูงสุด 3 ครั้งโดยไม่เสียค่าใช้จ่าย
+</li>
+								</ul>
+								<p><a href="https://www.ticket.kintetsu.co.jp/vs/en/e-ticket/" class="under_aqa btn-ticket" target="_blank">ซื้อได้ที่นี่</a></p>
+							</div>
+							<div>
+								<h4 class="c-title_sS -left -decDot">การซื้อตั๋วขบวนด่วนพิเศษและตั๋วโดยสารพร้อมกัน
+</h4>
+								<ul class="p-listWrap -dot">
+									<li>รองรับภาษาอังกฤษ ภาษาเกาหลี ภาษาจีนตัวย่อ ภาษาจีนตัวเต็ม</li>
+									<li>ใช้งานง่ายและสะดวก</li>
+									<li>สามารถซื้อเฉพาะสายรถไฟหลักได้</li>
+									<li>ไม่สามารถระบุที่นั่งและไม่สามารถเปลี่ยนขบวนได้</li>
+								</ul>
+								<p><a href="https://ars-kintetsutk.triplabo.com/home" class="under_aqa btn-ticket" target="_blank">ซื้อได้ที่นี่</a></p>
+							</div>
+						</div>
+						<h3 class="c-title_sM -left">วิธีการซื้อตั๋วที่สถานีรถไฟ</h3>
+						<ul class="l-gridWrap -grow_2t1" style="margin-top: 20px;">
+							<li class="elem -grow2">
+								<p class="c-text">สามารถซื้อตั๋วด่วนพิเศษได้ที่เคาน์เตอร์ที่มีป้าย "จุดจำหน่ายตั๋วด่วนพิเศษ (LIMITED EXPRESS Tickets)" ตามสถานีหลักๆ ของคินเท็ตสึ หรือซื้อจากเครื่องจำหน่ายตั๋วอัตโนมัติ โดยท่านต้องระบุข้อมูลต่อไปนี้</p>
+								<ul class="p-listWrap -dot c-cRed">
+									<li>วันที่จะโดยสาร</li>
+									<li>ขบวนรถไฟ (เวลาออกจากสถานีที่จะขึ้น หรือ เวลาไปถึงสถานีที่จะลง)</li>
+									<li>เส้นทางที่จะโดยสาร</li>
+									<li>จำนวนผู้โดยสาร</li>
+								</ul>
+							</li>
+							<li class="elem -grow1">
+								<div class="c-picBox -wAuto">
+									<img src="../../../../foreign/assets/about/limited_express/ticket/images/img_sign04.gif" alt="image">
+								</div>
+								<div class="c-picBox -wAuto">
+									<img src="../../../../foreign/assets/about/limited_express/ticket/images/img_ticket01.jpg" alt="image">
+								</div>
+							</li>
+						</ul>
+					</section>
+					<section id="ticket02">
+						<h2 class="c-title_sL -bgBlue -left">การเปลี่ยนตั๋วและขอคืนตั๋วด่วนพิเศษ</h2>
+						<ul class="p-listWrap -dot">
+							<li>ท่านสามารถเปลี่ยนตั๋วด่วนพิเศษไปใช้รถไฟขบวนอื่นได้ 1 ครั้งก่อนที่รถไฟขบวนที่ระบุในตั๋วจะออก กรุณาแจ้งต่อเคาน์เตอร์จำหน่ายตั๋วด่วนพิเศษ โดยจะต้องชำระเพิ่มหากจำนวนเงินที่ชำระไปแล้วไม่เพียงพอ แต่จะไม่มีการคืนเงิน แม้ว่าจำนวนเงินที่ท่านได้ชำระไปแล้วนั้นจะเกินไปจากราคาค่าโดยสารใหม่</li>
+							<li>สามารถขอคืนเงินค่าตั๋วด่วนพิเศษได้หากยังไม่ถึงเวลาออกของรถไฟที่ระบุในตั๋ว โดยต้องชำระค่าธรรมเนียมคืนตั๋ว</li>
+							<li>การคืนเงินสำหรับตั๋วด่วนพิเศษที่ซื้อผ่านบริษัทท่องเที่ยว จะต้องติดต่อบริษัทท่องเที่ยวนั้นโดยตรง</li>
+							<li>หากเป็นตั๋วรถด่วนพิเศษที่ซื้อผ่านทางอินเทอร์เน็ต ขอความกรุณาให้ท่านดำเนินการเปลี่ยนตั๋วหรือขอเงินคืนทางอินเทอร์เน็ต</li>
+						</ul>
+					</section>
+					<section id="ticket03">
+						<h2 class="c-title_sL -bgBlue -left">วิธีดูตั๋วด่วนพิเศษ</h2>
+						<p class="c-text">หลังจากซื้อตั๋วด่วนพิเศษแล้ว กรุณาตรวจสอบว่าตั๋วนั้นถูกต้องหรือไม่ หากมีข้อสงสัยเกี่ยวกับข้อมูลที่แสดงบนหน้าตั๋ว กรุณาสอบถามเจ้าหน้าที่ของสถานี</p>
+						<h3 class="c-title_sM -left">ตั๋วด่วนพิเศษ</h3>
+						<div class="c-picBox -wAuto -left">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/thai/img_ticket03.png" alt="ตั๋วด่วนพิเศษ">
+						</div>
+						<h3 class="c-title_sM -left">ตั๋วที่รวมตั๋วด่วนพิเศษและตั๋วโดยสารไว้ในใบเดียวกัน</h3>
+						<div class="c-picBox -wAuto -left">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/thai/img_ticket04.png" alt="ตั๋วที่รวมตั๋วด่วนพิเศษและตั๋วโดยสารไว้ในใบเดียวกัน">
+						</div>
+					</section>
+					<section id="ticket04">
+						<h2 class="c-title_sL -bgBlue -left">การเปลี่ยนรถด่วนพิเศษไปต่อขบวนอื่น</h2>
+						<ul class="p-listWrap -dot">
+							<li>รถไฟบางขบวนไม่ได้วิ่งตรงทอดเดียวไปจนถึงจุดหมายปลายทางของท่าน จึงจำเป็นต้องเปลี่ยนไปต่อรถไฟขบวนอื่น</li>
+							<li>กรณีที่ต้องเปลี่ยนรถด่วนพิเศษจากขบวนหนึ่งไปต่อขบวนอื่นนั้น หากเป็นการต่อรถภายใน 30 นาที ณ สถานีที่ต้องเปลี่ยนขบวนรถ จะออกตั๋วด่วนพิเศษรวมเป็นใบเดียวสำหรับใช้ตลอดทั้งเส้นทาง</li>
+						</ul>
+						<h3 class="c-title_sM -left">ตั๋วด่วนพิเศษในกรณีที่มีการเปลี่ยนขบวนรถ</h3>
+						<div class="c-picBox -wAuto -left">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/thai/img_ticket05.png" alt="image">
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">หน้าหลัก</a></li>
+				<li><a href="index.html">คู่มือรถไฟฟ้าด่วนพิเศษ</a></li>
+				<li>ข้อมูลเกี่ยวกับตั๋วรถด่วนพิเศษ</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

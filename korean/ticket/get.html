@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>구매에 관한 안내 | 실속 승차권 | 긴테쓰 전차</title>
+	<meta name="description" content="KINTETSU RAIL PASS 구매방법을 소개합니다. 긴테쓰 전차 공식 사이트입니다.">
+	<meta name="keywords" content="KINTETSU RAIL PASS,긴테쓰 전차 주유권,실속 승차권,긴테쓰,긴테쓰 전차,긴테츠,킨테츠">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">구매에 관한 안내<br>
+						<span class="sub">실속 승차권</span></h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<h2 class="c-title_sL -left">KINTETSU RAIL PASS는 다음 방법으로 구매하실 수 있습니다.</h2>
+						<div>
+							<p style="color:red;text-align : left;display : inline-block;font-size: 115%;">
+‘KINTETSU RAIL PASS’ 만으로는 특급에 승차하실 수 없습니다.<br>
+특급을 승차하실 때는 별도 특급권을 구매해 주십시오.
+							</p>
+						</div>
+						<div class="c-textBox">
+							<h3 class="c-title_sM -bgGray">1. 인터넷에서 구매(구매는 외부 사이트입니다.)</h3>
+							<p class="p-linkWrap -sizeVariable"><a id="anc-veltra" href="https://ars-kintetsu.linktivity.io/activity?lang=en" target="_blank"><img src="<?php echo $pathStr; ?>foreign/assets/ticket/get/images/korean/pic_get_01.jpg" alt="구매는 여기로"></a>（※영어）</p>
+<!--
+							<div class="p-accordionArea01 accoTitle">
+								<h3 class="accoTitle" style="text-align: center;font-size: 1.2em;">KINTETSU RAIL PASS 요금 개정 안내  ▼</h3>
+								<div class="accoCont">
+									<p class="c-title_sS" style="margin-top: 10px;">2024년 4월 1일에 KINTETSU RAIL PASS 요금을 개정합니다. 신구 가격은 다음과 같습니다.</p>
+									<div class="tblScroll01 tableWrap">
+										<table class="tableColumn01" style="width: 100%;table-layout: auto;">
+											<tr>
+												<th>&nbsp;</th>
+												<th>1day PASS</th>
+												<th>2day PASS</th>
+												<th>5day PASS</th>
+												<th>5day plus PASS</th>
+											</tr>
+											<tbody>
+												<tr>
+													<th class="c-nowrap">2024년 3월 31일 <br>23:59까지 구매하신 경우</th>
+													<td class="c-nowrap">1,500엔<br class="-spOnly">（750엔）</td>
+													<td class="c-nowrap">2,500엔<br class="-spOnly">（1,250엔）</td>
+													<td class="c-nowrap">일본 국내<br>3,900엔（1,950엔）<br>일본 국외<br>3,700엔（1,850엔）</td>
+													<td class="c-nowrap">일본 국내<br>5,100엔（2,550엔）<br>일본 국외<br>4,900엔（2,450엔）</td>
+												</tr>
+												<tr>
+													<th class="c-nowrap">2024년 4월 1일 <br>00:00 이후로 구매하신 경우</th>
+													<td class="c-nowrap">1,800엔<br class="-spOnly">（900엔）</td>
+													<td class="c-nowrap">3,000엔<br class="-spOnly">（1,500엔）</td>
+													<td class="c-nowrap">일본 국내<br>4,700엔（2,350엔）<br>일본 국외<br>4,500엔（2,250엔）</td>
+													<td class="c-nowrap">일본 국내<br>5,900엔（2,950엔）<br>일본 국외<br>5,700엔（2,850엔）</td>
+												</tr>
+											</tbody>
+										</table>
+									</div>
+									<ul class="p-listWrap -asterisk"><li>각 날짜 및 시각은 일본 시간으로 설정됩니다.</li><li>구매란 각 구매 사이트에서 결제가 완료된 것을 가리킵니다.</li><li>시스템 전환 시 일시적으로 구매할 수 없는 경우가 있습니다. 그때는 잠시 시간을 두고 다시 시도해 주십시오.</li><li>()안은 어린이 요금입니다.</li></ul>
+								</div>
+								<script>
+									$(document).ready(function () {
+									function_accordion();
+									});
+								</script>
+							</div>
+-->
+						</div>
+						<div class="c-textBox">
+							<h3 class="c-title_sM -bgGray">2. 각 국가의 여행사에서 구매</h3>
+							<p class="c-text">KINTETSU RAIL PASS를 취급하는 각 국가의 여행사에서 구매하실 수 있습니다. 자세한 내용은 여행사에 문의하십시오.</p>
+						</div>
+					</section>
+					
+					<section class="innerWrap" id="">
+						<h2 class="c-title_sM -bgBlue">구매하시기 전에</h2>
+						<h3 class="c-title_sS -left">● 사용하시는 본인의 스마트폰으로 구매하기를 추천합니다.</h3>
+						<p class="note c-fwN indent2">1인 1기 1번 예약을 권장합니다만, 기기가 없으신 경우 등 1번의 예약으로 여러 장을 구매하시는 경우에는 대표자가 사용하시는 1개의 기기로 사용해 주십시오.</p>
+						<h3 class="c-title_sS -left">● 1번 예약 시 4장까지만 구매하실 수 있습니다.</h3>
+					</section>
+					<section class="innerWrap" id="">
+						<h2 class="c-title_sM -bgBlue">사용하시기 전에</h2>
+						<ul class="p-listWrap -check c-fwBold">
+							<li class="checkOra"><span class="c-cRed">반드시 ‘이용 개시일’에 ’이용 개시‘ 버튼을 눌러 주십시오.</span><br><span class="c-fwN"> 취소는 되지 않습니다.</span></li>
+							<li>브라우저의 자동 번역 기능을 꺼주십시오</li>
+							<li>다크 모드는 꺼주십시오.</li>
+							<li>기기 자동회전기능을 꺼주십시오.</li>
+							<li>QR코드 스크린샷으로는 입장·퇴장하실 수 없습니다.</li>
+							<li>처음 티켓을 표시한 환경과 다른 환경에서 접속한 경우 일회용 비밀번호가 요구됩니다.</li>
+							<li>사용이 불가능한 경우에는 '디지털 티켓 사용 권장환경' 조건을 충족하는지 확인해 주십시오.
+								<p class="note c-fwN">【디지털 티켓 사용 권장 환경】<br>
+									iOS 15 이상/Safari(최신 버전), Android 10.0이상/Chrome(최신 버전)<br>
+									※권장 열람 환경이어도 사용하시는 기기나 사용 환경에 따라 사용이 불가능할 수 있습니다.</p>
+							</li>
+						</ul>
+						<p class="p-linkWrap -sizeVariable"><a href="eticket.html" class="link -btn -line">디지털 티켓 사용법</a></p>
+						<p class="p-linkWrap -sizeVariable"><a href="../faq/index.html" class="link -btn -line">자주 찾는 질문과 답변(FAQ)</a></p>
+					</section>
+					<section class="innerWrap" id="">
+						<h2 class="c-title_sM -bgBlue">동시 추천! 수하물 배송 서비스</h2>
+						<ul class="p-listWrap -check c-fwBold">
+							<li>
+								오사카, 교토 간의 호텔 또는 호텔에서 간사이국제공항까지 수하물을 운반할 수 있는 배송 서비스가 편리합니다.<br>짐 없이 편하게 관광을 즐겨보세요!
+							</li>
+						</ul>
+						<p class="p-linkWrap -sizeVariable mgt25"><a href="https://airporter.co.jp/en/" target="_blank" class="link -btn -line">Airporter</a></p>
+					</section>
+					<section class="innerWrap" id="">
+						<p><small>QR 코드는 (주) 덴소웹의 등록상표입니다.</small></p>
+					</section>
+
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/" class="link -txt">홈</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/ticket/" class="link -txt">실속 승차권</a></li>
+				<li>구매에 관한 안내</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+<!-- Event snippet for チケット購入 conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+	function gtag_report_conversion() {
+		gtag('event', 'conversion', {
+			'send_to': 'AW-955769544/q2_GCJijjGAQyMXfxwM'
+		});
+		return false;
+	}
+	$(function(){
+		$("#anc-veltra").on('click', function() {
+			gtag_report_conversion();
+		});
+	});
+</script>
+</body>
+</html>

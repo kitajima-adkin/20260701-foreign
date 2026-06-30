@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>飛鳥寺 | 觀光景點 奈良 | 近鐵電車</title>
+	<meta name="description" content="飛鳥寺是佛教寺院，佛教傳入日本後不久就建立該寺，遊客在此能見到歷史可追溯至西元609年、同時也是日本國內最古老的莊嚴佛像。雖然廣闊的飛鳥寺內留存至今的古代建築非常稀少，但倘若遊客來到這個具有歷史淵源的神聖場所時，仍舊能發現佛教早期在日本所留下的痕跡，這是在其它地方體驗不到的經驗。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,觀光,近鐵,近鐵電車">
+	<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW sightseeing -spot">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">奈良</p>
+								<p class="category">歷史與傳統文化</p>
+								<h1 class="c-title_sXL">飛鳥寺</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -twoDay">2日券</li>
+									<li class="elem -fiveDay">5日券</li>
+									<li class="elem -fiveDayPlus">5日券plus</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nara/spot11/images/spot11_pic03.png" alt=""></figure>
+							<div class="c-lead">
+								<p>飛鳥寺是佛教寺院，佛教傳入日本後不久就建立該寺，遊客在此能見到歷史可追溯至西元609年、同時也是日本國內最古老的莊嚴佛像。雖然廣闊的飛鳥寺內留存至今的古代建築非常稀少，但倘若遊客來到這個具有歷史淵源的神聖場所時，仍舊能發現佛教早期在日本所留下的痕跡，這是在其它地方體驗不到的經驗。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">圖片庫</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot11/images/spot11_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot11/images/spot11_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot11/images/spot11_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot11/images/spot11_pic04.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot11/images/spot11_pic05.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot11/images/spot11_pic06.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot11/images/spot11_pic07.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot11/images/spot11_pic08.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">資料</p>
+							<h3 class="c-title_sM">飛鳥寺</h3>
+							<p class="area">奈良</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>請在近鐵「<strong>橿原神宮前站(B42/F42)</strong>」站搭乘奈良交通巴士到「飛鳥大佛前」，然後步行約1分鐘就可抵達目的地。</td>
+								</tr>
+								<tr>
+									<th>地址</th>
+									<td>奈良縣高市郡明日香村飛鳥682</td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_rail-pass.html'); ?>
+					</section>
+					<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_spot_fom_nara.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/">觀光景點</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/nara/">奈良</a></li>
+				<li>飛鳥寺</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot-zh-tw.html'); ?>
+</body>
+
+</html>

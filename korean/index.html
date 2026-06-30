@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>긴테쓰 전차</title>
+	<meta name="description" content="긴테쓰 전차 공식 사이트입니다. 노선도, 운행정보, 노선/운임 검색 등 긴테쓰 전차를 이용하는 방법과 긴테쓰 특급 안내 외에 실속 승차권과 연선에 있는 관광 정보를 소개합니다.">
+	<meta name="keywords" content="긴테쓰,긴테쓰 전차,긴테츠,킨테츠">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/top/css/top.css">
+</head>
+<body class="ko top">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea">
+				<ul class="kvSlide">
+					<li class="kvSlide_elem01">
+						<figure><img src="<?php echo $pathStr; ?>foreign/assets/top/images/top_slide_pic01.jpg" alt=""></figure>
+					</li>
+					<li class="kvSlide_elem02">
+						<figure><img src="<?php echo $pathStr; ?>foreign/assets/top/images/top_slide_pic02.jpg" alt=""></figure>
+					</li>
+					<li class="kvSlide_elem03">
+						<figure><img src="<?php echo $pathStr; ?>foreign/assets/top/images/top_slide_pic03.jpg" alt=""></figure>
+					</li>
+				</ul>
+				<div class="c-title">
+					<h2>
+						노선/운임 검색
+					</h2>
+					<p class="p-linkWrap -center">
+						<a href="<?php echo $pathStr; ?>foreign/korean/about/modal.html" class="link -btn -transparent iframeSp">
+							검색
+						</a>
+					</p>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+<?php
+	clearstatcache();
+	if(is_file("../teloptopflag")){
+		$txt02=file_get_contents("../teloptopflag");
+		echo <<< EOM
+		<style>
+			#top_topics{display:none}
+			#teloptopInfo{border: 1px solid #999;padding: 10px 20px 10px;border-radius: 5px;border-top: 10px solid #036ab8;max-width: 960px;background: white;width: 100%;margin: 20px auto;}
+			#teloptopInfo div{margin-bottom : 10px;border-bottom : 1px solid #ccc;}
+			#teloptopInfo h3{margin-bottom : 10px;font-weight : bold;}
+			#teloptopInfo p{margin-bottom : 10px;margin-left : 15px;}
+			#teloptopInfo div:last-child{border : 0;}
+		</style>
+		<div id="teloptopInfo"><h2 style="font-size: 20px;margin-bottom: 15px;border-bottom: 1px solid #ccc;padding: 5px 0 10px;">Information</h2>{$txt02}</div>
+EOM;
+	}
+?>
+<?php
+	clearstatcache();
+	if(is_file("/export/home/www/unkou-tmp/unkoutopflag")||is_file("/export/home/www/unkou-tmp/teloptopflag")){
+echo <<<EOF
+<style>
+	#saigaiinfo{display:none;}
+</style>
+<script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+<script>
+$(document).ready(function () {
+	$.getJSON("https://unkou.kintetsu.jp/status.json", function(data){
+		if(data.exists !=0){
+			$("#saigaiinfo").css("display","block");
+		}
+	});
+});
+</script>
+<iframe src="https://unkou.kintetsu.jp/ko/" id="saigaiinfo" 
+style="max-width: 942px;height: 1200px;width: 90%;margin: 20px auto;"></iframe>
+EOF;
+	}
+?>
+						<div class="trainInfoBox">
+							<div class="c-title_sS">
+								<h3>
+									운행 정보
+								</h3>
+							</div>
+							<div class="c-textBox">
+<?php
+	clearstatcache();
+	$strUnkou0 ='지연정보는 없습니다';
+	if(is_file("/export/home/www/unkou-tmp/menteflag")){
+		$strUnkou0 ='현재 운행 시스템은 유지 보수 중입니다';
+	}elseif(is_file("/export/home/www/unkou-tmp/unkouflag")){
+		$strUnkou0 ='운행 정보에 관한 공지가 있습니다';
+	}
+	print '<p><a style="color:#000;text-decoration:none" href="https://unkou.kintetsu.jp/ko/" target="_blank">'.$strUnkou0.'</a></p>';
+?>
+							</div>
+						</div>
+<!--
+		<div style="color: red;border: 2px solid red;padding: 10px;margin: -32px auto 80px;max-width: 800px;box-sizing: border-box;font-size: 16px;">
+			<h4 style="color: red;margin-top: 0;margin-bottom: 10px;font-size: 1.2em;text-align: center;">
+안내
+			</h4>
+			<p style="color: red;margin-bottom: 0;line-height: 1.5;text-align: center;">
+관광 특급 '아오니요시(あをによし)'는 2026년 1월 27일부터 3월 4일까지 차량 정비로 인해 운행을 멈춥니다.<br>
+여러분의 너그러운 이해와 협조를 부탁드립니다. 
+			</p>
+		</div>
+-->
+<!---->
+						<!--div class="p-accordionArea01 accoTitle" style="margin-top: -30px;">
+							<h3 class="accoTitle" style="text-align: center;font-size: 1.2em;">
+								<span style="text-align :left;display : inline-block;">
+									KINTETSU RAIL PASS 자기승차권 판매는 2025년 3월 31일까지입니다.
+								</span>
+							</h3>
+							<div class="accoCont">
+								<p class="c-title_sS" style="margin-top: 10px;color : red;text-align :left;">
+KINTETSU RAIL PASS 자기승차권 판매는 2025년 3월 31일까지입니다.<br>
+								</p>
+								<p style="margin-top: 10px;">
+2025년 4월 1일 이후에는 스마트폰 등을 사용하여 티켓리스로 개찰기를 통과할 수 있는 <a href="./ticket/" style="color:#0066B5;text-decoration : underline;">디지털 티켓</a>만 판매합니다.<br>
+								</p>
+								<p style="margin-top: 10px;">
+또한, 2025년 3월 31일까지 구매한 자기승차권 및 바우처(교환권)는 계속해서 지정된 유효기간 날짜까지 이용하실 수 있습니다.
+								</p>
+								<ul class="p-listWrap -asterisk">
+<li>이용 개시일에 주의하시기 바랍니다. 2day, 5day, 5day plus의 경우 이용일 잔여 수와 관계없이 2025년 7월 31일까지만 이용하실 수 있습니다.</li>
+<li>날짜는 일본 시간입니다.</li>
+<li>역 창구 등에서 바우처 교환한 후에는 환불해 드리지 않습니다.</li>
+								</ul>
+							</div>
+							<script>
+								$(document).ready(function () {
+								function_accordion();
+								});
+							</script>
+						</div-->
+					</section>
+<!---->
+					<section class="highlightArea">
+						<div class="innerWrap">
+							<h3 class="tits">
+								<span>
+									긴테쓰 연선과 긴테쓰 전차 볼거리
+								</span>
+							</h3>
+							<div class="movieBlock">
+								<h4>
+									<span>동영상 컬렉션</span>긴테쓰 연선을 둘러보기
+								</h4>
+								<div class="flex">
+									<div class="txtBox">
+										<p>
+긴테쓰 연선에는 일본다운 사계절과 역사, 문화를 느낄 수 있는 명소가 많이 있습니다.<br>
+또한 그런 명소를 둘러보는 여행 기분을  더해주는 매력적인 관광 열차도 준비되어 있으니 꼭 여행에 참고하시어 동영상을 보시기 바랍니다.
+										</p>
+										<p class="p-linkWrap">
+											<a href="<?php echo $pathStr; ?>foreign/korean/movie/" class="link -btn -line">
+												자세한 사항은 여기로
+											</a>
+										</p>
+									</div>
+									<div class="movieBox">
+										<video width="100%" muted autoplay webkit-playsinline playsinline loop>
+											<source src="<?php echo $pathStr; ?>foreign/assets/top/video/kintetsu_30sec.mp4" type="video/mp4">
+										</video>
+									</div>
+								</div>
+							</div>
+							<div class="sightseeingBlock">
+								<h4>
+									모델 코스
+								</h4>
+								<div class="flex">
+									<div class="txtBox">
+										<p>
+											여행 계획에 힌트가 될 만한 모델 코스를 소개해 드립니다.
+
+										</p>
+										<p class="p-linkWrap">
+											<a href="<?php echo $pathStr; ?>foreign/korean/planyourtrip/" class="link -btn -line">
+												자세한 내용은 여기로
+											</a>
+										</p>
+									</div>
+									<figure>
+										<img src="<?php echo $pathStr; ?>foreign/assets/top/images/top_planyourtrip_img01.jpg" alt=""/>
+									</figure>
+								</div>
+							</div>
+							<div class="sightseeingBlock">
+								<h4>
+									관광 스폿
+								</h4>
+								<div class="flex">
+									<div class="txtBox">
+										<p>
+											볼거리가 다채로운 긴테쓰 연선의 관광지를 소개. 마음에 드는 곳을 꼭 찾아보세요.
+										</p>
+										<p class="p-linkWrap">
+											<a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/" class="link -btn -line">
+												자세한 사항은 여기로
+											</a>
+										</p>
+									</div>
+									<figure>
+										<img src="<?php echo $pathStr; ?>foreign/assets/top/images/top_sightseeing_img01.jpg" alt=""/>
+									</figure>
+								</div>
+							</div>
+							<!-- 202308 add -->
+								<div class="photoGallery">
+									<h4>
+										포토 갤러리<span class="note">※ 긴테쓰 공식 Instagram으로 이동합니다.</span>
+									</h4>
+									<ul class="insta_list flex"></ul>
+								</div>
+							<!-- //202308 add -->
+						</div>
+					</section>
+					
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_rail-pass.html'); ?>
+					</section>
+					
+					<section>
+						<div class="innerWrap">
+							<p style="text-align:center;">
+								<a href="../english/mijumaruliner/" target="_blank"><img src="../english/mijumaruliner/bn_mijumaruliner.jpg" alt="OshawottLiner, Kintetsu Limited Express"></a>
+							</p>
+						</div>
+					</section>
+					<section>
+						<div class="innerWrap">
+							<div class="p-boxWrap" style="margin-bottom: 25px;">
+								<a href="./contactless/" class="link -btn -line">
+									<div class="c-picBox -wAuto" style="position : relative;">
+										<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_bnr_kor.svg?250401"  alt="터치 결제 승차 서비스로 운임을 간편하게 지불하세요!" style="width : 100%">
+										<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_bnr.webp?250401" alt="터치 결제 승차 서비스란" style="position : absolute;top:0;left:0;width : 100%">
+									</div>
+								</a>
+							</div>
+							<p class="p-linkWrap -center">
+								<a href="./contactless/" class="link -btn -line">
+									<span style="display : inline-block">
+										터치 결제 승차 서비스란
+									</span>
+								</a>
+							</p>
+						</div>
+					</section>
+					
+					<section class="innerWrap">
+						<p>
+							<a href="about/limited_express/ticket.html#ticket01" class="p-bnrBtn -picBg -reservation" style="background: url(<?php echo $pathStr; ?>foreign/assets/common/images/link_reservation_bg01-shimakaze.jpg) no-repeat 0 0/cover;background-position : center;}">
+								<span class="-large">온라인 특급권 구매</span>
+							</a>
+						</p>
+					</section>
+					<section class="innerWrap footLink">
+						<ul class="btn">
+							<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/korean/wifi/" class="link -btn -gray -noRounded"><span class="iconPic -wifi01"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/icon_wifi01.png" alt=""></span>무료 Wi-Fi 안내</a></li>
+							<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/korean/about/station/route_map/" class="link -btn -gray -noRounded"><span class="iconPic -train01"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/icon_train01.png" alt=""></span>노선도</a></li>
+						</ul>
+						<ul class="list">
+							<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/korean/about/index.html" class="link -btn iconPic-wifi01">철도 이용 안내</a></li>
+							<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/korean/about/limited_express/" class="link -btn">특급 가이드</a></li>
+							<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/korean/access/" class="link -btn">긴테쓰 선으로 가시는 법</a></li>
+						</ul>
+						<ul class="bnr">
+							<li><a href="https://global.miyakohotels.ne.jp/ko/" target="_blank" class="-border"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/bnr_miyako_hotels.jpg" alt=""></a></li>
+							<li><a href="https://www.abenoharukas-300.jp/kr/" target="_blank"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/bnr_abeno_harukas.jpg" alt=""></a></li>
+							<li><a href="https://kansaionepass.com/kf_pr/kf_pr_ko.html" target="_blank"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/bnr_kansaionepass.jpg" alt=""></a></li>
+
+						</ul>
+						<ul class="btn mgt30">
+							<li class="p-linkWrap">
+								<a href="https://www.facebook.com/kintetsurailway.en?business_id=741317735937093" target="_blank">
+									<img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/bnr_fb.png"
+									alt="The Official Facebook Page of Kintetsu">
+								</a>
+							</li>
+							<li class="p-linkWrap">
+								<a href="https://www.instagram.com/nara_mie_kintetsu_trip/" target="_blank">
+									<img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/bnr_ig.png"
+									alt="The Official Instagram of Kintetsu">
+								</a>
+							</li>
+						</ul>
+<!--						
+						<ul class="btn mgt20">
+							<li class="p-linkWrap">
+								<a href="https://www.nankai.co.jp/contents/3-3-sun/ko/index.html" target="_blank" class="textbanner">
+									<img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/bnr_33SUN.jpg"
+									alt="Osaka-Nagoya Rail Pass">
+								</a>
+							</li>
+						</ul>
+-->
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="floatingMenu">
+<!--
+		<div id="footer-fixed-banner">
+			<a href="https://www.nankai.co.jp/contents/3-3-sun/ko/index.html" target="_blank">Osaka-Nagoya Rail Pass</a>
+			<button class="close-button" onclick="this.parentNode.style.display='none';"></button>
+		</div>
+-->
+		<ul class="">
+			<li><a href="<?php echo $pathStr; ?>foreign/korean/about/modal.html" class="icon-search01 iframeSp">노선/운임 검색</a></li>
+			<li><a href="<?php echo $pathStr; ?>foreign/korean/ticket/"          class="icon-pass01"           >KINTETSU RAIL PASS</a></li>
+			<li><a href="about/limited_express/ticket.html#ticket01"      class="icon-reserve01"        >온라인 특급권 구매</a></li>
+		</ul>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(window).on('load', function () {
+			$('.kvSlide').slick({
+				fade: true,
+				autoplaySpeed: 4000,
+				speed: 1000,
+				autoplay: true
+			});
+		});
+		floatingMenu = $(".floatingMenu");
+		eveTimer = null;
+		floatingMenu_fadeSpeed = 300;
+		footHeight = $("footer").innerHeight() + 100; // フッターの高さ
+		floatingMenuHeight = $(".floatingMenu").height(); // フッターの高さ
+		scrollHeight = $(document).innerHeight();
+		scrollPosition = $(window).innerHeight() + $(window).scrollTop(); // ウィンドウの高さ+スクロールし
+		$(window).scroll(function (e) {
+			scrollHeight = $(document).innerHeight();
+			scrollPosition = $(window).innerHeight() + $(window).scrollTop(); // ウィンドウの高さ+スクロールした高さ→ 現在のトップからの位置
+			//		footAreaBottomHeight = $(".footer_area-bottom").innerHeight() - 30;
+			if (scrollHeight - scrollPosition <= footHeight) {
+				$(floatingMenu).css({
+					position: "initial"
+				});
+			} else {
+				$(floatingMenu).css({
+					position: "fixed"
+				});
+			}
+		});
+	</script>
+	<script>
+$(function () {
+	$.ajax({
+		type: 'GET',
+		url: 'https://graph.facebook.com/v17.0/17841408874858178?fields=name%2Cmedia.limit(4)%7Bcaption%2Clike_count%2Cmedia_url%2Cpermalink%2Ctimestamp%2Cthumbnail_url%2Cmedia_type%2Cusername%7D&access_token=EAAMTJY90Bd4BO2T6p4XZC7p5s6M5FwhVUtpdvWX2ws4fnidwlDdKmUXZAixhKLzeiqpkr4txU6Hrx0xxFrCFEdiR5mjiI6teZBmXn829AM9rv75ralzaYkuXw2YzKtFEyz0SufAasiGP1uVuFijnsEXc2gOkpBAzzgvhMrOZAlInFkhaNkgpIRBsQ3baNtm1',
+		
+		dataType: 'json',
+		success: function (json) {
+
+			var html = '';
+			var insta = json.media.data;
+			for (var i = 0; i < 4; i++) {
+				var media_type = insta[i].media_type;
+				if (insta[i].media_type == "IMAGE" || insta[i].media_type == "CAROUSEL_ALBUM") {
+					html += '<li><a href="' + insta[i].permalink + '" target="_blank" rel="noopener noreferrer"><span class="square-content"><img src="' + insta[i].media_url + '"></span></a></li>';
+				} else if (media_type == "VIDEO") {
+					html += '<li><a href="' + insta[i].permalink + '" target="_blank" rel="noopener noreferrer"><span class="square-content"><img src="' + insta[i].thumbnail_url + '"></span></a></li>';
+					var media_type = '';
+				}
+			}
+			$(".insta_list").append(html);
+		},
+		error: function () {
+
+			//エラー時の処理
+		}
+	});
+});
+							</script>
+</body>
+</html>

@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>전차를 타기 전에 | 전차 타는 법 | 철도 이용 안내 | 긴테쓰 전차</title>
+	<meta name="copyright" content="Copyright(C) Kintetsu Railway Co.,Ltd. All Right Reserved.">
+
+
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<style>
+	.l-gridWrap.-col02 > .elem:nth-of-type(2n+1) {
+  margin-right: 0;
+	}
+	.l-gridWrap.-col02 > .elem {
+  width: 50%;
+  }
+		
+@media only screen and  (min-width:769px){
+	.mLeft3{
+		margin-left: 3rem
+	}
+	.mLeft4{
+		margin-left: 4rem
+	}
+	.l-gridWrap.-col03.-pcCol06{
+		flex-wrap: nowrap;
+	}
+	.l-gridWrap.-col03.-pcCol06 .elem{
+		width: auto;
+	}
+	.l-gridWrap.-col03.-pcCol06 .elem img{
+		height: 192px;
+	}
+}
+	</style>
+</head>
+<body class="ko typeBasic -other howto-before">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">
+						전차를 타기 전에
+					</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="#cnt1" class="link -btn -line -ancer">승차권을 사기 전에</a></li>
+							<li class="elem"><a href="#cnt2" class="link -btn -line -ancer">승차권 구매</a></li>
+							<li class="elem"><a href="#cnt3" class="link -btn -line -ancer">어려움에 처했을 때에는</a></li>
+						</ul>
+					</section>
+					<section id="cnt1">
+						<h2 class="c-title_sL -bgBlue">
+							승차권을 사기 전에
+						</h2>
+						<h3 class="c-title_sM -bgGray -left">
+							열차의 종류
+						</h3>
+						<p class="c-text">
+							긴테쓰 전차에는 보통 승차권으로 승차할 수 있는 "일반 열차"와 사전에 좌석을 지정하고 쾌적하게 승차하실 수 있는 "특급 열차"의 2가지가 있습니다.
+						</p>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left">
+								■ 일반열차
+							</h4>
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-1.jpg"
+										alt="보통 운임만">
+									</div>
+								</li>
+								<li class="elem">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-2.jpg"
+										alt="보통 운임만">
+									</div>
+								</li>
+								<li class="elem">
+									<p class="c-text">
+										<span class="c-cRed">보통 운임만</span><br>
+										으로 탈 수 있습니다. 쾌속급행, 급행, 준급행, 보통 등.
+									</p>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left">
+								■ 특급열차
+							</h4>
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-3.jpg"
+										alt="Trains requiring advance seat reservations">
+									</div>
+								</li>
+								<li class="elem">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-4.jpg"
+										alt="Trains requiring advance seat reservations">
+									</div>
+								</li>
+								<li class="elem">
+									<p class="c-text">
+										<span class="c-cRed">승차할 때는 승차권 외에 특급권이 필요합니다.</span><br>
+										전 좌석 지정석으로 반드시 앉을 수 있습니다.리클라이닝 시트와 화장실 등 특별한 차내 설비가 갖춰져 있어 쾌적하게 여행하실 수 있습니다.
+									</p>
+								</li>
+							</ul>
+						</div>
+						<p class="p-linkWrap -sizeVariable -center">
+							<a href="../limited_express/" class="link -btn -line">
+								자세한 내용은 여기로
+							</a>
+						</p>
+					</section>
+					<section>
+						<h3 class="c-title_sM -bgGray -left">
+							승차권 종류
+						</h3>
+						<ul class="l-gridWrap -col02">
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									승차권
+								</h4>
+								<div class="c-picBox -wAuto -left">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-7.jpg"
+									alt="승차권">
+								</div>
+							</li>
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									특급권
+								</h4>
+								<div class="c-picBox -wAuto -left">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-9.jpg"
+									alt="특급권">
+								</div>
+							</li>
+							<li class="elem">
+								<h4 class="c-title_sM -left -decDot">
+									승차권이 포함된 특급권
+								</h4>
+								<div class="c-picBox -wAuto -left">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-8.jpg"
+									alt="승차권이 포함된 특급권">
+								</div>
+							</li>
+						</ul>
+					</section>
+					<section>
+						<h3 class="c-title_sM -bgGray -left">
+							편리한 승차권도 있습니다
+						</h3>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left -decDot">
+								주유 승차권
+							</h4>
+							<ul class="l-gridWrap -grow_2t1 p-boxWrapLine">
+								<li class="elem -grow2 l-gridWrap -col02">
+									<div class="c-picBox elem">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-10.jpg"
+										alt="KINTETSU RAIL PASS 1day">
+										<p class="caption">
+											KINTETSU RAIL PASS 1day
+										</p>
+									</div>
+									<div class="c-picBox elem">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-10_2.jpg"
+										alt="KINTETSU RAIL PASS 2day">
+										<p class="caption">
+											KINTETSU RAIL PASS 2day
+										</p>
+									</div>
+								</li>
+								<li class="elem -grow1">
+									<p class=" c-text">
+										오사카·교토에서 나라를 여행하실 때는 이것!
+									</p>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -grow_2t1 p-boxWrapLine">
+								<li class="elem -grow2 l-gridWrap -col02">
+									<div class="c-picBox elem">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-11.jpg"
+										alt="KINTETSU RAIL PASS">
+										<p class="caption">
+											KINTETSU RAIL PASS
+										</p>
+									</div>
+									<div class="c-picBox elem">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-11_2.jpg"
+										alt="KINTETSU RAIL PASS plus">
+										<p class="caption">
+											KINTETSU RAIL PASS plus
+										</p>
+									</div>
+								</li>
+								<li class="elem -grow1">
+									<p class=" c-text">
+										긴테쓰선 내 관광지를 둘러보려면 이것!
+									</p>
+								</li>
+							</ul>
+							<p class="p-linkWrap -sizeVariable -center">
+								<a href="../../ticket/#free" class="link -btn -line">
+									자세한 내용은 여기로
+								</a>
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left -decDot">
+								IC 카드
+							</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt1-12.jpg"
+										alt="IC 카드">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										긴테쓰선 이외의 전차나 버스도 이거 한장으로 승차 가능!
+									</p>
+									<ul class="p-listWrap -asterisk">
+										<li>사전에 충전이 필요합니다.</li>
+									</ul>
+								</li>
+							</ul>
+						</div>
+<style>
+@media only screen and (max-width: 768px) {
+	#creditCard .l-gridWrap.-col03 .elem {
+		width: 50%;
+	}
+}
+</style>
+<div class="p-boxWrap" id="creditCard">
+	<h4 class="c-title_sM -left -decDot">
+		터치 결제 대응 카드 등
+	</h4>
+	<div class="c-picBox -wAuto"
+	style="text-align : center;display: block;padding-bottom: 20px;width: 100%;margin: 15px auto;max-width: 640px;">
+		<p style="display : inline-block;width : 49%;position: relative;right: auto;text-align: center;">
+			<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_card.webp"
+			alt="터치 결제 대응 카드"
+			style="max-width: 300px;width: 100%;"><br>
+			터치 결제 대응 카드
+		</p>
+		<p style="display : inline-block;width : 49%;position: relative;right: auto;text-align: center;">
+			<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_mobile.webp"
+			alt="스마트폰 등"
+			style="max-width: 300px;width: 100%;"><br>
+			스마트폰 등
+		</p>
+	</div>
+	<p class="p-linkWrap -sizeVariable -center">
+		<a href="../../contactless/" class="link -btn -line">
+			<span style="display : inline-block">
+				자세한 내용은 여기로
+			</span>
+		</a>
+	</p>
+</div>
+					</section>
+					<section id="cnt2">
+						<h3 class="c-title_sL -bgBlue">
+							승차권 구매
+						</h3>
+						<p class="c-text">
+							승차권은 자동매표기나 창구에서 구매하십시오.
+						</p>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -left -decDot">
+								승차권 구매 시 지불 방법
+							</h3>
+							<ul class="p-listWrap -dot">
+								<li>
+									자동매표기: 현금, IC 카드
+								</li>
+								<li>
+									창구: 현금, 신용카드 * (VISA, Master Card, JCB, Amex, Diners Club 사용 가능)<br>
+									&nbsp;&nbsp;&nbsp;[영업시간]5:30-23:20(역 창구에 따라 시간이 다릅니다.)
+								</li>
+								<li>
+									영업소: 현금, 신용카드<br>
+									&nbsp;&nbsp;* (VISA, Master Card, JCB, Amex, Diners Club 사용 가능)
+								</li>
+							</ul>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-1.jpg"
+										alt="">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										<span class="bold" style="width: 80px;display: inline-block;">[영업시간]</span>
+										평일：10:00-19:00<br>
+										<span style="width: 80px;display: inline-block;">&nbsp;</span>
+										토, 일, 공휴일 ：9:00-18:00<br>
+										&nbsp;&nbsp;* 일부 역<br>
+										&nbsp;&nbsp;  *유니온페이(인롄카드)：<br>
+										오사카난바 역, 오사카우에혼마치 역, 오사카아베노바시 역, 교토 역, 긴테쓰나고야 역, 긴테쓰욧카이치 역, 시로코 역, 쓰 역, 우지야마다 역, 이세나카가와 역, 도바 역
+									</p>
+									<style>
+										#setumei {
+											text-align: left;
+										}
+										@media only screen and (max-width: 768px) {
+											#setumei {
+												text-align: center;
+											}
+										}
+									</style>
+									<p id="setumei" class="p-linkWrap -sizeVariable">
+										<a href="../../../../foreign/korean/about/ekikensaku/" class="link -btn -line">
+											자세한 내용은 여기로
+										</a>
+									</p>
+								</li>
+							</ul>
+						</div>
+						<ul class="p-listWrap -asterisk p-linkWrap">
+							<li>
+								인터넷으로도 특급권을 구매하실 수 있습니다.<br>
+								<a href="../limited_express/ticket.html#ticket01" class="link -txt">
+									자세한 내용은 여기로
+								</a>
+							</li>
+							<li>
+								인터넷으로 구입 시는 신용카드 또는 PayPay를 이용하실 수 있습니다.
+							</li>
+						</ul>
+						<div class="p-boxWrap ticketmachines">
+							<h3 class="c-title_sM -bgGray -left">
+								자동매표기 종류
+							</h3>
+							<p class="c-text">
+								승차권을 구매할 수 있는 기계는 여러 종류가 있습니다.
+							</p>
+							<div class="tableWrap tblScroll01">
+								<table class="tableColumn01">
+									<tbody>
+										<tr>
+											<td class="img">&nbsp;</td>
+										<!--<td class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-2.jpg" alt="Types of automatic ticket machines 1"></td>-->
+											<td class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-3.jpg" alt="Types of automatic ticket machines 2"></td>
+											<td class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-4.jpg" alt="Types of automatic ticket machines 3"></td>
+											<!-- 2308 add -->
+											<td class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-5.png" alt="Types of automatic ticket machines 4"></td><!-- //2308 add -->
+										</tr>
+										<tr>
+											<th class=" w140">IC 카드</th>
+										<!--<td class="-tCent">-</td>-->
+											<td class="-tCent">◯</td>
+											<td class="-tCent">◯</td>
+											<!-- 2308 add -->
+											<td class="-tCent">◯</td><!-- //2308 add -->
+										</tr>
+										<tr>
+											<th class=" w140">10,000 엔 지폐 </th>
+										<!--<td class="-tCent">-</td>-->
+											<td class="-tCent">◯</td>
+											<td class="-tCent">◯</td>
+											<!-- 2308 add -->
+											<td class="-tCent">◯</td><!-- //2308 add -->
+										</tr>
+										<tr>
+											<th class=" w140">5,000 엔 지폐 </th>
+										<!--<td class="-tCent">-</td>-->
+											<td class="-tCent">◯</td>
+											<td class="-tCent">◯</td>
+											<!-- 2308 add --><td class="-tCent">◯</td><!-- //2308 add -->
+										</tr>
+										<tr>
+											<th class=" w140">1,000 엔 지폐 </th>
+										<!--<td class="-tCent">◯</td>-->
+											<td class="-tCent">◯</td>
+											<td class="-tCent">◯</td>
+											<!-- 2308 add -->
+											<td class="-tCent">◯</td><!-- //2308 add -->
+										</tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								승차권 구매 방법
+							</h3>
+							<div class="c-flowBoxWrap">
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>
+										매표기 위쪽에 있는 운임표로 승차권 금액을 확인하여 주십시오.
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/korean/cnt2-25.jpg" alt="매표기 위쪽에 있는 운임표로 승차권 금액을 확인하여 주십시오.">
+									</div>
+									<div style="text-align : center;margin-top : 10px;">
+										<div style="display:inline-block;text-align : left;">
+											운임표의 판독 코드와 아래 사이트에서 운임을 검색할 수 있습니다.<br>
+											<p class="p-linkWrap -sizeVariable -center">
+												<a href="https://www.kintetsu.co.jp/gyoumu/qr/ld.html" target="_blank" class="link -btn -line">
+													노선/운임 검색
+												</a>
+											</p>
+										</div>
+									</div>
+								</div>
+								<!-- 2308 modify -->
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>
+										버튼을 눌러 언어를 선택하십시오.
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img style="max-width : 800px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-7.png?20260127" alt="버튼을 눌러 언어를 선택하십시오.">
+										<p class="l-alR mLeft4" style="text-align:left;">
+											승차권 구매 버튼을 누르십시오.
+										</p>
+									</div>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>
+										원하시는 승차권을 선택한 다음에 현금을 기계에 넣어 주십시오. IC 카드로 지불할 경우는 트레이 위에 IC 카드를 올려 주십시오.<br>
+										(일부 기계에서는 IC 카드를 넣어야 하는 경우가 있습니다.)
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-1.png" alt="‘긴테쓰선 또는 타사 선’ 버튼을 선택합니다."></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													1.‘긴테쓰선 또는 타사 선’ 버튼을 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-2.png" alt="도중에 타사 선으로 환승하는 경우는 타사 선을 선택합니다."></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													2. 도중에 타사 선으로 환승하는 경우는 타사 선을 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-3.png" alt="목적지 역까지의 요금 버튼을 선택합니다."></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													3. 목적지 역까지의 요금 버튼을 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-4.png" alt="승차 인원수를 선택합니다."></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													4. 승차 인원수를 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto "><img style="max-width : 370px;width:100%;" src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-8-5.png" alt="표시된 금액의 현금을 기계에 넣어 주십시오. IC 카드로 지불할 경우는 트레이 위에 IC 카드를 올려 주십시오."></div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													5. 표시된 금액의 현금을 기계에 넣어 주십시오. IC 카드로 지불할 경우는 트레이 위에 IC 카드를 올려 주십시오.
+												</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">4</span>
+										승차권(IC 카드)과 거스름돈을 받으십시오.
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img
+										style="max-width : 268px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-9.png"
+										alt="승차권(IC 카드)과 거스름돈을 받으십시오.">
+									</div>
+								</div>
+								<!-- //2308 modify -->
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								특급권 구매 방법
+							</h3>
+							<p class="c-text">
+								특급권을 구매할 수 있는 기계는 한 종류입니다.
+							</p>
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<div class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-10.jpg"
+										alt="특급권을 구매할 수 있는 기계는 한 종류입니다.">
+									</div>
+								</li>
+								<li class="elem tableWrap">
+									<table class="tableColumn01">
+										<tbody>
+											<tr>
+												<th>IC 카드</th>
+												<!-- 2308 modify -->
+												<td>◯</td><!-- //2308 modify -->
+											</tr>
+											<tr>
+												<th>10,000 엔 지폐 </th>
+												<td>◯</td>
+											</tr>
+											<tr>
+												<th>5,000 엔 지폐 </th>
+												<td>◯</td>
+											</tr>
+											<tr>
+												<th>1,000 엔 지폐 </th>
+												<td>◯</td>
+											</tr>
+										</tbody>
+									</table>
+								</li>
+							</ul>
+							<div class="c-flowBoxWrap flow_let">
+							<!-- 2308 add -->
+							<div class="flowBox num01">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>
+										버튼을 눌러 언어를 선택하십시오.
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img
+										style="max-width : 800px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu15.png"
+										alt="버튼을 눌러 언어를 선택하십시오.">
+									</div>
+								</div><!-- //2308 add -->
+								<!-- 2308 modify -->
+								<div class="flowBox num02">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>
+										승차하는 특급 열차를 정합니다.
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu01.png"
+												alt="언어를 변경한 다음에 ‘특급권 구매’ 버튼을 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													1. 언어를 변경한 다음에 ‘특급권 구매’ 버튼을 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu02.png"
+												alt="‘이 역에서 바로 승차’ 버튼을 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													2. ‘이 역에서 바로 승차’ 버튼을 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu03.png"
+												alt="도착역 구역을 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													3. 도착역 구역을 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu04.png"
+												alt="도착역을 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													4. 도착역을 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu05.png"
+												alt="승차 인원수를 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													5. 승차 인원수를 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu06.png"
+												alt="승차 인원수를 선택한 다음에 ‘확인’ 버튼을 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													6. 승차 인원수를 선택한 다음에 ‘확인’ 버튼을 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu07.png"
+												alt="특급 열차 시간을 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													7. 특급 열차 시간을 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu08.png"
+												alt="좌석 선택 방법을 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													8. 좌석 선택 방법을 선택합니다.
+												</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox num03">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>
+										특급권을 삽니다.
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu09.png"
+												alt="구매 권종을 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													1. 구매 권종을 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu10.png"
+												alt="승차 구간과 좌석 및 요금을 확인하고 ‘확인’ 버튼을 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													2. 승차 구간과 좌석 및 요금을 확인하고 ‘확인’ 버튼을 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu11.png"
+												alt="결제 방법(지불 방법)을 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													3. 결제 방법(지불 방법)을 선택합니다.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu12.png"
+												alt="【현금을 선택한 경우의 화면】 표시된 금액을 기계에 넣어 주십시오.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													4. 【현금을 선택한 경우의 화면】 표시된 금액을 기계에 넣어 주십시오.
+												</span>
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu13.png"
+												alt="‘확인’ 버튼을 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													5. ‘확인’ 버튼을 선택합니다.
+												</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox num04">
+									<h4 class="c-title_sM -left">
+										<span class="num">4</span>
+										특급권과 거스름돈을 받으십시오.
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 279px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-tokyu14.png"
+												alt="특급권과 거스름돈을 받으십시오.">
+											</div>
+											<p style="max-width : 279px;width:100%;margin:auto;">
+												<span style="text-align:left;display:inline-block;">
+													특급권과 거스름돈을 받으십시오.
+												</span>
+											</p>
+										</li>
+									</ul>
+								</div>
+							</div>
+							<div class="p-boxWrapLine -ora">
+								<h4 class="c-title_sM -left">
+									긴테쓰 특급권 온라인 구매
+								</h4>
+								<ul class="p-listWrap -dot">
+									<li>특급권은 온라인으로 사전 구매가 가능합니다.</li>
+									<li>특급열차는 전 좌석이 지정되어 있습니다.특급을 이용하시려면 승차권 외에 특급권이 필요합니다.</li>
+								</ul>
+								<p class="p-linkWrap -sizeVariable -center">
+									<a href="../limited_express/ticket.html#ticket01" class="link -btn -line">
+										자세한 내용은 여기로
+									</a>
+								</p>
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								IC 카드 구매
+							</h3>
+							<p class="c-text">
+								IC 카드를 구매할 수 있는 기계는 한 종류입니다.
+							</p>
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<div class="c-picBox -wAuto">
+										<!-- 2308 modify -->
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-5.png"
+										alt="IC 카드 구매"><!-- //2308 modify -->
+									</div>
+								</li>
+								<li class="elem tableWrap">
+									<table class="tableColumn01">
+										<tbody>
+											<tr>
+												<th>IC 카드 </th>
+												<td>-</td>
+											</tr>
+											<tr>
+												<th>10,000 엔 지폐 </th>
+												<td>◯</td>
+											</tr>
+											<tr>
+												<th>5,000 엔 지폐 </th>
+												<td>◯</td>
+											</tr>
+											<tr>
+												<th>1,000 엔 지폐 </th>
+												<td>◯</td>
+											</tr>
+										</tbody>
+									</table>
+								</li>
+							</ul>
+							<div class="c-flowBoxWrap">
+								<!-- 2308 modify -->
+								<div class="flowBox num01">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>
+										버튼을 눌러 언어를 선택하십시오.
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img
+										style="max-width : 800px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca01.png?20260127"
+										alt="버튼을 눌러 언어를 선택하십시오.">
+										<p class="l-alR mLeft4" style="text-align:left;">
+											‘ICOCA를 구매’를 선택합니다.
+										</p>
+									</div>
+								</div>
+								<div class="flowBox num02">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>
+										원하시는 IC 카드를 선택한 다음에 현금을 기계에 넣어 주십시오.
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca02-1.png"
+												alt="‘2,000엔’ 버튼을 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												1.‘2,000엔’ 버튼을 선택합니다.
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca02-2.png"
+												alt="어른 또는 어린이를 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												2. 어른 또는 어린이를 선택합니다.
+											</p>
+											<ul class="p-listWrap -asterisk mLeft3">
+												<li>어린이를 선택한 경우는 역무원이 구매 방법을 안내해 드립니다. 그때 이용자의 신분증명서를 준비해 주십시오.</li>
+											</ul>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca02-3.png"
+												alt="표시된 금액의 현금을 기계에 넣어 주십시오.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												3. 표시된 금액의 현금을 기계에 넣어 주십시오.
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox num03">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>
+										ICOCA 카드와 거스름돈을 받으십시오.
+									</h4>
+									<ul class="l-gridWrap -col01">
+										<li class="elem" style="margin: auto;">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt-icoca03.png"
+												alt="영수증이 ‘있음’ ‘없음’을 선택한 다음 IC 카드와 거스름돈을 받으십시오.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												1. 영수증이 ‘있음’ ‘없음’을 선택한 다음 IC 카드와 거스름돈을 받으십시오.
+											</p>
+										</li>
+									</ul>
+								</div><!-- //2308 modify -->
+							</div>
+						</div>
+						<!-- 2308 modify -->
+						<div class="p-boxWrap flow_iwm"><!-- //2308 modify -->
+							<h3 class="c-title_sM -bgGray -left">
+								IC 카드 충전 방법
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								이용 가능한 IC 카드
+							</h4>
+							<p class="c-text">
+								ICOCA 카드나 Suica 등
+							</p>
+							<div class="c-picBox -wAuto">
+								<img
+								src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-17.jpg"
+								alt="이용 가능한 IC 카드">
+							</div>
+							<h4 class="c-title_sM -left -decDot">
+								대응기계
+							</h4>
+							<p class="c-text">
+								충전 가능한 금액은 1,000엔, 2,000엔, 3,000엔, 5,000엔, 10,000엔입니다.
+								최대 20,000엔까지 충전 가능합니다.
+							</p>
+							<h5 class="c-title_sS -left">
+								&lt;대응 매표기&gt;
+							</h5>
+							<!-- 2308 modify -->
+							<ul class="l-gridWrap -col03 -pcCol06"><!-- //2308 modify -->
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-3.jpg" alt="대응 매표기 1"></li>
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-4.jpg" alt="대응 매표기 2"></li>
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-20.jpg" alt="대응 매표기 3"></li>
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-10.jpg" alt=""></li>
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-10b.jpg" alt=""></li>
+								<!-- 2308 add -->
+								<li class="elem c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-5.png" alt=""></li><!-- //2308 add -->
+							</ul>
+<style>
+	.p-posAbs .c-picBox{
+		height : auto;
+	}
+</style>
+							<!-- 2308 modify -->
+							<div class="c-flowBoxWrap">
+								<div class="flowBox num01">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>
+										버튼을 눌러 언어를 선택하십시오.
+									</h4>
+									<div class="c-picBox -wAuto ">
+										<img
+										style="max-width : 800px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-21.png?20260127"
+										alt="버튼을 눌러 언어를 선택하십시오.">
+										<p class="l-alR mLeft4" style="text-align:left;">
+											충전(입금) 버튼을 누르십시오.
+										</p>
+									</div>
+								</div>
+								<div class="flowBox num02">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>
+										IC 카드를 트레이 위에 올린 다음 충전할 금액을 선택하고 현금을 기계에 넣어 주십시오.<br>(일부 기계에서는 IC 카드를 넣어야 하는 경우가 있습니다.)
+									</h4>
+									<ul class="l-gridWrap -col02">
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-22-1.png"
+												alt="IC 카드를 올려 주십시오.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												1. IC 카드를 올려 주십시오.
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-22-2.png"
+												alt="충전할 금액의 버튼을 선택합니다.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												2. 충전할 금액의 버튼을 선택합니다.
+											</p>
+										</li>
+										<li class="elem">
+											<div class="c-picBox -wAuto ">
+												<img
+												style="max-width : 370px;width:100%;"
+												src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-22-3.png"
+												alt="표시된 금액의 현금을 기계에 넣어 주십시오.">
+											</div>
+											<p style="max-width : 370px;width:100%;margin:auto;">
+												3. 표시된 금액의 현금을 기계에 넣어 주십시오.
+											</p>
+										</li>
+									</ul>
+								</div>
+								<div class="flowBox num03">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>
+										IC 카드와 거스름돈을 받으십시오.
+									</h4>
+									<div class="c-picBox -wAuto ">
+										<img
+										style="max-width : 370px;width:100%;"
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt2-24.png"
+										alt="IC 카드와 거스름돈을 받으십시오.">
+									</div>
+								</div>
+							</div>
+							<!-- //2308 modify -->
+						</div>
+					</section>
+					<section id="cnt3">
+						<h3 class="c-title_sL -bgBlue">
+							어려움에 처했을 때에는
+						</h3>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								승차권을 잘못 구매했을 때
+							</h3>
+							<p>
+								개찰기를 통과하기 전이면 승차권을 가지고 역 승무원에게 ‘잘못 샀습니다’라고 말하십시오. 승차권의 금액을 환불해 드립니다.
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								전차 타는 것을 그만둘 때
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								승차권 환불
+							</h4>
+							<p>
+								개찰기를 통과하기 전에 유효기간 내라면 수수료를 제외한 금액을 돌려드립니다.
+							</p>
+							<ul class="p-listWrap -asterisk">
+								<li>여행사에서 구매하신 승차권은 구매하신 여행사에서 환불해 드립니다.</li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">
+								특급 승차 변경
+							</h4>
+							<p>
+								특급 출발 전에 시간이나 구간을 변경하실 때는 역 창구로 신청하십시오.
+							</p>
+							<ul class="p-listWrap -asterisk">
+								<li>출발 후에는 변경할 수 없으니 주의하십시오.</li>
+								<li>변경은 1회에 한합니다.</li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">
+								승차 구간 변경
+							</h4>
+							<p>
+								승차 구간을 도중에 변경하실 때는 운임 및 요금을 정산합니다. 역 직원이나 승무원에게 말씀해 주십시오. 또한, 부족한 금액이 있으면 추가로 요금을 받습니다만,
+								금액이 남더라도 환불해 드리지 않습니다.
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								승차권을 분실했을 때
+							</h3>
+							<p>
+								재발행은 하지 않습니다. 다시 구매하시기 바랍니다.
+							</p>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								기타
+							</h3>
+							<p>
+								승차권 구매나 전차 안내, 주변 안내 등을 서포트해 드립니다. 안심하십시오.
+							</p>
+							<h4 class="c-title_sM -left -decDot">
+								역 컨시어지
+							</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt3-1.jpg"
+										alt="역 컨시어지">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										역 개찰구 부근에, 외국어(주로 영어·중국어)를 할 수 있는 스태프가 있습니다.<br>
+										부담 없이 물어 보십시오.<br>
+										[이용 가능한 역]<br>
+										오사카난바 역, 긴테쓰나라 역, 교토 역, 긴테쓰나고야 역<br>
+										[대응 시간] 역, 평일·휴일에 따라 다릅니다.<br>
+										※컨시어지 대응 가능한 역은 계절 등에 따라 변경될 가능성도 있으므로 주의해 주십시오.
+									</p>
+								</li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">
+								역무원
+							</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img
+										src="<?php echo $pathStr; ?>foreign/assets/about/howto/before/images/cnt3-2.jpg"
+										alt="역무원">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										외국어를 대신한 태블릿 기계를 활용한 번역 앱이나 전화를 이용하여 번역 오퍼레이터의 통역을 통한 안내와 긴테쓰 전차 이용에 관한 문의는
+										<a href="../../service/CommunicationCard.pdf" class="newLink" target="_blank">‘커뮤니케이션 카드’</a>를 이용해서 안내해 드립니다. <br>
+										<span class="bold">[대응 언어]</span><br>
+										영어, 중국어(간체자·번체자), 한국어, 태국어
+									</p>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="howto.html" class="link -btn -line">전차를 탈 때에는</a></li>
+							<li class="elem"><a href="intrain.html" class="link -btn -line">전차 안에서</a></li>
+							<li class="elem"><a href="getoff.html" class="link -btn -line">전차를 내리고 나서</a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">홈</a></li>
+				<li><a href="../index.html">철도 이용 안내</a></li>
+				<li><a href="index.html">전차 타는 법</a></li>
+				<li>전차를 타기 전에</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>列車種類 | 特急指南 | 近鐵電車</title>
+	<meta name="description" content="介紹觀光特急「Shimakaze」、「Blue Symphony」，「伊勢志摩Liner」等近鐵特急列車的種類。近鐵電車的官方網站。">
+	<meta name="keywords" content="特急列車,Shimakaze,Blue Symphony,近鐵,近鐵電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-TW typeBasic -other limitedexpress-type">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">列車種類</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col04">
+							<li class="elem"><a href="#aoniyoshi"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/btn_pageLink10.png" width="274" height="98" alt="觀光特急「AONIYOSHI」"></a></li>
+							<li class="elem"><a href="#shimakaze"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/btn_pageLink01.png" width="274" height="98" alt="觀光特急「Shimakaze」"></a></li>
+							<li class="elem"><a href="#ao"       ><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/btn_pageLink08.png" width="274" height="98" alt="觀光特急「Blue Symphony」"></a></li>
+							<li class="elem"><a href="#hinotori" ><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/btn_pageLink09.png" width="274" height="98" alt="HINOTORI"></a></li>
+							<li class="elem"><a href="#urban"    ><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/btn_pageLink02.png" width="274" height="98" alt="Urban Liner"></a></li>
+							<li class="elem"><a href="#iseshima" ><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/btn_pageLink03.png" width="274" height="98" alt="伊勢志摩Liner"></a></li>
+							<li class="elem"><a href="#sakura"   ><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/btn_pageLink04.png" width="274" height="98" alt="Sakura Liner"></a></li>
+							<li class="elem"><a href="#vistacar" ><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/btn_pageLink05.png" width="274" height="98" alt="Vista Car"></a></li>
+							<li class="elem"><a href="#standard" ><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/btn_pageLink06.png" width="274" height="98" alt="標準型特急列車"></a></li>
+						</ul>
+					</section>
+					<section>
+						<p class="c-text">介紹可迅速舒適地帶您到達大阪、奈良、京都、伊勢志摩、名古屋的旅遊景點，所有座位均對號的近鐵特急。</p>
+						<ul class="p-listWrap -asterisk">
+							<li>乘坐近鐵特急除普通車費之外還需要支付特急費用。請另外購買特急車票。</li>
+						</ul>
+						<ul class="p-linkWrap clickBox l-gridWrap -col02" style="align-items: center;">
+							<li class="elem">
+								<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/chinese-han/TrabelByTrain.png" alt="e-ticket"></a>
+							</li>
+							<li class="elem">
+								<a href="../../../english/mijumaruliner/" target="_blank"><img src="../../../english/mijumaruliner/bn_mijumaruliner.jpg" alt="OshawottLiner, Kintetsu Limited Express"></a>
+							</li>
+						</ul>
+					</section>
+					<section id="aoniyoshi">
+						<h2 class="c-title_sL -bgBlue -left">觀光特急「AONIYOSHI」</h2>
+						<h3 class="c-title_sM">乘坐可以感受1300年前歷史與文化的列車，盡情體驗大阪、奈良、京都的魅力。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_aoniyoshi.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_aoniyoshi_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">雙人座席</h4>
+										<p class="c-text">2排（1排+1排）的座位配置，提供您寬敞舒適的乘坐感。座椅由家具製造商特別訂製設計，具備觀光特急獨有的特色。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_aoniyoshi_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">沙龍座席</h4>
+										<p class="c-text">3～4人的團體專用座席。座席和通道之間以隔板隔開，形成半包廂般的私密空間。通道設置拱門，營造出高級感。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_aoniyoshi_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">吧台</h4>
+										<p class="c-text">吧台車廂配備專屬服務員，銷售使用奈良縣產品的甜點、車內限定原創商品，還有軟飲料、零食等。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_aoniyoshi_sub04.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">圖書室</h4>
+										<p class="c-text">您可以自由閱覽有關鐵路沿線的書籍。圖書室空間設置了沙發，提供一個安靜閱讀的地方。如同飯店大廳一樣的感覺，讓您不由自主忘記這是在火車上而度過一段輕鬆時光。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/view_aoniyoshi.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/chinese-han/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+								<li class="elem">
+									<a href="../../aoniyoshi/" class="link_shimakaze"><img src="https://www.kintetsu.co.jp/senden/aoniyoshi/assets/img/global/site_banner.jpg" alt="觀光特急「AONIYOSHI」"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="shimakaze">
+						<h2 class="c-title_sL -bgBlue -left">觀光特急「Shimakaze」</h2>
+						<h3 class="c-title_sM">觀光特急「Shimakaze」從大阪難波站、京都站、近鐵名古屋站開往伊勢志摩，一天僅有一次往返。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">高級座席</h4>
+										<p class="c-text">寬敞的設計，令人放鬆舒適的真皮座椅。配備電動擱腿架，而且靠背安裝氣墊。此外還有可調整腰部硬度的腰部支撐功能、放鬆功能、插座、看書燈等設備。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">沙龍座席（團體專用座席）</h4>
+										<p class="c-text">沙龍座席備有可享受小組（4～6人）旅行的大型桌子。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">日式包廂（團體專用座席）</h4>
+										<p class="c-text">在日式單間可以脫下鞋子放鬆休息。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub04.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">西式包廂（團體專用座席）</h4>
+										<p class="c-text">西式單間配置了L字型沙發和桌子令人悠閒自在。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub05.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">咖啡廳車廂1F</h4>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub06.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">咖啡廳車廂2F</h4>
+									</div>
+								</li>
+							</ul>
+							<p class="c-text c-alC">可以享受窗外流逝的風景和用沿線名產調製的簡單餐飲。</p>
+							<ul class="l-gridWrap -col02 mgt30">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub07.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">無障礙空間設計</h4>
+										<p class="c-text">列車內設有輪椅人士專用的座位。還有方便輪椅人士使用的多功能洗手間，車內各部分有點字標示、點字牌、扶手。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/view_shimakaze.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/chinese-han/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+								<li class="elem">
+									<a href="../../shimakaze/" class="link_shimakaze"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/bnr_shimakaze.png" alt="觀光特急「Shimakaze」"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="ao">
+						<h2 class="c-title_sL -bgBlue -left">觀光特急「Blue Symphony」</h2>
+						<h3 class="c-title_sM">觀光特急「Blue Symphony」行駛於大阪阿部野橋站和吉野站之間。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_bluesymphony.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_bluesymphony_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">豪華座席</h4>
+										<p class="c-text">所有座位均為2列+1列的三列式配置，有寬敞舒適的乘坐感，同時備有可調整椅背傾斜度的功能、座位插座。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_bluesymphony_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">沙龍座席、雙人座席（團體專用座席）</h4>
+										<p class="c-text">備有大型桌子、座位插座。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_bluesymphony_sub04.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">休息室車廂</h4>
+										<p class="c-text">可以欣賞車窗外流逝的四季不同景色、品嘗使用沿線名產品的簡單餐飲。皮革面的沙發、LED的間接照明，締造豪華至尊之旅。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_bluesymphony_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">無障礙空間設計</h4>
+										<p class="c-text">列車內設有輪椅人士專用的座位。還有方便輪椅人士使用的多功能洗手間。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/view_ao.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/chinese-han/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+								<li class="elem">
+									<a href="../../blue_symphony/" class="link_ao"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/bnr_ao.png" alt="觀光特急「Blue Symphony」"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="hinotori">
+						<h2 class="c-title_sL -bgBlue -left">「HINOTORI」</h2>
+						<h3 class="c-title_sM">
+						<!--2020.3.14 初次亮相！<br>-->
+							「HINOTORI」行駛於大阪難波站和近鐵名古屋站之間，行程約需要2小時。<br>
+							我們以「更深層的放鬆」為概念，為您打造出最舒適的移動時間。
+						</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_hinotori.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_hinotori_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">高級座席</h4>
+										<p class="c-text">由於是Back Shell（背殼）型，座椅往後傾斜時不會打擾到後座乘客。座位前後間隔為寬敞的130公分。此外，還裝載電動傾斜等設備，追求了更能深度放鬆休息的座席。
+										</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_hinotori_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">標準座席</h4>
+										<p class="c-text">標準座席也全部採用Back Shell（背殼）型。座位前後間隔為116公分，確保了本公司標準座席最寬敞的空間。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_hinotori_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">置物櫃</h4>
+										<p class="c-text">提供可以容納大型行李的置物櫃等。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_hinotori_sub04.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">咖啡區</h4>
+										<p class="c-text">在兩端車廂甲板部分的自動販賣機，銷售現沖的招牌咖啡、點心等。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/view_hinotori.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/chinese-han/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+								<li class="elem">
+									<a href="<?php echo $pathStr; ?>foreign/chinese-han/hinotori/" class=""><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/bnr_hinotori.png" alt="hinotori"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="urban">
+						<h2 class="c-title_sL -bgBlue -left">「Urban Liner」</h2>
+						<h3 class="c-title_sM">「Urban Liner」以大阪難波站和近鐵名古屋站為中心行駛。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_urbanliner.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_urbanliner_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">標準座席</h4>
+										<p class="c-text">備有可調整椅背傾斜度的功能。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_urbanliner_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">豪華座席</h4>
+										<p class="c-text">所有座位均為三列式單人座椅，舒適乘坐感的搖籃型座位，備有電動式調整椅背傾斜度的功能、擱腿架。</p>
+										<ul class="p-listWrap -asterisk">
+											<li>部分車廂設有座位插座。</li>
+										</ul>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_urbanliner_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">無障礙空間設計</h4>
+										<p class="c-text">列車內設有輪椅人士專用的座位。還有方便輪椅人士使用的多功能洗手間。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/view_urban.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/chinese-han/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="iseshima">
+						<h2 class="c-title_sL -bgBlue -left">「伊勢志摩Liner」</h2>
+						<h3 class="c-title_sM">「伊勢志摩Liner」主要從大阪難波站、京都站、近鐵名古屋站開往伊勢志摩方面。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_Iseshimaliner.jpg" alt="image">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_Iseshimaliner_02.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_Iseshimaliner_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">標準座席</h4>
+										<p class="c-text">備有可調整椅背傾斜度的功能。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_Iseshimaliner_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">豪華座席</h4>
+										<p class="c-text">寬敞的座位備有可調整椅背傾斜度的功能、擱腿架、座位插座。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_Iseshimaliner_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">沙龍座席、雙人座席（小組專用座席）</h4>
+										<p class="c-text">有4人座（沙龍座位）、2人座（雙人座位）。<br>
+											備有大型桌子、行李收納空間、座位插座。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_Iseshimaliner_sub04.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">無障礙空間設計</h4>
+										<p class="c-text">列車內設有輪椅人士專用的座位。還有方便輪椅人士使用的大型洗手間。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/view_iseshima.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02" style="align-items: center;">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/chinese-han/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+								<li class="elem">
+									<a href="../../../english/mijumaruliner/" target="_blank"><img src="../../../english/mijumaruliner/bn_mijumaruliner.jpg" alt="OshawottLiner, Kintetsu Limited Express"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="sakura">
+						<h2 class="c-title_sL -bgBlue -left">「Sakura Liner」</h2>
+						<h3 class="c-title_sM">「Sakura Liner」行駛於大阪阿部野橋站和吉野站之間。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_sakura.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_sakura_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">標準座席</h4>
+										<p class="c-text">備有可調整椅背傾斜度的功能。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_sakura_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">豪華座席</h4>
+										<p class="c-text">所有座位均為三列式單人座椅，備有可調整椅背傾斜度的功能、擱腿架、座位插座。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_sakura_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">無障礙空間設計</h4>
+										<p class="c-text">列車內設有輪椅人士專用的座位。還有方便輪椅人士使用的多功能洗手間。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/view_sakura.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/chinese-han/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="vistacar">
+						<h2 class="c-title_sL -bgBlue -left">「Vista Car」</h2>
+						<h3 class="c-title_sM">4節車廂編組的列車，中間2節車廂為雙層車廂。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_vistacar.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_vistacar_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">上層座席（標準座席）</h4>
+										<p class="c-text">備有可調整椅背傾斜度的功能。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_vistacar_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">下層座席（團體專用座席）</h4>
+										<p class="c-text">可供3～5人使用。<br>備有大型桌子、行李收納空間、座位插座。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/view_vistacar.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/chinese-han/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="standard">
+						<h2 class="c-title_sL -bgBlue -left">標準型特急列車</h2>
+						<h3 class="c-title_sM">行駛於所有近鐵沿線的標準型特急車輛。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_standard.jpg" alt="image">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_standard_02.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_standard_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">標準座席</h4>
+										<p class="c-text">備有可調整椅背傾斜度的功能。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_standard_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">無障礙空間設計</h4>
+										<ul class="p-listWrap -asterisk">
+											<li>
+												部分車廂設有輪椅人士專用的座位。方便輪椅人士使用的多功能洗手間。備有座位插座。</li>
+										</ul>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/chinese-han/view_standard.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/chinese-han/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">首頁</a></li>
+				<li><a href="index.html">特急指南</a></li>
+				<li>列車種類</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

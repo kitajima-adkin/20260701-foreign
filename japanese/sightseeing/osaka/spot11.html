@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>心斎橋商店街 | 観光スポット 大阪 | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="大阪で長い歴史を持つ商店街である心斎橋筋は、日本の江戸時代から賑やかな商業の中心的な街として栄えてきました。伝統的な着物から現代のハイファッション、宝石など、あらゆる商品のウィンドウショピングを心ゆくまでお楽しみください。お腹が空いてきたら、おいしい大阪名物を提供するレストランや屋台などがあなたを待っています。">
+  <meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,観光,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">大阪</p>
+								<p class="category">街歩き ショッピング</p>
+								<h1 class="c-title_sXL">心斎橋商店街</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -oneDay">1day PASS</li>
+									<li class="elem -twoDay">2day PASS</li>
+									<li class="elem -fiveDay">5day PASS</li>
+									<li class="elem -fiveDayPlus">5day plus PASS</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/osaka/spot11/images/spot11_pic04.png" alt="">
+							</figure>
+							<div class="c-lead">
+								<p>大阪で長い歴史を持つ商店街である心斎橋筋は、日本の江戸時代から賑やかな商業の中心的な街として栄えてきました。伝統的な着物から現代のハイファッション、宝石など、あらゆる商品のウィンドウショピングを心ゆくまでお楽しみください。お腹が空いてきたら、おいしい大阪名物を提供するレストランや屋台などがあなたを待っています。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot11/images/spot11_pic01.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot11/images/spot11_pic02.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot11/images/spot11_pic03.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot11/images/spot11_pic04.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot11/images/spot11_pic05.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot11/images/spot11_pic06.png" alt="">
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">DATA</p>
+							<h3 class="c-title_sM">心斎橋商店街</h3>
+							<p class="area">大阪</p>
+							<table class="p-table">
+								<tr>
+									<th>アクセス</th>
+									<td>近鉄<strong>「大阪難波駅(A01)」</strong>から徒歩約6分</td>
+								</tr>
+								<tr>
+									<th>住所</th>
+									<td>大阪府大阪市中央区心斎橋筋1丁目～2丁目</td>
+								</tr>
+								<tr>
+									<th>WEB</th>
+									<td class="p-linkWrap"><a href="https://www.shinsaibashi.or.jp/" target="_blank" class="link">https://www.shinsaibashi.or.jp/</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/jp/jp_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / osaka
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/jp/jp_spot_fom_osaka.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/">観光スポット</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/osaka/">大阪</a></li>
+				<li>心斎橋商店街</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

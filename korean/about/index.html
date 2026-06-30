@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>철도 이용 안내 | 긴테쓰 전차</title>
+	<meta name="description" content="긴테쓰 전차를 이용하실 때 편리한 정보를 안내해 드리는 페이지입니다. 긴테쓰 전차의 운임, 열차 시각표, 노선도, 전철 종류나 승차권 구매 등을 소개합니다. 긴테쓰 전차 공식 사이트입니다.">
+	<meta name="keywords" content="운임,시각표,노선도,승차권,긴테쓰,긴테쓰 전차,긴테츠,킨테츠">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko typeBasic -other about">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">철도 이용 안내</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="l-gridWrap -col02">
+							<li class="elem">
+								<a href="modal.html" class="c-picBox boxLink modalIframe">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/korean/h4.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/korean/012-1.png" alt="">
+									</div>
+								</a>
+							</li>
+							<li class="elem">
+								<a href="https://eki.kintetsu.co.jp/korean/T1" class="c-picBox boxLink -pcOnly">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/korean/h5.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/korean/013-1.png" alt="">
+									</div>
+								</a>
+								<a href="https://eki.kintetsu.co.jp/korean/sp/T1" class="c-picBox boxLink -spOnly">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/korean/h5.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/korean/013-1.png" alt="">
+									</div>
+								</a>
+							</li>
+							<li class="elem">
+								<a href="station/route_map/" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/korean/h6.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/korean/ct6.png" alt="">
+									</div>
+								</a>
+							</li>
+							<li class="elem">
+								<a href="station/route_map/" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/korean/h7.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/korean/ct7.png" alt="">
+									</div>
+								</a>
+							</li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="howto/before.html">전차를 타기 전에</a></span></h2>
+						<ul class="l-gridWrap -col03">
+							<li class="elem">
+								<a href="howto/before.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/korean/btn-1.jpg" alt="승차권을 사기 전에"></a>
+							</li>
+							<li class="elem">
+								<a href="howto/before.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/korean/btn-2.jpg" alt="승차권 구매"></a>
+							</li>
+							<li class="elem">
+								<a href="howto/before.html#cnt3" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/korean/btn-3.jpg" alt="불편한 점이 있을 때에는"></a>
+							</li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="howto/howto.html">전차를 탈 때에는</a></span></h2>
+						<ul class="l-gridWrap -col03">
+							<li class="elem">
+								<a href="howto/howto.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/korean/btn-4.jpg" alt="개찰기를 통과한다"></a>
+							</li>
+							<li class="elem">
+								<a href="howto/howto.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/korean/btn-5.jpg" alt="전차를 탄다"></a>
+							</li>
+							<!-- <li class="elem">
+								<a href="howto/howto.html#ForPassengersUsingWheelchairs" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/korean/btn-11.jpg" alt="For Passengers using wheelchairs"></a>
+							</li> -->
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="howto/intrain.html">전차 안에서</a></span></h2>
+						<ul class="l-gridWrap -col03">
+							<li class="elem">
+								<a href="howto/intrain.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/korean/btn-6.jpg" alt="전차 설비"></a>
+							</li>
+							<li class="elem">
+								<a href="howto/intrain.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/korean/btn-7.jpg" alt="승차 매너 안내"></a>
+							</li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="howto/getoff.html">전차를 내리고 나서</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem">
+								<a href="howto/getoff.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/korean/btn-8.jpg" alt="전차를 내린다"></a>
+							</li>
+							<li class="elem">
+								<a href="howto/getoff.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/korean/btn-9.jpg" alt="개찰구(출구)를 찾는다"></a>
+							</li>
+							<li class="elem">
+								<a href="howto/getoff.html#cnt3" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/korean/btn-10.jpg" alt="개찰기를 통과한다"></a>
+							</li>
+							<li class="elem"><a href="../coinlocker/index.html " class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/korean/btn-12.png" alt="주요 역의 코인 로커 사이즈・개수"></a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">홈</a></li>
+				<li>철도 이용 안내</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(function() {
+			$(".modalIframe").colorbox({
+				opacity: 0.7,
+				fixed: true,
+				iframe: true,
+				maxWidth: 960,
+				innerWidth: '90%', //幅の指定
+				innerHeight: '80%' //高さの指定
+			});
+			$(window).resize(function() {
+				$.colorbox.resize({
+					preloading: false,
+					arrowKey: false,
+					loop: false,
+					iframe: true,
+					maxWidth: 960,
+					innerWidth: '90%', //幅の指定
+					innerHeight: '80%' //高さの指定
+				});
+			});
+		});
+	</script>
+</body>
+</html>

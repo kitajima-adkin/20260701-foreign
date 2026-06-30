@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>御城番屋敷 | 观光景点 三重 | 近铁电车</title>
+	<meta name="description" content="这处宅院是担任松坂城警卫重任的“松坂御城番”二十武士及他们的家人居住的宅邸。在现存的江户时代武士宅邸中，这里堪称最大规模，已于2004年列入“国家指定重要文化财”名录。西栋北端的一间宅邸可进入内部参观。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊势志摩）,名古屋,观光,近铁,近铁电车">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">三重(伊勢志摩)</p>
+								<p class="category">历史与传统文化</p>
+								<h1 class="c-title_sXL">御城番屋敷</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/mie/spot24/images/spot24_pic01.png" alt="&copy;松阪市役所">
+								<figcaption class="caption ">
+									<p>&copy;松阪市役所</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>这处宅院是担任松坂城警卫重任的“松坂御城番”二十武士及他们的家人居住的宅邸。在现存的江户时代武士宅邸中，这里堪称最大规模，已于2004年列入“国家指定重要文化财”名录。西栋北端的一间宅邸可进入内部参观。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">图片库</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot24/images/spot24_pic01.png" alt="&copy;松阪市役所">
+											<figcaption class="caption">&copy;松阪市役所</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot24/images/spot24_pic02.png" alt="&copy;松阪市役所">
+											<figcaption class="caption">&copy;松阪市役所</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot24/images/spot24_pic03.png" alt="&copy;松阪市役所">
+											<figcaption class="caption">&copy;松阪市役所</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot24/images/spot24_pic04.png" alt="&copy;松阪市役所">
+											<figcaption class="caption">&copy;松阪市役所</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">资料</p>
+							<h3 class="c-title_sM">御城番屋敷</h3>
+							<p class="area">三重(伊勢志摩)</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>距离近铁<strong>“松阪站（M64）”</strong>步行约15分钟</td>
+								</tr>
+								<tr>
+									<th>地址</th>
+									<td>三重县松阪市殿町1385</td>
+								</tr>
+								<tr>
+									<th>网页</th>
+									<td class="p-linkWrap"><a href="https://www.city.matsusaka.mie.jp/site/kanko/gojyobanyashiki.html" target="_blank" class="link">https://www.city.matsusaka.mie.jp/<br class="-spOnly">site/kanko/gojyobanyashiki.html</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / mie
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_spot_fom_mie.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/">首页</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/">观光景点</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/mie/">三重（伊势志摩）</a></li>
+				<li>御城番屋敷</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

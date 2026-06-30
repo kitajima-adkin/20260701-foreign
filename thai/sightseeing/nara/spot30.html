@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>ซูชิใบพลับและชะงะยุ | สถานที่ท่องเที่ยวในนารา | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="คุณไม่ควรจากนาราไปโดยไม่ได้ลิ้มลองอาหารเลิศรสสองอย่างของนครหลวงโบราณแห่งนี้ ซูชิเป็นอาหารที่คุ้นเคยกันดี แต่เมื่อห่อด้วยใบพลับ จะทำให้ข้าวมีกลิ่นหอมอ่อนๆ ของใบพลับไปด้วย ซูชิทั้งชิ้นจึงมีรสชาติที่อร่อยในรูปแบบใหม่ จากนั้นลองรับประทานชะงะยุ หรือข้าวต้มชาเขียว ซึ่งมีรสชาติที่สัมผัสได้ง่าย และแสดงให้เห็นว่าจิตวิญญาณแห่งความเรียบง่ายเป็นสิ่งที่ดีที่สุด">
+	<meta name="keywords" content="โอซาก้า,นารา,เกียวโต,มิเอะ,อิเซะชิมะ,นาโกย่า,การท่องเที่ยว,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?></head>
+<body class="th sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">นารา</p>
+								<p class="category">อาหารระดับคุณภาพ</p>
+								<h1 class="c-title_sXL">ซูชิใบพลับและชะงะยุ</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nara/spot30/images/spot30_pic01.png" alt=""></figure>
+							<div class="c-lead">
+								<p>คุณไม่ควรจากนาราไปโดยไม่ได้ลิ้มลองอาหารเลิศรสสองอย่างของนครหลวงโบราณแห่งนี้ ซูชิเป็นอาหารที่คุ้นเคยกันดี แต่เมื่อห่อด้วยใบพลับ จะทำให้ข้าวมีกลิ่นหอมอ่อนๆ ของใบพลับไปด้วย ซูชิทั้งชิ้นจึงมีรสชาติที่อร่อยในรูปแบบใหม่ จากนั้นลองรับประทานชะงะยุ หรือข้าวต้มชาเขียว ซึ่งมีรสชาติที่สัมผัสได้ง่าย และแสดงให้เห็นว่าจิตวิญญาณแห่งความเรียบง่ายเป็นสิ่งที่ดีที่สุด</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">อัลบั้มรูปภาพ</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot30/images/spot30_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot30/images/spot30_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot30/images/spot30_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot30/images/spot30_pic04.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/th/th_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/th/th_spot_fom_nara.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/">บ้าน</a></li><li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/">สถานที่ท่องเที่ยว</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/nara/">นารา</a></li>
+				<li>ซูชิใบพลับและชะงะยุ</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-th.html'); ?>
+</body>
+</html>

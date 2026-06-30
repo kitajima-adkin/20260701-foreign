@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>西大寺 | 观光景点 奈良 | 近铁电车</title>
+	<meta name="description" content="西大寺虽屡遭灾祸而损坏，但仍在镰仓时代重建完成，该间特具历史意义的寺院是奈良的「南都七大寺」之一；西大寺的三个主要殿堂(本堂，爱染堂与四王堂)内保存有无数宝物。游客尤其讚叹的是同真人尺寸大小的释迦牟尼佛像。倘若游客在举办「大茶盛式」期间造访西大寺时，就能体会依照传统仪式使用巨大茶碗喝茶，这是西大寺特有的体验。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊势志摩）,名古屋,观光,近铁,近铁电车">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">奈良</p>
+								<p class="category">历史与传统文化</p>
+								<h1 class="c-title_sXL">西大寺</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -oneDay">1日券</li>
+									<li class="elem -twoDay">2日券</li>
+									<li class="elem -fiveDay">5日券</li>
+									<li class="elem -fiveDayPlus">5日券plus</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nara/spot16/images/spot16_pic07.png" alt="&copy;Nara Visitors Bureau"><figcaption class="caption ">
+									<p>&copy;Nara Visitors Bureau</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>西大寺虽屡遭灾祸而损坏，但仍在镰仓时代重建完成，该间特具历史意义的寺院是奈良的「南都七大寺」之一；西大寺的三个主要殿堂(本堂，爱染堂与四王堂)内保存有无数宝物。游客尤其讚叹的是同真人尺寸大小的释迦牟尼佛像。倘若游客在举办「大茶盛式」期间造访西大寺时，就能体会依照传统仪式使用巨大茶碗喝茶，这是西大寺特有的体验。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">图片库</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot16/images/spot16_pic01.png" alt="&copy;Nara Visitors Bureau"><figcaption class="caption">&copy;Nara Visitors Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot16/images/spot16_pic02.png" alt="&copy;Nara Visitors Bureau"><figcaption class="caption">&copy;Nara Visitors Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot16/images/spot16_pic03.png" alt="&copy;Nara Visitors Bureau"><figcaption class="caption">&copy;Nara Visitors Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot16/images/spot16_pic04.png" alt="&copy;Nara Visitors Bureau"><figcaption class="caption">&copy;Nara Visitors Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot16/images/spot16_pic05.png" alt="&copy;Nara Visitors Bureau"><figcaption class="caption">&copy;Nara Visitors Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot16/images/spot16_pic06.png" alt="&copy;Nara Visitors Bureau"><figcaption class="caption">&copy;Nara Visitors Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot16/images/spot16_pic07.png" alt="Photo by Nara City Tourism Association"><figcaption class="caption">Photo by Nara City Tourism Association</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot16/images/spot16_pic08.png" alt="Photo by Nara City Tourism Association"><figcaption class="caption">Photo by Nara City Tourism Association</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot16/images/spot16_pic09.png" alt="Photo by Nara City Tourism Association"><figcaption class="caption">Photo by Nara City Tourism Association</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">资料</p>
+							<h3 class="c-title_sM">西大寺</h3>
+							<p class="area">奈良</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>从近铁 &ldquo;<strong>大和西大寺站(A26/B26)</strong>&rdquo;，步行约5分钟。</td>
+								</tr>
+								<tr>
+									<th>地址</th>
+									<td>奈良县奈良市西大寺芝町1-1-5</td>
+								</tr>
+								<tr>
+									<th>网页</th>
+									<td class="p-linkWrap"><a href="http://saidaiji.or.jp/" target="_blank" class="link">http://saidaiji.or.jp/(日语页面)</a></td>
+								</tr>
+							<!--<tr>
+									<th>近铁周游券优惠</th>
+									<td>
+										<ul class="p-listWrap -dot">
+											<li>本堂参观费成人400日元&rarr;350日元</li>
+										</ul>
+									</td>
+								</tr>-->
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap"><!--include--> <?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_rail-pass.html'); ?> <!--include--></section><!--include
+					Find out more / nara
+					--> <?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_spot_fom_nara.html'); ?> <!--include--></article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/">首页</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/">观光景点</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/nara/">奈良</a></li>
+				<li>西大寺</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-zh-cn.html'); ?>
+</body>
+</html>

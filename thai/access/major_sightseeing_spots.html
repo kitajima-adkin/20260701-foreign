@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>การเดินทางไปพื้นที่ท่องเที่ยวที่สำคัญ | การเดินทางมายังพื้นที่ให้บริการของรถไฟฟ้าคินเท็ตสึ | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="แนะนำการเดินทางไปยังสถานที่ท่องเที่ยวหลักๆและระยะเวลาที่ใช้ในการเดินทาง เว็บไซต์ทางการของรถไฟฟ้าคินเท็ตสึ">
+	<meta name="keywords" content="สถานที่ท่องเที่ยว,ระยะเวลาที่ใช้ในการเดินทาง,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="th typeBasic -other">
+<!--body Start include-->
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">การเดินทางไปพื้นที่ท่องเที่ยวที่สำคัญ</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<figure class="c-picBox -wAuto -mapping"><img src="<?php echo $pathStr; ?>foreign/assets/access/major_sightseeing_spots/images/thai/img_map01.jpg" alt="การเดินทางไปพื้นที่ท่องเที่ยวที่สำคัญ" usemap="#map">
+                        <map name="map">
+                          <area shape="rect" coords="349,66,444,145" href="#access_kyoto">
+                          <area shape="rect" coords="129,227,254,283" href="#access_namba">
+                          <area shape="rect" coords="261,274,378,341" href="#access_abenobashi">
+                          <area shape="rect" coords="635,63,740,149" href="#access_nagoya">
+                        </map>
+						</figure>
+
+					</section>
+					<section id="access_namba">
+						<h2 class="c-title_sL">เวลาเดินทางไปยังสถานที่ท่องเที่ยวแต่ละแห่ง</h2>
+						<h3 class="c-title_sM -bgGray">สถานีโอซาก้านัมบะ</h3>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/major_sightseeing_spots/images/thai/img_time_osaka.png" alt="สถานีโอซาก้านัมบะ"></figure>
+					</section>
+					<section id="access_kyoto">
+						<h3 class="c-title_sM -bgGray">สถานีเกียวโต</h3>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/major_sightseeing_spots/images/thai/img_time_kyoto.png" alt="สถานีเกียวโต"></figure>
+					</section>
+					<section id="access_nagoya">
+						<h3 class="c-title_sM -bgGray">สถานีคินเท็ตสึนาโกย่า</h3>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/major_sightseeing_spots/images/thai/img_time_nagoya.png" alt="สถานีคินเท็ตสึนาโกย่า"></figure>
+					</section>
+					<section id="access_abenobashi">
+						<h3 class="c-title_sM -bgGray">โอซาก้าอะเบะโนะบาชิ</h3>
+						<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/major_sightseeing_spots/images/thai/img_time_abeno.png" alt="โอซาก้าอะเบะโนะบาชิ"></figure>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html" class="link -txt">หน้าหลัก</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/access/">การเดินทางมายังพื้นที่ให้บริการของรถไฟฟ้าคินเท็ตสึ</a></li>
+				<li>การเดินทางไปพื้นที่ท่องเที่ยวที่สำคัญ</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

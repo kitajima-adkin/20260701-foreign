@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="เว็บไซต์ทางการของรถไฟฟ้าคินเท็ตสึ แนะนำข้อมูลรายละเอียดเกี่ยวกับรถไฟฟ้าคินเท็ตสึและวิธีการใช้บริการ เช่น แผนที่เส้นทางเดินรถ ข้อมูลการเดินรถ ค้นหาเส้นทางเดินรถหรือค่าโดยสาร นอกจากนี้ยังมีข้อมูลเกี่ยวกับตั๋วราคาประหยัดและข้อมูลการท่องเที่ยวในเขตพื้นที่ต่างๆตามเส้นทางรถไฟอีกด้วย">
+	<meta name="keywords" content="คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/top/css/top.css">
+</head>
+<body class="th top">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea">
+				<ul class="kvSlide">
+					<li class="kvSlide_elem01">
+						<figure><img src="<?php echo $pathStr; ?>foreign/assets/top/images/top_slide_pic01.jpg" alt=""></figure>
+					</li>
+					<li class="kvSlide_elem02">
+						<figure><img src="<?php echo $pathStr; ?>foreign/assets/top/images/top_slide_pic02.jpg" alt=""></figure>
+					</li>
+					<li class="kvSlide_elem03">
+						<figure><img src="<?php echo $pathStr; ?>foreign/assets/top/images/top_slide_pic03.jpg" alt=""></figure>
+					</li>
+				</ul>
+				<div class="c-title">
+					<h2>
+						ตรวจสอบเส้นทางรถไฟฟ้า/ราคาค่าโดยสาร
+					</h2>
+					<p class="p-linkWrap -center">
+						<a href="<?php echo $pathStr; ?>foreign/thai/about/modal.html" class="link -btn -transparent iframeSp">
+							ค้นหา
+						</a>
+					</p>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+<?php
+	clearstatcache();
+	if(is_file("../teloptopflag")){
+		$txt02=file_get_contents("../teloptopflag");
+		echo <<< EOM
+		<style>
+			#top_topics{display:none}
+			#teloptopInfo{border: 1px solid #999;padding: 10px 20px 10px;border-radius: 5px;border-top: 10px solid #036ab8;max-width: 960px;background: white;width: 100%;margin: 20px auto;}
+			#teloptopInfo div{margin-bottom : 10px;border-bottom : 1px solid #ccc;}
+			#teloptopInfo h3{margin-bottom : 10px;font-weight : bold;}
+			#teloptopInfo p{margin-bottom : 10px;margin-left : 15px;}
+			#teloptopInfo div:last-child{border : 0;}
+		</style>
+		<div id="teloptopInfo"><h2 style="font-size: 20px;margin-bottom: 15px;border-bottom: 1px solid #ccc;padding: 5px 0 10px;">Information</h2>{$txt02}</div>
+EOM;
+	}
+?>
+<?php
+	clearstatcache();
+	if(is_file("/export/home/www/unkou-tmp/unkoutopflag")||is_file("/export/home/www/unkou-tmp/teloptopflag")){
+echo <<<EOF
+<style>
+	#saigaiinfo{display:none;}
+</style>
+<script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+<script>
+$(document).ready(function () {
+	$.getJSON("https://unkou.kintetsu.jp/status.json", function(data){
+		if(data.exists !=0){
+			$("#saigaiinfo").css("display","block");
+		}
+	});
+});
+</script>
+<iframe src="https://unkou.kintetsu.jp/en/" id="saigaiinfo" 
+style="max-width: 942px;height: 1200px;width: 90%;margin: 20px auto;"></iframe>
+EOF;
+	}
+?>
+						<div class="trainInfoBox">
+							<div class="c-title_sS">
+								<h3>
+									ข้อมูลการดำเนินงาน
+								</h3>
+							</div>
+							<div class="c-textBox">
+<?php
+	clearstatcache();
+	$strUnkou0 ='Service on Schedule.';
+	if(is_file("/export/home/www/unkou-tmp/menteflag")){
+		$strUnkou0 ='The train status system is temporarily suspended due to maintenance.';
+	}elseif(is_file("/export/home/www/unkou-tmp/unkouflag")){
+		$strUnkou0 ='There is some information on the train status.';
+	}
+	print '<p><a style="color:#000;text-decoration:none" href="https://unkou.kintetsu.jp/en/" target="_blank">'.$strUnkou0.'</a></p>';
+?>
+							</div>
+						</div>
+<!--
+		<div style="color: red;border: 2px solid red;padding: 10px;margin: -32px auto 80px;max-width: 800px;box-sizing: border-box;font-size: 16px;">
+			<h4 style="color: red;margin-top: 0;margin-bottom: 10px;font-size: 1.2em;text-align: center;">
+ประกาศ
+			</h4>
+			<p style="color: red;margin-bottom: 0;line-height: 1.5;text-align: center;">
+Sightseeing limited express 'AONIYOSHI' หยุดให้บริการชั่วคราวตั้งแต่วันที่ 27 มกราคม - 4 มีนาคม 2026 เนื่องจากมีการซ่อมบำรุงขบวนรถไฟ เราจึงขอขอบพระคุณในความเข้าใจและขออภัยในความไม่สะดวกแก่ลูกค้าทุกท่านมา ณ ที่นี้
+			</p>
+		</div>
+-->
+<!---->
+						<!--div class="p-accordionArea01 accoTitle" style="margin-top: -30px;">
+							<h3 class="accoTitle" style="text-align: center;font-size: 1.2em;">
+								<span style="text-align :left;display : inline-block;">
+									ตั๋วแม่เหล็กของ KINTETSU RAIL PASS จะมีจำหน่ายจนถึงวันที่ 31 มีนาคม 2025
+								</span>
+							</h3>
+							<div class="accoCont">
+								<p class="c-title_sS" style="margin-top: 10px;color : red;text-align :left;">
+ตั๋วแม่เหล็กของ KINTETSU RAIL PASS จะมีจำหน่ายจนถึงวันที่ 31 มีนาคม 2025<br>
+								</p>
+								<p style="margin-top: 10px;">
+ตั้งแต่วันที่ 1 เมษายน 2025 เป็นต้นไป <a href="./ticket/" style="color:#0066B5;text-decoration : underline;">จะจำหน่ายเฉพาะตั๋วดิจิทัลที่สามารถใช้งานผ่านสมาร์ตโฟนและผ่านช่องตรวจตั๋วได้โดยไม่ต้องมีตั๋วแม่เหล็ก</a><br>
+								</p>
+								<p style="margin-top: 10px;">
+อนึ่ง ตั๋วแม่เหล็กและเวาเชอร์(ตั๋วแลกภายหลัง)ที่ซื้อภายในวันที่ 31 มีนาคม 2025 จะสามารถใช้งานได้จนถึงวันหมดอายุที่กำหนดไว้
+
+								</p>
+								<ul class="p-listWrap -asterisk">
+<li>กรุณาระวังวันที่เริ่มใช้งาน กรณีของตั๋วแบบ 2day, 5day และ 5dayplus จะสามารถใช้งานจริงได้ถึงแค่วันที่ 31 กรกฎาคม 2025 เท่านั้น แม้ว่าจำนวนวันที่ใช้งานได้จะยังคงเหลืออยู่ก็ตาม</li>
+<li>วันที่นี้เป็นวันที่ตามเวลาในประเทศญี่ปุ่น</li>
+<li>ไม่สามารถคืนเงินหลังจากแลกเวาเชอร์ที่ช่องบริการของสถานีไปแล้วได้</li>
+								</ul>
+							</div>
+							<script>
+								$(document).ready(function () {
+								function_accordion();
+								});
+							</script>
+						</div-->
+					</section>
+<!---->
+					<section class="highlightArea">
+						<div class="innerWrap">
+							<h3 class="tits">
+								<span>
+									ไฮไลท์ตลอดสองฟากฝั่งของ<br class="-spOnly">รถไฟคินเท็ตสึและตัวรถไฟ<br class="-pcOnly">คินเท็ตสึ
+								</span>
+							</h3>
+							<div class="movieBlock">
+								<h4>
+									<span>รวมคลิปวิดีโอ</span>ชมบรรยากาศตลอดสองข้างทาง<br class="-spOnly">ของรถไฟคินเท็ตสึ
+								</h4>
+								<div class="flex">
+									<div class="txtBox">
+										<p>
+ตลอดสองข้างทางของรถไฟคินเท็ตสึ มีสถานที่ขึ้นชื่อหลายแห่งที่ให้คุณได้สัมผัสกับบรรยากาศสี่ฤดู รวมไปถึงประวัติศาสตร์และวัฒนธรรมของญี่ปุ่น นอกจากนี้ยังมีรถด่วนพิเศษเพื่อการท่องเที่ยวที่มีเสน่ห์ดึงดูด ซึ่งช่วยเติมเต็มความสนุกในการท่องเที่ยวของคุณได้มากขึ้นเมื่อตระเวนไปตามสถานที่ขึ้นชื่อต่าง ๆ ลองชมคลิปวิดีโอเพื่อเป็นข้อมูลอ้างอิงสำหรับการเดินทางของคุณ
+										</p>
+										<p class="p-linkWrap">
+											<a href="<?php echo $pathStr; ?>foreign/thai/movie/" class="link -btn -line">
+												รายละเอียดเพิ่มเติมที่นี่
+											</a>
+										</p>
+									</div>
+									<div class="movieBox">
+										<video width="100%" muted autoplay webkit-playsinline playsinline loop>
+											<source src="<?php echo $pathStr; ?>foreign/assets/top/video/kintetsu_30sec.mp4" type="video/mp4">
+										</video>
+									</div>
+								</div>
+							</div>
+							<div class="sightseeingBlock">
+								<h4>
+									คอร์สตัวอย่าง
+								</h4>
+								<div class="flex">
+									<div class="txtBox">
+										<p>
+											ขอแนะนำเส้นทางตัวอย่างที่จะเป็นแนวทางในการวางแผนการท่องเที่ยวของคุณ
+										</p>
+										<p class="p-linkWrap">
+											<a href="<?php echo $pathStr; ?>foreign/thai/planyourtrip/" class="link -btn -line">
+												คลิกที่นี่เพื่อดูรายละเอียด
+											</a>
+										</p>
+									</div>
+									<figure>
+										<img src="<?php echo $pathStr; ?>foreign/assets/top/images/top_planyourtrip_img01.jpg" alt=""/>
+									</figure>
+								</div>
+							</div>
+							<div class="sightseeingBlock">
+								<h4>
+									สถานที่ท่องเที่ยว
+								</h4>
+								<div class="flex">
+									<div class="txtBox">
+										<p>
+											เราขอแนะนำสถานที่ท่องเที่ยวตลอดสองข้างทางของรถไฟ<br class="-spOnly">คินเท็ตสึที่เต็มไปด้วยไฮไลท์มากมาย โปรดเลือกสถานที่ที่คุณชื่นชอบ
+										</p>
+										<p class="p-linkWrap">
+											<a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/" class="link -btn -line">
+												รายละเอียดเพิ่มเติมที่นี่
+											</a>
+										</p>
+									</div>
+									<figure>
+										<img src="<?php echo $pathStr; ?>foreign/assets/top/images/top_sightseeing_img01.jpg" alt=""/>
+									</figure>
+								</div>
+							</div>
+							<!-- 202308 add -->
+								<div class="photoGallery">
+									<h4>
+										แกลเลอรี่ภาพ<span class="note">*ไปยังบัญชี Instagram อย่างเป็นทางการของรถไฟฟ้าคินเท็ตสึ</span>
+									</h4>
+									<ul class="insta_list flex"></ul>
+								</div>
+							<!-- //202308 add -->
+						</div>
+					</section>
+					
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/th/th_rail-pass.html'); ?>
+					</section>
+					
+					<section>
+						<div class="innerWrap">
+							<p style="text-align:center;">
+								<a href="../english/mijumaruliner/" target="_blank"><img src="../english/mijumaruliner/bn_mijumaruliner.jpg" alt="OshawottLiner, Kintetsu Limited Express"></a>
+							</p>
+						</div>
+					</section>
+					<section>
+						<div class="innerWrap">
+							<div class="p-boxWrap" style="margin-bottom: 25px;">
+								<a href="./contactless/" class="link -btn -line">
+									<div class="c-picBox -wAuto" style="position : relative;">
+										<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_bnr_thai.svg?250401"  alt="ชำระค่าโดยสารได้ง่ายๆ! เพียงแตะชำระ" style="width : 100%">
+										<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_bnr.webp?250401" alt="บริการแตะชำระค่าโดยสาร (Tap to ride) คือ " style="position : absolute;top:0;left:0;width : 100%;">
+									</div>
+								</a>
+							</div>
+							<p class="p-linkWrap -center">
+								<a href="./contactless/" class="link -btn -line">
+									<span style="display : inline-block">
+										บริการแตะชำระค่าโดยสาร (Tap to ride) คือ 
+									</span>
+								</a>
+							</p>
+						</div>
+					</section>
+					
+					<section class="innerWrap">
+						<p>
+							<a href="about/limited_express/ticket.html#ticket01" class="p-bnrBtn -picBg -reservation" style="background: url(<?php echo $pathStr; ?>foreign/assets/common/images/link_reservation_bg01-shimakaze.jpg) no-repeat 0 0/cover;background-position : center;}">
+								<span class="-large">การซื้อตั๋วขบวนด่วนพิเศษทางออนไลน์</span>
+							</a>
+						</p>
+					</section>
+					<section class="innerWrap footLink">
+						<ul class="btn">
+							<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/thai/wifi/" class="link -btn -gray -noRounded"><span class="iconPic -wifi01"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/icon_wifi01.png" alt=""></span>ข้อมูลแนะนำเกี่ยวกับไวไฟฟรี (Free Wi-Fi)</a></li>
+							<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/thai/about/station/route_map/" class="link -btn -gray -noRounded"><span class="iconPic -train01"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/icon_train01.png" alt=""></span>แผนที่เส้นทางรถไฟ</a></li>
+						</ul>
+						<ul class="list">
+							<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/thai/about/index.html" class="link -btn iconPic-wifi01">ท่องเที่ยวด้วยรถไฟฟ้า</a></li>
+							<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/thai/about/limited_express/" class="link -btn">คู่มือรถไฟฟ้าด่วนพิเศษ</a></li>
+							<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/thai/access/" class="link -btn">การเดินทางมายังเส้นทางของรถไฟฟ้าคินเท็ตสึ</a></li>
+						</ul>
+						<ul class="bnr">
+							<li><a href="https://global.miyakohotels.ne.jp/?_gl=1%2A8a2hr0%2A_ga%2AMTcyNDgxMzk2OS4xNjkzOTc2NDI5%2A_ga_HQWMS4B5DB%2AMTcwNzgyMTI0Mi4xOS4xLjE3MDc4MjIyNzAuNTQuMC4w&_ga=2.109276037.1828238993.1707821242-1724813969.1693976429" target="_blank" class="-border"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/bnr_miyako_hotels.jpg" alt=""></a></li>
+							<li><a href="https://www.abenoharukas-300.jp/en/" target="_blank"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/bnr_abeno_harukas.jpg" alt=""></a></li>
+							<li><a href="https://kansaionepass.com/kf_pr/kf_pr_en.html" target="_blank"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/bnr_kansaionepass.jpg" alt=""></a></li>
+							<li><a href="https://fromjapan.info/th/tag/kintetsurailway-th/" target="_blank"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/bnr_fromjapan.jpg" alt=""></a></li>
+						</ul>
+						<ul class="btn mgt30">
+							<li class="p-linkWrap">
+								<a href="https://www.facebook.com/kintetsurailway.th" target="_blank">
+									<img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/bnr_fb.png"
+									alt="The Official Facebook Page of Kintetsu">
+								</a>
+							</li>
+							<li class="p-linkWrap">
+								<a href="https://www.instagram.com/nara_mie_kintetsu_trip/" target="_blank">
+									<img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/bnr_ig.png"
+									alt="The Official Instagram of Kintetsu">
+								</a>
+							</li>
+						</ul>
+<!--						
+						<ul class="btn mgt20">
+							<li class="p-linkWrap">
+								<a href="https://www.nankai.co.jp/contents/3-3-sun/en/index.html" target="_blank" class="textbanner">
+									<img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/bnr_33SUN.jpg"
+									alt="Osaka-Nagoya Rail Pass">
+								</a>
+							</li>
+						</ul>
+-->
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="floatingMenu">
+<!--
+		<div id="footer-fixed-banner">
+			<a href="https://www.nankai.co.jp/contents/3-3-sun/en/index.html" target="_blank">Osaka-Nagoya Rail Pass</a>
+			<button class="close-button" onclick="this.parentNode.style.display='none';"></button>
+		</div>
+-->		
+		<ul class="">
+			<li><a href="<?php echo $pathStr; ?>foreign/thai/about/modal.html" class="icon-search01 iframeSp">ตรวจสอบเส้นทางรถไฟฟ้า/ราคาค่าโดยสาร</a></li>
+			<li><a href="<?php echo $pathStr; ?>foreign/thai/ticket/"          class="icon-pass01"           >ตั๋วราคาพิเศษ</a></li>
+			<li><a href="about/limited_express/ticket.html#ticket01"    class="icon-reserve01"        >การซื้อตั๋วขบวนด่วนพิเศษทางออนไลน์</a></li>
+		</ul>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(window).on('load', function () {
+			$('.kvSlide').slick({
+				fade: true,
+				autoplaySpeed: 4000,
+				speed: 1000,
+				autoplay: true
+			});
+		});
+		floatingMenu = $(".floatingMenu");
+		eveTimer = null;
+		floatingMenu_fadeSpeed = 300;
+		footHeight = $("footer").innerHeight() + 100; // フッターの高さ
+		floatingMenuHeight = $(".floatingMenu").height(); // フッターの高さ
+		scrollHeight = $(document).innerHeight();
+		scrollPosition = $(window).innerHeight() + $(window).scrollTop(); // ウィンドウの高さ+スクロールし
+		$(window).scroll(function (e) {
+			scrollHeight = $(document).innerHeight();
+			scrollPosition = $(window).innerHeight() + $(window).scrollTop(); // ウィンドウの高さ+スクロールした高さ→ 現在のトップからの位置
+			//		footAreaBottomHeight = $(".footer_area-bottom").innerHeight() - 30;
+			if (scrollHeight - scrollPosition <= footHeight) {
+				$(floatingMenu).css({
+					position: "initial"
+				});
+			} else {
+				$(floatingMenu).css({
+					position: "fixed"
+				});
+			}
+		});
+	</script>
+	<script>
+$(function () {
+	$.ajax({
+		type: 'GET',
+		url: 'https://graph.facebook.com/v17.0/17841408874858178?fields=name%2Cmedia.limit(4)%7Bcaption%2Clike_count%2Cmedia_url%2Cpermalink%2Ctimestamp%2Cthumbnail_url%2Cmedia_type%2Cusername%7D&access_token=EAAMTJY90Bd4BO2T6p4XZC7p5s6M5FwhVUtpdvWX2ws4fnidwlDdKmUXZAixhKLzeiqpkr4txU6Hrx0xxFrCFEdiR5mjiI6teZBmXn829AM9rv75ralzaYkuXw2YzKtFEyz0SufAasiGP1uVuFijnsEXc2gOkpBAzzgvhMrOZAlInFkhaNkgpIRBsQ3baNtm1',
+		
+		dataType: 'json',
+		success: function (json) {
+
+			var html = '';
+			var insta = json.media.data;
+			for (var i = 0; i < 4; i++) {
+				var media_type = insta[i].media_type;
+				if (insta[i].media_type == "IMAGE" || insta[i].media_type == "CAROUSEL_ALBUM") {
+					html += '<li><a href="' + insta[i].permalink + '" target="_blank" rel="noopener noreferrer"><span class="square-content"><img src="' + insta[i].media_url + '"></span></a></li>';
+				} else if (media_type == "VIDEO") {
+					html += '<li><a href="' + insta[i].permalink + '" target="_blank" rel="noopener noreferrer"><span class="square-content"><img src="' + insta[i].thumbnail_url + '"></span></a></li>';
+					var media_type = '';
+				}
+			}
+			$(".insta_list").append(html);
+		},
+		error: function () {
+
+			//エラー時の処理
+		}
+	});
+});
+							</script>
+</body>
+</html>

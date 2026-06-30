@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>綠洲21 | 觀光景點 名古屋 | 近鐵電車</title>
+	<meta name="description" content="深受海外遊客喜愛的綠洲21，是由一個以懸掛於空中的巨大(十四公尺)的被稱為「水之宇宙飛船」的橢圓形建築物為中心構成的。遊客可以乘坐上宇宙船，體會一面繞著邊緣在&ldquo;空中漫步&rdquo;，並且一面欣賞美妙的流水。遊客也可在下方的&ldquo;綠色大地&rdquo;上悠閒地眺望各季節的綠色植物，以及使用地下層中所有的商業設施。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,觀光,近鐵,近鐵電車">
+	<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW sightseeing -spot">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">名古屋</p>
+								<p class="category">公園與娛樂</p>
+								<h1 class="c-title_sXL">綠洲21</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic06.png" alt=""></figure>
+							<div class="c-lead">
+								<p>深受海外遊客喜愛的綠洲21，是由一個以懸掛於空中的巨大(十四公尺)的被稱為「水之宇宙飛船」的橢圓形建築物為中心構成的。遊客可以乘坐上宇宙船，體會一面繞著邊緣在&ldquo;空中漫步&rdquo;，並且一面欣賞美妙的流水。遊客也可在下方的&ldquo;綠色大地&rdquo;上悠閒地眺望各季節的綠色植物，以及使用地下層中所有的商業設施。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">圖片庫</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic04.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic05.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot09/images/spot09_pic06.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">資料</p>
+							<h3 class="c-title_sM">綠洲21</h3>
+							<p class="area">名古屋</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>請在近鐵「<strong>近鐵名古屋站(E01)</strong>」換乘名古屋市營地鐵到「<strong>榮站(H10/M05)</strong>」，下車就抵達目的地。</td>
+								</tr>
+								<tr>
+									<th>地址</th>
+									<td>愛知縣名古屋市東區東櫻1-11-1</td>
+								</tr>
+								<tr>
+									<th>網址</th>
+									<td class="p-linkWrap"><a href="https://www.sakaepark.co.jp/cn/" target="_blank" class="link">https://www.sakaepark.co.jp/cn/</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_rail-pass.html'); ?>
+					</section>
+					<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_spot_fom_nagoya.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/">觀光景點</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/nagoya/">名古屋</a></li>
+				<li>綠洲21</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot-zh-tw.html'); ?>
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>前往近鐵地區的交通方式 | 近鐵電車</title>
+	<meta name="description" content="介紹從機場、新幹線到近鐵線的交通方式，以及前往主要旅遊景點所需時間等。近鐵電車的官方網站。">
+	<meta name="keywords" content="機場,新幹線,交通方式,近鐵,近鐵電車">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW typeBasic -other">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">前往近鐵地區的交通方式</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<figure><img src="../../assets/access/images/chinese-han/fig_map01.png" alt="地圖" usemap="#Map" class="indexMap">
+							<map name="Map">
+								<area shape="poly" coords="212,260" href="#">
+								<area shape="poly" coords="217,257" href="#">
+								<area shape="poly" coords="426,261" href="#">
+								<area shape="poly" coords="402,255,464,217,489,251,423,288" href="<?php echo $pathStr; ?>foreign/chinese-han/access/superexpress.html">
+								<area shape="poly" coords="774,239,847,193,877,227,787,288,759,250" href="<?php echo $pathStr; ?>foreign/chinese-han/access/superexpress.html">
+								<area shape="poly" coords="207,258,296,207,315,249,225,294" href="<?php echo $pathStr; ?>foreign/chinese-han/access/superexpress.html">
+								<area shape="rect" coords="63,590,212,661" href="<?php echo $pathStr; ?>foreign/chinese-han/access/kix.html">
+								<area shape="rect" coords="728,400,932,469" href="<?php echo $pathStr; ?>foreign/chinese-han/access/ngo.html">
+							</map>
+						</figure>
+						<div class="innerWrap l-gridWrap -col02">
+							<div class="cardBox -horizontal elem">
+								<a href="kix.html">
+									<figure class="elemLeft c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic01.jpg">
+									</figure>
+									<div class="elemRight">
+										<h2 class="c-title_sS -left">由關西國際機場出發</h2>
+									</div>
+								</a>
+							</div>
+							<div class="cardBox -horizontal elem">
+								<a href="ngo.html">
+									<figure class="elemLeft c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic02.jpg">
+									</figure>
+									<div class="elemRight">
+										<h2 class="c-title_sS -left">由中部國際機場（新特麗亞）出發</h2>
+									</div>
+								</a>
+							</div>
+							<div class="cardBox -horizontal elem">
+								<a href="superexpress.html">
+									<figure class="elemLeft c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic03.jpg">
+									</figure>
+									<div class="elemRight">
+										<h2 class="c-title_sS -left">由新幹線車站出發</h2>
+									</div>
+								</a>
+							</div>
+							<div class="cardBox -horizontal elem">
+								<a href="major_sightseeing_spots.html">
+									<figure class="elemLeft c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/access/images/link_pic04.jpg">
+									</figure>
+									<div class="elemRight">
+										<h2 class="c-title_sS -left">前往主要觀光地區的交通指南</h2>
+									</div>
+								</a>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/" class="link -txt">首頁</a></li>
+				<li>前往近鐵地區的交通方式</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+
+</html>

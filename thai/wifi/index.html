@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>ข้อมูลแนะนำเกี่ยวกับไวไฟฟรี (KINTETSU Free Wi-Fi) | รถไฟฟ้าคินเท็ตสึ</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="th typeBasic -other wifi">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">ข้อมูลแนะนำเกี่ยวกับไวไฟฟรี (Free Wi-Fi)</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section class="wifiMap">
+						<h3 class="c-title_sM -left">รถด่วนพิเศษที่เข้าข่าย</h3>
+						<ul class="p-listWrap -dot">
+							<li class="c-text"><a href="../hinotori/index.html" class="font_bold">"HINOTORI"</a></li>
+							<li class="c-text"><a href="../about/limited_express/type.html#shimakaze" class="font_bold">รถด่วนพิเศษเพื่อการท่องเที่ยว "Shimakaze"</a></li>
+							<li class="c-text"><a href="../aoniyoshi/index.html" class="font_bold">รถด่วนพิเศษเพื่อการท่องเที่ยว "AONIYOSHI"</a></li>
+							<li class="c-text"><a href="../about/limited_express/type.html#urban" class="font_bold">"Urban Liner"</a></li>
+							<li class="c-text"><a href="../about/limited_express/type.html#iseshima" class="font_bold">"Ise-Shima Liner"</a></li>
+						</ul>
+						<ul class="p-listWrap -asterisk">
+							<li class="c-text"><a href="../about/limited_express/type.html" class="font_bold">ดูรถด่วนพิเศษอื่นๆ ได้ที่นี่</a></li>
+						</ul>
+					</section>
+					<section class="stations">
+						<h3 class="c-title_sM -left">สถานีที่เข้าข่าย</h3>
+						<div class="tableWrap tblScroll01">
+							<table class="tableColumn01">
+								<tbody>
+									<tr>
+										<th class="wifi-red">โอซาก้านัมบะ</th>
+										<td class="dN719"><span class="wborder">A01</span></td>
+										<th class="wifi-red">คินเท็ตสึนารา</th>
+										<td class="dN719"><span class="wborder">A28</span></td>
+									</tr>
+									<tr>
+										<th class="wifi-red">เกียวโต</th>
+										<td class="dN795"><span class="wborder">B01</span></td>
+										<th class="wifi-red">คินเท็ตสึนาโกย่า</th>
+										<td class="dF38"><span class="wborder">E01</span></td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<div class="wifiBtn">
+							<ul class="l-gridWrap -col02">
+								<li class="elem wifiBtn02">
+									<a href="#howto02">
+										<figure><img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/thai/wifi_logo02.png" alt=""></figure>
+										<span class="textWrap">
+											<span>Kintetsu Railway Free Wi-Fi</span><span>วิธีการใช้งาน</span>
+										</span>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section class="howto">
+						<h2 class="c-title_sL -bgBlue -left">วิธีการใช้งาน</h2>
+						<div class="logo" id="howto02">
+							<figure class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/thai/wifi_logo02.png" class="wifiLogo2">
+							</figure>
+							<p class="subText01">
+								Kintetsu Railway<br>Free Wi-Fi
+							</p>
+						</div>
+						<div class="c-flowBoxWrap">
+							<div class="l-gridWrap -col03 -left">
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">1</span></h4>
+									<div class="c-textBox">
+										<p class="c-text">
+										<!--แตะ "การตั้งค่า"<br>
+											ไปที่ "Wi-Fi" แล้วเปิดการใช้งาน จากนั้นเลือก Kintetsu_Railway_Free_Wi-Fi ในรายชื่อเครือข่าย<br>
+											กลับไปที่หน้าเริ่มต้นแล้วแตะที่เบราว์เซอร์-->
+											แตะ "การตั้งค่า"<br>
+											ไปที่ "Wi-Fi" แล้วเปิดการใช้งาน จากนั้นเลือก Kintetsu_Railway_Free_Wi-Fi หรือ Kintetsu_Railway_Free_Wi-Fi2<br>
+											กลับไปที่หน้าเริ่มต้นแล้วแตะที่เบราว์เซอร์
+										</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/thai/wifi_img01.png" class="wifi flow" alt="">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">2</span></h4>
+									<div class="c-textBox">
+										<p class="c-text"><span class="c-fwBold">หน้าล็อกอิน</span><br>
+										หน้าเข้าสู่ระบบ：<a href="http://a.wi2.co.jp/" target="_blank" class="c-fwBold">a.wi2.co.jp</a></p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/thai/wifi_img02.png" class="wifi flow" alt="">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">3</span></h4>
+									<div class="c-textBox">
+										<p class="c-text"><span class="c-fwBold">การล็อกอินผ่านสื่อสังคมออนไลน์</span><br>กรอก ID <br>และรหัสผ่านในหน้าล็อกอินของสื่อสังคมออนไลน์นั้นๆ จากนั้นกดล็อกอินเข้าสู่ระบบ</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/thai/wifi_img03.png" class="wifi flow" alt="">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">4</span></h4>
+									<div class="c-textBox">
+										<p class="c-text"><span class="c-fwBold">การล็อกอินด้วยอีเมลแอดเดรส</span><br>กรอกอีเมลแอดเดรส จากนั้นแตะที่ปุ่มส่ง เพื่อลงทะเบียนใช้งานชั่วคราว</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/thai/railway_wifi_img05.png" class="wifi flow" alt="">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">5</span></h4>
+									<div class="c-textBox">
+										<p class="c-text">หลังจากได้รับเมลแล้วให้ <br>แตะลิงก์ที่อยู่ในเมลดังกล่าวภายใน 5 นาที เพื่อทําการลงทะเบียนใช้งานจริง</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/thai/railway_wifi_img04.png" class="wifi flow" alt="">
+									</figure>
+								</div>
+								<div class="elem flowBox">
+									<h4 class="c-title_sM -left"><span class="num">6</span></h4>
+									<div class="c-textBox">
+										<p class="c-text">ใช้บริการอินเทอร์เน็ตได้</p>
+									</div>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/wifi/images/thai/wifi_img06.png" class="wifi flow" alt="">
+									</figure>
+								</div>
+							</div>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">หน้าหลัก</a></li>
+				<li>ข้อมูลแนะนำเกี่ยวกับไวไฟฟรี (Free Wi-Fi)</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

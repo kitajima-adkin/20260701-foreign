@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>อะมะฮัทฮะชิมัง | สถานที่ท่องเที่ยวในมิเอะ | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="รับประสบการณ์จริงในด้านวัฒนธรรมดั้งเดิมของญี่ปุ่นด้วยการไปเยือนอะมะฮัทฮะชิมังที่ซึ่งนักดำน้ำหญิงที่เรียกกันว่าอะมะซังกุลีกุจออยู่กับการให้บริการลูกค้าของตนเองในทุกวันนี้ ลองชิมตัวอย่างอาหารที่ปรุงจากอาหารทะเลสดซึ่งย่างต่อหน้าของคุณเลย รับฟังอะมะเล่าเรื่องราวเกี่ยวกับวัฒนธรรมและวิถีชีวิตที่ไม่ซ้ำใคร แล้วลองสวมเสื้อผ้าของอะมะมาร่วมเต้นรำพื้นเมืองที่สืบทอดกันมากับพวกเธอ นับเป็นทริปย้อนเวลาที่คุณจะไม่อาจลืมได้ง่ายๆ">
+	<meta name="keywords" content="โอซาก้า,นารา,เกียวโต,มิเอะ,อิเซะชิมะ,นาโกย่า,การท่องเที่ยว,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?></head>
+<body class="th sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">มิเอะ (อิเซะ-ชิมะ)</p>
+								<p class="category">ประสบการณ์จริง</p>
+								<h1 class="c-title_sXL">อะมะฮัทฮะชิมัง</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -fiveDay">5day PASS</li>
+									<li class="elem -fiveDayPlus">5day plus PASS</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic06.png" alt=""></figure>
+							<div class="c-lead">
+								<p>รับประสบการณ์จริงในด้านวัฒนธรรมดั้งเดิมของญี่ปุ่นด้วยการไปเยือนอะมะฮัทฮะชิมังที่ซึ่งนักดำน้ำหญิงที่เรียกกันว่าอะมะซังกุลีกุจออยู่กับการให้บริการลูกค้าของตนเองในทุกวันนี้ ลองชิมตัวอย่างอาหารที่ปรุงจากอาหารทะเลสดซึ่งย่างต่อหน้าของคุณเลย รับฟังอะมะเล่าเรื่องราวเกี่ยวกับวัฒนธรรมและวิถีชีวิตที่ไม่ซ้ำใคร แล้วลองสวมเสื้อผ้าของอะมะมาร่วมเต้นรำพื้นเมืองที่สืบทอดกันมากับพวกเธอ นับเป็นทริปย้อนเวลาที่คุณจะไม่อาจลืมได้ง่ายๆ</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">อัลบั้มรูปภาพ</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic04.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic05.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic06.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot19/images/spot19_pic07.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">ข้อมูล</p>
+							<h3 class="c-title_sM">อะมะฮัทฮะชิมัง</h3>
+							<p class="area">มิเอะ (อิเซะ-ชิมะ)</p>
+							<table class="p-table">
+								<tr>
+									<th>วิธีไป</th>
+									<td>รถชัทเทิลบัส (&rdquo;ชัทเทิลอะมะ&rdquo;) พร้อมให้บริการจาก<strong>สถานีโทะบะ (M78)</strong> ของรถไฟคินเท็ตสึ (ประมาณ 25 นาที ต้องจองล่วงหน้า)</td>
+								</tr>
+								<tr>
+									<th>ที่อยู่</th>
+									<td>819 โอะซัทสึ-โช โทะบะ-ชิ มิเอะ</td>
+								</tr>
+								<tr>
+									<th>เว็บไซต์</th>
+									<td class="p-linkWrap"><a href="http://amakoya.com/english%20page.htm" target="_blank" class="link">http://amakoya.com/english%20page.htm</a></td>
+								</tr>
+							<!--<tr>
+									<th>KINTETSU RAIL PASS สิทธิประโยชน์</th>
+									<td>
+										<ul class="p-listWrap -dot">
+											<li>ส่วนลด 100 เยนสำหรับประสบการณ์ที่อะมะฮัท (เฉพาะผู้ใหญ่และรับเงินสดเท่านั้น)*ไม่สามารถรวมกับกับส่วนลดอื่นใดได้</li>
+										</ul>
+									</td>
+								</tr>-->
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/th/th_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/th/th_spot_fom_mie.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/">บ้าน</a></li><li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/">สถานที่ท่องเที่ยว</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/mie/">มิเอะ (อิเซะ-ชิมะ)</a></li>
+				<li>อะมะฮัทฮะชิมัง</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-th.html'); ?>
+</body>
+</html>

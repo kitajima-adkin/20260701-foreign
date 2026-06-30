@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>鳗鱼饭三吃(HITUMABUSHI) | 观光景点 名古屋 | 近铁电车</title>
+	<meta name="description" content="鳗鱼是日本菜中特别宝贵的珍馐，而名古屋流派的吃法，则更是美味。&ldquo;鳗鱼饭三吃(HITUMABUSHI)&rdquo;就是自古以来深受当地人喜爱的一道菜，其中的理由也令人信服。这是因为它虽是一道菜，却能将鳗鱼以三种吃法来享受。首先第一碗，品尝烤得爽脆，且有嚼头，保留着鳗鱼原有风味的美味。接下来，加上绿芥末，绿葱，海苔等佐料，使鳗鱼的风味更加突出，品尝不同的口感。最后，浇上用茶，或汤底烹制的汤汁，以茶泡饭方式享用，温暖身心。各家名店各自的调味都各有讲究，不妨多吃多尝对比一下，请您务必尽情享受！ ">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊势志摩）,名古屋,观光,近铁,近铁电车">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">名古屋</p>
+								<p class="category">美食</p>
+								<h1 class="c-title_sXL">鳗鱼饭三吃(HITUMABUSHI)</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic07.png" alt=""></figure>
+							<div class="c-lead">
+								<p>鳗鱼是日本菜中特别宝贵的珍馐，而名古屋流派的吃法，则更是美味。&ldquo;鳗鱼饭三吃(HITUMABUSHI)&rdquo;就是自古以来深受当地人喜爱的一道菜，其中的理由也令人信服。这是因为它虽是一道菜，却能将鳗鱼以三种吃法来享受。首先第一碗，品尝烤得爽脆，且有嚼头，保留着鳗鱼原有风味的美味。接下来，加上绿芥末，绿葱，海苔等佐料，使鳗鱼的风味更加突出，品尝不同的口感。最后，浇上用茶，或汤底烹制的汤汁，以茶泡饭方式享用，温暖身心。各家名店各自的调味都各有讲究，不妨多吃多尝对比一下，请您务必尽情享受！ </p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">图片库</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic04.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic05.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic06.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nagoya/spot12/images/spot12_pic07.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_spot_fom_nagoya.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/">首页</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/">观光景点</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/nagoya/">名古屋</a></li>
+				<li>鳗鱼饭三吃(HITUMABUSHI)</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-zh-cn.html'); ?>
+</body>
+</html>

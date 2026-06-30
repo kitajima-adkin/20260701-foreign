@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="jp">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>デジタル券の使い方 | お得なきっぷ | 近畿日本鉄道</title>
+	<meta name="description" content="KINTETSU RAIL PASS デジタル券の使い方について紹介します。近畿日本鉄道の公式サイトです。">
+	<meta name="keywords" content="KINTETSU RAIL PASS,近鉄電車周遊券,お得なきっぷ,近鉄,近鉄電車">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/japanese/common/css/eticket.css">
+</head>
+
+<body class="jp typeBasic -other eticket">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+				<section class="kvArea -min">
+					<div class="c-titleArea">
+						<h1 class="c-title_sXL">デジタル券の使い方</h1>
+						<h2 class="sub">KINTETSU RAIL PASS は、大阪、奈良、京都、名古屋、三重（伊勢志摩）への手頃な価格の便利なデジタル券です。<br>
+							ここでは、KINTETSU RAIL PASSの使い方をご説明します。</h2>
+					</div>
+				</section>
+				<main>
+					<article class="innerWrap">
+
+						<section class="innerWrap">
+							<h2 class="c-title_sM -cBlk">デジタル券の使い方が分かる動画はこちら</h2>
+						</section>
+
+						<div class="eticketImgs">
+							<button class="js-modal-button" data-video-id="TBV4aN6XqBo"><img src="../../../foreign/assets/ticket/krp/images/thumbnail_howto_krp.jpg" alt=""></button>
+						</div>
+						<ul class="p-linkWrap l-gridWrap -col02">
+							<li class="elem"><a href="#eticket01" class="link -btn -line -ancer">ご購入の前に</a></li>
+							<li class="elem"><a href="#eticket02" class="link -btn -line -ancer">ご利用の前に</a></li>
+							<li class="elem"><a href="#eticket03" class="link -btn -line -ancer">使い方　～利用開始時～</a></li>
+							<li class="elem"><a href="#eticket04" class="link -btn -line -ancer">使い方　～近鉄電車・ケーブルカーの利用～</a></li>
+							<li class="elem"><a href="#eticket05" class="link -btn -line -ancer">使い方　～伊賀鉄道・バス・<br class="is-sp">施設の利用～</a></li>
+							<li class="elem"><a href="#otp" class="link -btn -line -ancer">ワンタイムパスワード(OTP)が求められたときは</a></li>
+						</ul>
+
+						<section id="eticket01">
+							<h2 class="c-title_sM -bgBlue">ご購入の前に</h2>
+							<h3 class="c-title_sS -left">● 利用者ご自身のスマホでの購入がおすすめ</h3>
+							<p>1人1端末1予約を推奨しますが、端末をお持ちでない場合など1予約で複数枚購入する場合は、代表者が使用する一つの端末でご利用ください。</p>
+							<h3 class="c-title_sS -left">● 1予約につきご購入は4枚まで</h3>
+						</section>
+						<section id="eticket02">
+							<h2 class="c-title_sM -bgBlue">ご利用の前に</h2>
+							<ul class="p-listWrap -check c-fwBold">
+								<li class="checkOra"><span class="-colorOra">必ず「利用開始日」に「利用開始」ボタンを押してください。</span><br><span class="c-fwN">取り消しはできません。</span></li>
+								<li>ブラウザの自動翻訳機能を閉じてください。</li>
+								<li>ダークモードは解除してください。</li>
+								<li>端末の自動回転機能をOFFにしてください。</li>
+								<li>QRコードのスクリーンショットでは入出場できません。</li>
+								<li>初めてチケットを表示させた環境と異なる環境からアクセスをした場合、ワンタイムパスワードが要求されます。</li>
+								<li>お使いになれない場合は、以下の利用推奨環境を満たしているかをご確認ください。
+									<p class="c-fwN note">【デジタル券の利用推奨環境】<br>
+										iOS 15以上/Safari（最新版）、Android 10.0以上/Chrome（最新版）<br>
+										※推奨閲覧環境においても、お使いの端末やご使用環境によってはご利用いただけない場合がございます。</p>
+								</li>
+							</ul>
+						</section>
+						<section id="eticket03">
+							<h2 class="c-title_sM -bgBlue">使い方　～利用開始時～</h2>
+							<ul class="p-listWrap -check c-fwBold">
+								<li class="checkOra -colorOra">必ず「利用開始日」に「利用開始」ボタンを押してください。
+								</li>
+							</ul>
+							<div class="stepSliderWrap">
+								<div class="stepSlider">
+									<div class="slick-slide step01">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_01.png" alt="キャプチャ画面" /></figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step1</span></h3>
+												<p>購入時に送付されるメールまたはバウチャーのURLからデジタルチケットを表示させます。</p>
+											</div>
+										</div>
+									</div>
+									<div class="slick-slide step02">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_02.png" alt="キャプチャ画面" /></figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step2</span></h3>
+												<p>ご使用の言語に変更します。</p>
+											</div>
+										</div>
+									</div>
+									<div class="slick-slide step03">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_03.png" alt="キャプチャ画面" /></figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step3</span></h3>
+												<p>チケットが表示されます。</p>
+												<p class="c-fwN">※チケットが表示されているブラウザを閉じた場合でも、再度①で使用したURLからアクセスすると、最後に操作したステータスの状態のデジタルチケットを表示させることができます。</p>
+											</div>
+										</div>
+									</div>
+									<div class="slick-slide step04">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_04.png" alt="キャプチャ画面" />
+												<figcaption>例：近鉄電車のミニチケット</figcaption>
+											</figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step4</span></h3>
+												<p>使用したいミニチケットをタップし、利用開始を押してください。</p>
+												<p class="-colorOra">※「利用開始」は利用する当日、利用の直前に押してください。<br>どれか一つのミニチケットを利用開始にすると、自動的にすべてのミニチケットが利用開始になります。<br>※利用開始後はキャンセル・返金はできません。</p>
+											</div>
+										</div>
+									</div>
+									<div class="slick-slide step05">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_05.png" alt="キャプチャ画面" /></figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step5</span></h3>
+												<p>利用開始をするとチケット一覧が緑色になります。</p>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div><!--/stepSliderWrap-->
+
+						</section>
+						<section id="eticket04">
+							<h2 class="c-title_sM -bgBlue">使い方　<br class="-spOnly">～近鉄電車・ケーブルカーの利用～</h2>
+							<div class="stepSliderWrap">
+								<div class="stepSlider">
+									<div class="slick-slide step01">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_04.png" alt="キャプチャ画面" /></figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step1</span></h3>
+												<p>使用したいミニチケットをタップし、利用開始を押してください。(初回の乗車時のみ)</p>
+												<p class="c-fwN">※利用開始は利用する直前に行ってください。<br>
+													どれか一つのミニチケットを利用開始にすると、自動的にすべてのミニチケットが利用開始になります。<br>
+													※利用開始後はキャンセル・返金はできません。</p>
+											</div>
+										</div>
+									</div>
+									<div class="slick-slide step02">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_06.png" alt="キャプチャ画面" /></figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step2</span></h3>
+												<p>「近鉄　フリー乗車券」のミニチケットをタップし、QRコードを表示させます。</p>
+											</div>
+										</div>
+									</div>
+									<div class="slick-slide step03">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_06.png" alt="キャプチャ画面" /></figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step3</span></h3>
+												<p>QRコードを改札機のQRコードリーダーにかざして乗降車してください。</p>
+												<p class="c-fwN">※ケーブルカーをご利用の際は、「近鉄 フリー乗車券」のミニチケットを係員に提示してください。<br>
+													※QRコードは５分ごとに更新します。インターネットがつながった状態でご利用ください。<br>※長時間チケットを表示していると、近鉄電車の改札出入上の際にエラーが出る場合があります。その場合はチケットを表示しているブラウザをリフレッシュしてください。</p>
+											</div>
+										</div>
+									</div>
+									<div class="slick-slide step04">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_07.png" alt="キャプチャ画面" />
+												<figcaption>例：大人２人、子供１人の計３人分のチケットの場合</figcaption>
+											</figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step4</span></h3>
+												<p>１予約複数枚購入の場合</p>
+												<p class="c-fwN">スワイプすると購入枚数分のQRコードが表示されます。<br>
+													端末の持ち主が、改札のQRコードリーダーに１枚ずつQRコードをかざし、同行者から順に改札を通ってください。</p>
+											</div>
+										</div>
+									</div>
+									<div class="slick-slide step05">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_07.png" alt="キャプチャ画面" /></figure>
+											<div class="txts">
+												<p>1.　QRコードを改札にかざす<br>
+													2.　同行者①が改札を通る<br>
+													3.　２枚目のQRコードを改札にかざす<br>
+													4.　同行者②が改札を通る<br>
+													5.　～人数分繰り返す～<br>
+													6.　最後のQRコードを改札にかざす<br>
+													7.　端末の持ち主が改札を通る</p>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div><!--/stepSliderWrap-->
+
+						</section>
+						<section id="eticket05">
+							<h2 class="c-title_sM -bgBlue" style="padding: 5px 0px;">使い方　<br class="-spOnly">～伊賀鉄道・バス・施設の利用～</h2>
+							<div class="stepSliderWrap">
+								<div class="stepSlider">
+									<div class="slick-slide step01">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_08.png" alt="キャプチャ画面" />
+												<figcaption>※表示される画像は予告なく変更される場合があります。</figcaption>
+											</figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step1</span></h3>
+												<p>利用したいミニチケットをタップし、画像を表示させます。</p>
+												<p>伊賀鉄道・バスの乗車または下車時、施設の優待を利用時に画像を係員に見せてください。</p>
+												<p>1予約複数枚購入の場合、人数が画像の下に表示されますので、画像を係員に見せてください。</p>
+											</div>
+										</div>
+									</div>
+									<div class="slick-slide step02">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_09.png" alt="キャプチャ画面" /></figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step2</span></h3>
+												<p>1予約複数枚購入の場合、人数が画像の下に表示されますので、画像を係員に見せてください。</p>
+												<p class="c-fwN">※インターネットがつながった状態でお見せください。スクリーンショットでないことを確認します。</p>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div><!--/stepSliderWrap-->
+
+						</section>
+						<section id="otp">
+							<h2 class="c-title_sM">ワンタイムパスワード(OTP)が求められたときは</h2>
+							<p class="-colorBlue c-fwBold">チケット表示画面では、初めてチケットを表示させた環境と異なる環境からアクセスをした場合、ワンタイムパスワードが要求されます。画面に従い進めてください。</p>
+							<p class="example">例1：パソコンで表示確認後、実際に使うときに携帯端末で表示した。<br>
+								例2：チケットを表示した携帯端末を変更した。<br>
+								例3：同じ携帯端末でも違うブラウザでチケットを表示した。</p>
+							<div class="stepSliderWrap">
+								<div class="stepSlider">
+									<div class="slick-slide step01">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_10.png" alt="キャプチャ画面" /></figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step1</span></h3>
+												<p>メールアドレスを登録します。</p>
+												<p class="c-fwN">※間違えた場合修正ができません。<br>
+													※認証後はメールアドレスの変更ができません。</p>
+											</div>
+										</div>
+									</div>
+									<div class="slick-slide step02">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_11.png" alt="キャプチャ画面" /></figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step2</span></h3>
+												<p>メールが届きます。</p>
+												<p class="c-fwN">※メールが見当たらない場合、迷惑メールフォルダに分類されている場合があります。</p>
+											</div>
+										</div>
+									</div>
+									<div class="slick-slide step03">
+										<div class="l-gridWrap stepbox">
+											<figure class="imgs"><img class="resize" src="../../assets/ticket/images/screen_12.png" alt="キャプチャ画面" /></figure>
+											<div class="txts">
+												<h3 class="c-title_sS -left"><span>Step3</span></h3>
+												<p>メールに記載されているワンタイムパスワードを入力します。</p>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div><!--/stepSliderWrap-->
+						</section>
+						<section>
+						<ul class="p-linkWrap l-gridWrap -col02">
+							<li class="elem"><a href="../faq/index.html" class="link -btn -line">よくあるご質問</a></li>
+							<li class="elem"><a href="../../../foreign/assets/ticket/eticket/pdf/pdf_rule_eticket.pdf?250422" class="link -btn -line" target="_blank">デジタル券取扱規程</a></li>
+						</ul>
+						</section>
+						<section>
+							<p><small>QRコードは（株）デンソーウェーブの登録商標です。</small></p>
+						</section>
+					</article>
+				</main>
+			</div>
+		</div>
+	</div>
+	<p class="p-linkWrap -center"><a href="#otp" class="-fixedBtn"><span class="link -btn">ワンタイムパスワード(OTP)が<br class="-spOnly">求められたときは</span></a></p>
+
+
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/" class="link -txt">トップ</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/" class="link -txt">お得なきっぷ</a></li>
+				<li>デジタル券の使い方</li>
+			</ul>
+		</div>
+	</div>
+
+	<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(function(){
+		  $('.stepSlider').slick({
+		      slidesToShow: 1, 
+		      slidesToScroll: 1, 
+			 autoplay: false,
+			 dots: true, 
+		  arrows: true, 
+		   infinite: false
+		});
+		});
+		   //
+				floatingMenu = $(".-fixedBtn");
+				eveTimer = null;
+				floatingMenu_fadeSpeed = 300;
+				floatingMenuHeight = $(".-fixedBtn").outerHeight(); // フッターの高さ
+				footHeight = $("footer").innerHeight() + floatingMenuHeight + 35; // フッターの高さ
+				scrollHeight = $(document).innerHeight();
+				scrollPosition = $(window).innerHeight() + $(window).scrollTop(); // ウィンドウの高さ+スクロールし
+				$(window).scroll(function (e) {
+					scrollHeight = $(document).innerHeight();
+					scrollPosition = $(window).innerHeight() + $(window).scrollTop(); // ウィンドウの高さ+スクロールした高さ→ 現在のトップからの位置
+					//		footAreaBottomHeight = $(".footer_area-bottom").innerHeight() - 30;
+					if (scrollHeight - scrollPosition <= footHeight) {
+						$(floatingMenu).css({
+							position: "initial"
+						});
+					} else {
+						$(floatingMenu).css({
+							position: "fixed"
+						});
+					}
+				});
+			//
+		$(function(){
+		   floatingMenu.parent().css({
+							height: floatingMenuHeight + "px"
+						});
+		});
+	</script>
+<link rel="stylesheet" type="text/css" href="../../../foreign/assets/movie/css/modal-video.min.css">
+<script src="../../../foreign/assets/movie/js/jquery-modal-video.min.js"></script>
+<script>$(function() {$('.js-modal-button').modalVideo();});</script>
+</body>
+</html>

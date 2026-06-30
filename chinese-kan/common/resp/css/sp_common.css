@@ -1,0 +1,229 @@
+
+@media screen and (max-width:680px) {
+body {
+	line-height: 1.6;
+	font-size: 17px;
+	color: #595757;
+}
+#wrapper {
+	width: 100%;
+}
+#wrapper #main {
+	margin: 0 3%;
+	width: 94%;
+}
+#wrapper #main #Inner {
+	margin: 0 4%;
+	width: 92%!important;
+	display: block;
+}
+img {
+	width: 100%!important;
+	height: auto!important;
+}
+#main {
+	margin: 0 3%;
+	width: 94%;
+}
+/* ----------------------------------------------------------------------------------------------------
+*  PC SP switch
+* --------------------------------------------------------------------------------------------------*/
+.pc {
+	display: none!important;
+}
+.sp {
+	display: block!important;
+}
+/*=========================================================================
+
+	header
+	
+=========================================================================*/
+
+#header_sp {
+	width: 96%;
+	margin: 2%;
+}
+#header_sp h1 {
+	float: left;
+	display: block;
+	width: 250px;
+	height: 0;
+	padding: 43px 0 0 0;
+	background: url(../../img/logo_header01.png) no-repeat;
+	background-size: 250px 43px;
+	overflow: hidden;
+}
+#header_sp .menu {
+	position: absolute;
+	width: 40px;
+	right: 2%;
+	z-index: 52;
+}
+#header_sp .menu a {
+	display: block;
+	width: 40px;
+	height: 0;
+	padding: 40px 0 0 0;
+	background: url(../images/sp/btn_menu.png) no-repeat;
+	background-size: 40px 40px;
+	overflow: hidden;
+}
+#header_sp .menu a.cls {
+	background: url(../images/sp/btn_close.png) no-repeat;
+	background-size: 40px 40px;
+}
+#header_sp #spgnav {
+	display: none;
+	position: absolute;
+	width: 80%;
+	height: auto;
+	min-height: 300px;
+	background: #19346d;
+	margin-left: 18%;
+	right: 0;
+	top: 0;
+	padding-top: 60px;
+	z-index: 51;
+	box-shadow: 0 0 5px 5px rgba(0,0,0,0.4);
+}
+#header_sp #gspnav .sectitle {
+	padding: 10px;
+	background: #FFF;
+	color: #000;
+	font-weight: bold;
+}
+#header_sp #spgnav ul {
+	width: 100%;
+	margin: 0;
+	padding: 0;
+	border-top: 5px solid #FFF;
+}
+#header_sp #spgnav ul:first-child {
+	border-top: none;
+}
+#header_sp #spgnav li {
+	padding: 14px;
+	border-bottom: 1px solid #999;
+  width: 100%;
+  box-sizing: border-box;
+}
+#header_sp #spgnav li a {
+	color: #FFF;
+}
+#header_sp #spgnav ul.sub {
+	background: rgba(92,92,92,0.6);
+}
+#header_sp #spgnav ul.sub li {
+	float: left;
+	width: 50%;
+	padding: 10px 0;
+	text-align: center;
+}
+#header_sp #spgnav ul.sub li:nth-child(odd) {
+	width: 49%;
+	border-right: 1px solid #FFF;
+}
+#line {
+	background: #24499A;
+	border-top: 2px solid #F3B93C;
+}
+#line p {
+	color: #fff;
+	padding: 10px 0;
+	margin: 0;
+	text-align: center;
+	font-size: 12px;
+}
+/*
+p,
+dt,
+dd,
+td,
+th {
+	color: #595757; font-size: 18px;
+}
+li{
+	line-height:1.6rem;
+	}
+*/
+
+
+
+#bnrArea ul {
+	width: 100%;
+	text-align: center;
+	margin-bottom: 0;
+	padding-bottom: 30px;
+}
+#bnrArea ul li {
+	float: none;
+	margin-right: 0;
+}
+#bnrArea {
+	background: url(../../images/back.jpg) repeat scroll left top;
+	border-bottom: medium none;
+	height: auto;
+	margin: 0;
+}
+#footer {
+	font-size: 14px;
+	background: #EBE9EA;
+	width: 100%;
+	line-height: 1.2;
+	margin-top: 40px;
+}
+#foot-wrapper {
+	background: #7a7777 none repeat scroll 0 0;
+	padding: 0;
+}
+#footer a {
+	display: block;
+}
+#footer ul, #footer ul li {
+	float: none;
+	font-size: 16px;
+	margin: 0;
+}
+#footer ul li {
+	display: block;
+	border-top: 1px solid #BFBFBF;
+}
+#footer .header a {
+	padding: 15px 0 15px 3%;
+	color: #1D1D1D;
+	display: inline-block;
+	width: 82%;
+	position: relative;
+}
+#footer .header img {
+	padding: 2.5% 3%;
+	position: absolute;
+	right: 0;
+}
+#footer .header a:hover {
+	text-decoration: none;
+}
+#footer .header li a.h {
+	background: #EBE9EA;
+}
+#footer .header li.sub {
+	background: #fff;
+}
+#footer ul li.sub {
+	padding-left: 1rem;
+}
+#footer ul li.sub a {
+	background: url(../images/pc/list.png) left center no-repeat;
+	padding-left: 4%;
+}
+#footer ul.store {
+	display: none;
+}
+#footer .header img {
+	padding: 2.5%;
+	position: absolute;
+	right: 0;
+	width: 32px!important;
+}
+/*---------end---------*/}

@@ -1,0 +1,139 @@
+#menu {
+	margin: 0 auto 10px;
+}
+
+#tetsudo_menu_pc #header #logo, 
+#tetsudo_menu_pc #header h1 {
+	background-image : none;
+	overflow         : auto;
+	text-indent      : 0;
+	width            : 295px;
+	height           : 51px;
+	margin           : 0px 0px;
+	padding          : 0 0 0 0;
+	border           : none;
+	cursor           : pointer;
+	font-size        : 13px;
+}
+#tetsudo_menu_sp {
+	width            : 640px;
+}
+#tetsudo_menu_sp #contents_frame {
+	margin           : 0px auto;
+	width            : 640px;
+}
+#header_en_sp h1 {
+	float:left;
+	display:block;
+	width:450px;
+	height:0px;
+	padding:77px 0 0 0;
+	background:url(../../foreign/chinese-han/common/img/logo_header01.png) no-repeat;
+	background-size:450px 77px;
+	overflow:hidden;
+}
+#header_en_sp .menu {
+	position:absolute;
+	width:72px;
+	right:2%;
+	z-index:52;
+}
+#header_en_sp .menu a {
+	display:block;
+	width:72px;
+	height:0;
+	padding:72px 0 0 0;
+	background:url(../../foreign/chinese-han/common/resp/images/sp/btn_menu.png) no-repeat;
+	background-size:72px 72px;
+	overflow:hidden;
+}
+#header_en_sp .menu a.cls {
+	background:url(../../foreign/chinese-han/common/resp/images/sp/btn_close.png) no-repeat;	
+	background-size:72px 72px;
+}
+#header_en_sp #spgnav {
+	display:none;
+	position:absolute; 
+	font-size : 200%;
+	width:80%;
+	height:auto;
+	min-height:300px;
+	background:#19346d;
+	margin-left:18%;
+	right:0;
+	top:0;	
+	padding-top:60px;
+	z-index:51;
+	box-shadow: 0 0 5px 5px rgba(0,0,0,0.4);
+}
+#header_en_sp #gspnav .sectitle {
+	padding:10px;
+	background:#FFF;
+	color:#000;
+	font-weight:bold;
+}
+#header_en_sp #spgnav ul {
+	width:100%;
+	margin:0;
+	padding:0;
+	border-top:5px solid #FFF;
+}
+#header_en_sp #spgnav ul:first-child {
+	border-top:none;	
+}
+#header_en_sp #spgnav li {
+	padding:14px;
+	border-bottom:1px solid #999;	
+}
+#header_en_sp #spgnav li a {
+	color:#FFF;	
+}
+#header_en_sp #spgnav ul.sub {
+	background:rgba(92,92,92,0.6);	
+}
+#header_en_sp #spgnav ul.sub li {
+	float:left;
+	width:50%;
+	padding:10px 0;
+	text-align:center;
+}
+.gNavi { line-height : 1; }
+#footer_en {
+    background-color : #005bac;
+	position         : absolute;
+	width            : 100%;
+	left             : 0;
+}
+#footer_en .footerIn {
+    width            : 950px;
+    margin           : 0 auto;
+    padding          : 15px 0 12px 12px;
+    position         : relative;
+}
+#footer_en #footer_en_sp {
+    width            : 640px;
+}
+#footer_en p {
+    margin           : 0;
+    color            : #fff;
+    font-size        : 13px;
+}
+#footer_en .fNavi {
+    overflow         : hidden;
+    position         : absolute;
+    top              : 16px;
+    right            : 6px;
+    font-size        : 12px;
+}
+#footer_en .fNavi li {
+    float            : left;
+    margin           : 0 0 0 9px;
+}
+#footer_en .fNavi li a {
+    color            : #fff;
+}
+#footer_en .fNavi li span {
+    color            : #fff;
+    padding          : 0 0 0 9px;
+}
+

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>In the Train Car | How to get on a train | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="This page contains basic information for using Kintetsu Railway, including how to buy a ticket, how to go through a ticket gate, and information about train types. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Ticket,How to get on a train,Kintetsu,Kintetsu Railway">
+	<meta name="copyright" content="Copyright(C) Kintetsu Railway Co.,Ltd. All Right Reserved.">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en typeBasic -other howto-intrain">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">In the Train Car</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="#cnt1" class="link -btn -line -ancer">Onboard facilities</a></li>
+							<li class="elem"><a href="#cnt2" class="link -btn -line -ancer">Manners on the train</a></li>
+						</ul>
+					</section>
+					<section id="cnt1">
+						<h2 class="c-title_sL -bgBlue">Onboard facilities</h2>
+						<h3 class="c-title_sM -bgGray -left">Regular trains</h3>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left -decDot">Priority seats</h4>
+							<p class="c-text">Please offer these seats when needed by other passengers.</p>
+							<ul class="p-linkWrap l-gridWrap -col03 -spCol02 -left">
+								<li class="elem">
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/cnt1-1.jpg" alt="Priority seats1">
+									</div>
+								</li>
+								<li class="elem">
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/cnt1-2.jpg" alt="Priority seats2">
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left -decDot">Women-only cars</h4>
+							<p class="c-text">One car of each train from Kintetsu-Nara Station to Osaka-Namba Station on the Nara Line is designated as a women-only car during the following period.</p>
+							<div class="c-picBox -wAuto -left -spWide">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/cnt1-3.jpg" alt="Women-only cars">
+							</div>
+							<p class="c-text">【Trains with a women-only car】 Weekdays/from first train to the train arriving at Osaka-Namba Station
+								at 9:30 or before<br>
+								【Train type and car】 10th car of rapid express trains<br>
+								The following male passengers may ride in a "Women-only" car:<br>
+								- Children at elementary school ages and below<br>
+								- Physically challenged persons and those accompanying them</p>
+							<ul class="p-linkWrap l-gridWrap -col03 -left">
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">Smoking</h4>
+									<div class="c-picBox -wAuto -left -spWide">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/cnt1-4.jpg" alt="Smoking">
+										<p class="c-text">Smoking is prohibited on trains.</p>
+									</div>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">Using mobile phones</h4>
+									<div class="c-picBox -wAuto -left -spWide">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/english/cnt1-5.jpg" alt="Using mobile phones">
+										<p class="c-text">Please show your consideration for other passengers.</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">Limited Express trains</h3>
+							<h4 class="c-title_sM -left -decDot">Reserved seats</h4>
+							<p class="c-text">When boarding a Limited Express train, confirm the car number and seat number shown on your limited express ticket before taking your seat.</p>
+							<div class="c-picBox -wAuto -left">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/english/cnt1-6.jpg" alt="Reserved seats">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left -decDot">Facilities on Limited Express trains</h4>
+							<p class="c-text">Limited Express trains are equipped with lavatories, washrooms, special seating for passengers in wheelchairs etc.</p>
+							<ul class="p-linkWrap l-gridWrap -col03 -left">
+								<li class="elem">
+									<h4 class="c-title_sS -left -cBlk">&lt;Lavatory&gt;</h4>
+									<div class="c-picBox -wAuto -left -spWide">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/cnt1-7.jpg" alt="Lavatory">
+									</div>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sS -left -cBlk">&lt;Washroom&gt;</h4>
+									<div class="c-picBox -wAuto -left -spWide">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/cnt1-8.jpg" alt="Washroom">
+									</div>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sS -left -cBlk">&lt;Wheelchair-accessible seat&gt;</h4>
+									<div class="c-picBox -wAuto -left -spWide">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/cnt1-9.jpg" alt="Wheelchair-accessible seat">
+									</div>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sS -left -cBlk">&lt;Baggage space&gt;</h4>
+									<div class="c-picBox -wAuto -left -spWide">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/cnt1-11.jpg" alt="Baggage space">
+									</div>
+								</li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">Using mobile phones</h4>
+							<p class="c-text">Please use the vestibule to talk on your mobile phone.</p>
+							<div class="c-picBox -wAuto -left -spWide">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/english/cnt1-5.jpg" alt="Using mobile phones">
+							</div>
+						</div>
+					</section>
+					<section id="cnt2">
+						<h2 class="c-title_sL -bgBlue">Manners on the train</h2>
+						<p class="c-text">For the safety and convenience of all passengers, including yourself, follow the directions given below while on board the train.<br>
+							please show your consideration for other passenger.
+						</p>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left -decDot">Using headphones (earphones)</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/cnt1-12.jpg" alt="Using headphones (earphones)">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">Be careful of the volume level.<br>
+										Please show your consideration for other passengers.</p>
+								</li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">Handling baggage</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/cnt1-13.jpg" alt="Handling baggage">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">Do not block the aisle with suitcases or large bags.</p>
+								</li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">Eating and drinking on board</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/cnt1-14.jpg" alt="Eating and drinking on board">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">Try to avoid food and drink with too strong smells. Also, do not occupy an extra space beyond your seat for a long time to eat and drink.</p>
+								</li>
+							</ul>
+							<h4 class="c-title_sM -left -decDot">Sitting down on the floor</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/intrain/images/cnt1-15.jpg" alt="Sitting down on the floor">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">Do not sit in places other than your seat. (This may prevent other passengers from walking in the aisle, not only when the car is crowded but also when it is not.)</p>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="before.html" class="link -btn -line">Before Bording a Train</a></li>
+							<li class="elem"><a href="howto.html" class="link -btn -line">Boarding a Train</a></li>
+							<li class="elem"><a href="getoff.html" class="link -btn -line">Getting Off the Train and Afterwards</a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">HOME</a></li>
+				<li><a href="../index.html">Travel by Train</a></li>
+				<li><a href="index.html">How to Get on a Train</a></li>
+				<li>In the Train Car</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

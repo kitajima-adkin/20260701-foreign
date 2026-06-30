@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>특급 가이드 | 긴테쓰 전차</title>
+	<meta name="description"
+		content="긴테쓰 특급 이용 안내 페이지입니다. 특급 종류부터 노선도, 정차역, 특급권 정보를 소개합니다. 온라인 예약도 이용하실 수 있습니다. 긴테쓰 전차 공식 사이트입니다.">
+	<meta name="keywords" content="특급,긴테쓰,긴테쓰 전차,긴테츠,킨테츠">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko typeBasic -other about">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">특급 가이드</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="l-gridWrap -col02">
+							<li class="elem"><a href="ticket.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/korean/title01.gif" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/korean/info01-1.jpg"
+											alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="type.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/korean/title02.gif" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/korean/info02-1.jpg"
+											alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="network.html" rel="shadowbox" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/korean/title03.gif" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/korean/info03-1.jpg"
+											alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="ticket.html#ticket01" rel="shadowbox"
+									class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/images/korean/info04.jpg" alt="">
+								</a></li>
+						</ul>
+						<p class="c-text">긴테쓰 특급은 오사카·나라·교토·이세시마·나고야의 관광지를 빠르게 쾌적하고 편리하게 연결합니다.
+							긴테쓰 특급은 전 좌석이 지정석입니다. 좌석에 앉아서 느긋하게 목적지를 여행하시는데 긴테쓰 특급이 편리합니다.
+							긴테쓰 특급을 승차하실 때는 승차 운임 이외에 특급요금을 지불하셔야 합니다.추가로 특급권을 구매하십시오.</p>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">홈</a></li>
+				<li>특급 가이드</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

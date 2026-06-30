@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+	<title>ข้อมูลสถานีที่หยุดจอด（สถานีเกียวโต－สถานีคาชิฮาระจินกูมาเอะ、สถานีฮิราฮาตะ－สถานีเท็นริ） | แผนที่เส้นทางรถไฟ | แผนที่เส้นทางรถไฟ | ท่องเที่ยวด้วยรถไฟฟ้า | รถไฟฟ้าคินเท็ตสึ</title>
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/_original/common/css/common.css" media="all">
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/_original/about/station/route_map/css/root.css" media="all">
+</head>
+<body class="th typeBasic -other routemap-root">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">แผนที่เส้นทางรถไฟ</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<h2 class="c-title_sL">ข้อมูลสถานีที่หยุดจอด</h2>
+						<div class="rootWrap">
+							<div id="root1" class="bd-box">
+								<img class="list"  src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/list3-1.png">
+								<h4 class="cf root3-1"><span>สถานีเกียวโต</span><img src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/allow.png"><span>สถานีคาชิฮาระจินกูมาเอะ</span></h4>
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root3/images/thai/img_root01.png" alt="สถานีเกียวโต－สถานีคาชิฮาระจินกูมาเอะ" usemap="#Kyotoroot01">
+								<map name="Kyotoroot01" id="Kyotoroot01">
+				<area shape="rect" coords="219,79,672,97" href="/station/station_info/en_station05005.html">
+				<area shape="rect" coords="219,103,672,121" href="/station/station_info/en_station05006.html">
+				<area shape="rect" coords="219,127,672,145" href="/station/station_info/en_station05007.html">
+				<area shape="rect" coords="219,152,672,170" href="/station/station_info/en_station05008.html">
+				<area shape="rect" coords="219,175,672,193" href="/station/station_info/en_station05009.html">
+				<area shape="rect" coords="219,199,672,217" href="/station/station_info/en_station05010.html">
+				<area shape="rect" coords="219,224,672,242" href="/station/station_info/en_station05011.html">
+				<area shape="rect" coords="219,246,672,264" href="/station/station_info/en_station05012.html">
+								</map>
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root3/images/thai/img_root01-2.png" alt="สถานีเกียวโต－สถานีคาชิฮาระจินกูมาเอะ" usemap="#Kyotoroot01-2">
+								<map name="Kyotoroot01-2" id="Kyotoroot01-2">
+				<area shape="rect" coords="219,4,672,22" href="/station/station_info/en_station05013.html">
+				<area shape="rect" coords="219,28,672,46" href="/station/station_info/en_station05014.html">
+				<area shape="rect" coords="219,51,672,69" href="/station/station_info/en_station05015.html">
+				<area shape="rect" coords="219,76,672,94" href="/station/station_info/en_station05016.html">
+				<area shape="rect" coords="219,99,672,117" href="/station/station_info/en_station05017.html">
+				<area shape="rect" coords="219,123,672,141" href="/station/station_info/en_station05018.html">
+				<area shape="rect" coords="219,147,672,165" href="/station/station_info/en_station05019.html">
+				<area shape="rect" coords="219,171,672,189" href="/station/station_info/en_station05020.html">
+				<area shape="rect" coords="219,195,672,213" href="/station/station_info/en_station05021.html">
+				<area shape="rect" coords="219,219,672,237" href="/station/station_info/en_station05022.html">
+				<area shape="rect" coords="219,244,672,261" href="/station/station_info/en_station05023.html">
+								</map>
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root3/images/thai/img_root01-3.png" alt="สถานีเกียวโต－สถานีคาชิฮาระจินกูมาเอะ" usemap="#Kyotoroot01-3">
+								<map name="Kyotoroot01-3" id="Kyotoroot01-3">
+				<area shape="rect" coords="219,4,672,22" href="/station/station_info/en_station05024.html">
+				<area shape="rect" coords="219,28,672,46" href="/station/station_info/en_station05025.html">
+				<area shape="rect" coords="219,52,672,70" href="/station/station_info/en_station05026.html">
+				<area shape="rect" coords="219,76,672,94" href="/station/station_info/en_station05027.html">
+				<area shape="rect" coords="219,100,672,118" href="/station/station_info/en_station05028.html">
+				<area shape="rect" coords="219,124,672,142" href="/station/station_info/en_station05029.html">
+				<area shape="rect" coords="219,148,672,166" href="/station/station_info/en_station03021.html">
+				<area shape="rect" coords="219,172,672,190" href="/station/station_info/en_station06006.html">
+				<area shape="rect" coords="219,196,672,214" href="/station/station_info/en_station06007.html">
+				<area shape="rect" coords="219,220,672,238" href="/station/station_info/en_station06008.html">
+				<area shape="rect" coords="219,244,672,262" href="/station/station_info/en_station06009.html">
+								</map>
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root3/images/thai/img_root01-4.png" alt="สถานีเกียวโต－สถานีคาชิฮาระจินกูมาเอะ" usemap="#Kyotoroot01-4">
+								<map name="Kyotoroot01-4" id="Kyotoroot01-4">
+				<area shape="rect" coords="219,1,672,19" href="/station/station_info/en_station06010.html">
+				<area shape="rect" coords="219,25,672,43" href="/station/station_info/en_station06011.html">
+				<area shape="rect" coords="219,49,672,67" href="/station/station_info/en_station06012.html">
+				<area shape="rect" coords="219,73,672,91" href="/station/station_info/en_station06013.html">
+				<area shape="rect" coords="219,97,672,115" href="/station/station_info/en_station06014.html">
+				<area shape="rect" coords="219,121,672,139" href="/station/station_info/en_station06015.html">
+				<area shape="rect" coords="219,145,672,163" href="/station/station_info/en_station06016.html">
+				<area shape="rect" coords="219,169,672,187" href="/station/station_info/en_station06017.html">
+				<area shape="rect" coords="219,193,672,211" href="/station/station_info/en_station02030.html">
+				<area shape="rect" coords="219,217,672,235" href="/station/station_info/en_station06019.html">
+				<area shape="rect" coords="219,241,672,259" href="/station/station_info/en_station06020.html">
+				<area shape="rect" coords="219,265,672,283" href="/station/station_info/en_station07032.html">
+								</map>
+							</div>
+							<div id="root2" class="bd-box">
+								<img class="list"  src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/list3-2.png">
+								<h4 class="cf root3-2"><span>สถานีฮิราฮาตะ</span><img src="<?php echo $pathStr; ?>foreign/assets/common/images/thai/allow.png"><span>สถานีเท็นริ</span></h4>
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root3/images/thai/img_root02.png" alt="สถานีฮิราฮาตะ－สถานีเท็นริ" usemap="#Tenriroot3">
+								<map name="Tenriroot3" id="Tenriroot3">
+				<area shape="rect" coords="256,62,659,80" href="/station/station_info/en_station06011.html">
+				<area shape="rect" coords="256,87,659,105" href="/station/station_info/en_station10006.html">
+				<area shape="rect" coords="256,111,659,129" href="/station/station_info/en_station10007.html">
+				<area shape="rect" coords="256,134,659,152" href="/station/station_info/en_station10008.html">
+								</map>
+							</div>
+						</div>
+						<p class="p-linkWrap -sizeVariable -center"><a href="./index.html" class="link -btn -line">แผนที่เส้นทางรถไฟ</a></p>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../../index.html">หน้าหลัก</a></li>
+				<li><a href="../../../about/">ท่องเที่ยวด้วยรถไฟฟ้า</a></li>
+				<li><a href="index.html">แผนที่เส้นทางรถไฟ</a></li>
+				<li>ข้อมูลสถานีที่หยุดจอด（สถานีเกียวโต－สถานีคาชิฮาระจินกูมาเอะ、สถานีฮิราฮาตะ－สถานีเท็นริ）</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

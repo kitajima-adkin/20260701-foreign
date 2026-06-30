@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>大阪－奈良－京都歷史路線二日遊 | 近鐵電車</title>
+	<meta name="description" content="大阪－奈良－京都歷史路線二日遊 ">
+	<meta name="keywords" content="">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/planyourtrip/css/planyourtrip.css">
+</head>
+<body class="zh-TW typeBasic -other planyourtrip">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents plan2day">
+			<!-- plan 1day -->
+			<section class="kvArea">
+				<figure class="elem picArea"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot07/images/spot07_pic03.png" alt="郡山城跡"></figure>
+				<div class="elem titleArea">
+					<p class="iconPass">2日券</p>
+					<h1 class="planTitle">大阪－奈良－京都歷史路線二日遊 </h1>
+					<h2 class="planLead">行程環繞大阪鬧區以及奈良／京都歷史景點</h2>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section class="planArea">
+						<p class="dayTitle">第1天</p>
+						<div class="planBoxWrap">
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_fnop">F01</p>
+									<h3>近鐵 大阪阿部野橋站</h3>
+								</div>
+								<div class="planBoxCont">
+									<div class="planBoxCont">
+										<!-- 交通手段 -->
+										<p class="means"><span class="icon -foot"></span> 約1分鐘</p>
+									</div><!-- スポット -->
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/osaka/spot07.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/osaka/spot07/images/spot07_pic02.png" alt="阿倍野HARUKAS"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">阿倍野HARUKAS</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>停留時間</dt>
+														<dd>約１小時30分鐘</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														
+														<dt>近鐵電車周遊券優惠</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>
+HARUKAS 300（觀景台）的門票打折成團體票價<br>
+成人1,500日圓→1,350日圓、高中初中生1,200日圓→1,080日圓、兒童700日圓→630日圓
+																</li>
+																<li>[近鐵百貨海闊天空總店]一次結帳為2,200日圓以上的購買，可以5％ 的折扣(食品、減價品等有部分商品不打折扣)</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">高達300公尺的大阪地標。這棟複合大樓進駐了日本最大的百貨公司、可眺望美麗街景的瞭望台、美術館、飯店等，是旅客不容錯過的地點。</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+									<div class="planBoxCont">
+										<!-- 交通手段 -->
+										<p class="means"><span class="icon -foot"></span> 約14分鐘</p>
+									</div>
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/osaka/spot02.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/osaka/spot02/images/spot02_pic01.png" alt="四天王寺"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">四天王寺</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>停留時間</dt>
+														<dd>約40分鐘</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">四天王寺是日本佛法最初的官寺，該寺為在日本普及了佛教的聖德太子於593年所建。聳立在神祕日式庭園中的五重塔是依照佛教西方極樂世界精心設計的，足以蔚為奇觀，如果在夜幕低垂後造訪此地，就能在燈光聚焦下看見更加璀璨的五重塔。</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>近鐵巴士 四天王寺參道口 巴士站 (近鐵電車周遊券不適用)</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -bus"></span> 約8分鐘</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>近鐵巴士 近鐵上本町 巴士站 (近鐵電車周遊券不適用)</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 約2分鐘</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_ag">A03</p>
+									<h3>近鐵 大阪上本町站</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -train"></span> 約36分鐘(680日圓)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_ag">A28</p>
+									<h3>近鐵奈良站</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 約10分鐘</p>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/nara/spot31.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot31/images/spot31_pic01.png" alt="江戶川 奈良町店"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">江戶川 奈良町店</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>停留時間</dt>
+														<dd>約40分鐘</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														
+														<dt>近鐵電車周遊券優惠</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>一人用餐1,500日圓(含稅)以上時，贈送一杯軟飲料（但是，每一人僅限一杯）</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">「江戶川」位於奈良町的中心區，是一家鰻魚料理專門店，遊客能在這裡享受到日式菜餚中的一種珍饈－「鰻魚」。「江戶川」的建築擁有一百四十年歷史，是從舊和服店所改裝而成，來店顧客能感受到極為「日本風格」的氣氛，而且用餐空間非常優雅。除了鰻魚外，豐富的菜單還包含天婦羅、生魚片等人氣和食，以及採用當地美味食材所烹煮的「飛鳥鍋」。本店價廉物美而且提供午餐與晚宴服務。</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 約10分鐘</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>奈良交通巴士 近鐵奈良站 巴士站</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -bus"></span> 約8分鐘(250日圓)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>奈良交通巴士 東大寺大佛殿・春日大社前 巴士站</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 約10分鐘</p>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/nara/spot26.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot26/images/spot26_pic01.png" alt="若草山"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">若草山</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>停留時間</dt>
+														<dd>約40分鐘</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">若草山位於奈良公園東邊，是一座342公尺且植被茂盛的山丘，登山遊客在山上放眼望去，能一覽無遺地眺望奈良市區以及許多歷史性建築。這裡一年四季都呈現宜人的風貌，特別推薦遊客在春天櫻花盛開的時節以及一月舉辦「山焼（燒山祭）」儀式時造訪此地。若草山進行「山焼」儀式時，山上會隨著施放炫目煙火而燃燒起來，使遊客體驗到充滿幻想的景象。</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 約10分鐘</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>奈良交通巴士 東大寺大佛殿・春日大社前 巴士站</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -bus"></span> 約8分鐘(250日圓)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>奈良交通巴士 近鐵奈良站 巴士站</h3>
+								</div>
+								<div class="planBoxTitle">
+									<p class="lavel -line_ag">A28</p>
+									<h3>近鐵奈良站<br>【轉車：大和西大寺站 (A26/B26)】</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -train"></span> 約20分鐘(300日圓)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_bhi">B30</p>
+									<h3>近鐵郡山站</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 約7分鐘</p>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット -->
+										<a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/nara/spot07.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot07/images/spot07_pic03.png" alt="郡山城跡"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">郡山城跡</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>停留時間</dt>
+														<dd>約40分鐘</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">在江戶時代，郡山城曾是大和國的中心城廓，但到了明治時期卻成了廢墟。然而過去雄偉的城廓石牆與護城河卻完整保留下來，因此該城跡是一個最能探索文化與自然旅遊的地點。城廓的石垣是採用佛像雕刻與墓碑所建成而特別引人注目。遊客在春天造訪郡山城跡時，可在燈光照耀與宏偉城廓的背景襯托下盡興欣賞夜櫻。</p>
+													</div>
+												</div>
+											</div>
+										</a>
+									</div>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 約7分鐘</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_bhi">B30</p>
+									<h3>近鐵郡山站</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -train"></span> 約3分鐘(180日圓)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_bhi">B28</p>
+									<h3>近鐵 西之京站</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 約1分鐘</p>
+									<div class="planBoxCont">
+										<!-- スポット -->
+										<div class="spot">
+											<!-- スポット -->
+											<a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/nara/spot04.html">
+												<div class="inner">
+													<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot04/images/spot04_pic06.png" alt="藥師寺"></figure>
+													<div class="c-textBox">
+														<h3 class="spotName">藥師寺</h3>
+														<dl class="spotStaytime">
+															<!-- 滞在時間 -->
+															<dt>停留時間</dt>
+															<dd>約50分鐘</dd>
+														</dl>
+													<!--<dl class="spotBenefit">
+															
+															<dt>近鐵電車周遊券優惠</dt>
+															<dd>
+																<ul class="p-listWrap -dot">
+																	<li>玄奘三藏院伽藍（非公開時）成人800日圓 &rarr;720日圓、高中初中生500日圓 &rarr; 450日圓、小學生200日圓 &rarr;180日圓</li>
+																	<li>玄奘三藏院伽藍（公開時） 成人1,100日圓 &rarr;1,000 日圓、高中初中生、700日圓 &rarr; 630日圓、小學生300日圓 &rarr;270日圓</li>
+																</ul>
+															</dd>
+														</dl>-->
+														<div class="spotInfo">
+															<p class="p-txt">藥師寺登錄為世界遺產，其歷史可追溯到西元七世紀，是日本最古老的寺院之一。藥師寺的多數建築都是在火災後所重建，其中的東塔是經歷過幾個不同時代而倖存至今的國寶。遊客能在道路對面的玄奘三藏院伽藍裡看到日本著名畫家平山郁夫的名作「大唐西域壁畫」。</p>
+														</div>
+													</div>
+												</div>
+											</a>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -none"></p>
+									<h3>留宿奈良</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -none"></span> <!-- Overnight stay -->&nbsp;</p>
+								</div>
+							</div>
+						</div>
+						<p class="dayTitle">第2天</p>
+						<div class="planBoxWrap">
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_ag">A28</p>
+									<h3>近鐵奈良站</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -train"></span> 約50分鐘(760日圓)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_bhi">B01</p>
+									<h3>近鐵 京都站</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 約5分鐘</p>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/kyoto/spot15.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/kyoto/spot15/images/spot15_pic03.png" alt="京都塔"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">京都塔</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>停留時間</dt>
+														<dd>約40分鐘</dd>
+													</dl>
+													
+												<!--<dl class="spotBenefit">
+														<dt>近鐵電車周遊券優惠</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>
+																	門票 、由平常票價折扣優惠 <br>
+																	【成人】 750日圓 <br>
+																	【高中生】 600日圓 <br>
+																	【初中生小學生】 500日圓 
+																</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">京都塔是京都市最高的地標。遊客在京都塔的瞭望台內可360度眺望充滿歷史建築魅力的京都街景，街景樣貌會隨時間推移與季節變化而呈現不同的迷人風貌。除此之外，京都塔大樓內設有大浴場、餐廳、以及可觀賞夜景的天空酒廊。</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -bus"></span> 搭乘巴士</p>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/kyoto/spot04.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/kyoto/spot04/images/spot04_pic01.png" alt="二條城"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">二條城</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>停留時間</dt>
+														<dd>約1小時</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">二條城是幕府將軍德川家康於1603年所建，也是代表江戶時代建築的城堡，倘若您愛好研究歷史的話，絕對要造訪此地。進入豪華絢麗的重點文物唐門，裡面是以第15代幕府將軍德川慶喜發表大政奉還的大廳為首，其中最引人注目的地方是仍保留著狩野派障壁畫的國寶二之丸御殿。遊客可租用包含英文在內之六種語言（日文、英文、中文、韓文、法文、西班牙文）的語音導覽服務，以藉此了解此一歷史性重點旅遊景點。此外二條城範圍廣大，其中包括二之丸庭園在內的三庭園都被指定為國家特別名勝。</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 約11分鐘</p>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/kyoto/spot14.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/kyoto/spot14/images/spot14_pic05.png" alt="今原町家"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">今原町家</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>停留時間</dt>
+														<dd>約30分鐘</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="">京都府京都市上京区葭屋町通菊屋町516</p>
+														<p class="p-txt">京都無庸置疑是全世界頂級傳統日式料理的發祥地。來京都一定要品嘗湯豆腐，在寒冷季節享受以奶油色豆腐與純淨水源製做之滾燙佳餚散發著精緻美味的香氣。京都料理的細緻芳香與視覺藝術美來自春季的竹筍、夏季的海鰻、秋季的松茸蘑菇、與冬季的螃蟹，無論任何時節都能讓人食指大動。</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -bus"></span> 搭乘巴士</p>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/kyoto/spot16.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/kyoto/spot16/images/spot16_pic04.png" alt="嵐山"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">嵐山</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>停留時間</dt>
+														<dd>約１小時30分鐘</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">嵐山位於京都市的西邊，是京都具代表性的觀光名勝之一。遊客在嵐山除了會看到無數的寺院和神社外，廣闊美麗的竹林也成為象徵嵐山的亮點。漫步在以渡月橋為中心的美麗街道上，興致一來可順路到店內用餐或喝杯飲料，否則也可以租一只小船，在平靜的大堰川上邊划船邊休閒也很不錯。</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -bus"></span> 搭乘巴士</p>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/kyoto/spot06.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/kyoto/spot06/images/spot06_pic01.png" alt="東寺"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">東寺</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>停留時間</dt>
+														<dd>約1小時</dd>
+													</dl>
+													<div class="spotInfo">
+														<p class="p-txt">東寺最自豪的是擁有日本最高的五重塔，而且也已登錄為世界遺產。特別是在櫻花季期間，當晚間啟動燈飾時，五重塔與夜櫻更顯得璀璨奪目。每月都會選定緣日舉辦一次跳蚤市場（弘法市）而博得遊客與當地居民的好評。</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 約10分鐘</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_bhi">B02</p>
+									<h3>近鐵 東寺站</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -train"></span> 約40分鐘(680日圓)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_ag">A26</p>
+									<p class="lavel -line_bhi">B26</p>
+									<h3>近鐵 大和西大寺站</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 約5分鐘</p>
+								</div>
+								<div class="planBoxCont">
+									<!-- スポット -->
+									<div class="spot">
+										<!-- スポット --> <a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/nara/spot16.html">
+											<div class="inner">
+												<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot16/images/spot16_pic07.png" alt="西大寺"></figure>
+												<div class="c-textBox">
+													<h3 class="spotName">西大寺</h3>
+													<dl class="spotStaytime">
+														<!-- 滞在時間 -->
+														<dt>停留時間</dt>
+														<dd>約40分鐘</dd>
+													</dl>
+												<!--<dl class="spotBenefit">
+														<dt>近鐵電車周遊券優惠</dt>
+														<dd>
+															<ul class="p-listWrap -dot">
+																<li>正殿參觀費 成人400日圓 &rarr;350日圓</li>
+															</ul>
+														</dd>
+													</dl>-->
+													<div class="spotInfo">
+														<p class="p-txt">西大寺雖屢遭災禍而損壞，但仍在鐮倉時代(西元1185-1333)重建完成，該間特具歷史意義的禮拜所是奈良的「南都七大寺」之一；西大寺的三個主要殿堂（本堂、愛染堂與四王堂）內保存有無數寶物。遊客尤其讚嘆的是同真人尺寸大小的釋迦牟尼佛像。倘若遊客在舉辦「大茶盛式」期間造訪西大寺時，就能體會依照傳統儀式使用巨大茶碗喝茶，這是只有在西大寺才提供的體驗。</p>
+													</div>
+												</div>
+											</div>
+										</a></div>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -foot"></span> 約5分鐘</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_ag">A26</p>
+									<p class="lavel -line_bhi">B26</p>
+									<h3>近鐵 大和西大寺站</h3>
+								</div>
+								<div class="planBoxCont">
+									<!-- 交通手段 -->
+									<p class="means"><span class="icon -train"></span> 約35分鐘(590日圓)</p>
+								</div>
+							</div>
+							<div class="planBox">
+								<!-- plan box -->
+								<div class="planBoxTitle">
+									<p class="lavel -line_ag">A01</p>
+									<h3>近鐵 大阪難波站</h3>
+								</div>
+							</div>
+						</div>
+						<div class="travelExpenses">
+							<!--div class="priceBox">
+								<dl class="list">
+									<dt>交通費用*</dt>
+									<dd>3,690日圓</dd>
+									<dt>近鐵電車周遊券 2日券</dt>
+									<dd>3,700日圓</dd>
+								</dl>
+								<dl class="list total">
+									<dt><span>節省</span></dt>
+									<dd><span>690日圓</span></dd>
+								</dl>
+							</div>
+							<ul class="p-listWrap -asterisk">
+								<li>不包含近鐵電車周遊券適用路綫外的其他費用</li>
+							</ul-->
+							<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/chinese-han/ticket/krp_2day.html" class="link -btn -unique -sizeM -twoDay">近鐵電車周遊券 2日券</a></p>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li>大阪－奈良－京都歷史路線二日遊</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

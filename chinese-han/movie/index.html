@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>影片集錦 | 近鐵電車</title>
+	<meta name="description" content="介紹大阪、奈良、京都、三重（伊勢志摩）、名古屋的影片集錦。近鐵電車的官方網站。">
+	<meta name="keywords" content="大阪,奈良,京都,三重,伊勢志摩,名古屋,觀光,近鐵,近鐵電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+		<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/movie/css/movie.css">
+</head>
+<body class="zh-TW movie -index">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+<div class="contents">
+			<section class="kvArea">
+				<div class="mvMovie">
+     <video width="100%" poster="../../assets/movie/images/movie_mv.jpg" muted autoplay webkit-playsinline playsinline loop>
+          <source src="<?php echo $pathStr; ?>foreign/assets/top/video/kintetsu_30sec.mp4"
+            type="video/mp4"></video>
+				</div>
+				<div class="c-titleArea">
+					<h1><span>影片集錦</span>看近鐵沿線</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="seasonalMovie">
+					<h2 class="c-title -center">感受季節的變化</h2>
+					<div class="spring">
+					<h3><span>春</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="azSwH4aoVwk"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_spring_img01.jpg" alt=""/></button></div>
+							<p>從大城市稍微走遠一點，到春天的近鐵沿線。有許多美麗的櫻花名勝會讓您心醉神迷。也介紹寺廟、觀光不可或缺的美味佳餚。</p>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_spring_img_s01.jpg" alt=""/></figure>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_spring_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					<div class="summer cont_r">
+					<h3><span>夏</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="I6Ms1RsH_Tk"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_summer_img01.jpg" alt=""/></button></div>
+							<p>介紹大家在夏天想去的奈良縣、三重縣的景點，例如與鮮明的綠色相映成趣的寺廟、美麗的河川和大海等。潛入海中採集海鮮的日本傳統的海女也登場。</p>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_summer_img_s01.jpg" alt=""/></figure>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_summer_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					<div class="autumn">
+					<h3><span>秋</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="wy11yp-R0dA"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_autumn_img01.jpg" alt=""/></button></div>
+							<p>在最適合外出的氣候下，探訪近鐵沿線色彩鮮豔的楓紅、神社和寺廟。請來欣賞只有這個季節才能看到的美景吧！</p>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_autumn_img_s01.jpg" alt=""/></figure>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_autumn_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					<div class="winter cont_r">
+					<h3><span>冬</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="M5CxzNVDau0"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_winter_img01.jpg" alt=""/></button></div>
+							<p>近鐵沿線有好幾個可以享受冬天的景點。從近鐵名古屋站稍微走遠一點往三重縣的湯之山溫泉、御在所岳。您還可以體驗雪景、溫泉、草莓採摘。</p>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_winter_img_s01.jpg" alt=""/></figure>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_winter_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					</section>
+					<section class="trainMovie">
+						<div class="innerWrap">
+						<h3>與為旅程增添色彩的列車同行</h3>
+						<ul>
+							<li><h4><span><span>觀光特急</span><br>「Shimakaze」</span><a href="<?php echo $pathStr; ?>foreign/chinese-han/shimakaze/" target="_blank">詳情請點擊此處</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="f4qra-mkDzw"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_shimakaze.jpg" alt=""></button></p></li>
+							<li><h4><span><span>觀光特急</span><br>「Blue Symphony」</span><a href="<?php echo $pathStr; ?>foreign/chinese-han/blue_symphony/" target="_blank">詳情請點擊此處</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="ah-oj2iZBZM"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_bluesymphony.jpg" alt=""/></button></p></li>
+							<li><h4><span><span>觀光特急</span><br>「AONIYOSHI」</span><a href="<?php echo $pathStr; ?>foreign/chinese-han/aoniyoshi/" target="_blank">詳情請點擊此處</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="jfGsxYdf-ms"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_aoniyoshi.jpg" alt=""/></button></p></li>
+							<li><h4><span><span>特急</span><br>「HINOTORI」</span><a href="<?php echo $pathStr; ?>foreign/chinese-han/hinotori/" target="_blank">詳情請點擊此處</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="8kl4a4pRGAU"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_hinotori.jpg" alt=""/></button></p></li>
+						</ul>
+						</div>
+					</section>
+					
+					<!-- 202308 add -->
+					<section class="recommend">
+						<div class="innerWrap">
+							<div class="recommend01">
+							<div class="titleArea">
+							<div class="txt">
+							<h3>舒適地往返於名古屋—大阪之間。</h3>
+								<p>名古屋，入選美國《時代》雜誌2023年版「全球最佳地點」的城市。<br>大阪，美食、歷史、購物一應俱全充滿活力的城市。</p>
+								<p>您可以搭乘近鐵電車往返這兩個城市。<br>請享受以特急HINOTORI為首的電車之旅。</p>
+							</div>
+								<figure><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/chinese-han/movie_recommend_map01.png" alt=""/></figure>
+							</div>
+							<figure class="img"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_img01.png" alt=""/></figure>
+							<div class="movieBox">
+								<button class="js-modal-button" data-video-id="5Bp6sTytJ1I"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_thumb01.jpg" alt=""></button>
+							</div>
+							</div><!-- //.recommend01 -->
+							<div class="recommend02">
+							<div class="titleArea reverse">
+							<div class="txt">
+							<h3>從大阪、京都前往奈良公園，請搭乘近鐵電車</h3>
+								<p>奈良公園周邊有鹿、大佛等許多魅力的景點。從近鐵奈良站步行約5分鐘即可到達奈良公園。</p>
+								<p>近鐵電車從大阪（難波）、京都直達近鐵奈良站，非常方便。</p>
+							</div>
+								<figure><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/chinese-han/movie_recommend_map02.png" alt=""/></figure>
+							</div>
+							<figure class="img"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_img02.jpg" alt=""/></figure>
+							<div class="movieBox">
+								<button class="js-modal-button" data-video-id="QNwN15_BT6c"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_thumb02.jpg" alt=""></button>
+							</div>
+							<dl>
+							<dt>奈良餵鹿注意事項</dt>
+							<dd><ul>
+							<li>・鹿是野生動物，因此可能會攻擊遊客。帶著小孩的人請特別小心。</li>
+							<li>・請勿餵食鹿仙貝以外的東西，以免導致疾病或事故。</li>
+							<li>・請勿亂扔垃圾，以免鹿誤食而生病。</li>
+							<li>・請不要拍打鹿、逗弄鹿等。</li>
+							</ul></dd>
+							</dl>
+							</div><!-- //.recommend02 -->
+						</div>
+					</section>
+					<!-- 202308 modify --><p class="p-linkWrap -center"><a href="https://www.youtube.com/channel/UCNxx9LwvDDcfUcY2Quva02g/videos" target="_blank" class="link -btn -line">往 Youtube 頻道</a></p><!-- //202308 modify -->
+					<section class="innerWrap">
+						<p class="krpBnr"><a href="<?php echo $pathStr; ?>foreign/chinese-han/ticket/"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/link_railpass_bnr_img01.png" alt=""/><span class="p-bnrBtn -picBg">KINTETSU RAIL PASS</span></a></p>
+					</section>
+					<!-- //202308 add -->
+					
+					<section class="innerWrap footLink">
+						<ul class="list">
+						<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/" class="link -btn">觀光景點</a></li>
+						<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/chinese-han/ticket/" class="link -btn">優惠票</a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li>影片集錦</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-zh-tw.html'); ?>
+		<link rel="stylesheet" type="text/css" href="<?php echo $pathStr; ?>foreign/assets/movie/css/modal-video.min.css">
+		<script src="<?php echo $pathStr; ?>foreign/assets/movie/js/jquery-modal-video.min.js"></script>
+		<script>$(function() {$('.js-modal-button').modalVideo();});</script>
+
+</body>
+</html>

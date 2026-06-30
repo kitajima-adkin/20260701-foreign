@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>近铁周游券（KINTETSU RAIL PASS）2日券 | 优惠票 | 近铁电车</title>
+	<meta name="description" content="介绍方便从大阪，京都去奈良旅行，附带观光设施优惠的近铁周游券 2日券。近铁电车的官方网站。">
+	<meta name="keywords" content="KINTETSU RAIL PASS,近铁电车周游券,优惠车票,近铁,近铁电车">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<style>
+		.p-priceBox.-perType li .price {
+			font-size: 8.4rem;
+		}
+		@media only screen and (max-width: 960px) {
+			.p-priceBox.-perType li .price {
+				font-size: 6rem;
+			}
+		}
+		@media only screen and (max-width: 330px) {
+			.p-priceBox.-perType li .price {
+				font-size: 4rem;
+			}
+		}
+		.p-linkWrap .link.-btn.-line.-colorOra.highlight {
+			color: #f78100;
+			font-size: 1.8rem;
+			font-weight: bold;
+			min-width: 60%;
+			max-width: 100%;
+			padding: 15px 40px 15px 40px;
+			border-width: 5px;
+			background-color: rgb(247, 129, 0, 0.1);	
+		}
+		.p-linkWrap .link.-btn.-line.-colorOra.highlight:hover {
+			color: #ffffff;
+			background-color: #f78100;
+		}
+		@media only screen and (max-width: 768px) {
+			.p-linkWrap .link.-btn.-line.-colorOra.highlight {width: 100%;padding: 15px 40px 15px 40px;}
+		}
+	</style>
+</head>
+
+<body class="zh-CN typeBasic -ticket -detail">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min">
+				<ul class="kvSlide">
+					<li><img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/ticket_2day_kv_pic01.jpg" alt=""></li>
+				</ul>
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">近铁周游券（KINTETSU RAIL PASS）2日券</h1>
+					<h2 class="sub">优惠票</h2>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<div class="l-gridWrap -col02">
+							<div class="elem ">
+								<div class="c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_2day_railpass_pic01.png" alt="">
+								</div>
+							</div>
+							<div class="elem ">
+								<ul class="p-listWrap -check">
+									<li>数字车票网上支付后即可使用，方便快捷</li>
+									<li>本优惠票便于您在大阪，奈良，京都地区观光。</li>
+									<li>您可在指定区域内无限次乘坐近铁列车。</li>
+									<li>您可在指定区域内无限次乘坐奈良交通巴士。</li>
+									<li>可享约40家设施提供的特别优惠。</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">发售价</h2>
+						<ul class="p-priceBox -perType">
+							<li>
+								<p>
+									<span class="type">大人</span>
+								</p>
+								<p>
+									<span class="price">3,700</span>日元
+								</p>
+							</li>
+							<li>
+								<p>
+									<span class="type">儿童票</span>
+								</p>
+								<p>
+									<span class="price">1,850</span>日元
+								</p>
+							</li>
+						</ul>
+						<ul class="p-listWrap -asterisk">
+							<li>大人：12岁或以上，儿童：6岁 - 11岁</li>
+							<li>5岁或以下免费</li>
+						</ul>
+						<table class="p-table">
+							<tr>
+								<th>发售期间</th>
+								<td>全年销售</td>
+							</tr>
+							<tr>
+								<th>有效期间</th>
+								<td>自乘车起始日起连续2天有效</td>
+							</tr>
+						</table>
+						<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/ticket/get.html" class="link -btn -unique">购票请点击此处</a></p>
+						<p class="p-linkWrap -center">
+							<a href="<?php echo $pathStr; ?>foreign/chinese-kan/ticket/conditions.html" class="link -btn -line -colorOra">关于购买和利用条件</a>
+						</p>
+						<p class="p-linkWrap -sizeVariable -center"><a href="eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="">数字车票的使用方法</a></p>
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">车票可使用区间</h2>
+						<p class="c-text">
+							近铁电车可使用区间: 大阪府，奈良县和京都府下全区<br>
+							奈良交通巴士可使用区间: 奈良公园，西之京，法隆寺，明日香，室生和山之边之道区间
+						</p>
+						<figure class="c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/chinese-kan/img-krp2day.png">
+						</figure>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/guidebook/chinese-kan/pdf/krp_2day_2020_chinese-kan.pdf" target="_blank" class="link -txt -pdf">PDF详细</a></p>
+						<div class="p-boxWrapBgGray">
+							<p>
+<!--乘坐特快列车时，近铁周游券和特快车票都需要。-->
+仅持“近铁周游券”无法乘坐特快列车。<br>
+如要乘坐特快列车，请另外购买特快券。
+							</p>
+							<p class="p-linkWrap -sizeVariable"><a href="https://www.ticket.kintetsu.co.jp/vs/en/e-ticket/" class="link -btn -orange -noRounded">预订特快</a></p>
+						</div>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/sightseeing/" class="link -btn -orange -noRounded">观光信息</a></p>
+					</section>
+					<section>
+						<div class="p-accordionArea01">
+							<div class="accoTitle">近铁电车、缆车的乘坐方法</div>
+							<div class="accoCont">
+								<p class="c-text">请利用支持数字车票、碰一下支付乘车服务的检票机。通过未设置支持数字车票、碰一下支付乘车服务检票机的车站或检票口时，请向工作人员出示车票。</p>
+								<ul class="p-listWrap -asterisk">
+									<li>旅程中遇查票时，请出示本车票。</li>
+								</ul>
+								<p class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/howto/howto.html" class="link -txt">如何通过大门</a></p>
+								<p class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/station/route_map/" class="link -txt">路线图</a></p>
+							</div>
+						</div>
+						<div class="p-accordionArea01">
+							<div class="accoTitle">巴士的乘坐方法</div>
+							<div class="accoCont">
+								<div class="l-gridWrap -grow_2t1 -noneBreak">
+									<div class="elem">
+										<figure class="c-picBox -wAuto">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_howtoride_fig01.png" alt="">
+										</figure>
+									</div>
+									<div class="elem">
+										<p>请向乘务员，车站工作人员出示乘车票的背面（使用起始日）。</p>
+									</div>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">关于巴士的利用</h4>
+								<p class="c-text">巴士有前面上车型和后面上车型二种。
+								</p>
+								<div class="c-textBox">
+									<h5 class="c-title_sS -cBlk -left">前门上车类型</h5>
+									<p class="c-text">前门上车的巴士在上车时，请向乘务员出示乘车票背面（使用起始日）。</p>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/chinese-kan/krp_howtoride_fig02.png" alt="">
+									</figure>
+									<h5 class="c-title_sS -cBlk -left">后门上车类型</h5>
+									<p class="c-text">后门上车的巴士在上车时拿整理券，在下车时，请向乘务员出示乘车票背面（使用起始日）。</p>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/chinese-kan/krp_howtoride_fig03.png" alt="">
+									</figure>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">巴士下车方法</h4>
+								<div class="l-gridWrap -grow_2t1 -sizeS">
+									<div class="elem -grow2">
+										<p>请在即将到达下车的巴士站前，按下身边的下车按键。下车按键设在座位附近或扶手上。</p>
+									</div>
+									<div class="elem">
+										<figure class="c-picBox -wAuto">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_howtoride_fig04.png" alt="">
+										</figure>
+									</div>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">巴士目的地显示的识别方法</h4>
+								<div class="l-gridWrap -grow_2t1 -sizeS">
+									<div class="elem -grow2">
+										<p>巴士车厢的前方，后方，左侧方附有目的地显示 器。请确认巴士的系统号码，目的地后再上车。
+										</p>
+									</div>
+									<div class="elem">
+										<figure class="c-picBox -wAuto">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/chinese-kan/krp_howtoride_fig05.png" alt="">
+										</figure>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">近铁地区的观光设施等优惠</h2>
+						<p class="c-text">大阪/奈良/京都地区的观光设施等优惠</p>
+						<h5 class="c-title_sS -left">使用方法</h5>
+						<p class="c-text">出示乘车票，即可享受观光设施等的优惠。优惠设施请浏览"观光优惠设施一览"。近铁电车的乘车有效期限内，每一设施仅限一次有效。</p>
+						<ul class="p-listWrap -asterisk">
+							<li>不能与其他优惠券同时使用。</li>
+						</ul>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/guidebook/chinese-kan/pdf/1day2day_list_SC.pdf" target="_blank" class="link -btn -line -pdf">观光优惠设施一览</a></p>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/guidebook/chinese-kan/"                  target="_blank" class="link -btn -line">使用指南<!--<br>(English/Chinese/Korea) --></a></p>
+						<div class="p-boxWrapLine c-alC">
+							<h5 class="c-title_sS -cBlk">游览指南以PDF的格式阅览。</h5>
+							<p>为了以Acrobat ReaderPDF格式阅览下载文件，需要安装Adobe Acrobat Reader。<br>
+								如果您的电脑中没有安装Adobe Acrobat Reader，请点击下方图标下载。</p>
+							<figure class="c-picBox -wAuto">
+								<a href="https://get.adobe.com/cn/reader/" target="_blank">
+									<img src="<?php echo $pathStr; ?>foreign/assets/common/images/btn_adobe01.png">
+								</a>
+							</figure>
+						</div>
+						<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/ticket/get.html" class="link -btn -unique">购票请点击此处</a></p>
+					</section>
+					<section class="p-accordionArea01 p-subMenuArea open">
+						<div class="accoTitle">
+							<h3 class="c-title_sXL"><span class="sub">近铁周游券 2日券</span><br class="-spOnly">推荐线路</h3>
+						</div>
+						<div class="accoCont innerWrap p-otherMenuArea">
+							<ul class="l-gridWrap -col04">
+								<li class="elem">
+									<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/2day_plan01.html">
+											<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot01/images/spot01_pic01.png">
+											</figure>
+											<p class="spotName">游遍奈良二日游 路线</p>
+										</a>
+									</div>
+								</li>
+								<li class="elem">
+									<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/2day_plan02.html">
+											<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot07/images/spot07_pic03.png">
+											</figure>
+											<p class="spotName">大阪，奈良，京都～历史路线二日游～</p>
+										</a>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li>
+					<a href="<?php echo $pathStr; ?>foreign/chinese-kan/">首页</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/ticket/">优惠票</a></li>
+				<li>近铁周游券 2日券</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+
+</html>

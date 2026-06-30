@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+	<title>정차역 안내（오사카난바역－긴테쓰나라역、이코마역－오지역、신오지역－니시타와라모토역、나가타역－갓켄나라토미가오카역） | 노선도 | 철도 이용 안내 | 긴테쓰 전차</title>
+	<meta name="description" content="This page contains information for using Kintetsu Railway, including the railway network map, as well as station information, such as barrier-free facilities, station maps, and services offered. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Train Network Map,Kintetsu,Kintetsu Railway">
+	<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/_original/common/css/common.css" media="all">
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/_original/about/station/route_map/css/root.css" media="all">
+</head>
+
+<body class="ko typeBasic -other routemap-root">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+				<section class="kvArea -min -noPic">
+					<div class="c-titleArea">
+						<h1 class="c-title_sXL">노선도</h1>
+					</div>
+				</section>
+				<main>
+					<article>
+						<section class="innerWrap">
+							<h2 class="c-title_sL">정차역 안내</h2>
+							<div class="rootWrap">
+								<div id="root1" class="bd-box">
+									<img class="list" src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/list4-1.png">
+									<h4 class="cf root4-1"><span>오사카난바</span><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/allow.png"><span>긴테쓰나라</span>
+										<!--<img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-a.png">-->
+									</h4>
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root4/images/korean/img_root01.png" alt="Osaka-Namba　－　Kintetsu-Nara" usemap="#Kyotoroot01">
+									<map name="Kyotoroot01" id="Kyotoroot01">
+										<area shape="rect" coords="197,37,627,56" href="/station/station_info/kr_station01005.html">
+										<area shape="rect" coords="197,61,627,80" href="/station/station_info/kr_station01006.html">
+										<area shape="rect" coords="197,85,627,104" href="/station/station_info/kr_station02005.html">
+										<area shape="rect" coords="197,109,627,128" href="/station/station_info/kr_station02006.html">
+										<area shape="rect" coords="197,134,627,153" href="/station/station_info/kr_station02007.html">
+										<area shape="rect" coords="197,157,627,176" href="/station/station_info/kr_station02008.html">
+										<area shape="rect" coords="197,182,627,201" href="/station/station_info/kr_station03006.html">
+									</map>
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root4/images/korean/img_root01-2.png" alt="Osaka-Namba　－　Kintetsu-Nara" usemap="#Kyotoroot01Map">
+									<map name="Kyotoroot01Map" id="Kyotoroot01Map">
+										<area shape="rect" coords="197,1,627,20" href="/station/station_info/kr_station03007.html">
+										<area shape="rect" coords="197,23,627,42" href="/station/station_info/kr_station03008.html">
+										<area shape="rect" coords="197,48,627,67" href="/station/station_info/kr_station03009.html">
+										<area shape="rect" coords="197,71,627,90" href="/station/station_info/kr_station03010.html">
+										<area shape="rect" coords="197,96,627,115" href="/station/station_info/kr_station03011.html">
+										<area shape="rect" coords="197,120,627,139" href="/station/station_info/kr_station03012.html">
+										<area shape="rect" coords="197,143,627,162" href="/station/station_info/kr_station03013.html">
+										<area shape="rect" coords="197,168,627,187" href="/station/station_info/kr_station03014.html">
+									</map>
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root4/images/korean/img_root01-3.png" alt="Osaka-Namba　－　Kintetsu-Nara" usemap="#Osaka-Namba01">
+									<map name="Osaka-Namba01" id="Osaka-Namba01">
+										<area shape="rect" coords="197,1,627,20" href="/station/station_info/kr_station03015.html">
+										<area shape="rect" coords="197,25,627,44" href="/station/station_info/kr_station03016.html">
+										<area shape="rect" coords="197,49,627,68" href="/station/station_info/kr_station03017.html">
+										<area shape="rect" coords="197,72,627,91" href="/station/station_info/kr_station03018.html">
+										<area shape="rect" coords="197,97,627,116" href="/station/station_info/kr_station03019.html">
+										<area shape="rect" coords="197,121,627,140" href="/station/station_info/kr_station03020.html">
+										<area shape="rect" coords="197,145,627,164" href="/station/station_info/kr_station03021.html">
+										<area shape="rect" coords="197,169,627,188" href="/station/station_info/kr_station03022.html">
+										<area shape="rect" coords="197,193,627,212" href="/station/station_info/kr_station03023.html">
+									</map>
+								</div>
+								<div id="root2" class="bd-box">
+									<img class="list" src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/list4-2.png">
+									<h4 class="cf root4-2"><span>이코마</span><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/allow.png"><span>오지</span>
+										<!--<img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-g.png">-->
+									</h4>
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root4/images/korean/img_root02.png" alt="Ikoma　－　Oji" usemap="#Ikoma01">
+									<map name="Ikoma01" id="Ikoma01">
+										<area shape="rect" coords="197,25,627,44" href="/station/station_info/kr_station03016.html">
+										<area shape="rect" coords="197,49,627,68" href="/station/station_info/kr_station11015.html">
+										<area shape="rect" coords="197,74,627,93" href="/station/station_info/kr_station11014.html">
+										<area shape="rect" coords="197,97,627,116" href="/station/station_info/kr_station11013.html">
+										<area shape="rect" coords="197,122,627,141" href="/station/station_info/kr_station11012.html">
+										<area shape="rect" coords="197,145,627,164" href="/station/station_info/kr_station11011.html">
+										<area shape="rect" coords="197,169,627,188" href="/station/station_info/kr_station11010.html">
+										<area shape="rect" coords="197,193,627,212" href="/station/station_info/kr_station11009.html">
+										<area shape="rect" coords="197,217,627,236" href="/station/station_info/kr_station11008.html">
+										<area shape="rect" coords="197,241,627,260" href="/station/station_info/kr_station11007.html">
+										<area shape="rect" coords="197,265,627,284" href="/station/station_info/kr_station11006.html">
+										<area shape="rect" coords="197,288,627,307" href="/station/station_info/kr_station11005.html">
+									</map>
+								</div>
+								<div id="root3" class="bd-box">
+									<img class="list" src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/list4-3.png">
+									<h4 class="cf root4-3"><span>신오지</span><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/allow.png"><span>니시타와라모토</span>
+										<!--<img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-i.png">-->
+									</h4>
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root4/images/korean/img_root03.png" alt="Shin-Oji　－　Nishi-Tawaramoto" usemap="#Shin-Oji01">
+									<map name="Shin-Oji01" id="Shin-Oji01">
+										<area shape="rect" coords="197,25,627,44" href="/station/station_info/kr_station12005.html">
+										<area shape="rect" coords="197,50,627,69" href="/station/station_info/kr_station12006.html">
+										<area shape="rect" coords="197,74,627,93" href="/station/station_info/kr_station12007.html">
+										<area shape="rect" coords="197,98,627,117" href="/station/station_info/kr_station12008.html">
+										<area shape="rect" coords="197,122,627,141" href="/station/station_info/kr_station12009.html">
+										<area shape="rect" coords="197,146,627,165" href="/station/station_info/kr_station12010.html">
+										<area shape="rect" coords="197,171,627,190" href="/station/station_info/kr_station12011.html">
+										<area shape="rect" coords="197,193,627,212" href="/station/station_info/kr_station12012.html">
+									</map>
+								</div>
+								<div id="root4" class="bd-box">
+									<img class="list" src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/list4-4.png">
+									<h4 class="cf root4-4"><span>나가타</span><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/allow.png"><span>갓켄나라토미가오카</span>
+										<!--<img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-c.png">-->
+									</h4>
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/root4/images/korean/img_root04.png" alt="Nagata　－　Gakken-Nara-Tomigaoka" usemap="#Gakken01">
+									<map name="Gakken01" id="Gakken01">
+										<area shape="rect" coords="197,23,627,42" href="/station/station_info/kr_station04005.html">
+										<area shape="rect" coords="197,48,627,67" href="/station/station_info/kr_station04006.html">
+										<area shape="rect" coords="197,71,627,90" href="/station/station_info/kr_station04007.html">
+										<area shape="rect" coords="197,96,627,115" href="/station/station_info/kr_station04008.html">
+										<area shape="rect" coords="197,120,627,139" href="/station/station_info/kr_station03016.html">
+										<area shape="rect" coords="197,144,627,163" href="/station/station_info/kr_station04009.html">
+										<area shape="rect" coords="197,168,627,187" href="/station/station_info/kr_station04010.html">
+										<area shape="rect" coords="197,192,627,211" href="/station/station_info/kr_station04011.html">
+									</map>
+								</div>
+							</div>
+							<p class="p-linkWrap -sizeVariable -center"><a href="./index.html" class="link -btn -line">노선도</a></p>
+						</section>
+					</article>
+				</main>
+			</div>
+		</div>
+		<div class="breadCrumbs" itemscope itemtype="">
+			<div class="innerWrap">
+				<ul class="links">
+					<li><a href="../../../index.html">홈</a></li>
+					<li><a href="../../../about/">철도 이용 안내</a></li>
+					<li><a href="index.html">노선도</a></li>
+					<li class="mt5">정차역 안내（오사카난바역－긴테쓰나라역、이코마역－오지역、신오지역－니시타와라모토역、나가타역－갓켄나라토미가오카역）</li>
+				</ul>
+			</div>
+		</div>
+		<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+		<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+
+</html>

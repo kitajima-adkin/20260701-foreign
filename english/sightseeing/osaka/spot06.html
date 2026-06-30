@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Udon and Udon-suki | Sightseeing Spots OSAKA | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="Udon noodles are a favorite throughout Japan, but Osaka-style udon is a delicacy all its own, featuring a bonito-based broth that's lighter in color than its Tokyo counterpart. There's also udon-suki, a savory hot pot filled with udon noodles, meat, seafood, veggies and more. It's the perfect dish to warm up your body and soul.">
+	<meta name="keywords" content="Osaka,Nara,Kyoto,Mie,Ise-Shima,Nagoya,Sightseeing,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">OSAKA</p>
+								<p class="category">Fine Dining</p>
+								<h1 class="c-title_sXL">Udon and Udon-suki</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/osaka/spot06/images/spot06_pic01.png" alt="&copy;Osaka Convention & Tourism Bureau">
+								<figcaption class="caption ">
+									<p>&copy;Osaka Convention & Tourism Bureau</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>Udon noodles are a favorite throughout Japan, but Osaka-style udon is a delicacy all its own, featuring a bonito-based broth that's lighter in color than its Tokyo counterpart. There's also udon-suki, a savory hot pot filled with udon noodles, meat, seafood, veggies and more. It's the perfect dish to warm up your body and soul.</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot06/images/spot06_pic01.png" alt="&copy;Osaka Convention & Tourism Bureau">
+											<figcaption class="caption">&copy;Osaka Convention & Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot06/images/spot06_pic02.png" alt="&copy;Osaka Convention & Tourism Bureau">
+											<figcaption class="caption">&copy;Osaka Convention & Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot06/images/spot06_pic03.png" alt="&copy;Osaka Convention & Tourism Bureau">
+											<figcaption class="caption">&copy;Osaka Convention & Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot06/images/spot06_pic04.png" alt="&copy;Osaka Convention & Tourism Bureau">
+											<figcaption class="caption">&copy;Osaka Convention & Tourism Bureau</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/en/en_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / osaka
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/en/en_spot_fom_osaka.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/">Sightseeing Spots</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/osaka/">OSAKA</a></li>
+				<li>Udon and Udon-suki</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

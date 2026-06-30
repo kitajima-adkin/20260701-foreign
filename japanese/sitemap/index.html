@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>サイトマップ | 近畿日本鉄道</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+				<section class="kvArea -min -noPic">
+					<div class="c-titleArea">
+						<h1 class="c-title_sXL">サイトマップ</h1>
+					</div>
+				</section>
+				<main>
+					<article>
+						<section>
+							<div class="innerWrap l-gridWrap -col02">
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../about/" class="link -txt">鉄道での旅</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../about/modal.html" class="link -txt" rel="shadowbox">路線/運賃検索</a></li>
+										<li><a href="https://eki.kintetsu.co.jp/english/T1" class="link -txt">時刻表</a></li>
+										<li><a href="/station/en_index.html" class="link -txt">駅の設備とサービス</a></li>
+										<li><a href="../about/station/route_map/" class="link -txt">路線図</a></li>
+										<li><a href="../about/howto/" class="link -txt">電車の乗り方</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../about/limited_express/" class="link -txt">特急ガイド</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../about/limited_express/ticket.html" class="link -txt">特急券について</a></li>
+										<li><a href="../about/limited_express/type.html" class="link -txt">特急列車の種類</a></li>
+										<li><a href="../about/limited_express/network.html" class="link -txt">特急路線図</a></li>
+										<li><a href="../about/limited_express/ticket.html#ticket01" class="link -txt">オンラインでの特急券購入</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../ticket/" class="link -txt">お得なきっぷ</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../ticket/krp_1day.html" class="link -txt">KINTETSU RAIL PASS 1day</a></li>
+										<li><a href="../ticket/krp_2day.html" class="link -txt">KINTETSU RAIL PASS 2day</a></li>
+										<li><a href="../ticket/krp_5day.html" class="link -txt">KINTETSU RAIL PASS 5day</a></li>
+										<li><a href="../ticket/krp_5dayplus.html" class="link -txt">KINTETSU RAIL PASS 5day plus</a></li>
+									<!--<li><a href="https://www.nankai.co.jp/contents/3-3-sun/index.html" class="link -txt" target="_blank">Osaka-Nagoya Rail Pass</a></li>-->
+										<li><a href="../ticket/get.html" class="link -txt">購入に関する案内</a></li>
+										<li><a href="../ticket/conditions.html" class="link -txt">購入と利用の条件について</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../sightseeing/index.html" class="link -txt">観光情報</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../planyourtrip/index.html"  class="link -txt">モデルコース一覧</a></li>
+										<li><a href="../sightseeing/osaka/index.html"  class="link -txt">大阪エリア情報</a></li>
+										<li><a href="../sightseeing/nara/index.html"   class="link -txt">奈良エリア情報</a></li>
+										<li><a href="../sightseeing/kyoto/index.html"  class="link -txt">京都エリア情報</a></li>
+										<li><a href="../sightseeing/mie/index.html"    class="link -txt">三重（伊勢志摩）エリア情報</a></li>
+										<li><a href="../sightseeing/nagoya/index.html" class="link -txt">名古屋エリア情報</a></li>
+										<li><a href="../movie/index.html" class="link -txt">動画コレクション</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../access/index.html" class="link -txt">近鉄線へのアクセス</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../access/kix.html" class="link -txt">関西国際空港から</a></li>
+										<li><a href="../access/ngo.html" class="link -txt">中部国際空港から</a></li>
+										<li><a href="../access/superexpress.html" class="link -txt">新幹線から</a></li>
+										<li><a href="../access/major_sightseeing_spots.html" class="link -txt">主要観光エリアへのアクセス</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../wifi/index.html" class="link -txt">Free Wi-Fiのご案内</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../service/index.html" class="link -txt">鉄道ご案内サービス</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../faq/index.html" class="link -txt">よくあるご質問と回答（FAQ）</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../links/index.html" class="link -txt">リンク</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../terms/index.html" class="link -txt">サイトのご利用案内</a></h2>
+								</div>
+							</div>
+						</section>
+					</article>
+				</main>
+			</div>
+		</div>
+		<div class="breadCrumbs" itemscope itemtype="">
+			<div class="innerWrap">
+				<ul class="links">
+					<li><a href="<?php echo $pathStr; ?>foreign/japanese/" class="link -txt">トップ</a></li>
+					<li>サイトマップ</li>
+				</ul>
+			</div>
+		</div>
+			<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+				<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>โอะโกะโนะมิยะกิ ทะโกะยะกิ คุชิคัตสึ | สถานที่ท่องเที่ยวในโอซาก้า | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="การเดินทางท่องเที่ยวโอซาก้าอาจไม่สมบูรณ์ไปได้หากไม่ได้ลองชิมอาหารหลักๆ ตามวัฒนธรรมอาหารริมทางของโอซาก้า เพลิดเพลินกับการรับประทานโอะโกะโนะมิยะกิ พิซซ่าญี่ปุ่นแสนอร่อยซึ่งมีทั้งไส้และท็อปปิ้งที่เลือกได้ตามใจคุณ ลองซื้อทะโกะยะกิมาชิมดู อาหารชนิดนี้มีลักษณะเป็นลูกทรงกลมพอดีคำ มีไส้เป็นชิ้นปลาหมึกยักษ์ที่ชุ่มฉ่ำ อย่าพลาดคุชิคัตสึ เนื้อและผักที่หั่นเป็นชิ้นขนาดไม่ใหญ่นักแล้วนำไปทอดจนเป็นสีเหลืองทอง">
+	<meta name="keywords" content="โอซาก้า,นารา,เกียวโต,มิเอะ,อิเซะชิมะ,นาโกย่า,การท่องเที่ยว,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?></head>
+<body class="th sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">โอซาก้า</p>
+								<p class="category">อาหารระดับคุณภาพ</p>
+								<h1 class="c-title_sXL">โอะโกะโนะมิยะกิ ทะโกะยะกิ คุชิคัตสึ</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic01.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption ">
+									<p>&copy;Osaka Convention &amp; Tourism Bureau</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>การเดินทางท่องเที่ยวโอซาก้าอาจไม่สมบูรณ์ไปได้หากไม่ได้ลองชิมอาหารหลักๆ ตามวัฒนธรรมอาหารริมทางของโอซาก้า เพลิดเพลินกับการรับประทานโอะโกะโนะมิยะกิ พิซซ่าญี่ปุ่นแสนอร่อยซึ่งมีทั้งไส้และท็อปปิ้งที่เลือกได้ตามใจคุณ ลองซื้อทะโกะยะกิมาชิมดู อาหารชนิดนี้มีลักษณะเป็นลูกทรงกลมพอดีคำ มีไส้เป็นชิ้นปลาหมึกยักษ์ที่ชุ่มฉ่ำ อย่าพลาดคุชิคัตสึ เนื้อและผักที่หั่นเป็นชิ้นขนาดไม่ใหญ่นักแล้วนำไปทอดจนเป็นสีเหลืองทอง</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">อัลบั้มรูปภาพ</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic01.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption">&copy;Osaka Convention &amp; Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic02.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption">&copy;Osaka Convention &amp; Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic03.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption">&copy;Osaka Convention &amp; Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic04.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption">&copy;Osaka Convention &amp; Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic05.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption">&copy;Osaka Convention &amp; Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic06.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption">&copy;Osaka Convention &amp; Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic07.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption">&copy;Osaka Convention &amp; Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic08.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption">&copy;Osaka Convention &amp; Tourism Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic09.png" alt="&copy;Osaka Convention &amp; Tourism Bureau"><figcaption class="caption">&copy;Osaka Convention &amp; Tourism Bureau</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/th/th_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/th/th_spot_fom_osaka.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/">บ้าน</a></li><li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/">สถานที่ท่องเที่ยว</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/osaka/">โอซาก้า</a></li>
+				<li>โอะโกะโนะมิยะกิ ทะโกะยะกิ คุชิคัตสึ</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-th.html'); ?>
+</body>
+</html>

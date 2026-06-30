@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>ท่องเที่ยวด้วยรถไฟฟ้า | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="เว็บไซต์หน้านี้จะแนะนำข้อมูลสำหรับการใช้บริการรถไฟฟ้าคินเท็ตสึ ซึ่งคุณสามารถตรวจสอบค่าโดยสาร ตารางเวลาเดินรถ แผนที่เส้นทางเดินรถ ประเภทของรถไฟฟ้า และวิธีการซื้อตั๋วของรถไฟฟ้าคินเท็ตสึได้ เว็บไซต์ทางการของรถไฟฟ้าคินเท็ตสึ">
+	<meta name="keywords" content="ค่าโดยสาร,ตารางเวลาเดินรถ,แผนที่เส้นทางเดินรถ,ตั๋ว,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="th typeBasic -other about">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">ท่องเที่ยวด้วยรถไฟฟ้า</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="l-gridWrap -col02">
+							<li class="elem"><a href="modal.html" class="c-picBox boxLink modalIframe">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/thai/h4.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/thai/012-1.jpg" alt="">
+									</div>
+								</a></li>
+							<li class="elem">
+								<a href="https://eki.kintetsu.co.jp/english/T1" class="c-picBox boxLink -pcOnly">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/thai/h5.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/thai/013-1.jpg" alt="">
+									</div>
+								</a>
+								<a href="https://eki.kintetsu.co.jp/english/sp/T1" class="c-picBox boxLink -spOnly">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/thai/h5.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/thai/013-1.jpg" alt="">
+									</div>
+								</a>
+							</li>
+							<li class="elem"><a href="station/route_map/" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/thai/h6.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/thai/ct6.jpg" alt="">
+									</div>
+								</a></li>
+							<li class="elem"><a href="station/route_map/" class="c-picBox boxLink">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/thai/h7.jpg" alt="">
+									<div class="inner">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/thai/ct7.jpg" alt="">
+									</div>
+								</a></li>
+						</ul>
+					</section>
+					<section>
+						<h2>
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/thai/h8.png" alt="วิธีขึ้นรถไฟฟ้า" class="-pcOnly c-w100per">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/thai/h8sp.png" alt="วิธีขึ้นรถไฟฟ้า" class="-spOnly c-w100per">
+						</h2>
+						<h2 class="c-title_sL -bgBlue mgt20"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/before.html">วิธีขึ้นรถไฟฟ้า</a></span></h2>
+						<ul class="l-gridWrap -col03">
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/before.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-1.jpg" alt="ก่อนซื้อตั๋วโดยสาร"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/before.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-2.jpg" alt="การซื้อตั๋วโดยสาร"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/before.html#cnt3" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-3.jpg" alt="หากประสบปัญหา"></a></li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/howto.html">การขึ้นรถไฟฟ้า</a></span></h2>
+						<ul class="l-gridWrap -col03">
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/howto.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-4.jpg" alt="ผ่านช่องตรวจตั๋ว"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/howto.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-5.jpg" alt="ขึ้นรถไฟฟ้า"></a></li>
+						   <!-- <li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/howto.html#ForPassengersUsingWheelchairs" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-11.jpg" alt="For Passengers using wheelchairs"></a></li>-->
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/intrain.html">ภายในรถไฟ</a></span></h2>
+						<ul class="l-gridWrap -col03">
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/intrain.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-6.jpg" alt="สิ่งอำนวยความสะดวกในรถไฟ"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/intrain.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-7.jpg" alt="ข้อแนะนำเกี่ยวกับมารยาทบนรถไฟ"></a></li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/getoff.html">หลังจากลงรถไฟ</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/getoff.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-8.jpg" alt="ลงรถไฟ"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/getoff.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-9.jpg" alt="หาช่องตรวจตั๋ว (ทางออก)"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/getoff.html#cnt3" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-10.jpg" alt="ผ่านช่องตรวจตั๋ว"></a></li>
+							<li class="elem"><a href="../coinlocker/index.html " class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-12.png" alt="ขนาดและจำนวนตู้ล็อคเกอร์หยอดเหรียญในสถานีรถไฟหลัก"></a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">หน้าหลัก</a></li>
+				<li>ท่องเที่ยวด้วยรถไฟฟ้า</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(function () {
+			$(".modalIframe").colorbox({
+				opacity: 0.7,
+				fixed: true,
+				iframe: true,
+				maxWidth: 960,
+				innerWidth: '90%', //幅の指定
+				innerHeight: '80%' //高さの指定
+			});
+			$(window).resize(function () {
+				$.colorbox.resize({
+					preloading: false,
+					arrowKey: false,
+					loop: false,
+					iframe: true,
+					maxWidth: 960,
+					innerWidth: '90%', //幅の指定
+					innerHeight: '80%' //高さの指定
+				});
+			});
+		});
+	</script>
+</body>
+</html>

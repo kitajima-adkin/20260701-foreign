@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>特急列車の種類 | 特急ガイド | 近畿日本鉄道</title>
+	<meta name="description" content="観光特急「しまかぜ」・「青の交響曲」、「伊勢志摩ライナー」等、近鉄特急の列車の種類を紹介します。近畿日本鉄道の公式サイトです。">
+	<meta name="keywords" content="特急列車,しまかぜ,青の交響曲,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -other limitedexpress-type">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">特急列車の種類</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col04">
+							<li class="elem"><a href="#aoniyoshi"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/btn_pageLink10.png" width="274" height="98" alt="観光特急「あをによし」"></a></li>
+							<li class="elem"><a href="#shimakaze"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/btn_pageLink01.png" width="274" height="98" alt="観光特急「しまかぜ」"></a></li>
+							<li class="elem"><a href="#ao"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/btn_pageLink08.png" width="274" height="98" alt="観光特急「青の交響曲（シンフォニー）」"></a></li>
+							<li class="elem"><a href="#hinotori"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/btn_pageLink09.png" width="274" height="98" alt="「ひのとり」"></a></li>
+							<li class="elem"><a href="#urban"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/btn_pageLink02.png" width="274" height="98" alt="「アーバンライナー」"></a></li>
+							<li class="elem"><a href="#iseshima"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/btn_pageLink03.png" width="274" height="98" alt="「伊勢志摩ライナー」"></a></li>
+							<li class="elem"><a href="#sakura"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/btn_pageLink04.png" width="274" height="98" alt="「さくらライナー」"></a></li>
+							<li class="elem"><a href="#vistacar"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/btn_pageLink05.png" width="274" height="98" alt="「ビスタカー」"></a></li>
+							<li class="elem"><a href="#standard"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/btn_pageLink06.png" width="274" height="98" alt="スタンダードタイプ"></a></li>
+						</ul>
+					</section>
+					<section>
+						<p class="c-text">大阪・奈良・京都・伊勢志摩・名古屋の観光地へ早く快適に着ける全席座席指定の近鉄特急のご案内です。</p>
+						<ul class="p-listWrap -asterisk">
+							<li>近鉄特急のご乗車には乗車運賃に加えて特急料金のお支払が必要です。<br>追加で特急券をお買い求めください。</li>
+						</ul>
+						<ul class="p-linkWrap clickBox l-gridWrap -col02" style="align-items: center;">
+							<li class="elem">
+								<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/japanese/TrabelByTrain.png" alt="e-ticket"></a>
+							</li>
+							<li class="elem">
+								<a href="../../../english/mijumaruliner/" target="_blank"><img src="../../../english/mijumaruliner/bn_mijumaruliner.jpg" alt="OshawottLiner, Kintetsu Limited Express"></a>
+							</li>
+						</ul>
+					</section>
+					<section id="aoniyoshi">
+						<h2 class="c-title_sL -bgBlue -left">観光特急「あをによし」</h2>
+						<h3 class="c-title_sM">1300年前の歴史・文化を感じられる列車で、大阪・奈良・京都の魅力を存分に味わいましょう。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_aoniyoshi.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_aoniyoshi_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">ツインシート</h4>
+										<p class="c-text">ゆったりとおくつろぎいただける2列（1列+1列）の座席配置。<br>
+シートは、家具メーカーによる特注デザインで観光特急ならではのあしらいを施しています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_aoniyoshi_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">サロンシート</h4>
+										<p class="c-text">3～4名様のグループ専用席。<br>座席と通路はパーテーションで区切られ、半個室のようなプライベートな空間に。<br>
+通路にはアーチをあしらい、高級感を演出しています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_aoniyoshi_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">販売カウンター</h4>
+										<p class="c-text">販売カウンターでは専属のアテンダントが常駐し、奈良県産品を使ったスイーツや車内限定のオリジナルグッズをはじめソフトドリンクやおつまみなども販売します。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_aoniyoshi_sub04.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">ライブラリー</h4>
+										<p class="c-text">沿線に関する書籍を自由に閲覧できます。<br>ライブラリースペースには本を静かに読んでいただけるソファーシートを設置。<br>ホテルのロビーのような感覚で、ここが電車の中だということを思わず忘れてしまう時をお過ごしいただけます。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/view_aoniyoshi.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/japanese/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+								<li class="elem">
+									<a href="../../aoniyoshi/" class="link_shimakaze"><img src="https://www.kintetsu.co.jp/senden/aoniyoshi/assets/img/global/site_banner.jpg" alt="観光特急「あをによし」"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="shimakaze">
+						<h2 class="c-title_sL -bgBlue -left">観光特急「しまかぜ」</h2>
+						<h3 class="c-title_sM">観光特急「しまかぜ」は大阪難波駅・京都駅・近鉄名古屋駅から伊勢志摩へ1日1往復のみの運行です。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">プレミアムシート</h4>
+										<p class="c-text">ゆとりのある設計で、ゆったりとくつろげる本革シート。電動レッグレストを装備し背もたれにエアクッションを設置。腰部の硬さを調整するランバーサポート機能やリラクゼーション機能、コンセントや読書灯などの設備を備えています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">サロンシート（グループ専用席）</h4>
+										<p class="c-text">グループ（4～6名）での旅行を楽しめる大型テーブルを備えたサロンシート。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">和風個室（グループ専用席）</h4>
+										<p class="c-text">靴を脱いでおくつろぎいただける和風個室。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub04.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">洋風個室（グループ専用席）</h4>
+										<p class="c-text">L字型ソファとテーブルを配置しゆったりとお過ごしていただける洋風個室。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub05.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">カフェ車両１F</h4>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub06.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">カフェ車両２F</h4>
+									</div>
+								</li>
+							</ul>
+							<p class="c-text c-alC c-sp_alL">車窓から流れる景色と沿線の名産品を使用した軽飲食が楽しめます。</p>
+							<ul class="l-gridWrap -col02 mgt30">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_shimakaze_sub07.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">バリアフリー対応</h4>
+										<p class="c-text">車椅子利用のお客様のためのシートをご用意。<br>車椅子対応の多目的トイレを設置、車内の各部には、点字表示や点字ブロック、手すりが取り付けられています。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/view_shimakaze.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/japanese/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+								<li class="elem">
+									<a href="../../shimakaze/" class="link_shimakaze"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/bnr_shimakaze.png" alt="観光特急「しまかぜ」"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="ao">
+						<h2 class="c-title_sL -bgBlue -left">観光特急「青の交響曲（シンフォニー）」</h2>
+						<h3 class="c-title_sM">観光特急「青の交響曲（シンフォニー）」は大阪阿部野橋駅と吉野駅間を運行しています。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_bluesymphony.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_bluesymphony_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">デラックスシート</h4>
+										<p class="c-text">全2列+1列の３列配置でゆったりと快適な乗り心地、リクライニング機能、座席コンセントが設置されています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_bluesymphony_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">サロンシート・ツインシート（グループ専用席）</h4>
+										<p class="c-text">大型テーブル、座席コンセントが設置されています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_bluesymphony_sub04.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">ラウンジ車両</h4>
+										<p class="c-text">四季折々の車窓から流れる景色と沿線の名産品を使用した軽飲食が楽しめます。革張りのソファーにLEDの間接照明で上質な大人旅を演出します。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_bluesymphony_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">バリアフリー対応</h4>
+										<p class="c-text">車椅子利用のお客様のためのシートをご用意。車椅子対応の多目的トイレを設置。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/view_ao.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02 -heightSame">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/japanese/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+								<li class="elem">
+									<a href="../../blue_symphony/" class="link_ao"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/bnr_ao.png" alt="青の交響曲（シンフォニー）"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="hinotori">
+						<h2 class="c-title_sL -bgBlue -left">「ひのとり」</h2>
+						<h3 class="c-title_sM">
+						<!--2020年3月14日に運行を開始します！<br>-->
+							「ひのとり」は大阪難波駅と近鉄名古屋駅とを約２時間で結びます。<br>
+							"くつろぎのアップフレード"をコンセプトとして、移動時間を最上のくつろぎの時間にします。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_hinotori.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_hinotori_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">プレミアムシート</h4>
+										<p class="c-text">バックシェルだから、後ろのお客様に気兼ねなくリクライニングしていただけます。<br>座席の前後間隔は130cmと広め。さらに電動リクライニングなどの設備を搭載し、より深くリラックスできるシートを目指しました。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_hinotori_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">レギュラー席</h4>
+										<p class="c-text">レギュラー席にも全席バックシェルを採用しました。座席の前後間隔は116cmあり、当社のレギュラー席としては最も広いスペースを確保しています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_hinotori_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">ロッカー</h4>
+										<p class="c-text">大型荷物を収納できるロッカーなどをご用意しています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_hinotori_sub04.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">カフェスポット</h4>
+										<p class="c-text">両端車両デッキ部の自動販売機で、挽きたてのレギュラーコーヒーやお菓子等を販売しています。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/view_hinotori.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02 -heightSame">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/japanese/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+								<li class="elem">
+									<a href="../../hinotori/" class="link_ao"><img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/bnr_hinotori.jpg" alt="ひのとり"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="urban">
+						<h2 class="c-title_sL -bgBlue -left">「アーバンライナー」</h2>
+						<h3 class="c-title_sM">「アーバンライナー」は大阪難波駅と近鉄名古屋駅を中心に運行しています。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_urbanliner.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_urbanliner_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">レギュラーシート</h4>
+										<p class="c-text">リクライニング機能が設置されています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_urbanliner_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">デラックスシート</h4>
+										<p class="c-text">
+											全席一人掛けシート・横３列、快適な乗り心地のゆりかご式シートで電動式リクライニング機能、フットレストが設置されています。<br />
+											※一部の車両には、座席コンセントが設置されています。
+										</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_urbanliner_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">バリアフリー対応</h4>
+										<p class="c-text">車椅子利用のお客様のためのシートをご用意。車椅子対応の多目的トイレを設置。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/view_urban.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/japanese/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="iseshima">
+						<h2 class="c-title_sL -bgBlue -left">「伊勢志摩ライナー」</h2>
+						<h3 class="c-title_sM">「伊勢志摩ライナー」は大阪難波駅・京都駅・近鉄名古屋駅から伊勢志摩方面を中心に運行しています。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_Iseshimaliner.jpg" alt="image">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_Iseshimaliner_02.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_Iseshimaliner_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">レギュラーシート</h4>
+										<p class="c-text">リクライニング機能が設置されています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_Iseshimaliner_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">デラックスシート</h4>
+										<p class="c-text">ゆったりとしたシートにリクライニング機能、フットレスト、座席コンセントが設置されています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_Iseshimaliner_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">サロンシート・ツインシート（グループ専用席）</h4>
+										<p class="c-text">4人掛け（サロンシート）、2人掛け（ツインシート）があります。<br />大型テーブル、荷物収納スペース、座席コンセントが設置されています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_Iseshimaliner_sub04.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">バリアフリー対応</h4>
+										<p class="c-text">車椅子利用のお客様のためのシートをご用意。車椅子対応の大型化粧室を設置。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/view_iseshima.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02" style="align-items: center;">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/japanese/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+							<li class="elem">
+								<a href="../../../english/mijumaruliner/" target="_blank"><img src="../../../english/mijumaruliner/bn_mijumaruliner.jpg" alt="OshawottLiner, Kintetsu Limited Express"></a>
+							</li>
+							</ul>
+						</div>
+					</section>
+					<section id="sakura">
+						<h2 class="c-title_sL -bgBlue -left">「さくらライナー」</h2>
+						<h3 class="c-title_sM">「さくらライナー」は大阪阿部野橋駅と吉野駅間を運行しています。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_sakura.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_sakura_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">レギュラーシート</h4>
+										<p class="c-text">リクライニング機能が設置されています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_sakura_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">デラックスシート</h4>
+										<p class="c-text">全席一人掛けシート・横３列、リクライニング機能、フットレスト、座席コンセントが設置されています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_sakura_sub03.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">バリアフリー対応</h4>
+										<p class="c-text">車椅子利用のお客様のためのシートをご用意。車椅子対応の多目的トイレを設置。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/view_sakura.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/japanese/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="vistacar">
+						<h2 class="c-title_sL -bgBlue -left">「ビスタカー」</h2>
+						<h3 class="c-title_sM">
+							「ビスタカー」は近鉄沿線全体で運行しています。<br />
+							4両編成のうち、中間2両が2階建ての車両です。
+						</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_vistacar.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_vistacar_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">階上席（スタンダード席）</h4>
+										<p class="c-text">リクライニング機能が設置されています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_vistacar_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">階下席（グループ専用席）</h4>
+										<p class="c-text">3～5名でご利用いただけます。<br />大型テーブル、荷物収納スペース、座席コンセントが設置されています。</p>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/view_vistacar.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/japanese/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="standard">
+						<h2 class="c-title_sL -bgBlue -left">スタンダードタイプ</h2>
+						<h3 class="c-title_sM">近鉄沿線全体を運行するスタンダードタイプの特急車両です。</h3>
+						<div class="p-boxWrap">
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_standard.jpg" alt="image">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_standard_02.jpg" alt="image">
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col02">
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_standard_sub01.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">スタンダード席</h4>
+										<p class="c-text">リクライニング機能が設置されています。</p>
+									</div>
+								</li>
+								<li class="elem cardBox">
+									<figure class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/img_standard_sub02.jpg" alt="image">
+									</figure>
+									<div class="c-textBox">
+										<h4 class="c-title cardBox-title">バリアフリー対応</h4>
+										<ul class="p-listWrap -asterisk">
+											<li>一部の車両には、車椅子利用のお客様のためのシートをご用意。車椅子対応の多目的トイレを設置。座席コンセントが設置されています。</li>
+										</ul>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/type/images/japanese/view_standard.jpg" alt="image">
+						</div>
+						<div class="p-boxWrap">
+							<ul class="p-linkWrap clickBox l-gridWrap -col02">
+								<li class="elem">
+									<a href="ticket.html#ticket01" class="e_ticket"><img src="<?php echo $pathStr; ?>foreign/assets/about/rsps/images/japanese/TrabelByTrain.png" alt="e-ticket"></a>
+								</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">トップ</a></li>
+				<li><a href="index.html">特急ガイド</a></li>
+				<li>特急列車の種類</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

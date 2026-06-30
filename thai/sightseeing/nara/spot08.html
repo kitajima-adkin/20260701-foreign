@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>วัดโคฟุกุจิ | สถานที่ท่องเที่ยวในนารา | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="แหล่งมรดกโลกแห่งนี้ตั้งอยู่ใกล้กับสวนกวางนารา มีเจดีย์ห้าชั้นที่สูงเป็นอันดับสองของญี่ปุ่น และยังมีสมบัติประจำชาติชิ้นอื่น รวมถึงปฏิมากรรมเทพอสูรซึ่งมีชื่อเสียงระดับโลก อาคารรูปแปดเหลี่ยมทางทิศใต้ (ได้รับการกำหนดให้เป็นทรัพย์สินทางวัฒนธรรมที่สำคัญ) มีความงดงามมากเป็นพิเศษในเวลาที่ดวงอาทิตย์ตก">
+	<meta name="keywords" content="โอซาก้า,นารา,เกียวโต,มิเอะ,อิเซะชิมะ,นาโกย่า,การท่องเที่ยว,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?></head>
+<body class="th sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">นารา</p>
+								<p class="category">ประวัติศาสตร์และวัฒนธรรมประเพณี</p>
+								<h1 class="c-title_sXL">วัดโคฟุกุจิ</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -oneDay">1 day PASS</li>
+									<li class="elem -twoDay">2 day PASS</li>
+									<li class="elem -fiveDay">5 day PASS</li>
+									<li class="elem -fiveDayPlus">5 day plus PASS</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nara/spot08/images/spot08_pic06.png" alt="ภาพโดยสมาคมการท่องเที่ยวเมืองนารา"><figcaption class="caption ">
+									<p>Photo by Nara City Tourism Association</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>
+									แหล่งมรดกโลกแห่งนี้ตั้งอยู่ใกล้กับสวนกวางนารา มีเจดีย์ห้าชั้นที่สูงเป็นอันดับสองของญี่ปุ่น และยังมีสมบัติประจำชาติชิ้นอื่น รวมถึงปฏิมากรรมเทพอสูรซึ่งมีชื่อเสียงระดับโลก อาคารรูปแปดเหลี่ยมทางทิศใต้ (ได้รับการกำหนดให้เป็นทรัพย์สินทางวัฒนธรรมที่สำคัญ) มีความงดงามมากเป็นพิเศษในเวลาที่ดวงอาทิตย์ตก
+								</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">อัลบั้มรูปภาพ</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot08/images/spot08_pic01.png" alt="Photo by Nara City Tourism Association"><figcaption class="caption">Photo by Nara City Tourism Association</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot08/images/spot08_pic02.png" alt="Photo by Nara City Tourism Association"><figcaption class="caption">Photo by Nara City Tourism Association</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot08/images/spot08_pic03.png" alt="Photo by Nara City Tourism Association"><figcaption class="caption">Photo by Nara City Tourism Association</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot08/images/spot08_pic04.png" alt="Photo by Nara City Tourism Association"><figcaption class="caption">Photo by Nara City Tourism Association</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot08/images/spot08_pic05.png" alt="Photo by Nara City Tourism Association"><figcaption class="caption">Photo by Nara City Tourism Association</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot08/images/spot08_pic06.png" alt="Photo by Nara City Tourism Association"><figcaption class="caption">Photo by Nara City Tourism Association</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">ข้อมูล</p>
+							<h3 class="c-title_sM">วัดโคฟุกุจิ</h3>
+							<p class="area">นารา</p>
+							<table class="p-table">
+								<tr>
+									<th>วิธีไป</th>
+									<td>เดินจาก<strong>สถานีคินเท็ตสึ-นารา (A28)</strong> รถไฟคินเท็ตสึ ประมาณ 7 นาที</td>
+								</tr>
+								<tr>
+									<th>ที่อยู่</th>
+									<td>48 โนะโบะริโอจิโช นารา-ชิ นารา</td>
+								</tr>
+								<tr>
+									<th>เว็บไซต์</th>
+									<td class="p-linkWrap"><a href="https://www.kohfukuji.com/english/" target="_blank" class="link">https://www.kohfukuji.com/english/</a></td>
+								</tr>
+							<!--<tr>
+									<th>KINTETSU RAIL PASS สิทธิประโยชน์</th>
+									<td>
+										<ul class="p-listWrap -dot">
+											<li>ค่าเข้าชมหอสมบัติประจำชาติ: 700 เยน &rarr; 600 เยน  </li>
+											<li>ค่าเข้าชมวิหารหลักตะวันออก: 300 เยน &rarr; 250 เยน </li>
+										</ul>
+									</td>
+								</tr>-->
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/th/th_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/th/th_spot_fom_nara.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/">บ้าน</a></li><li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/">สถานที่ท่องเที่ยว</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/nara/">นารา</a></li>
+				<li>วัดโคฟุกุจิ</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-th.html'); ?>
+</body>
+</html>

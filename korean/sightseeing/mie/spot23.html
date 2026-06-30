@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>닭새우·전복 등 해물요리  | 관광 명소 미에 | 긴테쓰 전차</title>
+	<meta name="description" content="미에 현의 이세시마는 맛있는 해산물로 유명하며 이곳에 가면 그야말로 신들이 먹었음직한 일본의 진미를 맛볼 수 있습니다. 특히 닭새우(랍스터의 일종)는 달고 쫄깃한 살이 꽉 차 있어, 생으로 먹어도 구워 먹어도 국물로 끓여도 그 맛은 황홀할 정도입니다. 여름에는 신선도 발군의 전복(&apos;아마&apos;라는 전통적인 여성 다이버가 전통 방식으로 잡아온 것도 있습니다)을 먹을 수 있습니다. 이세이기에 맛볼 수 있는 성찬입니다.">
+	<meta name="keywords" content="오사카,나라,교토,미에,이세시마,나고야,관광,긴테쓰,긴테쓰 전차">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">미에（이세시마）</p>
+								<p class="category">미식</p>
+								<h1 class="c-title_sXL">닭새우·전복 등 해물요리</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/mie/spot23/images/spot23_pic05.png" alt=""></figure>
+							<div class="c-lead">
+								<p>미에 현의 이세시마는 맛있는 해산물로 유명하며 이곳에 가면 그야말로 신들이 먹었음직한 일본의 진미를 맛볼 수 있습니다. 특히 닭새우(랍스터의 일종)는 달고 쫄깃한 살이 꽉 차 있어, 생으로 먹어도 구워 먹어도 국물로 끓여도 그 맛은 황홀할 정도입니다. 여름에는 신선도 발군의 전복(&apos;아마&apos;라는 전통적인 여성 다이버가 전통 방식으로 잡아온 것도 있습니다)을 먹을 수 있습니다. 이세이기에 맛볼 수 있는 성찬입니다.</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">포토 갤러리</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot23/images/spot23_pic01.png" alt="&copy;&rdquo;Visit ISESHIMA&rdquo; Bureau"><figcaption class="caption">&copy;&rdquo;Visit ISESHIMA&rdquo; Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot23/images/spot23_pic02.png" alt="&copy;&rdquo;Visit ISESHIMA&rdquo; Bureau"><figcaption class="caption">&copy;&rdquo;Visit ISESHIMA&rdquo; Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot23/images/spot23_pic03.png" alt="&copy;&rdquo;Visit ISESHIMA&rdquo; Bureau"><figcaption class="caption">&copy;&rdquo;Visit ISESHIMA&rdquo; Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot23/images/spot23_pic04.png" alt="&copy;&rdquo;Visit ISESHIMA&rdquo; Bureau"><figcaption class="caption">&copy;&rdquo;Visit ISESHIMA&rdquo; Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot23/images/spot23_pic05.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_spot_fom_mie.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/">홈</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/">관광 스폿</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/mie/">미에（이세시마）</a></li>
+				<li>닭새우·전복 등 해물요리</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-ko.html'); ?>
+</body>
+</html>

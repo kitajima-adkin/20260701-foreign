@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>铁道指南 服务 | 近铁电车</title>
+	<meta name="description" content="铁道指南 服务 | 近铁电车">
+	<meta name="keywords" content="">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">
+						助您享受舒适之旅<br>铁道指南/服务
+					</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section>
+						<div class="innerWrap ">
+							<!-- <h2 class="c-title_sL">Kintetsu helps make your trip more comfortable.<br> Foreign Passenger Support Services</h2> -->
+							<ul class="p-indListWrap">
+								<li class="elem">
+									<h3 class="c-title_sM -left">1. 沟通卡</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">
+													各车站备有英文，中文（简体，繁体），韩文，泰文“沟通卡”，以便能够顺利向外国乘客提供指南，及回答有关近铁电车的乘坐咨询。
+												</p>
+												<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/service/CommunicationCard.pdf" class="link -btn -gray">通过PDF查看</a></p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/img_01.png" alt="沟通卡">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">2. 车站接待员服务</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">
+													下列车站的检票口附近有会说外语（主要是中文）的“车站礼宾员”。欢迎您询问。
+												</p>
+												<p class="c-text">
+													■配置车站 : 大阪难波站，近铁奈良站，京都站，近铁名古屋站<br />
+													■业务内容 : 车票的购买方法，沿线观光等指南<br />
+													■配置时间 : 因车站，工作日，节假日不同而有所差别<br />
+													*礼宾员配置车站根据季节等因素，存在变更的可能性，敬请注意。
+												</p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/concierge.jpg" alt="车站接待员服务">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">3. 车站编号服务</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">近铁全部车站均导入了车站编号。 </p>
+												<p class="c-text">到达目的地为止，通过字母，号码，路线颜色等进行表示，浅显易懂。<br /> 标记在月台站名牌和停车站指南等指南标示上。
+												</p>
+												<p class="p-linkWrap -sizeVariable"><a href="https://www.kintetsu.co.jp/foreign/chinese-kan/about/station/route_map/index.html" target="_blank" class="link -btn -gray">通过路线图查看</a></p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/chinese-kan/img_03_ch2.png" alt="检票口">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">4. 平板电脑等方式的翻译服务</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">利用配置在车站的平板电脑终端的翻译应用软件和Wi-Fi，通过声纹识别翻译，为您提供指南。<br />
+												</p>
+												<p class="c-text">■配置车站 : 大阪难波站，近铁日本桥站，大阪上本町站，近铁奈良站，京都站， <br>大阪阿部野桥站，近铁名古屋站，鸟羽站，贤岛站</p>
+												<p class="c-text">另外，在设置了NTT电话的车站，将电话转接给接线员，通过接线员的翻译，为您提供指南。应对语言为英语，汉语（简体，繁体），韩语，泰语。
+												</p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/tablet.jpg" alt="平板电脑等方式的翻译服务">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">5. 银联卡指南</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">购买车票，特快车票，可以使用银联卡。</p>
+												<p class="c-text">
+													■受理车站：
+													<span style="display:inline-block">大阪难波站，</span>
+													<span style="display:inline-block">大阪上本町站，</span>
+													<span style="display:inline-block">大阪阿部野桥站，</span>
+													<span style="display:inline-block">京都站，</span>
+													<span style="display:inline-block">大和西大寺站，</span>
+													<span style="display:inline-block">近铁奈良站，</span>
+													<span style="display:inline-block">橿原神宫前站，</span>
+													<span style="display:inline-block">名张站，</span>
+													<span style="display:inline-block">近铁名古屋站，</span>
+													<span style="display:inline-block">近铁四日市站，</span>
+													<span style="display:inline-block">津站，</span>
+													<span style="display:inline-block">宇治山田站</span> 
+													<span style="display:inline-block">的各车站营业所</span><br>
+													※可受理的窗口贴有银联标识。<br>
+												</p>
+												<p class="c-text">
+													■営業時間：＜平日＞　10：00至19：00<br>
+													＜周六日节假日＞　9：00至18：00<br>
+												</p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/chinese-kan/cord.jpg" alt="銀聯カード">
+											</figure>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/" class="link -txt">首页</a></li>
+				<li>铁道指南 服务</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

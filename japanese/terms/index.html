@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>サイトのご利用案内 | 近畿日本鉄道</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">サイトのご利用案内</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<p class="c-text">当サイトについては、以下の注意点をお読みいただき、ご了解いただいたうえでご利用ください。また、当サイトのご利用案内は、予告なく変更することがありますのでご了承ください。</p>
+					</section>
+					<section>
+						<ul class="p-indListWrap">
+							<li class="elem">
+								<h3 class="c-title_sM -left">1. 当サイトにおける個人関連情報の取り扱い</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										当サイト内で取り扱う個人関連情報については、以下の定めによるほか、個人情報については当社の「個人情報保護方針」によるものとします。
+									</p>
+								</div>
+								<dl class="p-indentList">
+									<dt>(1)</dt>
+									<dd>
+										個人関連情報には、「個人情報保護方針」で定める個人情報を含み、具体的には以下のような情報を指します。
+										<dl class="p-indentList">
+											<dt>[a]</dt>
+											<dd>氏名、住所、郵便番号、メールアドレス、性別、購買履歴等、お客様の会員登録等によって取得した情報</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[b]</dt>
+											<dd>クッキー情報（※）、IPアドレス、契約者・スマートフォン端末の固有IDなどの識別子情報および位置情報、閲覧履歴などのインターネットの利用にかかるログ情報
+												<ul class="p-listWrap">
+													<li>※クッキーとは当サイトにアクセスした時に、サイトからウェブブラウザに送信され、保存される小さなテキストファイルをいいます。</li>
+												</ul>
+											</dd>
+										</dl>
+										<p>なお、当社が、お客様の[a]及び[b]の情報を共に取得した場合であっても、当社は[a]及び[b]の情報を別々に取り扱い、相互に結び付けない運用をしております。</p>
+									</dd>
+								</dl>
+								<dl class="p-indentList">
+									<dt>(2)</dt>
+									<dd>
+										当社は、お客様の個人関連情報を次の利用目的の達成に必要な範囲で利用いたします。
+										<dl class="p-indentList">
+											<dt>[a]</dt>
+											<dd>当社とお客様との契約の締結に際し、契約の相手方を特定し、契約を履行するため</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[b]</dt>
+											<dd>お客様からのお問い合わせへの回答およびお客様から依頼された各種印刷物、商品等の送付を行うため</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[c]</dt>
+											<dd>当社および当社グループ企業が行うサービス（各種会員制サービスを含む。）において、加入者を特定しサービスの提供を行うため</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[d]</dt>
+											<dd>当社および当社グループ企業が行うサービスに関する情報を、電子メール、郵便、電話などによりお客様にお伝えするため</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[e]</dt>
+											<dd>当社および当社グループ企業が主催するコンテスト、懸賞等のイベント活動において参加者を特定し連絡を行うため</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[f]</dt>
+											<dd>当社および当社グループ企業が提供するサービスに関するアンケート、調査、ご意見の受領等によりサービスの改善に役立てる具体的な資料を入手するため</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[g]</dt>
+											<dd>お客様の当サイトへの訪問状況を収集・記録・分析するため</dd>
+										</dl>
+										<dl class="p-indentList">
+											<dt>[h]</dt>
+											<dd>ウェブサイト上の広告媒体において、当社および当社グループの企業が提供するサービスを表示し、紹介し、または広告するため</dd>
+										</dl>
+									</dd>
+								</dl>
+								<dl class="p-indentList">
+									<dt>(3)</dt>
+									<dd>
+										当社は、広告・宣伝・マーケティング（※）のため、氏名や住所など直接特定の個人を識別することができる情報を除外したうえで、個人関連情報を近鉄グループ各社、広告配信事業者、データ分析業者等の第三者（外国にある第三者を含みます。）に提供することがあります。
+										<ul class="p-listWrap">
+											<li>
+												※お客様の当サイトへの訪問状況を収集・記録・分析するほか、ウェブサイト上の広告媒体において、当社および当社グループの企業が提供するサービスを表示し、紹介し、または広告することを含みます。
+											</li>
+										</ul>
+									</dd>
+								</dl>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">2. 掲載情報等について</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										当サイトで掲載している情報は、予告なく、変更・追加・中止されることがありますので、あらかじめご了承ください。
+									</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">3. 著作権について</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										当サイトを通じて提供されるいかなる情報も、権利者の許諾を得ないで、著作権法で定める個人の私的使用の範囲外の使用をすることはできません。
+									</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">4. 免責事項</h3>
+								<div class="c-textBox">
+									<dl class="p-indentList">
+										<dt>(1)</dt>
+										<dd>当社は、当サイトの情報について完全性、正確性、有用性等いかなる保証もするものではありません。</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(2)</dt>
+										<dd>当社は、当サイト上のコンテンツを利用することまたは利用できないことによって発生した利用者の損害に対して、いかなる責任も負わないものとします。</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(3)</dt>
+										<dd>当社は、当サイトの運用を予告なしに中断または中止することがあります。</dd>
+									</dl>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">5. リンクについて</h3>
+								<div class="c-textBox">
+									<dl class="p-indentList">
+										<dt>(1)</dt>
+										<dd>「近畿日本鉄道ホームページ」へのリンクはフリーですが、原則としてリンク先は当サイトのトップページ（<a href="https://www.kintetsu.co.jp/foreign/japanese/">https://www.kintetsu.co.jp/foreign/japanese/</a>）としてください。</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(2)</dt>
+										<dd>フレーム内での表示など、情報発信元を誤認させるようなリンクの張り方は ご遠慮ください。</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(3)</dt>
+										<dd>「近畿日本鉄道ホームページ」への不適切なリンクにつきましては、当社からリンクの解除を要請させていただくことがありますのでご了承ください。
+以下の内容に該当するホームページからのリンクは固くお断りいたします。
+											<ul class="p-listWrap -dot">
+												<li>公序良俗に反する内容</li>
+												<li>プライバシー等を侵害する内容</li>
+												<li>当サイトに不利益・損害を与える内容</li>
+												<li>法律、法令、条例などに違反する内容</li>
+												<li>アダルトコンテンツ</li>
+												<li>当社が不適切と判断する内容</li>
+											</ul>
+										</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(4)</dt>
+										<dd>サイトへリンクしたことにより生じた損害について、弊社は一切の責任を負いませんのでご了承ください。</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(5)</dt>
+										<dd>リンク用バナーは、以下の３種類の中からご使用ください。なお、リンク以外での使用や、バナーを再編集（変形、変更、修正等）しての使用は固くお断りいたします。
+											<div class="p-boxWrapLine">
+
+												<ul class="l-gridWrap -col03 -noneBreak">
+													<li class="elem">
+														<h4 class="c-title_sS -left -decDot">W88 x H31pixel<br />(ファイルサイズ 7.97KB)</h4>
+														<figure class="c-picBox -wAuto -left">
+															<img src="<?php echo $pathStr; ?>foreign/assets/terms/images/japanese/bnr_88x31.jpg" alt="banner">
+														</figure>
+													</li>
+													<li class="elem">
+														<h4 class="c-title_sS -left -decDot">W120 x H60pixel<br />(ファイルサイズ 14.9KB)</h4>
+														<figure class="c-picBox -wAuto -left">
+															<img src="<?php echo $pathStr; ?>foreign/assets/terms/images/japanese/bnr_120x60.jpg" alt="banner">
+														</figure>
+													</li>
+													<li class="elem">
+														<h4 class="c-title_sS -left -decDot">W234 x H60pixel<br />(ファイルサイズ 24.9KB)</h4>
+														<figure class="c-picBox -wAuto -left">
+															<img src="<?php echo $pathStr; ?>foreign/assets/terms/images/japanese/bnr_234x60.jpg" alt="banner">
+														</figure>
+													</li>
+												</ul>
+											</div>
+										</dd>
+									</dl>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">6. 推奨環境</h3>
+								<div class="c-textBox">
+									<p>当サイトをご覧になる場合は、以下の環境を推奨いたします。</p>
+									<div class="detaBox">
+										<dl class="-normal">
+											<dt>ブラウザ：</dt>
+											<dd>Microsoft Edge(Windows)<br>
+												Safari(Macintosh/iPhone)<br>
+												Chrome(Windows/Android) <br>
+												Firefox(Windows) 
+											</dd>
+										</dl>
+										<dl class="-normal">
+											<dt>バージョン：</dt>
+											<dd>最新バージョン 
+											</dd>
+										</dl>
+										<dl class="-normal">
+											<dt>画面サイズ：</dt>
+											<dd>パソコン　1024×768pixel以上<br>
+												スマートフォン　960×640pixel以上
+											</dd>
+										</dl>
+									</div>
+									<p>推奨環境以外でのご利用や、推奨環境下でもお客様のWebブラウザの設定によっては、ご利用できないもしくは正しく表示されない場合がございます。</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">7. クッキー情報の収集と無効化について</h3>
+								<div class="c-textBox">
+									<!-- <p></p> -->
+									<dl class="p-indentList">
+										<dt>(1)</dt>
+										<dd>当サイトでは、お客様の利便性向上、サービスの品質向上、広告配信の目的でクッキー情報を収集することがあります。クッキーにより、お客様の当サイトへの訪問状況を収集・記録・分析するアクセス解析サービス・システム等を利用しますが、当社は、これらの情報とお客様の氏名、住所、電話番号、メールアドレス、購買履歴等を結び付けてはいません。</dd>
+									</dl>
+									<dl class="p-indentList">
+										<dt>(2)</dt>
+										<dd>クッキー情報の収集をご希望でない場合は、お手数ですがクッキーの無効化（オプトアウト）を、下記の該当ビジネスパートナーのサイトより行ってください。以降、お客様に対してクッキー情報を利用した広告は無効化されますが、ブラウザの変更、クッキー等の削除、新しいPCへの変更等の場合には再度、無効化が必要となります。</dd>
+									</dl>
+									<p>【　提携先サイト名とオプトアウトの手順　】</p>
+									<div class="detaBox">
+										<dl class="-normal">
+											<dt class="-sizeM">Google</dt>
+											<dd><a href="https://adssettings.google.com/authenticated?hl=ja" target="_blank">https://adssettings.google.com/authenticated?hl=ja</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeM">Google Analytics</dt>
+											<dd><a href="https://tools.google.com/dlpage/gaoptout?hl=en" target="_blank">https://tools.google.com/dlpage/gaoptout?hl=en</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeM">Google Ads</dt>
+											<dd><a href="https://support.google.com/ads/answer/2662922?hl=en" target="_blank">https://support.google.com/ads/answer/2662922?hl=en</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeM">VPON</dt>
+											<dd><a href="http://opt.vpadn.com/cookie/" target="_blank">http://opt.vpadn.com/cookie/</a></dd>
+										</dl>
+										<dl class="-normal">
+											<dt class="-sizeM">Yahoo</dt>
+											<dd><a href="https://accounts.yahoo.co.jp/privacy/optout/ads?.done=https%3A%2F%2Fwww.yahoo.co.jp" target="_blank">https://accounts.yahoo.co.jp/privacy/optout/ads?.done=https%3A%2F%2Fwww.yahoo.co.jp</a></dd>
+										</dl>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">トップ</a></li>
+				<li>サイトのご利用案内</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(window).on("load", function () {
+			$(".l-gridWrap.-col03 .c-picBox").heightLine();
+		});
+	</script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>社群守則 | 近鐵電車</title>
+	<meta name="description" content="社群守則 | 近鐵電車">
+	<meta name="keywords" content="">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW typeBasic -other">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">社群守則</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<p class="c-text">近畿日本鐵道株式會社（以下稱「本公司」）所營運的Facebook網頁（以下稱「本網頁」）。旨在提供以本公司沿線觀光資訊為主的內容，營造一個廣受使用者喜愛的園地。</p>
+						<p class="c-text">為了與各位使用者進行良好的互動，本網頁訂有下述之社群守則（以下稱「本守則」），請同意本守則的內容後，再行使用本網頁。</p>
+					</section>
+					<section>
+						<ul class="p-indListWrap">
+							<li class="elem">
+								<h3 class="c-title_sM -left">營運</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										本網頁是由近畿日本鐵道株式會社（Kintetsu Railway）進行營運。<br>此外，本公司如有結束本網頁之營運或刪除本網頁之情形，恕不預早通知。</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">回覆</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										各位使用者對於本網頁熱心提供的評論與發文，本公司恕無法一一回覆。
+									</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">注意事項</h3>
+								<div class="c-textBox">
+									<ol class="p-listWrap -number">
+										<li>本公司對於本網頁中資訊的正確性、安全性、有用性等一概不負責任。</li>
+										<li>本公司對於使用者的發文內容一概不負責任。</li>
+										<li>本公司對於本網頁之使用，或因無法使用本網頁而導致使用者之損害發生，一概不負責任。</li>
+										<li>本公司對於因使用者之間，或使用者與第三者之間的糾紛而造成使用者或第三者之損害，一概不負責任。</li>
+										<li>除上述1～4項以外，對於因與本網頁相關事項而導致使用者或第三者蒙受之損害，本公司亦一概不負責任。</li>
+										<li>發文內容之著作權雖歸屬於進行該發文之使用者本人，然而一經發文，即視為對本公司允諾於日本國內外無償且非獨佔性使用（複製、加工、摘錄、公開等）該發文內容之權利，且同意放棄對本公司行使著作權等者。</li>
+										<li>本公司如有透過使用者取得個人資訊之情形，將根據本公司的「隱私權保護政策」適當為之。「隱私權保護政策（日文）」網頁請見<a href="https://www.kintetsu.jp/company/privacypolicy.html" target="_blank" style="text-decoration : underline;">此處</a>。</li>
+										<li>本公司如有變更本守則之情形，恕不預早通知。</li>
+									</ol>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">禁止事項</h3>
+								<div class="c-textBox">
+									<p class="c-text">以下行為乃予禁止。</p>
+									<p class="c-text">一經發現下述行為，將逕行刪除發文並封鎖帳號等。</p>
+									<ol class="p-listWrap -number">
+										<li>未經本人允許，識別、揭示、洩漏其他使用者或第三者的個人資訊之行為</li>
+										<li>致使本公司、其他使用者或其他第三者蒙受損害之行為</li>
+										<li>假冒本公司、其他使用者或其他第三者之行為</li>
+										<li>誹謗、中傷本公司、其他使用者或其他第三者，導致對方名譽或信用受損之行為</li>
+										<li>侵害本公司、其他使用者或其他第三者的著作權、商標權等之行為</li>
+										<li>刊登與本網頁無關的資訊之行為</li>
+										<li>違反道德秩序之行為，或者提供違反道德秩序的資訊之行為</li>
+										<li>違反Facebook使用規範之行為</li>
+										<li>其他本公司判斷為不當之行為</li>
+									</ol>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">準據法、裁判管轄</h3>
+								<div class="c-textBox">
+									<p class="c-text">本網頁之使用以及本守則之解釋係適用日本法律為準據法。再者，若本公司與使用者之間發生糾紛時，以日本大阪地方法院為第一審之唯一管轄法院。</p>
+								</div>
+							</li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">首頁</a></li>
+				<li>社群守則</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(window).on("load", function () {
+			$(".l-gridWrap.-col03 .c-picBox").heightLine();
+		});
+	</script>
+</body>
+
+</html>

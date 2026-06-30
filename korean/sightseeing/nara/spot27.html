@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>나라마치 | 관광 명소 나라 | 긴테쓰 전차</title>
+	<meta name="description" content="나라 시의 구시가지. 소중하게 보존된, 매력적인 기와 지붕의 옛 상가가 산재한 거리는, 여행자를 매료시킬 것이 분명합니다. 구 저택의 대부분은 지금은 박물관으로 개조되어, 에도와 메이지 시대 일본인의 생활상을 엿볼 수 있습니다. 현대적인 카페와 갤러리 등의 가게도 많아, 현재와 과거를 즐길 수 있는 멋진 거리입니다.">
+	<meta name="keywords" content="오사카,나라,교토,미에,이세시마,나고야,관광,긴테쓰,긴테쓰 전차">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">나라</p>
+								<p class="category">거리산책 쇼핑</p>
+								<h1 class="c-title_sXL">나라마치</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -oneDay">1day PASS</li>
+									<li class="elem -twoDay">2day PASS</li>
+									<li class="elem -fiveDay">5day PASS</li>
+									<li class="elem -fiveDayPlus">5day plus PASS</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nara/spot27/images/spot27_pic01.png" alt=""></figure>
+							<div class="c-lead">
+								<p>나라 시의 구시가지. 소중하게 보존된, 매력적인 기와 지붕의 옛 상가가 즐비한 거리는, 여행자를 매료시킬 것이 분명합니다. 구 저택의 대부분은 지금은 박물관으로 개조되어, 에도와 메이지 시대 일본인의 생활상을 엿볼 수 있습니다. 현대적인 카페와 갤러리 등의 가게도 많아, 현재와 과거를 즐길 수 있는 멋진 거리입니다.</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">포토 갤러리</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot27/images/spot27_pic01.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">데이터</p>
+							<h3 class="c-title_sM">나라마치</h3>
+							<p class="area">나라</p>
+							<table class="p-table">
+								<tr>
+									<th>접속</th>
+									<td>긴테쓰 &lsquo;<strong>긴테쓰나라 역(A28)</strong>&apos;에서 도보 약 13분</td>
+								</tr>
+								<tr>
+									<th>주소</th>
+									<td>나라 현 나라 시 추인초 주변 지역</td>
+								</tr>
+								<tr>
+									<th>WEB</th>
+									<td class="p-linkWrap"><a href="http://www.naramachiinfo.jp/" target="_blank" class="link">http://www.naramachiinfo.jp/ (일본어)</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_spot_fom_nara.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/">홈</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/">관광 스폿</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/nara/">나라</a></li>
+				<li>나라마치</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-ko.html'); ?>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Video Collection | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="These pages contain information about Video Collection in the Osaka, Nara, Kyoto, Mie&#40;Ise-Shima&#41;, and Nagoya areas. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Osaka,Nara,Kyoto,Mie,Ise-Shima,Nagoya,Sightseeing,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/movie/css/movie.css">
+
+</head>
+<body class="en movie -index">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea">
+				<div class="mvMovie">
+     <video width="100%" poster="../../assets/movie/images/movie_mv.jpg" muted autoplay webkit-playsinline playsinline loop>
+          <source src="<?php echo $pathStr; ?>foreign/assets/top/video/kintetsu_30sec.mp4"
+            type="video/mp4"></video>
+				</div>
+				<div class="c-titleArea">
+					<h1><span>Video Collection</span>View what's available along the Kintetsu lines</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="seasonalMovie">
+					<h2 class="c-title -center">Feel the changes of the seasons</h2>
+					<div class="spring">
+					<h3><span>spring</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="azSwH4aoVwk"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_spring_img01.jpg" alt=""/></button></div>
+							<p>Why not wander out of the city and explore places along the Kintetsu lines in spring? Many spots famous for captivatingly beautiful cherry blossoms await you. The video also covers temples and delicious dishes that form an integral part of your sightseeing trips. </p>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_spring_img_s01.jpg" alt=""/></figure>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_spring_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					<div class="summer cont_r">
+					<h3><span>summer</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="I6Ms1RsH_Tk"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_summer_img01.jpg" alt=""/></button></div>
+							<p>This video features temples ablaze with brilliant green leaves, beautiful rivers and seas, and other spots offered by Nara and Mie Prefectures as appealing destinations in summer. Ama (Japanese traditional female divers) diving into the sea to gather marine products also appear in the video.</p>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_summer_img_s01.jpg" alt=""/></figure>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_summer_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					<div class="autumn">
+					<h3><span>autumn</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="wy11yp-R0dA"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_autumn_img01.jpg" alt=""/></button></div>
+							<p>Under the perfect climate for going out, why not visit spots brilliantly covered with autumn leaves, shrines, and temples along the Kintetsu lines and enjoy scenery that only this season can offer?  </p>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_autumn_img_s01.jpg" alt=""/></figure>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_autumn_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					<div class="winter cont_r">
+					<h3><span>winter</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="M5CxzNVDau0"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_winter_img01.jpg" alt=""/></button></div>
+							<p>There are a number of spots along the Kintetsu lines for savoring winter. It's recommended to extend your tour from Kintetsu-Nagoya Station to include Yunoyama-Onsen hot springs and Mount Gozaisho in Mie Prefecture. Snowscapes, hot springs, and strawberry picking are among the attractions available there.</p>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_winter_img_s01.jpg" alt=""/></figure>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_winter_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					</section>
+					<section class="trainMovie">
+						<div class="innerWrap">
+						<h3>Travel on our trains that add color to your journey</h3>
+						<ul>
+							<li><h4><span><span>Sightseeing Limited Express</span><br>"Shimakaze"</span><a href="<?php echo $pathStr; ?>foreign/english/shimakaze/" target="_blank">Details</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="f4qra-mkDzw"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_shimakaze.jpg" alt=""></button></p></li>
+							<li><h4><span><span>Sightseeing Limited Express</span><br>"Blue Symphony"</span><a href="<?php echo $pathStr; ?>foreign/english/blue_symphony/" target="_blank">Details</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="ah-oj2iZBZM"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_bluesymphony.jpg" alt=""/></button></p></li>
+							<li><h4><span><span>Sightseeing Limited Express</span><br>"AONIYOSHI"</span><a href="<?php echo $pathStr; ?>foreign/english/aoniyoshi/" target="_blank">Details</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="Z1ZbVy5FLXA"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_aoniyoshi.jpg" alt=""/></button></p></li>
+							<li><h4><span><span>Limited Express</span><br>"HINOTORI"</span><a href="<?php echo $pathStr; ?>foreign/english/hinotori/" target="_blank">Details</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="8kl4a4pRGAU"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_hinotori.jpg" alt=""/></button></p></li>
+						</ul>
+						</div>
+					</section>
+					
+					<!-- 202308 add -->
+					<section class="recommend">
+						<div class="innerWrap">
+							<div class="recommend01">
+							<div class="titleArea">
+							<div class="txt">
+							<h3>Comfortable travel between Nagoya and Osaka</h3>
+								<p>Nagoya was chosen as one of the world's greatest places of 2023 by the U.S. magazine TIME, while Osaka is a vibrant city where you can enjoy everything from food, to history, to shopping.</p>
+								<p>You can travel between the two cities by Kintetsu train.<br>Enjoy traveling by train, such as on the Limited Express HINOTORI.</p>
+							</div>
+								<figure><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/english/movie_recommend_map01.png" alt=""/></figure>
+							</div>
+							<figure class="img"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_img01.png" alt=""/></figure>
+							<div class="movieBox">
+								<button class="js-modal-button" data-video-id="yR9dOy_WdJg"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_thumb01.jpg" alt=""></button>
+							</div>
+							</div><!-- //.recommend01 -->
+							<div class="recommend02">
+							<div class="titleArea reverse">
+							<div class="txt">
+							<h3>Travel from Osaka/Kyoto to Nara Park by Kintetsu train</h3>
+								<p>There are many tourist attractions in the Nara Park area. You can see deer up close, as well as the Great Buddha at Todaiji Temple. Nara Park is about a 5-minute walk from Kintetsu-Nara Station.</p>
+								<p>Kintetsu trains directly and conveniently connect Osaka (Namba)/Kyoto to Kintetsu-Nara Station. </p>
+							</div>
+								<figure><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/english/movie_recommend_map02.png" alt=""/></figure>
+							</div>
+							<figure class="img"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_img02.jpg" alt=""/></figure>
+							<div class="movieBox">
+								<button class="js-modal-button" data-video-id="4EodHhsax7Y"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_thumb02.jpg" alt=""></button>
+							</div>
+							<dl>
+							<dt>Requests regarding the deer in Nara</dt>
+							<dd><ul>
+							<li>・The deer in Nara are wild animals and may attack humans. Please take special care if you are with small children.</li>
+							<li>・To avoid illnesses or accidents, please do not feed them anything other than shika senbei deer crackers.</li>
+							<li>・Please do not litter. If deer eat litter, they may fall sick.</li>
+							<li>・Please do not bully the deer—don't hit or chase them.</li>
+							</ul></dd>
+							</dl>
+							</div><!-- //.recommend02 -->
+						</div>
+					</section>
+					<!-- 202308 modify --><p class="p-linkWrap -center"><a href="https://www.youtube.com/channel/UCNxx9LwvDDcfUcY2Quva02g/videos" target="_blank" class="link -btn -line">To visit our YouTube channel</a></p><!-- //202308 modify -->
+					<section class="innerWrap">
+						<p class="krpBnr"><a href="<?php echo $pathStr; ?>foreign/english/ticket/"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/link_railpass_bnr_img01.png" alt=""/><span class="p-bnrBtn -picBg">KINTETSU RAIL PASS</span></a></p>
+					</section>
+					<!-- //202308 add -->
+					
+					<section class="innerWrap footLink">
+						<ul class="list">
+						<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/english/sightseeing/" class="link -btn">Sightseeing Spot</a></li>
+						<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/english/ticket/" class="link -btn">Unlimited Ride Tickets</a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li>Movie</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<link rel="stylesheet" type="text/css" href="<?php echo $pathStr; ?>foreign/assets/movie/css/modal-video.min.css">
+		<script src="<?php echo $pathStr; ?>foreign/assets/movie/js/jquery-modal-video.min.js"></script>
+		<script>$(function() {$('.js-modal-button').modalVideo();});</script>
+
+</body>
+</html>

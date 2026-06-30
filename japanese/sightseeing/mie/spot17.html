@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>夫婦岩 | 観光スポット 三重（伊勢志摩） | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="夫婦岩は二見興玉神社参道横の海岸に聳え、日の出を拝する鳥居とされる場所です。毎年、夏至の頃には日の出が夫婦岩の間から昇ってきます。その様子は、目を見張るような感動的な景色です。二見興玉神社の境内にはあちらこちらに神様の御使いとされるカエルの置物が見られます。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,観光,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">三重(伊勢志摩)</p>
+								<p class="category">自然・景勝地</p>
+								<h1 class="c-title_sXL">夫婦岩</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -fiveDay">5day PASS</li>
+									<li class="elem -fiveDayPlus">5day plus PASS</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/mie/spot17/images/spot17_pic01.png" alt="">
+							</figure>
+							<div class="c-lead">
+								<p>夫婦岩は二見興玉神社参道横の海岸に聳え、日の出を拝する鳥居とされる場所です。毎年、夏至の頃には日の出が夫婦岩の間から昇ってきます。その様子は、目を見張るような感動的な景色です。二見興玉神社の境内にはあちらこちらに神様の御使いとされるカエルの置物が見られます。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot17/images/spot17_pic01.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot17/images/spot17_pic02.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot17/images/spot17_pic03.png" alt="">
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot17/images/spot17_pic04.png" alt="">
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">DATA</p>
+							<h3 class="c-title_sM">夫婦岩</h3>
+							<p class="area">三重(伊勢志摩)</p>
+							<table class="p-table">
+								<tr>
+									<th>アクセス</th>
+									<td>近鉄<strong>「鳥羽駅(M78)」</strong>下車、ＣＡＮバス「夫婦岩東口」からすぐ</td>
+								</tr>
+								<tr>
+									<th>住所</th>
+									<td>三重県伊勢市二見町江575(二見興玉神社内)</td>
+								</tr>
+								<tr>
+									<th>WEB</th>
+									<td class="p-linkWrap"><a href="http://www.amigo2.ne.jp/~oki-tama/" target="_blank" class="link">http://www.amigo2.ne.jp/~oki-tama/</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+											<?php include($systempath. '/foreign/assets/common/include/jp/jp_rail-pass.html'); ?>
+										</section>
+					<!--include
+					Find out more / mie
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/jp/jp_spot_fom_mie.html'); ?>
+								</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/">観光スポット</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/mie/">三重(伊勢志摩)</a></li>
+				<li>夫婦岩</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

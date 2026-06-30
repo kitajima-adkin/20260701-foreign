@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>실속 승차권 | 긴테쓰 전차</title>
+	<meta name="description" content="외국인 여행자를 위한 실속있는 승차권을 소개합니다. 긴테쓰 전차 공식 사이트입니다.">
+	<meta name="keywords" content="실속 승차권,긴테쓰,긴테쓰 전차,긴테츠,킨테츠">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="ko typeBasic -ticket">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min">
+				<ul class="kvSlide">
+					<li><img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/ticket_kv_pic01.jpg" alt=""></li>
+				</ul>
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">실속 승차권</h1>
+					<h2 class="sub">오사카, 나라, 교토, 나고야, 미에(이세시마)로 가는 저렴하고 편리한 디지털 티켓입니다.<br>
+					24시간 어디서나 인터넷으로 구매하고 스마트폰 등으로 표시된 QR 코드를 개찰기에 대면 승차할 수 있습니다.</h2>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap tabSection">
+						<ul class="p-passtypeArea -tagLinkList p-linkWrap l-gridWrap -col04">
+							<li class="elem"><a href="#oneDay" class="link -btn -line -ancer -oneDay">1 day</a></li>
+							<li class="elem"><a href="#twoDay" class="link -btn -line -ancer -twoDay">2 day</a></li>
+							<li class="elem"><a href="#fiveDay" class="link -btn -line -ancer -fiveDay">5 day</a></li>
+							<li class="elem"><a href="#fiveDayPlus" class="link -btn -line -ancer -fiveDayPlus">5 day Plus</a></li>
+						</ul>
+					</section>
+					<section class="innerWrap">
+						<div class="p-linkWrap l-gridWrap -col02 -sizeVariable -center">
+							<a href="<?php echo $pathStr; ?>foreign/korean/ticket/get.html" class="elem link -btn -line ">구매에 관한 안내</a>
+							<a href="<?php echo $pathStr; ?>foreign/korean/ticket/conditions.html" class="elem link -btn -line">구매와 이용조건에 관하여</a>
+						</div>
+						<p class="p-linkWrap -sizeVariable -center"><a href="eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="">디지털 티켓 사용법</a></p>
+					</section>
+					<style>
+						.mapArea {
+							margin-top: 40px;
+						}
+
+						.mapBtnWrap {
+							max-width: 962px;
+							width: 100%;
+							text-align: center;
+							margin: auto;
+							letter-spacing: 5px;
+							display: flex;
+							flex-wrap: wrap;
+							justify-content: space-between;
+						}
+
+						.btnmap {
+							display: block;
+							background: #ffffff;
+							letter-spacing: 1px;
+							padding: 5px 10px;
+							color: white;
+							cursor: pointer;
+							/* border-radius: 20px; */
+							user-select: none;
+							transition: all 0.4s;
+							margin-bottom: 3px;
+							/* text-shadow: -1px -1px 0 #4d4d4d; */
+							width: calc((100% - 15px)/4);
+							border: 1px solid #ffffff;
+						}
+
+						@media screen and (max-width: 960px) {
+							.btnmap {
+								width: calc((100% - 5px)/2);
+							}
+						}
+
+						.btnmap.-active {}
+
+						#btn1day.btnmap {
+							color: #e40732;
+							border-color: #e40732;
+						}
+
+						#btn1day.btnmap.-active {
+							color: #ffffff;
+							background: #e40732;
+						}
+
+						#btn2day.btnmap {
+							color: #7a4b8c;
+							border-color: #7a4b8c;
+						}
+
+						#btn2day.btnmap.-active {
+							color: #ffffff;
+							background: #7a4b8c;
+						}
+
+						#btn5day.btnmap {
+							color: #005bac;
+							border-color: #005bac;
+						}
+
+						#btn5day.btnmap.-active {
+							color: #ffffff;
+							background: #005bac;
+						}
+
+						#btn5dayplus.btnmap {
+							color: #15a45c;
+							border-color: #15a45c;
+						}
+
+						#btn5dayplus.btnmap.-active {
+							color: #ffffff;
+							background: #15a45c;
+						}
+
+						.btnmap:hover {
+							color: yellow;
+							opacity: 0.8;
+						}
+
+						.mapImgWrap {
+							max-width: 962px;
+							width: 100%;
+							position: relative;
+							margin: auto;
+							overflow: hidden;
+							box-sizing: border-box;
+							margin-bottom: 20px;
+							padding: 2px;
+						}
+
+						.mapImgWrap img {
+							border: 1px solid #e40732;
+						}
+						.c-title_sXL+.sub, .c-title_sXL .sub {
+							margin-top: 15px;
+						}
+						@media only screen and (max-width: 768px) {
+							.c-title_sXL+.sub, .c-title_sXL .sub {
+								font-size: 1.5rem;
+							}
+						}
+						.p-linkWrap .link.-btn.-line.-colorOra.highlight {
+							color: #f78100;
+							font-size: 1.8rem;
+							font-weight: bold;
+							min-width: 60%;
+							max-width: 100%;
+							padding: 15px 40px 15px 40px;
+							border-width: 5px;
+							background-color: rgb(247, 129, 0, 0.1);	
+						}
+						.p-linkWrap .link.-btn.-line.-colorOra.highlight:hover {
+							color: #ffffff;
+							background-color: #f78100;
+						}
+						@media only screen and (max-width: 768px) {
+							.p-linkWrap .link.-btn.-line.-colorOra.highlight {width: 100%;padding: 15px 40px 15px 40px;}
+						}
+					</style>
+					<!-- script=foot -->
+					<section class="mapArea innerWrap">
+						<div class="mapBtnWrap">
+							<p id="btn1day" class="btnmap -active">1 day</p>
+							<p id="btn2day" class="btnmap">2 day</p>
+							<p id="btn5day" class="btnmap">5 day</p>
+							<p id="btn5dayplus" class="btnmap">5 day Plus</p>
+						</div>
+						<div class="mapImgWrap">
+							<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/img-back.png" style="width:100%;position:relative;border: none;">
+							<img id="img01" src="<?php echo $pathStr; ?>foreign/assets/ticket/images/korean/img-krp1day.png" style="width:100%;position:absolute;top:0;left:0;opacity:1;">
+							<img id="img02" src="<?php echo $pathStr; ?>foreign/assets/ticket/images/korean/img-krp2day.png" style="width:100%;position:absolute;top:0;left:0;opacity:0;">
+							<img id="img03" src="<?php echo $pathStr; ?>foreign/assets/ticket/images/korean/img-krp5day.png" style="width:100%;position:absolute;top:0;left:0;opacity:0;">
+							<img id="img04" src="<?php echo $pathStr; ?>foreign/assets/ticket/images/korean/img-krp5dayplus.png" style="width:100%;position:absolute;top:0;left:0;opacity:0;">
+						</div>
+					</section>
+<!---->
+					<section class="innerWrap movieArea -center">
+						<h3>긴테쓰 레일 패스로 가는 나라・미에 여행</h3>
+						<button class="js-modal-button" data-video-id="dBUSFjvR870"><img src="../../../foreign/assets/ticket/krp/images/thumbnail_travel_to_nara_and_mie.jpg" alt="" style="max-width : 500px; width: 100%;"></button>
+					</section>
+<!---->
+					<section class="p-passtypeArea innerWrap">
+						<div id="oneDay" class="passTypeBox -oneDay">
+							<div class="title">
+								<h3 class="elem">KINTETSU RAIL PASS 1day</h3>
+								<div class="elem">
+									<div class="dayLabel">
+										<p><span class="num">1</span><br>day</p>
+									</div>
+								</div>
+							</div>
+							<div class="priceInfoWrap">
+								<div class="p-priceBox -large">
+									<div class="elem">
+										<p><span class="price">1,900</span>엔</p>
+										<p class="child">어린이 <span class="price">950</span>엔</p>
+									</div>
+								</div>
+								<div class="c-textBox">
+									<div class="passSummary">
+										<ul class="tag">
+											<li>오사카</li>
+											<li>나라</li>
+											<li>교토</li>
+										</ul>
+										<p class="text">하루간 무제한 탑승</p>
+									</div>
+									<p>오사카∙교토에서 나라를 하루에 구경한다면 이 승차권이 편리하고 실속있어요!</p>
+									<p class="p-txt -emphasis">약 40개의 관광시설 등 우대</p>
+									<p class="p-linkWrap -center"><a href="#allocated1day" target="_blank" class="link -txt passZoneCont non-scroll">지정된 범위</a></p>
+									<div style="display: none;">
+										<div id="allocated1day">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/korean/img-krp1day.png" alt="">
+										</div>
+									</div>
+									<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/korean/ticket/krp_1day.html" class="link -btn -line -sizeM">자세한 내용은
+											여기로</a></p>
+									<p class="p-linkWrap -sizeVariable"><a href="get.html" class="link -btn -unique -sizeM">구매는 여기로</a></p>
+									<p class="p-linkWrap -sizeVariable -center"><a href="eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="padding: 15px 40px 15px 20px;">디지털 티켓 사용법</a></p>
+								</div>
+							</div>
+							<div class="p-accordionArea01 p-subMenuArea open">
+								<div class="accoTitle">
+									<h3 class="c-title_sXL"><span class="sub">KINTETSU RAIL PASS 1day</span><br class="-spOnly">모델 코스</h3>
+								</div>
+								<div class="accoCont innerWrap p-otherMenuArea">
+									<ul class="l-gridWrap -col04">
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/1day_plan01.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot20/images/spot20_pic01.png">
+													</figure>
+													<p class="spotName">1DAY 나라의 역사와 문화 ~초보자 코스~</p>
+												</a>
+											</div>
+										</li>
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/1day_plan02.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot27/images/spot27_pic01.png">
+													</figure>
+													<p class="spotName">1DAY 나라의 자연경관과 거리 산책 코스</p>
+												</a>
+											</div>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div id="twoDay" class="passTypeBox -twoDay">
+							<div class="title">
+								<h3 class="elem">KINTETSU RAIL PASS 2day</h3>
+								<div class="elem">
+									<div class="dayLabel">
+										<p><span class="num">2</span><br>day</p>
+									</div>
+								</div>
+							</div>
+							<div class="priceInfoWrap">
+								<div class="p-priceBox -large">
+									<div class="elem">
+										<p><span class="price">3,700</span>엔</p>
+										<p class="child">어린이 <span class="price">1,850</span>엔</p>
+									</div>
+								</div>
+								<div class="c-textBox">
+									<div class="passSummary">
+										<ul class="tag">
+											<li>오사카</li>
+											<li>나라</li>
+											<li>교토</li>
+										</ul>
+										<p class="text">2일간 무제한 탑승</p>
+									</div>
+									<p>오사카, 나라, 교토를 깊이 즐기려면 이 승차권이 편리하고 저렴해요!</p>
+									<p class="p-txt -emphasis">약 40개의 관광시설 등 우대</p>
+									<p class="p-linkWrap -center"><a href="#allocated2day" target="_blank" class="link -txt passZoneCont non-scroll">지정된 범위</a></p>
+									<div style="display: none;">
+										<div id="allocated2day">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/korean/img-krp2day.png" alt="">
+										</div>
+									</div>
+									<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/korean/ticket/krp_2day.html" class="link -btn -line -sizeM">자세한 내용은
+											여기로</a></p>
+									<p class="p-linkWrap -sizeVariable"><a href="get.html" class="link -btn -unique -sizeM">구매는 여기로</a></p>
+									<p class="p-linkWrap -sizeVariable -center"><a href="eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="padding: 15px 40px 15px 20px;">디지털 티켓 사용법</a></p>
+								</div>
+							</div>
+							<div class="p-accordionArea01 p-subMenuArea open">
+								<div class="accoTitle">
+									<h3 class="c-title_sXL"><span class="sub">KINTETSU RAIL PASS 2day</span><br class="-spOnly">모델 코스</h3>
+								</div>
+								<div class="accoCont innerWrap p-otherMenuArea">
+									<ul class="l-gridWrap -col04">
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/2day_plan01.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot01/images/spot01_pic01.png">
+													</figure>
+													<p class="spotName">나라의 모든 것! 코스</p>
+												</a>
+											</div>
+										</li>
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/2day_plan02.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot07/images/spot07_pic03.png">
+													</figure>
+													<p class="spotName">오사카, 나라, 교토 역사 코스</p>
+												</a>
+											</div>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div id="fiveDay" class="passTypeBox -fiveDay">
+							<div class="title">
+								<h3 class="elem">KINTETSU RAIL PASS 5day</h3>
+								<div class="elem">
+									<div class="dayLabel">
+										<p><span class="num">5</span><br>day</p>
+									</div>
+								</div>
+							</div>
+							<div class="priceInfoWrap">
+								<div class="p-priceBox -large">
+									<div class="elem">
+										<p><span class="price">4,900</span>엔</p>
+										<p class="child">어린이 <span class="price">2,450</span>엔</p>
+									</div>
+								</div>
+								<div class="c-textBox">
+									<div class="passSummary">
+										<ul class="tag">
+											<li>오사카</li>
+											<li>나라</li>
+											<li>교토</li>
+											<li>미에</li>
+											<li>나고야</li>
+										</ul>
+										<p class="text">5일간 전차 무제한 탑승</p>
+									</div>
+									<p>
+										이 승차권으로 긴테쓰 전차의 전 지역에서 자유롭게 승하차!<br>
+										실속 있게 오사카, 나라, 교토, 미에(이세시마),나고야를 여행가능.
+									</p>
+									<p class="p-txt -emphasis">약 70개의 관광시설 등 우대</p>
+									<p class="p-linkWrap -center"><a href="#allocated5day" target="_blank" class="link -txt passZoneCont non-scroll">지정된 범위</a></p>
+									<div style="display: none;">
+										<div id="allocated5day">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/korean/img-krp5day.png" alt="">
+										</div>
+									</div>
+									<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/korean/ticket/krp_5day.html" class="link -btn -line -sizeM">자세한 내용은
+											여기로</a></p>
+									<p class="p-linkWrap -sizeVariable"><a href="get.html" class="link -btn -unique -sizeM">구매는 여기로</a></p>
+									<p class="p-linkWrap -sizeVariable -center"><a href="eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="padding: 15px 40px 15px 20px;">디지털 티켓 사용법</a></p>
+								</div>
+							</div>
+							<div class="p-accordionArea01 p-subMenuArea open">
+								<div class="accoTitle">
+									<h3 class="c-title_sXL"><span class="sub">KINTETSU RAIL PASS 5day</span><br class="-spOnly">모델 코스</h3>
+								</div>
+								<div class="accoCont innerWrap p-otherMenuArea">
+									<ul class="l-gridWrap -col04">
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/5day_plan04.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/kyoto/spot12/images/spot12_pic01.png">
+													</figure>
+													<p class="spotName">오사카 주변 지역의 최고를 경험하는 코스</p>
+												</a>
+											</div>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div id="fiveDayPlus" class="passTypeBox -fiveDayPlus">
+							<div class="title">
+								<h3 class="elem">KINTETSU RAIL PASS 5day plus</h3>
+								<div class="elem">
+									<div class="dayLabel">
+										<p><span class="num">5</span><br>day</p>
+									</div>
+								</div>
+							</div>
+							<div class="priceInfoWrap">
+								<div class="p-priceBox -large">
+									<div class="elem">
+										<p><span class="price">6,700</span>엔</p>
+										<p class="child">어린이 <span class="price">3,350</span>엔</p>
+									</div>
+								</div>
+								<div class="c-textBox">
+									<div class="passSummary">
+										<ul class="tag">
+											<li>오사카</li>
+											<li>나라</li>
+											<li>교토</li>
+											<li>미에</li>
+											<li>나고야</li>
+										</ul>
+										<p class="text">5일간 전차와 버스 무제한 탑승</p>
+									</div>
+									<p>KINTETSU RAIL PASS 5day plus로 실속 있게 간사이를 마음껏 즐기자!</p>
+									<p class="p-txt -emphasis">약 70개의 관광시설 등 우대</p>
+									<p class="p-linkWrap -center"><a href="#allocated5dayplus" target="_blank" class="link -txt passZoneCont non-scroll">지정된 범위</a></p>
+									<div style="display: none;">
+										<div id="allocated5dayplus">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/korean/img-krp5dayplus.png" alt="">
+										</div>
+									</div>
+									<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/korean/ticket/krp_5dayplus.html" class="link -btn -line -sizeM">자세한 내용은
+											여기로</a></p>
+									<p class="p-linkWrap -sizeVariable"><a href="get.html" class="link -btn -unique -sizeM">구매는 여기로</a></p>
+									<p class="p-linkWrap -sizeVariable -center"><a href="eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="padding: 15px 40px 15px 20px;">디지털 티켓 사용법</a></p>
+								</div>
+							</div>
+							<div class="p-accordionArea01 p-subMenuArea open">
+								<div class="accoTitle">
+									<h3 class="c-title_sXL"><span class="sub">KINTETSU RAIL PASS 5day plus</span><br>모델 코스</h3>
+								</div>
+								<div class="accoCont innerWrap p-otherMenuArea">
+									<ul class="l-gridWrap -col04">
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/4day_plan01.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/osaka/spot01/images/spot01_pic09.png">
+													</figure>
+													<p class="spotName">오사카에서 출발 ~골든 코스~</p>
+												</a>
+											</div>
+										</li>
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/5day_plan01.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/mie/spot08/images/spot08_pic05.png">
+													</figure>
+													<p class="spotName">나고야에서 미에(이세시마)까지 ~놀이 코스~</p>
+												</a>
+											</div>
+										</li>
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/5day_plan02.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/5day_plan02_mainphoto.jpg">
+													</figure>
+													<p class="spotName">나고야 / 미에(이세시마) / 나라 / 교토 / 오사카 ~모든 것을 만끽하는 코스~</p>
+												</a>
+											</div>
+										</li>
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/5day_plan03.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/mie/spot16/images/spot16_pic01.png">
+													</figure>
+													<p class="spotName">오사카 / 미에(이세시마) / 나고야 ~여유로운 코스~</p>
+												</a>
+											</div>
+										</li>
+										<li class="elem">
+											<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/5day_plan05.html">
+													<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/mie/spot10/images/spot10_pic01.png">
+													</figure>
+													<p class="spotName">오사카 / 나라 / 교토 / 미에(이세시마) / 나고야 ~쇼핑과 거리산책 코스~</p>
+												</a>
+											</div>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+<!--						
+						<div id="bnr33SUN">
+							<a href="https://www.nankai.co.jp/contents/3-3-sun/ko/index.html" target="_blank">
+								<img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/bnr_33SUN.jpg"
+								alt="Osaka-Nagoya Rail Pass">
+							</a>
+						</div>
+-->
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/">홈</a></li>
+				<li>실속 승차권</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		var nowimg = "1";
+		var nxtimg = "";
+		$(function () {
+			$(".btnmap").on('click', function () {
+				if ($(".btnmap").hasClass("-active")) {
+					$(".btnmap").removeClass("-active");
+					$(this).addClass("-active");
+				}
+			});
+			$("#btn1day").on('click', function () {
+				nxtimg = "1";
+				imgchange();
+			});
+			$("#btn2day").on('click', function () {
+				nxtimg = "2";
+				imgchange();
+			});
+			$("#btn5day").on('click', function () {
+				nxtimg = "3";
+				imgchange();
+			});
+			$("#btn5dayplus").on('click', function () {
+				nxtimg = "4";
+				imgchange();
+			});
+			var imgchange = function () {
+				if (nxtimg != nowimg) {
+					nowimg = nxtimg;
+					$("#img01").css({
+						"opacity": 0,
+						"border-color": "#e40732"
+					});
+					$("#img02").css({
+						"opacity": 0,
+						"border-color": "#7a4b8c"
+					});
+					$("#img03").css({
+						"opacity": 0,
+						"border-color": "#005bac"
+					});
+					$("#img04").css({
+						"opacity": 0,
+						"border-color": "#15a45c"
+					});
+					$("#img0" + nowimg).animate({
+						opacity: 1
+					}, 0);
+				}
+			}
+		});
+	</script>
+<link rel="stylesheet" type="text/css" href="../../../foreign/assets/movie/css/modal-video.min.css">
+<script src="../../../foreign/assets/movie/js/jquery-modal-video.min.js"></script>
+<script>$(function() {$('.js-modal-button').modalVideo();});</script>
+</body>
+</html>

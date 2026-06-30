@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Getting Off the Train and Afterwards | How to get on a train | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="copyright" content="Copyright(C) Kintetsu Railway Co.,Ltd. All Right Reserved.">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en typeBasic -other howto-getoff">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">
+						Getting Off the Train and Afterwards
+					</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="#cnt1" class="link -btn -line -ancer">Getting off the train</a></li>
+							<li class="elem"><a href="#cnt2" class="link -btn -line -ancer">Finding your exit gate</a></li>
+							<li class="elem"><a href="#cnt3" class="link -btn -line -ancer">Going through the gate</a></li>
+						</ul>
+					</section>
+					<section id="cnt1">
+						<h2 class="c-title_sL -bgBlue">
+							Getting off the train
+						</h2>
+						<p class="c-text">
+							After the train arrives at the destination, please get off the train in an orderly manner.
+						</p>
+					</section>
+					<section id="cnt2">
+						<h2 class="c-title_sL -bgBlue">
+							Finding your exit gate
+						</h2>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left -decDot">
+								Exit information (posted inside the gates)
+							</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt2-1.jpg"
+										alt="Exit locations chart (posted inside the gates)">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										Exit information are posted on platforms and other places.<br>
+										Use them to confirm which exit is convenient for reaching your destination.
+									</p>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="cnt3">
+						<h2 class="c-title_sL -bgBlue">
+							Going through the gate
+						</h2>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										Gate accepting tickets,<br>
+										magnetic cards, and IC cards
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt1-1.jpg"
+										alt="Gate accepting tickets, magnetic cards, and IC cards">
+									</div>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										Gate accepting only IC cards
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt1-2.jpg"
+										alt="Gate accepting only IC cards">
+									</div>
+								</li>
+<li class="elem">
+	<h4 class="c-title_sM -left -decDot">
+		Contactless automatic fare gates
+	</h4>
+	<div class="c-picBox -wAuto">
+		<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_kaisatsuki.v2.webp"
+		alt="Contactless automatic fare gates"
+		style="max-width: 224px;">
+	</div>
+</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap p-posAbs tomc">
+							<h3 class="c-title_sM -bgGray -left">
+								When you have a ticket or magnetic card
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								Ticket ･ Magnetic card
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt1-3.jpg"
+								alt="When you have a ticket or magnetic card">
+								<p class="c-text">
+									Insert your ticket or magnetic card into the slot on the gate.<br>
+									Be sure not to leave your ticket or magnetic card behind.
+								</p>
+							</div>
+						</div>
+						<div class="p-boxWrap p-posAbs ic">
+							<h3 class="c-title_sM -bgGray -left">
+								When you have QR code (digital ticket)
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								QR code (digital ticket)
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/japanese/cnt1-5.jpg"
+								alt="">
+								<p class="c-text" style="width: 250px;text-align: left;">
+									Display the QR code on your smartphone or other device and hold it over the QR code reader at the automated ticket gate.
+								</p>
+							</div>
+							<p class="c-text">
+								*QR Code is a registered trademark of DENSO WAVE INCORPORATED.
+							</p>
+						</div>
+						<div class="p-boxWrap p-posAbs ic">
+							<h3 class="c-title_sM -bgGray -left">
+								When you have an IC card
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								IC card (ICOCA, Suica, etc.)
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/english/cnt1-4.jpg"
+								alt="IC card (ICOCA, Suica, etc.)">
+								<p class="c-text">
+									Touch your IC card on the IC card reader on the gate.
+								</p>
+							</div>
+						</div>
+<div class="p-boxWrap p-posAbs ic">
+	<h3 class="c-title_sM -bgGray -left">
+		When you have contactless payment
+	</h3>
+	<h4 class="c-title_sM -left -decDot">
+		Contactless cards (credit, debit, or prepaid) or smart devices with a card set up
+	</h4>
+	<div class="c-picBox -wAuto">
+		<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_howto_touch.webp?250226"
+		alt="Contactless cards (credit, debit, or prepaid) or smart devices with a card set up">
+		<p class="c-text"style="width: 275px;">
+
+		</p>
+	</div>
+</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								When you need a fare adjustment
+							</h3>
+							<p class="c-text">
+								When you have taken the train beyond the station to which you purchased a ticket, or when your IC card balance is short, use a fare adjustment machine.
+							</p>
+							<h4 class="c-title_sM -left -decDot">
+								When you have taken the train beyond the station to which you bought a ticket for
+							</h4>
+							<div class="c-flowBoxWrap">
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>Insert your ticket into the fare adjustment machine.
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-5.jpg" alt="">
+									</div>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>The shortfall is shown on the machine. Insert cash.
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-6.jpg" alt="">
+									</div>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>The machine will issue a fare adjustment ticket. Use it to go through the gate.
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-7.jpg" alt="">
+									</div>
+								</div>
+							</div>
+							<h4 class="c-title_sM -left -decDot">
+								When your IC card balance is short
+							</h4>
+							<div class="c-flowBoxWrap">
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>Insert your IC card into the fare adjustment machine.
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-5.jpg"
+										alt="Insert your IC card into the fare adjustment machine.">
+									</div>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>After the screen changes, insert cash into the machine.<br>
+									</h4>
+									<p>
+										Amounts you can charge on your IC card at once are 1,000 yen, 2,000 yen, 3,000 yen, 5,000 yen, or 10,000 yen.<br>
+										The maximum amount that can be charged on an IC card is 20,000 yen.<br>
+										Press the amount you wish to charge.
+									</p>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-9.jpg"
+										alt="After the screen changes, insert cash into the machine.">
+									</div>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>Press either the "Charge with a receipt" button or the "Charge without a receipt" button.
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-10.jpg"
+										alt="Press either the Charge with a receipt button or the Charge without a receipt button.">
+									</div>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">4</span>Take your IC card (and the receipt).
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-11.jpg"
+										alt="Take your IC card (and the receipt).">
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								To look up ways to get from a station to your destination
+							</h3>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt3-12.jpg"
+										alt="Station maps will show station facilities and exits to major buildings nearby.">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										Station maps will show station facilities and exits to major buildings nearby.
+									</p>
+								</li>
+							</ul>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt3-13.jpg"
+										alt="Outside the gates, signs will lead you to major buildings near the station.">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										Outside the gates, signs will lead you to major buildings near the station.
+									</p>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="before.html"  class="link -btn -line">Before Bording a Train</a></li>
+							<li class="elem"><a href="howto.html"   class="link -btn -line">Boarding a Train</a></li>
+							<li class="elem"><a href="intrain.html" class="link -btn -line">In the Train Car</a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">HOME</a></li>
+				<li><a href="../index.html">Travel by Train</a></li>
+				<li><a href="index.html">How to Get on a Train</a></li>
+				<li>Getting Off the Train and Afterwards</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

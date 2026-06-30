@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>動画コレクション | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="These pages contain information about sightseeing spots in the Osaka, Nara, Kyoto, Mie (Ise-Shima), and Nagoya areas. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Osaka,Nara,Kyoto,Mie,Ise-Shima,Nagoya,Sightseeing,Kintetsu,Kintetsu Railway">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/movie/css/movie.css">
+</head>
+
+<body class="jp movie -index">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea">
+				<div class="mvMovie">
+     <video width="100%" poster="../../assets/movie/images/movie_mv.jpg" muted autoplay webkit-playsinline playsinline loop>
+          <source src="<?php echo $pathStr; ?>foreign/assets/top/video/kintetsu_30sec.mp4"
+            type="video/mp4"></video>
+				</div>
+				<div class="c-titleArea">
+					<h1><span>動画コレクション</span>近鉄沿線を見る</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="seasonalMovie">
+					<h2 class="c-title -center">移り変わる季節を感じて</h2>
+					<div class="spring">
+					<h3><span>春</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="azSwH4aoVwk"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_spring_img01.jpg" alt=""/></button></div>
+							<p>都会から少し足を延ばして、春の近鉄沿線へ。心奪われるような美しい桜の名所がたくさんあります。お寺や、観光に欠かせない美味しい食事もご紹介します。</p>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_spring_img_s01.jpg" alt=""/></figure>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_spring_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					<div class="summer cont_r">
+					<h3><span>夏</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="I6Ms1RsH_Tk"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_summer_img01.jpg" alt=""/></button></div>
+							<p>鮮やかな緑に映えるお寺や、美しい川、海など夏に行きたい奈良・三重のスポットをご紹介。海に潜って海産物を採る、日本伝統の海女も登場します。</p>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_summer_img_s01.jpg" alt=""/></figure>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_summer_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					<div class="autumn">
+					<h3><span>秋</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="wy11yp-R0dA"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_autumn_img01.jpg" alt=""/></button></div>
+							<p>お出かけに最適な気候の下、色鮮やかに色づく紅葉や寺社仏閣を訪ねて近鉄沿線へ。この季節にしか見られない景色を楽しんでみませんか。</p>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_autumn_img_s01.jpg" alt=""/></figure>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_autumn_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					<div class="winter cont_r">
+					<h3><span>冬</span></h3>
+						<div class="detailArea innerWrap">
+							<div class="movieBox"><button class="js-modal-button" data-video-id="M5CxzNVDau0"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_winter_img01.jpg" alt=""/></button></div>
+							<p>近鉄沿線には冬を楽しめるスポットがいくつかあります。近鉄名古屋駅から少し足を延ばして三重県の湯の山温泉、御在所岳へ。雪景色や温泉、いちご狩り体験もできます。</p>
+							<figure class="img02"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_winter_img_s01.jpg" alt=""/></figure>
+							<figure class="img01"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_winter_img_s02.jpg" alt=""/></figure>
+						</div>
+					</div>
+					</section>
+					<section class="trainMovie">
+						<div class="innerWrap">
+						<h3>旅を彩る列車とともに</h3>
+						<ul>
+							<li><h4><span><span>観光特急</span>「しまかぜ」</span><a href="<?php echo $pathStr; ?>foreign/japanese/shimakaze/" target="_blank">詳しくはこちら</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="f4qra-mkDzw"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_shimakaze.jpg" alt=""></button></p></li>
+							<li><h4><span><span>観光特急</span>「青の交響曲」</span><a href="<?php echo $pathStr; ?>foreign/japanese/blue_symphony/" target="_blank">詳しくはこちら</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="ah-oj2iZBZM"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_bluesymphony.jpg" alt=""/></button></p></li>
+							<li><h4><span><span>観光特急</span>「あをによし」</span><a href="<?php echo $pathStr; ?>foreign/japanese/aoniyoshi/" target="_blank">詳しくはこちら</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="Z1ZbVy5FLXA"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_aoniyoshi.jpg" alt=""/></button></p></li>
+							<li><h4><span><span>特急</span>「ひのとり」</span><a href="<?php echo $pathStr; ?>foreign/japanese/hinotori/" target="_blank">詳しくはこちら</a></h4>
+							<p class="thumbnailImg"><button class="js-modal-button" data-video-id="8kl4a4pRGAU"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_train_img_hinotori.jpg" alt=""/></button></p></li>
+						</ul>
+						</div>
+					</section>
+					<!-- 202308 add -->
+					<section class="recommend">
+						<div class="innerWrap">
+							<div class="recommend01">
+							<div class="titleArea">
+							<div class="txt">
+							<h3>名古屋ｰ大阪の移動を快適に</h3>
+								<p>アメリカ『TIME』誌の2023年版「世界の最も素晴らしい場所」に選ばれた都市、名古屋。<br>食・歴史・買い物　すべてが揃う活気あふれる都市、大阪。</p>
+								<p>2つの都市は近鉄電車で移動できます。<br>特急ひのとりをはじめとする電車旅をお楽しみください。</p>
+							</div>
+								<figure><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_map01.png" alt=""/></figure>
+							</div>
+							<figure class="img"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_img01.png" alt=""/></figure>
+							<div class="movieBox">
+								<button class="js-modal-button" data-video-id="yR9dOy_WdJg">
+								<img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_thumb01.jpg" alt="">
+							</button>
+							</div>
+							</div><!-- //.recommend01 -->
+							<div class="recommend02">
+							<div class="titleArea reverse">
+							<div class="txt">
+							<h3>大阪・京都から<br>奈良公園へは近鉄電車で</h3>
+								<p>鹿や大仏など奈良公園周辺には魅力的なスポットがたくさんあります。奈良公園へは、近鉄奈良駅から歩いて約5分で行くことができます。</p>
+								<p>近鉄電車は大阪（難波）や京都から近鉄奈良駅までダイレクトに結んでいるので便利です。</p>
+							</div>
+								<figure><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_map02.png" alt=""/></figure>
+							</div>
+							<figure class="img"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_img02.jpg" alt=""/></figure>
+							<div class="movieBox">
+								<button class="js-modal-button" data-video-id="4EodHhsax7Y"><img src="<?php echo $pathStr; ?>foreign/assets/movie/images/movie_recommend_thumb02.jpg" alt=""></button>
+							</div>
+							<dl>
+							<dt>奈良のシカに関するお願い</dt>
+							<dd><ul>
+							<li>・野生動物のため、攻撃することがあります。小さなお子様連れの方は特にご注意ください。</li>
+							<li>・鹿せんべい以外の食べ物を与えないでください。病気や事故につながります。</li>
+							<li>・ゴミを捨てないでください。シカが食べることで病気の原因となります。</li>
+							<li>・シカを叩く、追いかけるなどのいたずらをしないでください。</li>
+							</ul></dd>
+							</dl>
+							</div><!-- //.recommend02 -->
+						</div>
+					</section>
+					<!-- 202308 modify --><p class="p-linkWrap -center"><a href="https://www.youtube.com/channel/UCNxx9LwvDDcfUcY2Quva02g/videos" target="_blank" class="link -btn -line">YouTube チャンネルへ</a></p><!-- //202308 modify -->
+					<section class="innerWrap">
+						<p class="krpBnr"><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/link_railpass_bnr_img01.png" alt=""/><span class="p-bnrBtn -picBg">KINTETSU RAIL PASS</span></a></p>
+					</section>
+					<!-- //202308 add -->
+					<section class="innerWrap footLink">
+						<ul class="list">
+						<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/" class="link -btn">観光スポット</a></li>
+						<li class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/" class="link -btn">お得なきっぷ</a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/">HOME</a></li>
+				<li>動画コレクション</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+<link rel="stylesheet" type="text/css" href="<?php echo $pathStr; ?>foreign/assets/movie/css/modal-video.min.css">
+		<script src="<?php echo $pathStr; ?>foreign/assets/movie/js/jquery-modal-video.min.js"></script>
+		<script>$(function() {$('.js-modal-button').modalVideo();});</script>
+</body>
+
+</html>

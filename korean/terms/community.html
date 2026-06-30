@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>Community Guidelines | 긴테쓰 전차</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">Community Guidelines</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<p class="c-text">This Facebook page (hereinafter,"Page") operated by Kintetsu Railway Co.,Ltd. (hereinafter, "Company") is designed to be available as a forum where users can enjoy accessing content that mainly provides information about sightseeing along the railway lines operated by the Company.</p>
+						<p class="c-text">To ensure effective communication with users, the Company presents the following community guidelines (hereinafter, "Guidelines"). Prior to using the Page, please agree to follow the content of the Guidelines.</p>
+					</section>
+					<section>
+						<ul class="p-indListWrap">
+							<li class="elem">
+								<h3 class="c-title_sM -left">Operation</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										The Page is operated by Kintetsu Railway Co.,Ltd. The Company may terminate its operation or delete the Page without advance notice. </p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">Reply</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										The Company does not reply to all of the comments and articles provided by users to the Page.
+									</p>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">Attention</h3>
+								<div class="c-textBox">
+									<ol class="p-listWrap -number">
+										<li>The Company does not assume any liability concerning the accuracy, safety, usefulness, etc. of information on the Page.</li>
+										<li>The Company does not assume any liability concerning content posted by users.</li>
+										<li>The Company does not assume any liability for any damage suffered by users as a result of use of or inability to use the Page.</li>
+										<li>The Company does not assume any liability for any damage suffered by users or third parties as a result of trouble among users or between users and third parties.</li>
+										<li>In addition to the provisions 1 to 4 above, the Company does not assume any liability for any damage suffered by users or third parties as a result of any matter relating to the Page.</li>
+										<li>The copyright, etc. in and to the content posted is vested in the users themselves who post such content. However, such users are deemed to have granted the Company a royalty-free, worldwide and non-exclusive license to use the content posted (including reproduction, processing, extracting, publishing thereof) and to have agreed with the Company not to exercise their copyright, etc.</li>
+										<li>In the case of collecting any personal information from users, the Company handles such personal information properly in accordance with its "Personal Information Protection Policy".?Click <a href="https://www.kintetsu.jp/company/privacypolicy.html" target="_blank" style="text-decoration : underline;">here</a> to view the "Personal Information Protection Policy (Japanese)."</li>
+										<li>The Company may change the Guidelines without advance notice.</li>
+									</ol>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">Prohibited Acts</h3>
+								<div class="c-textBox">
+									<p class="c-text">The following acts are prohibited.</p>
+									<p class="c-text">In the case of any of the following acts, the Company may delete posted content or block accounts:</p>
+									<ol class="p-listWrap -number">
+										<li>Acts of identifying, disclosing or leaking personal information of other users or third parties without obtaining the consent of the person;</li>
+										<li>Acts of causing the Company, other users or third parties to suffer damage;</li>
+										<li>Acts of spoofing on the Company, other users or third parties;</li>
+										<li>Acts of defaming or slandering the Company, other users or third parties or of damaging their honor or trust;</li>
+										<li>Acts of infringing the copyright, trademark right or other rights of the Company, other users or third parties;</li>
+										<li>Acts of posting information having nothing to do with the Page;</li>
+										<li>Acts of violating or of providing information that violates public order and morality;</li>
+										<li>Acts of violating the terms of use of Facebook;</li>
+										<li>Other acts that the Company determines to be inappropriate. </li>
+									</ol>
+								</div>
+							</li>
+							<li class="elem">
+								<h3 class="c-title_sM -left">Governing Law, Jurisdiction</h3>
+								<div class="c-textBox">
+									<p class="c-text">
+										The use of the Page and the interpretation of the Guidelines are governed by the laws of Japan. If any dispute occurs between the Company and users, the Osaka District Court shall be the court of the first instance with the exclusive and agreed jurisdiction.
+									</p>
+								</div>
+							</li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">홈</a></li>
+				<li>Community Guidelines</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script>
+		$(window).on("load", function () {
+			$(".l-gridWrap.-col03 .c-picBox").heightLine();
+		});
+	</script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>링크 | 긴테쓰 전차</title>
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="ko typeBasic -other">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+				<section class="kvArea -min -noPic">
+					<div class="c-titleArea">
+						<h1 class="c-title_sXL">링크</h1>
+					</div>
+				</section>
+				<main>
+					<article class="innerWrap">
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">관광협회</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="http://www.osaka-info.jp/ko/" target="_blank" class="link -txt -other">오사카 관광국(오사카 관광 컨벤션 협회)</a></li>
+								<li><a href="https://www.visitnara.jp/" target="_blank" class="link -txt -other">Visit Nara</a></li>
+								<li><a href="http://narashikanko.or.jp/ko/" target="_blank" class="link -txt -other">나라시관광협회</a></li>
+								<li><a href="http://www.kyototourism.org/kr/" target="_blank" class="link -txt -other">교토 재발견</a></li>
+								<li><a href="https://kyoto.travel/ko/" target="_blank" class="link -txt -other">교토 관광 가이드</a></li>
+								<li><a href="https://www.kankomie.or.jp/ko/" target="_blank" class="link -txt -other">미에현 관광 연맹</a></li>
+								<li><a href="https://toba.gr.jp/en/" target="_blank" class="link -txt -other">도바시 관광과</a></li>
+								<li><a href="https://ko.ise-kanko.jp/" target="_blank" class="link -txt -other">이세시 관광협회</a></li>
+								<li><a href="https://www.nagoya-info.jp/ko/" target="_blank" class="link -txt -other">나고야 관광 컨벤션 뷰로</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">여행사의 해외 상품 정보</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.japantraveleronline.com/?_ga=2.175826919.430196602.1709260972-1725016460.1709260972" target="_blank" class="link -txt -other">KNT(긴키 닛폰 투어리스트)</a></li>
+								<li><a href="http://www.jtbgmt.com/en/" target="_blank" class="link -txt -other">JTB Global Marketing &amp; Travel</a></li>
+								<li><a href="http://www.ntainbound.com" target="_blank" class="link -txt -other">일본여행</a></li>
+								<li><a href="https://www.club-t.com/" target="_blank" class="link -txt -other">CLUB TOURISM</a></li>
+							</ul>
+						</section>
+
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">노선 주변의 호텔</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://global.miyakohotels.ne.jp/ko/" target="_blank" class="link -txt -other">미야코호텔 &amp; 리조트</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/yokkaichi/ko/" target="_blank" class="link -txt -other">미야코 호텔 욧카이치</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/shima-classic/ko/" target="_blank" class="link -txt -other">시마간꼬호텔 클래식</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/baysuites/ko/" target="_blank" class="link -txt -other">시마간꼬호텔 베이스위트</a></li>
+								<li><a href="https://www.parque-net.com/foreign/korean/" target="_blank" class="link -txt -other">호텔 시마 스페인무라</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/westinkyoto/ko/" target="_blank" class="link -txt -other">웨스틴 미야코호텔 교토</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/kyoto-station/ko/" target="_blank" class="link -txt -other">미야코 시티 긴테쓰 교토역</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/kyoto-hachijo/ko/" target="_blank" class="link -txt -other">미야코 호텔 교토 하치조</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/osaka/ko/" target="_blank" class="link -txt -other">쉐라톤 미야코호텔 오사카</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/osaka-m-miyako/ko/" target="_blank" class="link -txt -other">오사카 메리어트 미야코 호텔</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/tennoji/ko/" target="_blank" class="link -txt -other">미야코 시티 오사카 덴노지</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/hotel-kintetsu/ko/" target="_blank" class="link -txt -other">호텔 긴테쓰 유니버설시티</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/amagasaki/ko/" target="_blank" class="link -txt -other">미야코 호텔 아마가사키</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/bayside-terrace/ko/" target="_blank" class="link -txt -other">미야코 리조트 시마 베이사이드 테라스</a></li>
+								<li><a href="https://www.hojoen.com/kr/" target="_blank" class="link -txt -other">가시코지마 호조엔</a></li>
+								<li><a href="https://www.tobaseasidehotel.co.jp/en/" target="_blank" class="link -txt -other">도바 시사이드호텔</a></li>
+								<li><a href="https://global.miyakohotels.ne.jp/aqua-forest/ko/" target="_blank" class="link -txt -other">미야코 리조트 오쿠시마 아쿠아 포레스트</a></li>
+								<li><a href="http://www.naramikasa.com/lg_ko/" target="_blank" class="link -txt -other">나라 만요와카쿠사노야도 미카사</a></li>
+								<li><a href="http://www.nara-ryoutei.com/tsukihitei/ko/" target="_blank" class="link -txt -other">나라∙가스가오쿠야마 쓰키히테이</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">유원지</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.parque-net.com/foreign/korean/" target="_blank" class="link -txt -other">시마 스페인 무라</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">상업시설</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.abenoharukas-300.jp/kr/" target="_blank" class="link -txt -other">아베노 하루카스</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">쇼핑</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://abenoharukas.d-kintetsu.co.jp/special/foreign/index-kr.html" target="_blank" class="link -txt -other">긴테쓰 백화점</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">탈것</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="https://www.kintetsu-bus.co.jp/" target="_blank" class="link -txt -other">긴키 버스</a></li>
+								<li><a href="https://www.narakotsu.co.jp/language/kr/" target="_blank" class="link -txt -other">나라교통</a></li>
+								<li><a href="https://www.sanco.co.jp/#" target="_blank" class="link -txt -other">미에교통</a></li>
+								<li><a href="https://www.gozaisho.co.jp/en/" target="_blank" class="link -txt -other">고자이쇼 로프웨이</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">관계 교통기관</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="http://www.meitetsu.co.jp/kor/" target="_blank" class="link -txt -other">메이테쓰</a></li>
+								<li><a href="https://www.howto-osaka.com/kr/top.html" target="_blank" class="link -txt -other">난카이</a></li>
+								<li><a href="http://www.kate.co.jp/pc/kr/" target="_blank" class="link -txt -other">간사이공항교통</a></li>
+								<li><a href="http://www.westjr.co.jp/global/kr/" target="_blank" class="link -txt -other">JR 서일본</a></li>
+							</ul>
+						</section>
+						<section>
+							<h2 class="c-title_sM -bgBlue -left">공항</h2>
+							<ul class="p-linkWrapList p-linkWrap">
+								<li><a href="http://www.kansai-airport.or.jp/kr/index.asp" target="_blank" class="link -txt -other">간사이국제공항</a></li>
+								<li><a href="http://www.centrair.jp/ko/" target="_blank" class="link -txt -other">주부국제공항(센트레아)</a></li>
+							</ul>
+						</section>
+					</article>
+				</main>
+			</div>
+		</div>
+		<div class="breadCrumbs" itemscope itemtype="">
+			<div class="innerWrap">
+				<ul class="links">
+					<li><a href="../index.html">홈</a></li>
+					<li>링크</li>
+				</ul>
+			</div>
+		</div>
+		<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+		<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+
+</html>                            

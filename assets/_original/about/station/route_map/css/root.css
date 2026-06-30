@@ -1,0 +1,44 @@
+@charset "UTF-8";
+/* CSS Document */
+
+h3{
+	margin:0 0 15px;
+}
+.rootWrap .bd-box{
+	padding:0 0 55px;
+	margin:0 auto 44px;
+}
+.rootWrap img{
+	display:block;
+	margin:0 auto;
+}
+#main{
+	margin-bottom:32px;
+}
+
+.rootWrap{
+  margin-top: 15px;
+}
+
+#breadcrumb ul li.mt5 {
+  margin-top: 5px
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

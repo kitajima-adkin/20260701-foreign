@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>KINTETSU RAIL PASS 5day | 실속 승차권 | 긴테쓰 전차</title>
+	<meta name="description" content="긴테쓰 전차의 전 지역을 자유롭게 승하차 할 수 있고 관광시설 등 우대권까지 있는 오사카, 나라, 교토, 이세시마, 나고야를 여행할 수 있는 KINTETSU RAIL PASS를 소개합니다. 긴테쓰 전차 공식 사이트입니다.">
+	<meta name="keywords" content="KINTETSU RAIL PASS,긴테쓰 전차 주유권,실속 승차권,긴테쓰,긴테쓰 전차,긴테츠,킨테츠">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<style>
+		.p-linkWrap .link.-btn.-line.-colorOra.highlight {
+			color: #f78100;
+			font-size: 1.8rem;
+			font-weight: bold;
+			min-width: 60%;
+			max-width: 100%;
+			padding: 15px 40px 15px 40px;
+			border-width: 5px;
+			background-color: rgb(247, 129, 0, 0.1);	
+		}
+		.p-linkWrap .link.-btn.-line.-colorOra.highlight:hover {
+			color: #ffffff;
+			background-color: #f78100;
+		}
+		@media only screen and (max-width: 768px) {
+			.p-linkWrap .link.-btn.-line.-colorOra.highlight {width: 100%;padding: 15px 40px 15px 40px;}
+		}
+	</style>
+</head>
+
+<body class="ko typeBasic -ticket -detail">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min">
+				<ul class="kvSlide">
+					<li><img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/ticket_5day_kv_pic01.jpg" alt=""></li>
+				</ul>
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">KINTETSU RAIL PASS 5day</h1>
+					<h2 class="sub">실속 승차권</h2>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<div class="l-gridWrap -col02">
+							<div class="elem ">
+								<div class="c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_5day_railpass_pic01.png" alt="">
+								</div>
+							</div>
+							<div class="elem ">
+								<ul class="p-listWrap -check">
+									<li>인터넷 결제 후 바로 사용할 수 있는 편리한 디지털 티켓</li>
+									<li>오사카, 나라, 교토, 이세시마, 나고야를 편리하게 관광.</li>
+									<li>긴테쓰 전 노선과 이가 철도 전 노선을 5 일간 무제한 탑승.</li>
+									<li>약 70곳의 시설에서 제공하는 특별한 혜택.</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">요금</h2>
+						<div class="l-gridWrap -col02">
+							<div class="elem -bgYellow" style="width: 100%;margin: 0;">
+								<ul class="p-priceBox -perType">
+									<li>
+										<p>
+											<span class="type">어른</span>
+										</p>
+										<p>
+											<span class="price">4,900</span>엔
+										</p>
+									</li>
+									<li>
+										<p>
+											<span class="type">어린이</span>
+										</p>
+										<p>
+											<span class="price">2,450</span>엔
+										</p>
+									</li>
+								</ul>
+							</div>
+						</div>
+						<ul class="p-listWrap -asterisk">
+							<li>어른: 12세 이상, 어린이: 6세~12세 미만</li>
+							<li>6세 미만은 무료</li>
+						</ul>
+						<table class="p-table">
+							<tr>
+								<th>발매 기간</th>
+								<td>연중 판매</td>
+							</tr>
+							<tr>
+								<th>유효기간</th>
+								<td>승차 개시일로부터 연속 5일간 유효</td>
+							</tr>
+						</table>
+						<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/korean/ticket/get.html" class="link -btn -unique">KINTETSU RAIL PASS 구매는 여기로.</a></p>
+						<p class="p-linkWrap -center">
+							<a href="<?php echo $pathStr; ?>foreign/korean/ticket/conditions.html" class="link -btn -line -colorOra">구매와 이용조건에 관하여</a>
+						</p>
+						<p class="p-linkWrap -sizeVariable -center"><a href="eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="">디지털 티켓 사용법</a></p>
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">승차권 이용할 수 있는 구간</h2>
+						<p class="c-text">긴테쓰전차 전 노선, 이가철도 전 노선의 패스 이용 가능 구간 내에서는 몇 번이든 자유롭게 승하차 할 수 있습니다.</p>
+						<figure class="c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/korean/img-krp5day.png">
+						</figure>
+						<div class="p-boxWrapBgGray">
+							<p>
+<!--특급열차에 승차하실 때는 KINTETSU RAIL PASS와 특급권이 모두 필요합니다.-->
+‘KINTETSU RAIL PASS’ 만으로는 특급에 승차하실 수 없습니다.<br>
+특급을 승차하실 때는 별도 특급권을 구매해 주십시오.
+							</p>
+							<p class="p-linkWrap -sizeVariable"><a href="https://www.ticket.kintetsu.co.jp/vs/en/e-ticket/" class="link -btn -orange -noRounded">특급권 구매는 여기로.</a></p>
+						</div>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/" class="link -btn -orange -noRounded">관광 정보</a></p>
+					</section>
+					<section>
+						<div class="p-accordionArea01">
+							<div class="accoTitle">긴테쓰전차∙이가철도 승차방법</div>
+							<div class="accoCont">
+								<p class="c-text">디지털 티켓, 터치 결제 승차 서비스 대응 개찰기를 이용해 주십시오. 디지털 티켓, 터치 결제 승차 서비스 대응 개찰기가 없는 역이나 개찰구를 이용하실 때는 승차권을 역무원에게 제시해 주십시오.</p>
+								<ul class="p-listWrap -asterisk">
+									<li>여행 중 제시를 요청 받았을 때는 보여 주십시오.</li>
+									<li>로프웨이는 탑승하실 수 없습니다.</li>
+								</ul>
+								<p class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/korean/about/howto/howto.html" class="link -txt">전차를 탈 때에는</a></p>
+								<p class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/korean/about/station/route_map/" class="link -txt">노선도</a></p>
+							</div>
+						</div>
+						<!--
+						<div class="p-accordionArea01">
+							<div class="accoTitle">버스∙케이블 카 승차 방법</div>
+							<div class="accoCont">
+								<div class="l-gridWrap -grow_2t1 -noneBreak">
+									<div class="elem">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_howtoride_fig01.png" alt="">
+										</figure>
+									</div>
+									<div class="elem">
+										<p>승차권의 사용 개시일을 승무원 · 역 직원에게 제시해주십시오.</p>
+									</div>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">버스 이용에 관하여</h4>
+								<p class="c-text">앞쪽으로 타는 버스와 뒤쪽으로 타는 버스가 있습니다.
+								</p>
+								<div class="c-textBox">
+									<h5 class="c-title_sS -cBlk -left">앞쪽으로 타는 버스</h5>
+									<p class="c-text">앞쪽으로 타는 버스는 승차할 때 카드 승차권 사용 개시일을 승무원에게 제시해 주십시오.</p>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/korean/krp_howtoride_fig02.png" alt="">
+									</figure>
+									<h5 class="c-title_sS -cBlk -left">뒤쪽으로 타는 버스</h5>
+									<p class="c-text">뒤쪽으로 타는 버스는 승차 시에 정리권, 내릴 때 카드 승차권 사용 개시일을 승무원에게 제시해 주십시오.</p>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/korean/krp_howtoride_fig03.png" alt="">
+									</figure>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">버스를 내리는 법</h4>
+								<div class="l-gridWrap -grow_2t1 -sizeS">
+									<div class="elem -grow2">
+										<p>내릴 예정인 버스 정류장 앞에서 가까이에 있는 하차 버튼을 눌러 주십시오. 하차 버튼은 좌석 가까이나 손잡이에 설치해 있습니다.</p>
+									</div>
+									<div class="elem">
+										<figure class="c-picBox -wAuto">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_howtoride_fig04.png" alt="">
+										</figure>
+									</div>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">버스 행선지 표시 보는 법</h4>
+								<div class="l-gridWrap -grow_2t1 -sizeS">
+									<div class="elem -grow2">
+										<p>버스 차량의 전면 뒷면 좌측 면에 행선 표시기가 붙어있습니다. 버스의 계통번호 행선지를 확인하신 후 승차하십시오.</p>
+									</div>
+									<div class="elem">
+										<figure class="c-picBox -wAuto">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/korean/krp_howtoride_fig05.png" alt="">
+										</figure>
+									</div>
+								</div>
+							</div>
+						</div>
+-->
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">긴테쓰 지역 관광시설 등 우대</h2>
+						<p class="c-text">오사카, 나라, 교토, 미에(이세 시마), 나고야 지역 관광시설 등 우대</p>
+						<h5 class="c-title_sS -left">표 이용방법</h5>
+						<p class="c-text">승차권을 제시하시면 관광시설 등 우대를 받을 수 있습니다.우대시설은 '관광 우대시설 일람'를 보시기 바랍니다.긴테쓰 전차 승차 유효기간, 1개 시설당 1회에 한해 유효합니다.</p>
+						<ul class="p-listWrap -asterisk">
+							<li>다른 우대권 등과 병행해서 사용할 수 없습니다.</li>
+						</ul>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/guidebook/korean/pdf/KRP_list_KR.pdf" target="_blank" class="link -btn -line -pdf">관광 우대시설 일람</a></p>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/guidebook/korean/"                  target="_blank" class="link -btn -line">이용가이드 다운로드<!--<br>(English/Chinese/Korea) --></a></p>
+						<div class="p-boxWrapLine c-alC">
+							<h5 class="c-title_sS -cBlk">가이드북은 PDF파일 형식으로 제공해 드리고 있습니다.</h5>
+							<p>다운로드하신 Acrobat Reader PDF 형식의 파일을 보시기 위해서는 Adobe Acrobat Reader 가 컴퓨터에 설치되어 있어야 합니다. 사용하시는 컴퓨터에 설치가 되어 있지 않으신 경우에는 아래 아이콘을 클릭하셔서 다운로드하신 후에 설치해 주시기 바랍니다.</p>
+							<figure class="c-picBox -wAuto">
+								<a href="https://get.adobe.com/jp/reader/">
+									<img src="<?php echo $pathStr; ?>foreign/assets/common/images/btn_adobe01.png">
+								</a>
+							</figure>
+						</div>
+						<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/korean/ticket/get.html" class="link -btn -unique">KINTETSU RAIL PASS 구매는 여기로.</a></p>
+					</section>
+					<section class="p-accordionArea01 p-subMenuArea open">
+						<div class="accoTitle">
+							<h3 class="c-title_sXL"><span class="sub">KINTETSU RAIL PASS 5day</span><br class="-spOnly">모델 코스</h3>
+						</div>
+						<div class="accoCont innerWrap p-otherMenuArea">
+							<ul class="l-gridWrap -col04">
+								<li class="elem">
+									<div class="p-imgHover01 -sizeM"><a href="../planyourtrip/5day_plan04.html">
+											<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/kyoto/spot12/images/spot12_pic01.png">
+											</figure>
+											<p class="spotName">오사카 주변 지역의 최고를 경험하는 코스</p>
+										</a>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/">홈</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/ticket/">실속 승차권</a></li>
+				<li>KINTETSU RAIL PASS</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+
+</html>

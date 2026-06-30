@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>วิธีขึ้นรถไฟฟ้า | ท่องเที่ยวด้วยรถไฟฟ้า | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="This page contains basic information for using Kintetsu Railway, including how to buy a ticket, how to go through a ticket gate, and information about train types. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Ticket,How to get on a train,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="th typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">วิธีขึ้นรถไฟฟ้า</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/before.html">ก่อนขึ้นรถไฟฟ้า</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/before.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-1.jpg" alt="ก่อนซื้อตั๋วโดยสาร"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/before.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-2.jpg" alt="การซื้อตั๋วโดยสาร"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/before.html#cnt3" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-3.jpg" alt="หากประสบปัญหา"></a></li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/howto.html">การขึ้นรถไฟฟ้า</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/howto.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-4.jpg" alt="ผ่านช่องตรวจตั๋ว"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/howto.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-5.jpg" alt="ขึ้นรถไฟฟ้า"></a></li>
+							<!--<li class="elem"><a href="<?php echo $pathStr; ?>foreign/thai/about/howto/howto.html#ForPassengersUsingWheelchairs" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-11.jpg" alt="For Passengers using wheelchairs"></a></li>-->
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/intrain.html">ภายในรถไฟ</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/intrain.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-6.jpg" alt="สิ่งอำนวยความสะดวกในรถไฟ"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/intrain.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-7.jpg" alt="ข้อแนะนำเกี่ยวกับมารยาทบนรถไฟ"></a></li>
+						</ul>
+					</section>
+					<section>
+						<h2 class="c-title_sL -bgBlue"><span class="pagelink"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/getoff.html">หลังจากลงรถไฟ</a></span></h2>
+						<ul class="l-gridWrap -col03 -left">
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/getoff.html#cnt1" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-8.jpg" alt="ลงรถไฟ"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/getoff.html#cnt2" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-9.jpg" alt="หาช่องตรวจตั๋ว (ทางออก)"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/getoff.html#cnt3" class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-10.jpg" alt="ผ่านช่องตรวจตั๋ว"></a></li>
+							<li class="elem"><a href="<?php echo $pathStr; ?>foreign/thai/coinlocker/index.html " class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/about/howto/images/thai/btn-12.png" alt="ขนาดและจำนวนตู้ล็อคเกอร์หยอดเหรียญในสถานีรถไฟหลัก"></a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">หน้าหลัก</a></li>
+				<li><a href="../index.html">ท่องเที่ยวด้วยรถไฟฟ้า</a></li>
+				<li>วิธีขึ้นรถไฟฟ้า</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

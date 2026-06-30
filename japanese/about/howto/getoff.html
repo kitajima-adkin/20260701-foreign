@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>電車を降りてから | 電車の乗り方 | 鉄道での旅 | 近畿日本鉄道</title>
+	<meta name="copyright" content="Copyright(C) Kintetsu Railway Co.,Ltd. All Right Reserved.">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -other howto-getoff">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">
+						電車を降りてから
+					</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="#cnt1" class="link -btn -line -ancer">電車を降りる</a></li>
+							<li class="elem"><a href="#cnt2" class="link -btn -line -ancer">改札口（出口）を探す</a></li>
+							<li class="elem"><a href="#cnt3" class="link -btn -line -ancer">改札を通ろう</a></li>
+						</ul>
+					</section>
+					<section id="cnt1">
+						<h2 class="c-title_sL -bgBlue">
+							電車を降りる
+						</h2>
+						<p class="c-text">
+							電車が駅に到着したら、前の人に続いて降りてください。
+						</p>
+					</section>
+					<section id="cnt2">
+						<h2 class="c-title_sL -bgBlue">
+							改札口（出口）を探す
+						</h2>
+						<div class="p-boxWrap">
+							<h4 class="c-title_sM -left -decDot">
+								出口案内図（改札内）
+							</h4>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt2-1.jpg"
+										alt="出口案内図（改札内）">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										ホーム等に出口案内図を置いています。<br>
+										行先を確認してください。
+									</p>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section id="cnt3">
+						<h2 class="c-title_sL -bgBlue">
+							改札を通ろう
+						</h2>
+						<div class="p-boxWrap">
+							<ul class="l-gridWrap -col03">
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										きっぷ・磁気カード・ICカード<br>
+										対応自動改札機
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/japanese/cnt1-1.jpg"
+										alt="きっぷ・磁気カード・ICカード 対応自動改札機">
+									</div>
+								</li>
+								<li class="elem">
+									<h4 class="c-title_sM -left -decDot">
+										ICカード専用自動改札機
+									</h4>
+									<div class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/japanese/cnt1-2.jpg"
+										alt="ICカード専用自動改札機">
+									</div>
+								</li>
+<li class="elem">
+	<h4 class="c-title_sM -left -decDot">
+		タッチ決済対応自動改札機
+	</h4>
+	<div class="c-picBox -wAuto">
+		<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_kaisatsuki.v2.webp"
+		alt="タッチ決済対応自動改札機"
+		style="max-width: 224px;">
+	</div>
+</li>
+							</ul>
+						</div>
+						<div class="p-boxWrap p-posAbs tomc">
+							<h3 class="c-title_sM -bgGray -left">
+								きっぷ・磁気カードの場合
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								きっぷ・磁気カード
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/japanese/cnt1-3.jpg"
+								alt="きっぷ・磁気カードの場合">
+								<p class="c-text">
+									自動改札機のきっぷ投入口に入れてください。<br>
+									KINTETSU RAIL PASS等の磁気カードは取り忘れに注意してください。
+								</p>
+							</div>
+						</div>
+
+						<div class="p-boxWrap p-posAbs ic">
+							<h3 class="c-title_sM -bgGray -left">
+								QRコード（デジタル券）の場合
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								QRコード（デジタル券）
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/japanese/cnt1-5.jpg"
+								alt="">
+								<p class="c-text">
+									スマートフォン等の端末でQRコードを表示し、自動改札機のQRコードリーダーにかざしてください。
+								</p>
+							</div>
+							<p class="c-text">
+								※QRコードは（株）デンソーウェーブの登録商標です。
+							</p>
+						</div>
+
+						<div class="p-boxWrap p-posAbs ic">
+							<h3 class="c-title_sM -bgGray -left">
+								ICカードの場合
+							</h3>
+							<h4 class="c-title_sM -left -decDot">
+								ICカード（ICOCA Suica等）
+							</h4>
+							<div class="c-picBox -wAuto">
+								<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/howto/images/japanese/cnt1-4.png"
+								alt="ICカード（ICOCA Suica等）">
+								<p class="c-text">
+									ICカードリーダ部にカードをタッチしてください。
+								</p>
+							</div>
+						</div>
+<div class="p-boxWrap p-posAbs ic">
+	<h3 class="c-title_sM -bgGray -left">
+		タッチ決済対応カード等の場合
+	</h3>
+	<h4 class="c-title_sM -left -decDot">
+		タッチ決済対応カード（クレジット・デビット・プリペイド）・カードが設定されたスマートフォン等
+	</h4>
+	<div class="c-picBox -wAuto">
+		<img src="<?php echo $pathStr; ?>foreign/assets/contactless/images/img_howto_touch.webp?250226"
+		alt="タッチ決済対応カード（クレジット・デビット・プリペイド）・カードが設定されたスマートフォン等">
+		<p class="c-text"style="width: 275px;">
+
+		</p>
+	</div>
+</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								精算が必要な場合
+							</h3>
+							<p class="c-text">
+								きっぷの乗り越しやICカードの残高不足の場合は自動精算機を利用してください。
+							</p>
+							<h4 class="c-title_sM -left -decDot">
+								きっぷの乗り越し
+							</h4>
+							<div class="c-flowBoxWrap">
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>精算機にきっぷを入れてください。
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-5.jpg"
+										alt="精算機にきっぷを入れてください。">
+									</div>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>不足額が表示されます。現金を投入してください。
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-6.jpg"
+										alt="不足額が表示されます。現金を投入してください。">
+									</div>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>精算券が出てきます。精算券で改札を通ってください。
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-7.jpg"
+										alt="精算券が出てきます。精算券で改札を通ってください。">
+									</div>
+								</div>
+							</div>
+							<h4 class="c-title_sM -left -decDot">
+								ICカードの残高不足
+							</h4>
+							<div class="c-flowBoxWrap">
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">1</span>精算機にICカードを入れてください。
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-5.jpg"
+										alt="精算機にICカードを入れてください。">
+									</div>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">2</span>画面が変わったら、現金を機械に投入してください。
+									</h4>
+									<p>
+										チャージできる金額は、1000円、2000円、3000円、5000円、10000円です。<br>
+										最大20000円までチャージ可能です。<br>
+										チャージする金額のボタンを押します。
+									</p>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-9.jpg"
+										alt="画面が変わったら、現金を機械に投入してください">
+									</div>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">3</span>チャージ領収書あり、なしのどちらかのボタンを押します。
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-10.jpg"
+										alt="チャージ領収書あり、なしのどちらかのボタンを押します。">
+									</div>
+								</div>
+								<div class="flowBox">
+									<h4 class="c-title_sM -left">
+										<span class="num">4</span>ICカードと領収書が出てきます。
+									</h4>
+									<div class="c-picBox -wAuto -left">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt1-11.jpg"
+										alt="ICカードと領収書が出てきます。">
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="p-boxWrap">
+							<h3 class="c-title_sM -bgGray -left">
+								周辺の行き方を調べるには
+							</h3>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt3-12.jpg"
+										alt="駅構内には構内の設備や周辺施設への出口を案内する構内図があります">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										駅構内には構内の設備や周辺施設への出口を案内する構内図があります。
+									</p>
+								</li>
+							</ul>
+							<ul class="l-gridWrap -grow_2t1">
+								<li class="elem -grow1">
+									<div class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/about/howto/getoff/images/cnt3-13.jpg"
+										alt="改札を出た後は、周辺の施設への誘導案内する誘導標があります">
+									</div>
+								</li>
+								<li class="elem -grow2">
+									<p class="c-text">
+										改札を出た後は、周辺の施設への誘導案内する誘導標があります。
+									</p>
+								</li>
+							</ul>
+						</div>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col03">
+							<li class="elem"><a href="before.html"  class="link -btn -line">電車に乗る前に</a></li>
+							<li class="elem"><a href="howto.html"   class="link -btn -line">電車に乗るには</a></li>
+							<li class="elem"><a href="intrain.html" class="link -btn -line">電車の中で</a></li>
+						</ul>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">トップ</a></li>
+				<li><a href="../index.html">鉄道での旅</a></li>
+				<li><a href="index.html">電車の乗り方</a></li>
+				<li>電車を降りてから</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

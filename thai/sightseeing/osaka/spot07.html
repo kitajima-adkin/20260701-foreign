@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>อะเบะโนะฮะรุกัส | สถานที่ท่องเที่ยวในโอซาก้า | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="อะเบะโนะฮะรุกัสเป็นอาคารที่สูงที่สุดในญี่ปุ่น ตั้งตระหง่านด้วยความสูง 300 เมตร นับเป็นสัญลักษณ์อย่างหนึ่งของตัวเมืองโอซาก้า สิ่งปลูกสร้างอเนกประสงค์แห่งนี้มีความโดดเด่นในฐานะที่เป็นห้างสรรพสินค้าที่ใหญ่ที่สุดในญี่ปุ่น จากหอชมวิวจะมองเห็นตัวเมืองที่งดงาม พิพิธภัณฑ์ศิลปะ โรงแรม และอื่นๆ ทำให้อาคารแห่งนี้เป็นจุดที่นักท่องเที่ยวทุกคนต้องแวะมาชม">
+	<meta name="keywords" content="โอซาก้า,นารา,เกียวโต,มิเอะ,อิเซะชิมะ,นาโกย่า,การท่องเที่ยว,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?></head>
+<body class="th sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">โอซาก้า</p>
+								<p class="category">สวนสนุก และสถานที่ให้ความบันเทิง</p>
+								<h1 class="c-title_sXL">อะเบะโนะฮะรุกัส</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -twoDay">2 day PASS</li>
+									<li class="elem -fiveDay">5 day PASS</li>
+									<li class="elem -fiveDayPlus">5 day plus PASS</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic02.png" alt=""></figure>
+							<div class="c-lead">
+								<p>สัญลักษณ์แห่งความภาคภูมิใจของโอซาก้าซึ่งมีความสูงถึง 300 เมตร สิ่งปลูกสร้างอเนกประสงค์แห่งนี้มีความโดดเด่นในฐานะที่เป็นห้างสรรพสินค้าที่ใหญ่ที่สุดในญี่ปุ่น จากหอชมวิวจะมองเห็นตัวเมืองที่งดงาม พิพิธภัณฑ์ศิลปะ โรงแรม และอื่นๆ ทำให้อาคารแห่งนี้เป็นจุดที่นักท่องเที่ยวทุกคนต้องแวะมาชม</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">อัลบั้มรูปภาพ</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic04.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic05.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic06.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic07.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic08.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic09.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic10.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot07/images/spot07_pic11.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">ข้อมูล</p>
+							<h3 class="c-title_sM">อะเบะโนะฮะรุกัส</h3>
+							<p class="area">โอซาก้า</p>
+							<table class="p-table">
+								<tr>
+									<th>วิธีไป</th>
+									<td>เดินจาก<strong>สถานีโอซาก้า-อะเบะโนะบะชิ (F01)</strong> รถไฟคินเท็ตสึ ประมาณ 1 นาที</td>
+								</tr>
+								<tr>
+									<th>ที่อยู่</th>
+									<td>1-1-43 อะเบะโนซุจิ อะเบโนะ-กุ โอซาก้า-ชิ โอซาก้า</td>
+								</tr>
+								<tr>
+									<th>เว็บไซต์</th>
+									<td class="p-linkWrap"><a href="https://www.abenoharukas-300.jp/en/" target="_blank" class="link">https://www.abenoharukas-300.jp/en/</a></td>
+								</tr>
+							<!--<tr>
+									<th>KINTETSU RAIL PASS สิทธิประโยชน์</th>
+									<td>
+										<ul class="p-listWrap -dot">
+											<li>
+												ค่าเข้าชมฮะรุกัส 300 (จุดชมวิว) มีค่าเข้าชมเป็นหมู่คณะ<br>
+												ค่าเช้าชมสำหรับผู้ใหญ่: 1,500 เยน&rarr;1,350 เยน/นักเรียนระดับมัธยมศึกษา: 1,200 เยน&rarr;1,080 เยน/ค่าเข้าชมสำหรับเด็ก:700 เยน&rarr;630 เยน
+											</li>
+											<li>[ห้างสรรพสินค้าอะเบะโนะฮะรุกัสคินเท็ตสึสาขาใหญ่] ซื้อสินค้ามูลค่าตั้งแต่ 2,200 เยน ขึ้นไปจะได้รับส่วนลด 5% ( ไม่มีส่วนลดสำหรับผลิตภัณฑ์บางอย่าง รวมถึงอาหาร และผลิตภัณฑ์ที่มีส่วนลดอยู่แล้ว)</li>
+										</ul>
+									</td>
+								</tr>-->
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/th/th_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/th/th_spot_fom_osaka.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/">บ้าน</a></li><li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/">สถานที่ท่องเที่ยว</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/osaka/">โอซาก้า</a></li>
+				<li>อะเบะโนะฮะรุกัส</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-th.html'); ?>
+</body>
+</html>

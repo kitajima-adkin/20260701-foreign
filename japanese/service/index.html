@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>鉄道ご案内サービス | 近畿日本鉄道</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">鉄道ご案内サービス</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section>
+						<div class="innerWrap ">
+							<h2 class="c-title_sL">快適な旅をお手伝いします</h2>
+							<ul class="p-indListWrap">
+								<li class="elem">
+									<h3 class="c-title_sM -left">1.コミュニケーションカード</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">各駅には、外国のお客様へのご案内や、近鉄電車のご利用に関するお問合わせにスムーズにお応えできるよう、 英語、中国語(簡体字・繁体字)、韓国語、タイ語で表記した「コミュニケーションカード」をご用意しています。</p>
+												<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/japanese/service/CommunicationCard.pdf" class="link -btn -gray">PDFで見る</a></p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox -wAuto">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/img_01.png" alt="コミュニケーションカード">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">2.駅コンシェルジュサービス</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">下記の駅改札口付近に、外国語(主に中国語)を話せる「駅コンシェルジュ」がおります。 お気軽にお声掛け下さい。</p>
+												<p class="c-text">■配置駅：大阪難波駅、近鉄奈良駅、京都駅、近鉄名古屋駅<br />
+													■業務内容：切符の買い方、沿線観光などのご案内<br />
+													■配置時間：駅、平日・休日により異なります。<br />
+													※コンシェルジュ配置駅は季節などにより変更される可能性もありますのでご注意ください。
+												</p>
+													
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox -wAuto">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/concierge.jpg" alt="駅コンシェルジュ　サービス">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">3.駅ナンバリングサービス</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">近鉄全駅に駅ナンバリングを導入しています。目的地まで、アルファベット、番号、路線カラ―で、わかりやすく表示しています。</p>
+												<p class="c-text">ホーム駅名看板や停車駅案内等の案内サインに表記しています。</p>
+												<p class="p-linkWrap -sizeVariable"><a href="https://www.kintetsu.co.jp/foreign/japanese/about/station/route_map/index.html" target="_blank" class="link -btn -gray">路線図で見る</a></p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox -wAuto">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/japanese/img_03.png" alt="駅ナンバリング　サービス">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">4.タブレット等による翻訳サービス</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">駅に配置したタブレット端末の翻訳アプリとWi-Fiを利用し、音声認識による翻訳をして案内を行っています。</p>
+												<p class="c-text">■配置駅：大阪難波駅、近鉄日本橋駅、大阪上本町駅、近鉄奈良駅、京都駅、<br>大阪阿部野橋駅、近鉄名古屋駅、鳥羽駅、賢島駅</p>
+												<p class="c-text">また、ＮＴＴ電話設置駅では、電話をオペレーターにつなぎ、オペレーターの通訳を介して案内を行います。対応言語は、英語・中国語（簡体字・繁体字）・韓国語・タイ語です。</p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox -wAuto">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/tablet.jpg" alt="タブレット等による翻訳サービス">
+											</figure>
+										</div>
+									</div>
+								</li>
+								<li class="elem">
+									<h3 class="c-title_sM -left">5.銀聯カードのご案内</h3>
+									<div class="l-gridWrap -grow_2t1">
+										<div class="elem -grow2">
+											<div class="c-textBox">
+												<p class="c-text">乗車券、特急券などの購入に、銀聯カードをご利用いただけます。</p>
+												<p class="c-text">■取扱い駅：大阪難波駅、大阪上本町駅、大阪阿部野橋駅、京都駅、<br>
+												<span style="margin-left:6em">大和西大寺駅、近鉄奈良駅、橿原神宮前駅、名張駅、</span><br />
+													<span style="margin-left:6em">近鉄名古屋駅、近鉄四日市駅、津駅、宇治山田駅の各駅営業所</span><br />
+													<span style="margin-left:6em" >※取扱い可能な窓口には、銀聯ステッカーを貼っています。</span></p>
+												<p class="c-text">■営業時間：＜平　日＞　10：00～19：00<br />
+													<span style="margin-left:6em">＜土日祝＞　9：00～18：00</span></p>
+											</div>
+										</div>
+										<div class="elem -grow1">
+											<figure class="c-picBox -wAuto">
+												<img src="<?php echo $pathStr; ?>foreign/assets/service/images/cord.jpg" alt="銀聯カード">
+											</figure>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/" class="link -txt">トップ</a></li>
+				<li>鉄道ご案内サービス</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

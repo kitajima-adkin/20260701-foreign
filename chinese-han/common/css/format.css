@@ -1,0 +1,213 @@
+@charset "Shift_JIS";
+
+/*
+===== CONTENTS ==============================
+	1: body and base setting
+		:general params
+		:acronyms and abbreviations styles
+	2: link setting
+	3: Browser clear
+=============================================
+*/
+
+/*
+===== 1: body and base setting =====
+*/
+body {
+	text-align: center;/* box centering */
+	font-size: 16px;
+	_font-size: 100%;
+	color: #464444;
+	margin: 0 auto;
+	padding: 0;
+	background: #FFFFFF;
+	font-family:Arial, Helvetica, sans-serif;
+
+}
+*:first-child+html body {font-size/**/: 100%;}/* IE7 */
+
+/* general params */
+
+fieldset,img {
+	border: none;
+}
+address,caption,cite,code,dfn,em,strong,th,var {
+	font-style: normal;
+	font-weight: normal;
+}
+li {
+	list-style:none;
+}
+caption,th {
+	text-align:left;
+}
+h1,h2,h3,h4,h5,h6 {
+	font-weight: normal;
+}
+q:before,q:after {
+	content: '';
+}
+abbr,acronym {
+	border: none;
+}
+
+
+/*
+===== 3:link setting =====
+*/
+/* text-decoration: none;color: #; */
+a:link {}
+a:visited {}
+a:hover {}
+a:active {}
+a:focus {}
+
+
+/*
+===== 4:Browser clear =====
+*/
+#globalNav:after,
+#contents:after,
+#article .sectionH2:after,
+#article .sectionH2 .spotArea:after,
+#footer:after,
+.clearfix:after {
+	content: ".";
+	display: block;
+	height: 0;
+	clear: both;
+	visibility: hidden;
+}
+* html #globalNav,
+* html #contents,
+* html #article .sectionH2,
+* html #article .sectionH2 .spotArea,
+* html #footer,
+* html .clearfix {
+	/*\*/height: 1%;/*for WinIE*/
+	display: inline-table;/*for MacIE*/
+}
+.clear {
+	clear: both;
+}
+
+@charset "Shift_JIS";
+
+/* ---------- reset ---------- */
+
+body
+{
+	margin:0;
+	padding:0;
+	font-size:100%;
+}
+
+p,
+blockquote,address,div,hr,noscript
+{
+	margin:0;
+	padding:0;
+	border:0;
+	font-size:100%;
+}
+
+h1,h2,h3,h4,h5,h6
+{
+	margin:0;
+	padding:0;
+	border:0;
+	font-size:100%;
+	font-weight:normal;
+}
+
+ul,ol,li,dl,dt,dd
+{
+	margin:0;
+	padding:0;
+	border:0;
+	font-size:100%;
+}
+
+pre
+{
+	margin:0;
+	padding:0;
+	border:0;
+	font-size:100%;
+}
+
+a,img,map,q,sub,sup,span,bdo
+{
+	margin:0;
+	padding:0;
+	border:0;
+}
+
+br
+{
+	margin:0;
+	padding:0;
+	border:0;
+	letter-spacing:0; /* IE */
+}
+
+tt,i,b,big,small
+{
+	margin:0;
+	padding:0;
+	border:0;
+}
+
+code,samp,var
+{
+	margin:0;
+	padding:0;
+	border:0;
+	font-size:100%;
+}
+
+strong,dfn,kbd,cite,abbr,acronym,em
+{
+	margin:0;
+	padding:0;
+	border:0;
+	font-size:100%;
+	font-style:normal;
+	font-weight:bold;
+}
+
+ins
+{
+	margin:0;
+	padding:0;
+	border:0;
+	font-size:100%;
+	font-style:normal;
+	font-weight:bold;
+	text-decoration:none;
+}
+
+del
+{
+	margin:0;
+	padding:0;
+	border:0;
+	font-size:100%;
+	font-style:normal;
+}
+
+form,fieldset
+{
+	margin:0;
+	padding:0;
+	border:0;
+	font-size:100%;
+}
+
+legend,label,select,optgroup,option
+{
+	margin:0;
+	padding:0;
+	border:0;
+	font-size:100%;
+}

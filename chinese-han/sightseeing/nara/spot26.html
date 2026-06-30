@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>若草山 | 觀光景點 奈良 | 近鐵電車</title>
+	<meta name="description" content="若草山位於奈良公園東邊，是一座342公尺且植被茂盛的山丘，登山遊客在山上放眼望去，能一覽無遺地眺望奈良市區以及許多歷史性建築。這裡一年四季都呈現宜人的風貌，特別推薦遊客在春天櫻花盛開的時節以及一月舉辦「山焼(燒山祭)」儀式時造訪此地。若草山進行「山焼」儀式時，山上會隨著施放炫目煙火而燃燒起來，使遊客體驗到充滿幻想的景象。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,觀光,近鐵,近鐵電車">
+	<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW sightseeing -spot">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">奈良</p>
+								<p class="category">自然與風景名勝</p>
+								<h1 class="c-title_sXL">若草山</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -oneDay">1日券</li>
+									<li class="elem -twoDay">2日券</li>
+									<li class="elem -fiveDay">5日券</li>
+									<li class="elem -fiveDayPlus">5日券plus</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/nara/spot26/images/spot26_pic01.png" alt="&copy;Nara Visitors Bureau">
+								<figcaption class="caption ">
+									<p>&copy;Nara Visitors Bureau</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>若草山位於奈良公園東邊，是一座342公尺且植被茂盛的山丘，登山遊客在山上放眼望去，能一覽無遺地眺望奈良市區以及許多歷史性建築。這裡一年四季都呈現宜人的風貌，特別推薦遊客在春天櫻花盛開的時節以及一月舉辦「山焼(燒山祭)」儀式時造訪此地。若草山進行「山焼」儀式時，山上會隨著施放炫目煙火而燃燒起來，使遊客體驗到充滿幻想的景象。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">圖片庫</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot26/images/spot26_pic01.png" alt="&copy;Nara Visitors Bureau">
+											<figcaption class="caption">&copy;Nara Visitors Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot26/images/spot26_pic02.png" alt="&copy;Nara Visitors Bureau">
+											<figcaption class="caption">&copy;Nara Visitors Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot26/images/spot26_pic03.png" alt="&copy;Nara Visitors Bureau">
+											<figcaption class="caption">&copy;Nara Visitors Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot26/images/spot26_pic04.png" alt="&copy;Nara Visitors Bureau">
+											<figcaption class="caption">&copy;Nara Visitors Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot26/images/spot26_pic05.png" alt="&copy;Nara Visitors Bureau">
+											<figcaption class="caption">&copy;Nara Visitors Bureau</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/nara/spot26/images/spot26_pic06.png" alt="&copy;Nara Visitors Bureau">
+											<figcaption class="caption">&copy;Nara Visitors Bureau</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">資料</p>
+							<h3 class="c-title_sM">若草山</h3>
+							<p class="area">奈良</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>請在近鐵「<strong>近鐵奈良站(A28)</strong>」下車，再搭乘奈良交通巴士至「東大寺大佛殿・春日大社前」，然後步行約10分鐘就能抵達。</td>
+								</tr>
+								<tr>
+									<th>地址</th>
+									<td>奈良縣奈良市春日野町若草157</td>
+								</tr>
+								<tr>
+									<th>網址</th>
+									<td class="p-linkWrap"><a href="http://nara-park.com/en/spot/mt-wakakusa/" target="_blank" class="link">http://nara-park.com/en/spot/mt-wakakusa/</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_rail-pass.html'); ?>
+					</section>
+					<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_spot_fom_nara.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/">觀光景點</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/nara/">奈良</a></li>
+				<li>若草山</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot-zh-tw.html'); ?>
+</body>
+
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>KINTETSU RAIL PASS 1day | ตั๋วราคาพิเศษ | รถไฟฟ้าคินเท็ตสึ</title>
+	<meta name="description" content="แนะนำบัตรเหมาจ่าย KINTETSU RAIL PASS แบบ 1 วัน ซึ่งสะดวกต่อการท่องเที่ยวในโอซาก้า เกียวโต นารา และมีสิทธิพิเศษจากสถานที่ท่องเที่ยวต่างๆมากมาย เว็บไซต์ทางการของรถไฟฟ้าคินเท็ตสึ">
+	<meta name="keywords" content="KINTETSU RAIL PASS,ตั๋วเที่ยวรอบเขตพื้นที่ที่กำหนดของรถไฟฟ้าคินเท็ตสึ,ตั๋วราคาประหยัด,คินเท็ตสึ,รถไฟฟ้าคินเท็ตสึ">
+	<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<style>
+		.p-priceBox.-perType li .price {
+			font-size: 8.4rem;
+		}
+		@media only screen and (max-width: 960px) {
+			.p-priceBox.-perType li .price {
+				font-size: 6rem;
+			}
+		}
+		@media only screen and (max-width: 330px) {
+			.p-priceBox.-perType li .price {
+				font-size: 4rem;
+			}
+		}
+		.p-linkWrap .link.-btn.-line.-colorOra.highlight {
+			color: #f78100;
+			font-size: 1.8rem;
+			font-weight: bold;
+			min-width: 60%;
+			max-width: 100%;
+			padding: 15px 40px 15px 40px;
+			border-width: 5px;
+			background-color: rgb(247, 129, 0, 0.1);	
+		}
+		.p-linkWrap .link.-btn.-line.-colorOra.highlight:hover {
+			color: #ffffff;
+			background-color: #f78100;
+		}
+		@media only screen and (max-width: 768px) {
+			.p-linkWrap .link.-btn.-line.-colorOra.highlight {width: 100%;padding: 15px 40px 15px 40px;}
+		}
+	</style>
+</head>
+
+<body class="th typeBasic -ticket -detail">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<section class="kvArea -min">
+				<ul class="kvSlide">
+					<li><img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/ticket_1day_kv_pic01.jpg" alt=""></li>
+				</ul>
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">KINTETSU RAIL PASS 1day</h1>
+					<h2 class="sub">ตั๋วราคาพิเศษ</h2>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<div class="l-gridWrap -col02">
+							<div class="elem ">
+								<div class="c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/krp_1day_railpass_pic01.png" alt="">
+								</div>
+							</div>
+							<div class="elem ">
+								<ul class="p-listWrap -check">
+									<li>ตั๋วดิจิทัลนี้สะดวกและใช้ได้ทันทีหลังจากชำระเงินออนไลน์</li>
+									<li>บัตรโดยสารนี้สะดวกต่อการท่องเที่ยวที่โอซาก้า นารา และเกียวโต</li>
+									<li>สามารถโดยสารรถไฟสายคินเท็ตสึได้ไม่จำกัดเที่ยวภายในระยะทางที่กำหนด</li>
+									<li>สามารถโดยสารรถบัสนาราโคซือได้ไม่จำกัดเที่ยวภายในระยะทางที่กำหนด</li>
+									<li>สิทธิประโยชน์พิเศษที่นำเสนอราว 40 แห่ง</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">ราคาจำหน่าย</h2>
+						<ul class="p-priceBox -perType">
+							<li>
+								<p>
+									<span class="type">ผู้ใหญ่</span>
+								</p>
+								<p>
+									<span class="price">1,900</span>เยน
+								</p>
+							</li>
+							<li>
+								<p>
+									<span class="type">เด็ก</span>
+								</p>
+								<p>
+									<span class="price">950</span>เยน
+								</p>
+							</li>
+						</ul>
+						<ul class="p-listWrap -asterisk">
+							<li>ผู้ใหญ่: อายุ 12 ปีขึ้นไป / เด็ก: อายุ 6 ปีขึ้นไปแต่ไม่ถึง 12 ปี</li>
+							<li>เด็กอายุต่ำกว่า 6 ปี ไม่เสียค่าใช้จ่าย</li>
+						</ul>
+						<table class="p-table">
+							<tr>
+								<th>ระยะเวลาที่จำหน่าย</th>
+								<td>จำหน่ายตลอดปี</td>
+							</tr>
+							<tr>
+								<th>ระยะเวลาที่สามารถใข้งานได้</th>
+								<td>ใช้ตั๋วได้เฉพาะแค่ภายในวันที่ขึ้นรถไฟเพียง 1 วันเท่านั้น</td>
+							</tr>
+						</table>
+						<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/thai/ticket/get.html" class="link -btn -unique">กรุณาคลิกที่นี่เพื่อซื้อตั๋ว KINTETSU RAIL PASS</a></p>
+						<p class="p-linkWrap -center">
+							<a href="<?php echo $pathStr; ?>foreign/thai/ticket/conditions.html" class="link -btn -line -colorOra">เงื่อนไขในการซื้อและการใช้บริการ</a>
+						</p>
+						<p class="p-linkWrap -sizeVariable -center"><a href="eticket.html" target="_blank" class="link -btn -line -colorOra highlight" style="">วิธีใช้ตั๋วดิจิทัล</a></p>
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">พื้นที่ที่สามารถใช้บริการได้</h2>
+						<p class="c-text">พื้นที่ที่ใช้บริการรถไฟฟ้าคินเท็ตสึได้:โอซาก้านัมบะ-คินเท็ตสึนารา / เกียวโต-สึสึอิ / นากาตะ-อิโคมะ / โทริอิมาเอะ-อิโคมะซังโจ<br>
+							พื้นที่ที่ใช้บริการรถบัสนาราโคซือได้:ระหว่างสวนสาธารณะนารา / นิชิโนะเคียว / วัดโฮริวจิ</p>
+						<figure class="c-picBox -wAuto">
+							<img src="<?php echo $pathStr; ?>foreign/assets/ticket/images/thai/img-krp1day.png" alt="">
+						</figure>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/guidebook/pdf/krp_1day_2020_thai.pdf" target="_blank" class="link -txt -pdf">ดูรายละเอียดเพิ่มเติม</a></p>
+						<div class="p-boxWrapBgGray">
+							<p>
+<!--สำหรับการใช้บริการรถด่วนพิเศษ ท่านจำเป็นต้องซื้อตั๋ว 2 ใบ ทั้งตั๋ว KINTETSU RAIL PASS และตั๋วรถด่วนพิเศษแยกต่างหาก-->
+เฉพาะการใช้บริการ "KINTETSU RAIL PASS" เท่านั้นที่จะไม่สามารถขึ้นรถไฟขบวนด่วนพิเศษได้ <br>
+เมื่อจะขึ้นรถไฟขบวนด่วนพิเศษ กรุณาซื้อตั๋วรถด่วนพิเศษแยกต่างหาก
+							</p>
+							<p class="p-linkWrap -sizeVariable"><a href="https://www.ticket.kintetsu.co.jp/vs/en/e-ticket/" class="link -btn -orange -noRounded">หากท่านต้องการซื้อตั๋วรถด่วนพิเศษ กรุณาคลิกที่นี่</a></p>
+						</div>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/thai/sightseeing/" class="link -btn -orange -noRounded">ข้อมูลเกี่ยวกับการท่องเที่ยว</a></p>
+					</section>
+					<section>
+						<div class="p-accordionArea01">
+							<div class="accoTitle">วิธีใช้บริการรถไฟฟ้าคินเท็ตสึ・กระเช้าเคเบิลคาร์</div>
+							<div class="accoCont">
+								<p class="c-text">
+									กรุณาใช้บริการผ่านเครื่องตรวจตั๋วโดยสารที่รองรับตั๋วดิจิทัลและบริการจ่ายค่าโดยสารผ่านระบบสัมผัส หากท่านใช้บริการในสถานีรถไฟที่ไม่มีเครื่องตรวจตั๋วโดยสารที่รองรับตั๋วดิจิทัลและบริการจ่ายค่าโดยสารผ่านระบบสัมผัส หรือใช้บริการที่ช่องตรวจตั๋วโดยสาร กรุณาแสดงตั๋วรถไฟแก่เจ้าหน้าที่
+								</p>
+								<ul class="p-listWrap -asterisk">
+									<li>หากเจ้าหน้าที่ขอตรวจสอบตั๋วในระหว่างการท่องเที่ยว กรุณาแสดงตั๋ว (การ์ด) ให้เจ้าหน้าที่ตรวจสอบ</li>
+								</ul>
+								<p class="p-linkWrap"><a href="<?php echo $pathStr; ?>foreign/english/about/howto/howto.html" class="link -txt">วิธีผ่านประตูอัตโนมัติ</a></p>
+								<p class="p-linkWrap">
+									<a href="<?php echo $pathStr; ?>foreign/thai/about/station/route_map/" class="link -txt">
+										แผนที่เส้นทางรถไฟฟ้าคินเท็ตสึ
+									</a>
+								</p>
+							</div>
+						</div>
+						<div class="p-accordionArea01">
+							<div class="accoTitle">วิธีขึ้นรถบัส</div>
+							<div class="accoCont">
+								<div class="l-gridWrap -grow_2t1 -noneBreak">
+									<div class="elem">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/thai/krp1d2d_mainimg06.png" alt="KRPday01">
+										</figure>
+									</div>
+									<div class="elem">
+										<p>โปรดแสดงวันที่บัตรเริ่มต้นแก่คนขับรถและพนักงานประจำสถานี</p>
+									</div>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">วิธีขึ้นรถบัส</h4>
+								<p class="c-text">มีรถบัสแบบขึ้นด้านหน้าและแบบขึ้นด้านหลัง</p>
+								<div class="c-textBox">
+									<h5 class="c-title_sS -cBlk -left">แบบขึ้นด้านหน้า</h5>
+									<p class="c-text">ในกรณีที่ใช้บริการรถบัสแบบขึ้นด้านหน้า กรุณาแสดงด้านหลังของตั๋วโดยสารแบบการ์ด (วันที่เริ่มใช้งาน) ให้เจ้าหน้าที่ตรวจสอบ</p>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/thai/krp1d2d_mainimg07.png" alt="KRPday04">
+									</figure>
+									<h5 class="c-title_sS -cBlk -left">แบบขึ้นด้านหลัง</h5>
+									<p class="c-text">กรณีที่ใช้บริการรถบัสแบบขึ้นด้านหลัง กรุณารับตั๋วตรวจการโดยสารอีกใบขณะขึ้นรถและแสดงด้านหลังของตั๋วโดยสารแบบการ์ด (วันที่เริ่มใช้งาน) ให้เจ้าหน้าที่ตรวจสอบเมื่อลงจากรถ</p>
+									<figure class="c-picBox -wAuto">
+										<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/thai/krp1d2d_mainimg08.png" alt="KRPday04">
+									</figure>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">วิธีลงรถบัส</h4>
+								<div class="l-gridWrap -grow_2t1 -sizeS">
+									<div class="elem -grow2">
+										<p>กรุณากดปุ่มลงรถก่อนถึงป้ายที่ต้องการลง<br class="pc"> เล็กน้อย โดยจะมีปุ่มอยู่บริเวณที่นั่งหรือที่<br /> ราวจับภายในรถ</p>
+									</div>
+									<div class="elem">
+										<figure class="c-picBox -wAuto">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/thai/krp1d2d_mainimg09.png" alt="krp1d2d_mainimg09">
+										</figure>
+									</div>
+								</div>
+								<h4 class="c-title_sM -bgGray -center">วิธีดูการแสดงข้อมูลรถบัส</h4>
+								<div class="l-gridWrap -grow_2t1 -sizeS">
+									<div class="elem -grow2">
+										<p>ที่ด้านหน้า ด้านหลังและด้านซ้ายของตัวรถบัส<br class="pc">
+											จะมีอุปกรณ์แสดงข้อมูลรถบัสติดตั้งอยู่ กรุณา<br /> ตรวจสอบหมายเลขรถบัสและสถานที่ปลายทาง<br class="pc"> ก่อนขึ้นโดยสาร </p>
+									</div>
+									<div class="elem">
+										<figure class="c-picBox -wAuto">
+											<img src="<?php echo $pathStr; ?>foreign/assets/ticket/krp/images/thai/krp1d2d_mainimg10.png" alt="krp1d2d_mainimg10">
+										</figure>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section>
+						<h2 class="c-title_sM -bgBlue">สิทธิพิเศษจากสถานที่ท่องเที่ยว ฯลฯ ภายในเส้นทางของรถไฟฟ้าคินเท็ตสึ</h2>
+						<p class="c-text">สิทธิพิเศษจากสถานที่ท่องเที่ยว ฯลฯ ภายในพื้นที่โอซาก้า, นารา, เกียวโต</p>
+						<h5 class="c-title_sS -left">วิธีการใช้งาน</h5>
+						<p class="c-text">สามารถได้รับสิทธิพิเศษจากสถานที่ท่องเที่ยว ฯลฯ เมื่อแสดงตั๋วรถไฟแบบการ์ด<br>
+							สำหรับสิทธิพิเศษจากสถานที่ท่องเที่ยว ฯลฯ กรุณาดูหน้า "รายชื่อสถานที่ท่องเที่ยวที่ได้รับสิทธิพิเศษ"<br>
+							ท่านสามารถใช้สิทธิพิเศษได้เพียง 1 ครั้งต่อ 1 สถานที่ และต้องใช้ภายในระยะเวลาที่ยังสามารถใช้บริการรถไฟฟ้าคินเท็ตสึได้</p>
+						<ul class="p-listWrap -asterisk">
+							<li>ไม่สามารถใช้ร่วมกับคูปองสิทธิพิเศษอื่น ๆ</li>
+						</ul>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/guidebook/english/pdf/1day2day_list_EN.pdf" target="_blank" class="link -btn -line -pdf">รายชื่อสถานที่ท่องเที่ยวที่ได้รับสิทธิพิเศษ</a></p>
+						<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/guidebook/english/"                      target="_blank" class="link -btn -line">คู่มือการใช้งานฉบับ</a></p>
+						<div class="p-boxWrapLine c-alC">
+							<h5 class="c-title_sS -cBlk">The guidebook is available in PDF format.</h5>
+							<p>To view the PDF files, you will need Adobe Acrobat Reader. If you have not installed it, click the icon below to download it first.</p>
+							<figure class="c-picBox -wAuto">
+								<a href="https://get.adobe.com/jp/reader/" target="_blank">
+									<img src="<?php echo $pathStr; ?>foreign/assets/common/images/btn_adobe01.png">
+								</a>
+							</figure>
+						</div>
+						<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/thai/ticket/get.html" class="link -btn -unique">กรุณาคลิกที่นี่เพื่อซื้อตั๋ว KINTETSU RAIL PASS</a></p>
+					</section>
+					<section class="p-accordionArea01 p-subMenuArea open">
+						<div class="accoTitle">
+							<h3 class="c-title_sXL"><span class="sub">KINTETSU RAIL PASS 1day</span><br class="-spOnly">คอร์สตัวอย่าง</h3>
+						</div>
+						<div class="accoCont innerWrap p-otherMenuArea">
+							<ul class="l-gridWrap -col04">
+								<li class="elem">
+									<div class="p-imgHover01 -sizeM"><a href="<?php echo $pathStr; ?>foreign/thai/planyourtrip/1day_plan01.html">
+											<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot20/images/spot20_pic01.png">
+											</figure>
+											<p class="spotName">เส้นทางสำหรับผู้เริ่มต้น 1 วัน ประวัติศาสตร์และวัฒนธรรมของนารา</p>
+										</a>
+									</div>
+								</li>
+								<li class="elem">
+									<div class="p-imgHover01 -sizeM"><a href="<?php echo $pathStr; ?>foreign/thai/planyourtrip/1day_plan02.html">
+											<figure class="linkPic"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot27/images/spot27_pic01.png">
+											</figure>
+											<p class="spotName">เส้นทางธรรมชาติและตัวเมืองนารา 1 วัน</p>
+										</a>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">หน้าหลัก</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/thai/ticket/">ตั๋วราคาพิเศษ</a></li>
+				<li>KINTETSU RAIL PASS 1day</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+
+</html>

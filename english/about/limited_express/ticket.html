@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Limited Express Tickets | Kintetsu Limited Express Information | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="This page contains information about Limited Express Tickets, which are required to use the Kintetsu Limited Express, including how to buy and read a Limited Express ticket. You can make an online reservation for the Kintetsu Limited Express. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Limited Express,Limited Express ticket,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en typeBasic -other limitedexpress-ticket">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">Limited Express Tickets</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap">
+					<section>
+						<ul class="p-listWrap -dot">
+							<li>All seats in a Limited Express train are reserved seats. There are no unreserved seats. To board a Limited Express train, be sure to purchase a Limited Express ticket in addition to a basic fare ticket.</li>
+							<li>A Limited Express ticket is valid only for the designated train.</li>
+							<li>The conductor may inspect your basic fare ticket and Limited Express ticket during your journey.</li>
+						</ul>
+					</section>
+					<section>
+						<ul class="p-linkWrap l-gridWrap -col02">
+							<li class="elem"><a href="#ticket01" class="link -btn -line -ancer">How to purchase<br>a Limited Express Ticket</a></li>
+							<li class="elem"><a href="#ticket02" class="link -btn -line -ancer">How to change Limited Express Trains<br>and receive a refund for a Limited Express Ticket</a></li>
+							<li class="elem"><a href="#ticket03" class="link -btn -line -ancer">How to read<br>a Limited Express Ticket</a></li>
+							<li class="elem"><a href="#ticket04" class="link -btn -line -ancer">How to transfer<br>Limited Express Trains</a></li>
+						</ul>
+					</section>
+					<section id="ticket01">
+						<h2 class="c-title_sL -bgBlue -left">How to purchase a Limited Express ticket</h2>
+						<h3 class="c-title_sM -left">Purchase through the internet</h3>
+						<ul class="l-gridWrap -grow_2t1 -sizeS">
+							<li class="elem -grow1">
+								<div class="c-picBox -wAuto">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/icon_e-ticket.png" alt="Excursion ticket1">
+								</div>
+							</li>
+							<li class="elem -grow2">
+								<p class="c-text">Limited Express Tickets can be purchased through the internet using a smartphone or a PC.<br>
+								Reservations and purchases are made at the same time.</p>
+							</li>
+						</ul>
+						<div class="howtobuyinternet">
+							<div>
+								<h4 class="c-title_sS -left -decDot">Purchase Limited Express Ticket Only
+</h4>
+								<p class="c-text">*A basic fare ticket is also required (e.g., the Kintetsu Rail Pass, other special tickets, an IC card, a contactless payment card, or a ticket purchased at a station).
+</p>
+								<ul class="p-listWrap -dot">
+									<li>Available in English only
+</li>
+									<li>Specific seats and travel sections can be selected.
+</li>
+									<li>Train changes are allowed up to three times free of charge.
+</li>
+								</ul>
+								<p><a href="https://www.ticket.kintetsu.co.jp/vs/en/e-ticket/" class="under_aqa btn-ticket" target="_blank">Purchase Tickets Here</a></p>
+							</div>
+							<div>
+								<h4 class="c-title_sS -left -decDot">Purchase both a Limited Express ticket and a basic fare ticket
+</h4>
+								<ul class="p-listWrap -dot">
+									<li>Available in English, Korean, Simplified Chinese, and Traditional Chinese</li>
+									<li>Simple and easy to use</li>
+									<li>Purchase available on major lines only</li>
+									<li>Seat selection and train changes not allowed</li>
+								</ul>
+								<p><a href="https://ars-kintetsutk.triplabo.com/home" class="under_aqa btn-ticket" target="_blank">Purchase Tickets Here</a></p>
+							</div>
+						</div>
+						<h3 class="c-title_sM -left">Purchase at a station</h3>
+						<ul class="l-gridWrap -grow_2t1" style="margin-top: 20px;">
+							<li class="elem -grow2">
+								<p class="c-text">You can purchase Limited Express tickets in a major station by providing the following information at the ticket counter marked with a Limited Express Tickets sign or at an automatic Limited Express ticket machine.</p>
+								<ul class="p-listWrap -dot c-cRed">
+									<li>Departure date</li>
+									<li>Train (Departure time at the station you get on the train or arrival time at the station you get off the train)</li>
+									<li>Departure/Destination stations</li>
+									<li>Number of passengers</li>
+								</ul>
+							</li>
+							<li class="elem -grow1">
+								<div class="c-picBox -wAuto">
+									<img src="../../../../foreign/assets/about/limited_express/ticket/images/img_sign04.gif" alt="image">
+								</div>
+								<div class="c-picBox ">
+									<img src="../../../../foreign/assets/about/limited_express/ticket/images/img_ticket01.jpg" alt="image">
+								</div>
+							</li>
+						</ul>
+					</section>
+					<section id="ticket02">
+						<h2 class="c-title_sL -bgBlue -left">How to change Limited Express trains and receive a refund for a Limited Express ticket</h2>
+						<ul class="p-listWrap -dot">
+							<li>You can change the Limited Express train designated for your reserved-seat Limited Express ticket only one time before the train’s departure. Contact our Limited Express ticket counter. In this case, any outstanding fare is charged and any excess payments are refunded.</li>
+							<li>For a Limited Express ticket, we will refund the fare minus a handling charge only before the departure time of the designated train.</li>
+							<li>For a Limited Express ticket bought at a travel agency, please contact the travel agency at which you bought your ticket.</li>
+							<li>Changes or refunds for Limited Express Tickets that were purchased through the internet can only be made through the internet.</li>
+						</ul>
+					</section>
+					<section id="ticket03">
+						<h2 class="c-title_sL -bgBlue -left">How to read a Limited Express ticket</h2>
+						<p class="c-text">Upon buying your Limited Express ticket, please make sure that your Limited Express ticket is the right one.<br>
+							If you have any questions about the indications on the ticket face, please ask a station employee about them.</p>
+						<h3 class="c-title_sM -left">Limited Express ticket</h3>
+						<div class="c-picBox -wAuto -left">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/english/img_ticket03.png" alt="image">
+						</div>
+						<h3 class="c-title_sM -left">Limited Express ticket with a basic fare ticket</h3>
+						<div class="c-picBox -wAuto -left">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/english/img_ticket04.png" alt="image">
+						</div>
+					</section>
+					<section id="ticket04">
+						<h2 class="c-title_sL -bgBlue -left">How to transfer Limited Express trains</h2>
+						<ul class="p-listWrap -dot">
+							<li>Some trains will not go directly to your destination and you will have to transfer from one train to another.</li>
+							<li>If you travel by transferring from one Limited Express train to another and your connecting time at the transfer station is less than 30 minutes, a single Limited Express ticket will be issued for your entire journey.</li>
+						</ul>
+						<h3 class="c-title_sM -left">Limited Express ticket with a transfer</h3>
+						<div class="c-picBox -wAuto -left">
+							<img src="<?php echo $pathStr; ?>foreign/assets/about/limited_express/ticket/images/english/img_ticket05.png" alt="image">
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../index.html">HOME</a></li>
+				<li><a href="index.html">Kintetsu Limited Express Information</a></li>
+				<li>Limited Express Tickets</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

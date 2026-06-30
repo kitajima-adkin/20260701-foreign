@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, maximum-scale=1.0, user-scalable=yes">
+	<title>노선도 | 철도 이용 안내 | 긴테쓰 전차</title>
+	<meta name="description" content="This page contains information for using Kintetsu Railway, including the railway network map, as well as station information, such as barrier-free facilities, station maps, and services offered. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Train Network Map,Kintetsu,Kintetsu Railway">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/_original/common/css/common.css" media="all">
+	<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/_original/about/station/route_map/css/index.css" media="all">
+<style>
+.line-cnt {
+	max-width: 685px;
+	width:100%;
+}
+.line-cnt .left{
+	max-width: 150px;
+	width:21.897%;
+}
+.line-cnt .left span{
+	width:100%;
+}
+.line-cnt .middle{
+	margin: 0 4.379% 0 2.919%;
+	max-width: 40px;
+	width:5.839%;
+}
+.line-cnt .middle img{
+	display: inline-block;
+	vertical-align: middle;
+}
+.line-cnt .right{
+	max-width: 190px;
+	width:27.737%;
+}
+.line-cnt .right span {
+	width:100%;
+}
+.line-cnt .sign {
+	max-width: 255px;
+	width:37.226%;
+}
+#img_map img{
+	height: none;
+}
+</style>
+</head>
+<body class="ko typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">노선도</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section class="innerWrap">
+						<style>
+							#wrapper_map {
+								width: 100%;
+								background: #f0f0f0;
+							}
+							#main_wraper,
+							#img_map_mini {
+								width: 90%;
+								margin: 0 auto;
+							}
+							#img_popup {
+								font-family: "Helvetica Neue", Helvetica, Arial;
+								" }
+						</style>
+						<div id="main_wraper" style="margin:0 auto;">
+							<!--<p id="info"></p>-->
+							<p>노선도를 클릭하면 확대됩니다. 역 번호를 클릭해서 표시된 역명을 클릭하면 역에 관한 정보가 나타납니다.</p>
+							<div id="wrapper_map" style="overflow:hidden;position:relative;background:gray;">
+								<img id="img_map_mini" src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/mini_timetable_pc.png" style="position:absolute;top:0;left : 0;max-width:none;">
+								<div id="img_map" style="width:2580px; height:1820px; position:absolute;line-height: 0;">
+									<table width="2580" height="1820" border="0" cellpadding="0" cellspacing="0" style="user-select:none;-webkit-user-select:none;-moz-user-select:none;-khtml-user-select:none;-webkit-user-drag:none;-khtml-user-drag:none;">
+										<tr>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_01.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_02.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_03.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_04.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_05.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_06.png" width="430" height="303"></td>
+										</tr>
+										<tr>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_07.png" width="430" height="304"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_08.png" width="430" height="304"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_09.png" width="430" height="304"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_10.png" width="430" height="304"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_11.png" width="430" height="304"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_12.png" width="430" height="304"></td>
+										</tr>
+										<tr>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_13.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_14.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_15.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_16.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_17.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_18.png" width="430" height="303"></td>
+										</tr>
+										<tr>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_19.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_20.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_21.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_22.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_23.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_24.png" width="430" height="303"></td>
+										</tr>
+										<tr>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_25.png" width="430" height="304"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_26.png" width="430" height="304"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_27.png" width="430" height="304"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_28.png" width="430" height="304"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_29.png" width="430" height="304"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_30.png" width="430" height="304"></td>
+										</tr>
+										<tr>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_31.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_32.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_33.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_34.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_35.png" width="430" height="303"></td>
+											<td><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/img_timetbl_36.png" width="430" height="303"></td>
+										</tr>
+									</table>
+								</div>
+								<div style=" position: absolute; margin: 0 0 0px 0;;display : none;max-width : 212px;max-height:40px;" id="btn_small"><img src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/images/korean/icn_small.png" style="max-width:212px;max-height:40px;"></div>
+								<div id="img_popup" style="position:absolute;display:none;width:313px;height:114px;background:url(<?php echo $pathStr; ?>/foreign/assets/about/station/route_map/rosen/images/korean/icn_popup_wide.png) no-repeat;z-index:1000;user-select:none;-webkit-user-select:none;-moz-user-select:none;-khtml-user-select:none;-webkit-user-drag:none;-khtml-user-drag:none;">
+									<div id="img_close" style="position: absolute;right: 45px;bottom: 46px;font-size: 16px;font-weight: bold;">Ｘ</div>
+									<p style="padding-bottom : 5px;margin: 10px 33px 0px auto;;font-weight:bold;letter-spacing:1px;word-wrap:break-word;text-align:center;font-size: 18px;line-height: 1.2;"></p>
+								</div>
+							</div>
+						</div>
+						<p class="head p-linkWrap -sizeVariable"><a href="../../../../../foreign/assets/ticket/krp/pdf/route_map_kr.pdf?20250225" target="_blank" class="link -btn -line -pdf">노선도</a></p>
+					</section>
+					<section class="innerWrap">
+						<div class="head">
+							<p>정차역 안내</p>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root1.html">
+								<div class="left"><span>오사카우에혼마치<!--大阪上本町駅-->
+										<!--大阪上本町駅--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>가시코지마<!--Kashikojima--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-a.png"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-d.png"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-m.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root4.html">
+								<div class="left"><span>오사카난바<!--Osaka-Namba--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>긴테쓰나라<!--Kintetsu-Nara--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-a.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root5.html">
+								<div class="left"><span>오사카아베노바시<!--Osaka-Abenobashi--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>요시노<!--Yoshino--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-f.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root2.html">
+								<div class="left"><span>긴테쓰나고야<!--Kintetsu-Nagoya--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>이세나카가와<!--Ise-Nakagawa--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-e.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root3.html">
+								<div class="left"><span>교토<!--Kyoto--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>가시하라진구마에<!--Kashiharajingu-mae--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-b.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root1.html#root2">
+								<div class="left"><span>가와치야마모토<!--Kawachi-Yamamoto--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>시기산구치<!--Shigisanguchi--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-j.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root2.html#root2">
+								<div class="left"><span>긴테쓰욧카이치<!--Kintetsu-Yokkaichi--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>유노야마온센<!--Yunoyama-onsen--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-k.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root2.html#root3">
+								<div class="left"><span>이세와카마쓰<!--Ise-Wakamatsu--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>히라타초<!--Hiratacho--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-l.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root3.html#root2">
+								<div class="left"><span>히라하타<!--Hirahata--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>덴리<!--Tenri--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-h.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root4.html#root2">
+								<div class="left"><span>이코마<!--Ikoma--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>오지<!--Oji--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-g.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root4.html#root3">
+								<div class="left"><span>신오지<!--Shin-Oji--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>니시타와라모토<!--Nishi-Tawaramoto--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-i.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root4.html#root4">
+								<div class="left"><span>나가타<!--Nagata--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>갓켄나라토미가오카<!--Gakken-Nara-Tomigaoka--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-c.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root5.html#root2">
+								<div class="left"><span>도묘지<!--Domyoji--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>가시와라<!--Kashiwara--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-n.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root5.html#root3">
+								<div class="left"><span>후루이치<!--Furuichi--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>가와치나가노<!--Kawachi-Nagano--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-o.png"></div>
+							</a>
+						</div>
+						<div class="line-cnt cf">
+							<a href="root5.html#root4">
+								<div class="left"><span>샤쿠도<!--Shakudo--></span></div>
+								<div class="middle"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/english/allow.png"></div>
+								<div class="right"><span>긴테쓰고세<!--Kintetsu-Gose--></span></div>
+								<div class="sign"><img src="<?php echo $pathStr; ?>foreign/assets/common/images/korean/l-p.png"></div>
+							</a>
+						</div>
+					</section>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../../../index.html">홈</a></li>
+				<li><a href="../../../about/">철도 이용 안내</a></li>
+				<li>노선도</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	<script src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/parts/jquery-ui.min.js"></script>
+	<script src="<?php echo $pathStr; ?>foreign/assets/about/station/route_map/rosen/parts/jquery.ui.touch-punch.min.js"></script>
+	<script>
+function setData(theData) {
+while (theData.length < 5){ theData="0" + theData; }
+window.location.href="http://www.kintetsu.co.jp/station/station_info/kr_station" + theData +".html";
+return false;
+}
+		function pre_setData(theData) {
+			var buf = theData.replace(/ /g, "");
+			setData(buf);
+		}
+		var lst_eki_info = [
+			["reset", "", "-1000", "-1000"],
+["오사카난바","01005","848","1155","1"],
+["긴테쓰닛폰바시","01006","888","1155"],
+["오사카우에혼마치","02005","924","1155","1"],
+["쓰루하시","02006","972","1155","1"],
+["이마자토","02007","1011","1155"],
+["후세","02008","1064","1155","1"],
+["슌토쿠미치","02009","1105","1200"],
+["나가세","02010","1105","1247"],
+["미토","02011","1105","1296"],
+["규호지구치","02012","1105","1342"],
+["긴테쓰야오","02013","1105","1389"],
+["가와치야마모토","02014","1107","1438"],
+["다카야스","02015","1134","1470"],
+["온지","02016","1166","1502"],
+["호젠지","02017","1197","1538"],
+["가타시모","02018","1229","1572"],
+["안도","02019","1261","1605"],
+["가와치코쿠부","02020","1292","1639"],
+["오사카쿄이쿠다이마에","02021","1326","1676"],
+["세키야","02022","1370","1676"],
+["니조","02023","1416","1676"],
+["긴테쓰시모다","02024","1462","1676"],
+["고이도","02025","1506","1676","1"],
+["쓰키야마","02026","1552","1676"],
+["야마토타카다","02027","1604","1676","1"],
+["마쓰즈카","02028","1657","1676"],
+["마스가","02029","1701","1676"],
+["야마토야기","02030","1752","1676","1"],
+["미미나시","02031","1792","1676"],
+["다이후쿠","02032","1826","1676"],
+["사쿠라이","02033","1860","1676"],
+["야마토아사쿠라","02034","1894","1676"],
+["하세데라","02035","1927","1676"],
+["하이바라","02036","1968","1676","1"],
+["무로구치오노","02037","2008","1676"],
+["산본마쓰","02038","2042","1676"],
+["아카메구치","02039","2074","1676"],
+["나바리","02040","2116","1676","1"],
+["기쿄가오카","02041","2163","1676","1"],
+["미하타","02042","2203","1676"],
+["이가칸베","02043","2244","1676","1"],
+["아오야마초","02044","2284","1676"],
+["이가코즈","02045","2318","1676"],
+["니시아오야마","02046","2352","1676"],
+["히가시아오야마","02047","2386","1676"],
+["사카키바라온센구치","02048","2425","1676","1"],
+["오미쓰","02049","2466","1676"],
+["이세이시바시","02050","2501","1676"],
+["가와이타카오카","02051","2533","1676"],
+["이세나카가와","02052","2611","1676","1"],
+["이세나카하라","18006","2649","1676"],
+["마쓰가사키","18007","2679","1676"],
+["마쓰사카","18008","2715","1676","1"],
+["히가시마쓰사카","18009","2754","1676"],
+["구시다","18010","2784","1676"],
+["고이시로","18011","2814","1676"],
+["사이쿠","18012","2846","1676"],
+["묘조","18013","2876","1676"],
+["아케노","18014","2906","1676"],
+["오바타","18015","2936","1676"],
+["미야마치","18016","2967","1676"],
+["이세시","18017","3004","1676","1"],
+["우지야마다","18018","3048","1676","1"],
+["이스즈가와","19006","3091","1676","1"],
+["아사마","19007","3129","1676"],
+["이케노우라","19008","3153","1703"],
+["도바","19009","3184","1736","1"],
+["나카노고","20006","3213","1767"],
+["시마아카사키","20007","3238","1792"],
+["후나쓰","20008","3260","1820"],
+["가모","20009","3260","1857"],
+["마쓰오","20010","3260","1896"],
+["시라키","20011","3260","1933"],
+["고치","20012","3260","1972"],
+["구쓰카케","20013","3260","2010"],
+["가미노고","20014","3260","2048"],
+["시마이소베","20015","3260","2093","1"],
+["아나가와","20016","3260","2138"],
+["시마요코야마","20017","3260","2177"],
+["우가타","20018","3260","2222","1"],
+["시마신메이","20019","3260","2266"],
+["가시코지마","20020","3260","2311","1"],
+["가와치에이와","03006","1108","1155"],
+["가와치코사카","03007","1145","1155"],
+["야에노사토","03008","1181","1155"],
+["와카에이와타","03009","1217","1155"],
+["가와치하나조노","03010","1254","1155"],
+["히가시하나조노","03011","1290","1155"],
+["효탄야마","03012","1326","1155"],
+["히라오카","03013","1362","1155"],
+["누카타","03014","1398","1155"],
+["이시키리","03015","1435","1155"],
+["이코마","03016","1488","1155","1"],
+["히가시이코마","03017","1540","1155"],
+["도미오","03018","1586","1155"],
+["가쿠엔마에","03019","1638","1155","1"],
+["아야메이케","03020","1689","1155"],
+["야마토사이다이지","03021","1740","1166","1"],
+["신오미야","03022","1786","1180"],
+["긴테쓰나라","03023","1832","1180","1"],
+["나가타","04005","1165","1041"],
+["아라모토","04006","1245","1041"],
+["요시타","04007","1326","1041"],
+["신이시키리","04008","1406","1041"],
+["시라니와다이","04009","1562","1080"],
+["갓켄키타이코마","04010","1606","1080"],
+["갓켄나라토미가오카","04011","1649","1080"],
+["교토","05005","1724","369","1"],
+["도지","05006","1724","407"],
+["주조","05007","1724","437"],
+["가미토바구치","05008","1724","467"],
+["다케다","05009","1724","498"],
+["후시미","05010","1724","527"],
+["긴테쓰탄바바시","05011","1724","564","1"],
+["모모야마고료마에","05012","1724","601"],
+["무카이지마","05013","1724","630"],
+["오구라","05014","1724","661"],
+["이세다","05015","1724","691"],
+["오쿠보","05016","1724","721"],
+["구쓰카와","05017","1724","751"],
+["데라다","05018","1724","781"],
+["도노쇼","05019","1724","811"],
+["신타나베","05020","1724","841"],
+["고도","05021","1724","870"],
+["미야마키","05022","1724","901"],
+["긴테쓰미야즈","05023","1724","932"],
+["고마다","05024","1724","962"],
+["신호소노","05025","1724","993"],
+["기즈가와다이","05026","1724","1022"],
+["야마다가와","05027","1724","1053"],
+["다카노하라","05028","1724","1088","1"],
+["헤이조","05029","1724","1126"],
+["아마가쓰지","06006","1752","1214"],
+["니시노쿄","06007","1752","1259","1"],
+["구조","06008","1752","1305"],
+["긴테쓰코리야마","06009","1752","1345","1"],
+["쓰쓰이","06010","1752","1384"],
+["히라하타","06011","1752","1424"],
+["화미리코엔마에","06012","1752","1463"],
+["유자키","06013","1752","1503"],
+["이와미","06014","1752","1542"],
+["다와라모토","06015","1752","1576"],
+["가사누이","06016","1752","1607"],
+["니노쿠치","06017","1752","1637"],
+["야기니시구치","06019","1752","1721"],
+["우네비고료마에","06020","1752","1757"],
+["오사카아베노바시","07005","864","1274","1"],
+["고보레구치","07006","864","1321"],
+["기타타나베","07007","864","1360"],
+["이마가와","07008","864","1400"],
+["하리나카노","07009","864","1440"],
+["야타","07010","864","1479"],
+["가와치아마미","07011","864","1519"],
+["누노세","07012","888","1547"],
+["다카미노사토","07013","912","1574"],
+["가와치마쓰바라","07014","937","1600"],
+["에가노쇼","07015","960","1626"],
+["다카와시","07016","985","1654"],
+["후지이데라","07017","1008","1681"],
+["하지노사토","07018","1033","1707"],
+["도묘지","07019","1057","1735"],
+["후루이치","07020","1088","1765","1"],
+["고마가타니","07021","1154","1765"],
+["가미노타이시","07022","1214","1765"],
+["니조잔","07023","1274","1765"],
+["니조진자구치","07024","1335","1765"],
+["다이마데라","07025","1395","1765"],
+["이와키","07026","1455","1765"],
+["샤쿠도","07027","1519","1765","1"],
+["다카다시","07028","1574","1765","1"],
+["우키아나","07029","1622","1765"],
+["보조","07030","1664","1765"],
+["가시하라진구니시구치","07031","1706","1765"],
+["가시하라진구마에","07032","1752","1802","1"],
+["오카데라","08006","1779","1837"],
+["아스카","08007","1779","1876","1"],
+["쓰보사카야마","08008","1779","1922","1"],
+["이치오","08009","1779","1962"],
+["구즈","08010","1779","1994"],
+["요시노구치","08011","1779","2034","1"],
+["구스리미즈","08012","1779","2074"],
+["후쿠가미","08013","1779","2113","1"],
+["오아다","08014","1779","2152"],
+["시모이치구치","08015","1809","2181","1"],
+["고시베","08016","1841","2207"],
+["무다","08017","1871","2231","1"],
+["야마토카미이치","08018","1919","2231","1"],
+["요시노진구","08019","1965","2231","1"],
+["요시노","08020","2012","2231","1"],
+["니카이도","10006","1798","1424"],
+["센자이","10007","1835","1424"],
+["덴리","10008","1872","1424","1"],
+["오지","11005","1488","1499"],
+["시기산시타","11006","1488","1468"],
+["세야키타구치","11007","1488","1438"],
+["다쓰타가와","11008","1488","1408"],
+["헤구리","11009","1488","1377"],
+["모토산조구치","11010","1488","1345"],
+["히가시야마","11011","1488","1315"],
+["하기노다이","11012","1488","1285"],
+["미나미이코마","11013","1488","1254"],
+["이치부","11014","1488","1223"],
+["나바타","11015","1488","1192"],
+["니시타와라모토","12012","1715","1576"],
+["구로다","12011","1682","1576"],
+["다지마","12010","1650","1576"],
+["하시오","12009","1616","1576"],
+["이케베","12008","1583","1576"],
+["사미타가와","12007","1555","1555"],
+["오와다","12006","1527","1533"],
+["신오지","12005","1527","1500"],
+["핫토리가와","13006","1146","1439"],
+["시기산구치","13007","1183","1439"],
+["가시와라미나미구치","14006","1101","1690"],
+["가시와라","14007","1139","1650"],
+["긴테쓰신조","15006","1519","1813"],
+["오시미","15007","1519","1852"],
+["긴테쓰고세","15008","1519","1891"],
+["기시","16006","1086","1810"],
+["돈다바야시","16007","1086","1847"],
+["돈다바야시니시구치","16008","1086","1884"],
+["가와니시","16009","1086","1920"],
+["다키다니후도","16010","1086","1957"],
+["시오노미야","16011","1086","1993"],
+["가와치나가노","16012","1086","2029"],
+["다카야스야마","26006","1233","1439"],
+["도리이마에","27005","1452","1190"],
+["호잔지","27006","1421","1224"],
+["우메야시키","27007","1392","1257"],
+["가스미가오카","27008","1361","1289"],
+["이코마산조","27009","1331","1323"],
+["모모조노","17006","2574","1646"],
+["히사이","17007","2600","1620","1"],
+["미나미가오카","17008","2624","1592"],
+["쓰신마치","17009","2643","1568"],
+["쓰","17010","2666","1537","1"],
+["에도바시","17011","2689","1508"],
+["다카다혼잔","17012","2709","1485"],
+["시라쓰카","17013","2729","1462"],
+["도요쓰우에노","17014","2748","1436"],
+["지사토","17015","2766","1412"],
+["이소야마","17016","2786","1387"],
+["쓰즈미가우라","17017","2804","1364"],
+["시로코","17018","2825","1334","1"],
+["지요자키","17019","2850","1308"],
+["이세와카마쓰","17020","2869","1282"],
+["미다","17021","2888","1260"],
+["나고노우라","17022","2907","1235"],
+["구스","17023","2926","1214"],
+["기타쿠스","17024","2945","1187"],
+["시오하마","17025","2963","1164"],
+["미야마도","17026","2982","1140"],
+["신쇼","17027","3001","1116"],
+["긴테쓰욧카이치","17028","3024","1087","1"],
+["가와라마치","17029","3049","1057"],
+["아쿠라가와","17030","3069","1032"],
+["가스미가우라","17031","3088","1007"],
+["긴테쓰토미다","17032","3107","982"],
+["가와고에토미스하라","17033","3107","941"],
+["이세아사히","17034","3107","900"],
+["마스오","17035","3107","859"],
+["구와나","17036","3107","811","1"],
+["긴테쓰나가시마","17037","3138","780"],
+["긴테쓰야토미","17038","3162","752"],
+["사코기","17039","3186","726"],
+["도미요시","17040","3210","700"],
+["긴테쓰카니에","17041","3234","673"],
+["도다","17042","3258","647"],
+["후시야","17043","3282","620"],
+["긴테쓰핫타","17044","3307","594"],
+["가스모리","17045","3330","568"],
+["고가네","17046","3354","541"],
+["고메노","17047","3378","515"],
+["긴테쓰나고야","17048","3410","482","1"],
+["나카가와라","22006","2997","1058"],
+["이세마쓰모토","22007","2975","1035"],
+["이세카와시마","22008","2954","1011"],
+["다카쓰노","22009","2934","987"],
+["사쿠라","22010","2912","963"],
+["고모노","22011","2892","940"],
+["나카코모노","22012","2870","915"],
+["오바네엔","22013","2849","892"],
+["유노야마온센","22014","2828","868"],
+["야나기","25006","2845","1261"],
+["스즈카시","25007","2823","1236"],
+["밋카이치","25008","2800","1212"],
+["히라타초","25009","2777","1187"],
+			["", "", "", ""]
+		];
+		var lst_tasen_info = [
+		];
+		var ini_body_top;
+		var ini_body_left;
+		var mini_map_width;
+		var mini_map_height;
+		$(function () {
+			var areaOffset = "";
+			var offsetTop = "";
+			var offsetLeft = "";
+			var base_map = $('#wrapper_map #img_map').width();
+			var aspect = base_map / $('#wrapper_map #img_map').height();
+			$("#img_map_mini").css("width", "100%").css("height", "auto");;
+			mini_map_width = $("#img_map_mini").width();
+			mini_map_height = mini_map_width / aspect;
+			$("#wrapper_map").css("height", mini_map_height);
+			$("#btn_small").css("width", (mini_map_width / 2) + "px");
+			$("#btn_small").css("height", ((mini_map_width / 2) * 40 / 212) + "px");
+			$("#btn_small img").css("width", (mini_map_width / 2) + "px");
+			$("#btn_small img").css("height", ((mini_map_width / 2) * 40 / 212) + "px");
+			$("#btn_small").css("bottom", (10) + "px").css("right", (10) + "px");
+			var bairitu = base_map / mini_map_width;
+			var sp_bairitsu = 0.7;
+			$(window).bind("resize", function () {
+				review();
+			});
+			function review() {
+				$("#img_map_mini").css("width", "100%").css("height", "auto");
+				if ($("#img_map_mini").width() != 0) {
+					mini_map_width = $("#img_map_mini").width()
+				};
+				if ($("#img_map_mini").height() != 0) {
+					mini_map_height = $("#img_map_mini").height()
+				};
+				$("#wrapper_map").css("height", mini_map_height);
+				bairitu = base_map / mini_map_width;
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=0.5, maximum-scale=0.5');
+				$("#btn_small").css("width", (mini_map_width / 2) + "px");
+				$("#btn_small").css("height", ((mini_map_width / 2) * 40 / 212) + "px");
+				$("#btn_small img").css("width", (mini_map_width / 2) + "px");
+				$("#btn_small img").css("height", ((mini_map_width / 2) * 40 / 212) + "px");
+				$("#btn_small").css("bottom", (10) + "px").css("right", (10) + "px");
+				bairitu = base_map / mini_map_width;
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=1, maximum-scale=2');
+				return false;
+			}
+			review();
+			var info_click = "0";
+			var info_zoom = "0";
+			var target_eki = "0";
+			var f_pop = "0";
+			var f_move = "0";
+			var f_anime = "0";
+			var f_clk_tasen = "0";
+			var animation_speed = 300;
+			ini_body_top = 0;
+			ini_body_left = 0;
+			$('#wrapper_map #img_map').draggable({
+				start: function () {
+					f_move = 1;
+					$('#wrapper_map #img_map_mini').css("display", "none");
+				}
+			});
+			$('#wrapper_map #img_map').draggable({
+				drag: function () {
+					f_move = 1;
+					var popup_left = ($('#wrapper_map #img_map').position().left - lst_eki_info[info_click][2] * (-1) * sp_bairitsu) - (135) + "px";
+					var popup_top = ($('#wrapper_map #img_map').position().top - lst_eki_info[info_click][3] * (-1) * sp_bairitsu) - (115) + "px";
+					$("#img_popup").css("display", "block").css("left", popup_left).css("top", popup_top);
+					target_eki = info_click;
+				}
+			});
+			$('#wrapper_map #img_map').draggable({
+				stop: function () {
+					f_move = 1;
+					//$('#wrapper_map #img_map_mini' ).fadeIn();
+					var limit_top = ($('#wrapper_map #img_map').height());
+					var limit_left = ($('#wrapper_map #img_map').width());
+					var base_top = ($('#wrapper_map').height());
+					var base_left = ($('#wrapper_map').width());
+					areaOffset = $('#wrapper_map #img_map').position();
+					offsetTop = (areaOffset.top) * (-1) + base_top;;
+					offsetLeft = (areaOffset.left) * (-1) + base_left;
+					if ((offsetTop > limit_top + 30) && (offsetLeft > limit_left + 30)) {
+						$('#wrapper_map #img_map').animate({
+							top: limit_top * (-1) + base_top,
+							left: limit_left * (-1) + base_left
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop > limit_top + 30) && (offsetLeft > base_left)) {
+						$('#wrapper_map #img_map').animate({
+							top: limit_top * (-1) + base_top
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop > limit_top + 30) && (offsetLeft < base_left - 30)) {
+						$('#wrapper_map #img_map').animate({
+							top: limit_top * (-1) + base_top,
+							left: 0
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop > base_top) && (offsetLeft > limit_left + 30)) {
+						$('#wrapper_map #img_map').animate({
+							left: limit_left * (-1) + base_left
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop < base_top - 30) && (offsetLeft > limit_left + 30)) {
+						$('#wrapper_map #img_map').animate({
+							top: 0,
+							left: limit_left * (-1) + base_left
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop < base_top - 30) && (offsetLeft > base_left)) {
+						$('#wrapper_map #img_map').animate({
+							top: 0
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop > base_top) && (offsetLeft < base_left - 30)) {
+						$('#wrapper_map #img_map').animate({
+							left: 0
+						}, 200);
+						resetPopup();
+					}
+					if ((offsetTop < base_top - 30) && (offsetLeft < base_left - 30)) {
+						$('#wrapper_map #img_map').animate({
+							top: 0,
+							left: 0
+						}, 200);
+						resetPopup();
+					}
+				}
+			});
+			function resetPopup() {
+				info_click = 0;
+				$("#img_popup").css("display", "none");
+			};
+			$('#wrapper_map #img_map').draggable('disable');
+			$('#wrapper_map #img_map').css("display", "none");
+			$('#wrapper_map #img_map_mini').bind("mouseup", function (e) {
+				f_move = 0;
+				if (f_anime == 0) {
+					f_anime = 1;
+					info_zoom = 1;
+					resetPopup();
+					$('#wrapper_map #img_map').draggable('enable');
+					areaOffset = $('#wrapper_map').offset();
+					offsetTop = ((e.pageY) - (areaOffset.top));
+					offsetLeft = ((e.pageX) - (areaOffset.left));
+					var buf_width = $('#wrapper_map #img_map_mini').width() * bairitu;
+					var buf_height = $('#wrapper_map #img_map_mini').height() * bairitu;
+					$('#wrapper_map #img_map_mini').stop().animate({
+						width: buf_width,
+						height: buf_height,
+						top: (offsetTop + ($("body").offset().top - ini_body_top)) * (bairitu - 1) * (-1),
+						left: (offsetLeft + ($("body").offset().left - ini_body_left)) * (bairitu - 1) * (-1)
+					}, animation_speed, function () {
+						f_anime = 0;
+						$('#wrapper_map #img_map').fadeIn("fast");
+						$('#wrapper_map #img_map').css({
+							top: (((offsetTop + ($("body").offset().top - ini_body_top)) * (bairitu - 1) * (-1))),
+							left: (((offsetLeft + ($("body").offset().left - ini_body_left)) * (bairitu - 1) * (-1)))
+						});
+					});
+					$("#btn_small").fadeIn("1000");
+				}
+			});
+			$('#wrapper_map').bind("mouseup", function (e) {
+				if (info_zoom == 0) {
+					f_move = 0;
+					if (f_anime == 0) {
+						f_anime = 1;
+						info_zoom = 1;
+					}
+				} else {
+					var mapArea = $('#wrapper_map #img_map').offset();
+					var mapTop = ((e.pageY) - (mapArea.top)) + ($("body").offset().top - ini_body_top); //地図画像上のポイント座標。
+					var mapLeft = ((e.pageX) - (mapArea.left)) + ($("body").offset().left - ini_body_left); //地図画像上のポイント座標。
+					var img_width = $('#wrapper_map').width(); //表示部の中心点
+					var img_height = $('#wrapper_map').height(); //表示部の中心点
+					var img_left = $('#wrapper_map').position().left; //表示部の左上
+					var img_top = $('#wrapper_map').position().top; //表示部の左上
+					var moveToLeft = $('#wrapper_map #img_map').position().left - ((e.pageX) - (img_left + img_width / 2));
+					var moveToTop = $('#wrapper_map #img_map').position().top - ((e.pageY) - (img_top + img_height / 2));
+					var f_eki = 0;
+					var num_lst = lst_eki_info.length;
+					//$("#info").html($("#wrapper_map").scrollLeft()).css("text-align","center");
+					for (var i = 1; i < num_lst; i++) {
+						var x = (lst_eki_info[i][2] * sp_bairitsu - mapLeft);
+						var y = (lst_eki_info[i][3] * sp_bairitsu - mapTop);
+						var senser_Area = 17 * sp_bairitsu;
+						if ((x > senser_Area * (-1) && x < senser_Area) && (y > senser_Area * (-1) && y < senser_Area)) {
+							f_eki = i;
+							break;
+						}
+					}
+					num_lst = lst_tasen_info.length;
+					for (var i = 0; i < num_lst; i++) {
+						if ((mapLeft > lst_tasen_info[i][1] * sp_bairitsu) && (mapLeft < lst_tasen_info[i][3] * sp_bairitsu)) {
+							if ((mapTop > lst_tasen_info[i][2] * sp_bairitsu) && (mapTop < lst_tasen_info[i][4] * sp_bairitsu)) {
+								//window.location.href="http://www.kintetsu.co.jp/railway/Dia/katsuragi/connect01_eng.html#" + lst_tasen_info[i][0]; 
+								window.open("http://www.kintetsu.co.jp/railway/Dia/katsuragi/connect01_eng.html#" + lst_tasen_info[i][0], "_blank");
+							}
+						}
+					}
+					if (f_eki == 0) {
+						if (f_clk_tasen == 0) {
+							target_eki = 0;
+							if (f_pop == 0) {
+								if (f_move == 0) {
+									if (f_anime == 0) {
+										//resetMap();
+									}
+								}
+							} else {}
+							f_pop = 0;
+							f_move = 0;
+						}
+						f_clk_tasen = 0;
+					} else {
+						f_move = 0;
+						info_click = f_eki;
+						$("#img_popup p").html('<span style="line-height : 1.4;font-weight : bold; color : red;text-decoration : underline">' + lst_eki_info[info_click][0] +'</span> 역<br>여기를 클릭하십시오.');
+						var popup_left = ($('#wrapper_map #img_map').position().left - lst_eki_info[info_click][2] * (-1) * sp_bairitsu) - (135) + "px";
+						var popup_top = ($('#wrapper_map #img_map').position().top - lst_eki_info[info_click][3] * (-1) * sp_bairitsu) - (115) + "px";
+						$("#img_popup").css("display", "block").css("left", popup_left).css("top", popup_top);
+						target_eki = info_click;
+						if (f_pop == 0) {
+							f_pop = 1;
+						} else {
+							f_pop = 0;
+						}
+					}
+				}
+				f_move = 0;
+			});
+			function resetMap() {
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=0.5, maximum-scale=0.5');
+				resetPopup();
+				f_anime = 1;
+				info_zoom = 0;
+				$('#wrapper_map #img_map').draggable('disable');
+				$('#wrapper_map #img_map').fadeOut("fast", function () {
+					f_anime = 0;
+				});
+				$('#wrapper_map #img_map_mini').css({
+					width: mini_map_width,
+					height: mini_map_height,
+					top: 0,
+					left: 0
+				}).css("display", "block");
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=1, maximum-scale=2');
+				$("#btn_small").css("display", "none");
+			}
+			$("#img_map").mousemove(
+				function (e) {
+					if (info_zoom == 1) {
+						var mapArea = $('#wrapper_map #img_map').offset();
+						var mapTop = ((e.pageY) - (mapArea.top)) + ($("body").offset().top - ini_body_top); //地図画像上のポイント座標。
+						var mapLeft = ((e.pageX) - (mapArea.left)) + ($("body").offset().left - ini_body_left); //地図画像上のポイント座標。
+						var f_eki = 0;
+						var num_lst = lst_eki_info.length;
+						for (var i = 1; i < num_lst; i++) {
+							var x = (lst_eki_info[i][2] * sp_bairitsu - mapLeft);
+							var y = (lst_eki_info[i][3] * sp_bairitsu - mapTop);
+							var senser_Area = 17 * sp_bairitsu;
+							if ((x > senser_Area * (-1) && x < senser_Area) && (y > senser_Area * (-1) && y < senser_Area)) {
+								f_eki = i;
+								break;
+							}
+						}
+						if (f_eki == 0) {
+							$(this).css("cursor", "auto");
+						} else {
+							$(this).css("cursor", "pointer");
+						}
+					}
+				}
+			);
+			$("#img_popup p").bind("mousedown", function (e) {
+				pre_setData(lst_eki_info[info_click][1]);
+				resetMap();
+				return false;
+			});
+			$("#img_popup p").hover(function(){$(this).css("cursor","pointer");},function(){$(this).css("cursor","auto");})
+			$("#img_close").click(function () {
+				resetPopup();
+				return false;
+			});
+			$(".btn_ret").click(function () {
+				pre_setData("");
+				review();
+			});
+			$("#btn_small").click(function () {
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=0.5, maximum-scale=0.5');
+				f_anime = 1;
+				info_zoom = 0;
+				$('#wrapper_map #img_map').draggable('disable');
+				$('#wrapper_map #img_map').fadeOut("fast", function () {
+					f_anime = 0;
+				});
+				$('#wrapper_map #img_map_mini').css({
+					width: mini_map_width,
+					height: mini_map_height,
+					top: 0,
+					left: 0
+				}).css("display", "block");
+				f_pop = 0;
+				f_move = 0;
+				f_clk_tasen = 0;
+				$("#btn_small").fadeOut("slow");
+				$("meta[name='viewport']").attr('content', 'width=device-width, user-scalable=yes, initial-scale=1, maximum-scale=2');
+				resetPopup();
+			});
+		});
+	</script>
+</body>
+</html>

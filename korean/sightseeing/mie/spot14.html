@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>요코야마 전망대 | 관광 명소 미에 | 긴테쓰 전차</title>
+	<meta name="description" content="이세시마에 있는 요코야마 전망대에서는 진주로 유명한 아고 만의 절경을 조망할 수 있습니다. 아고 만에 위치한 60개의 작은 섬과 반도를 바라보면, 진주 보트가 점점이 늘어서 있는 멋진 경치도 볼 수 있을 것입니다.">
+	<meta name="keywords" content="오사카,나라,교토,미에,이세시마,나고야,관광,긴테쓰,긴테쓰 전차">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">미에（이세시마）</p>
+								<p class="category">자연·경승지</p>
+								<h1 class="c-title_sXL">요코야마 전망대</h1>
+								<ul class="p-passtypeArea -tagList">
+									<li class="elem -fiveDay">5day PASS</li>
+									<li class="elem -fiveDayPlus">5day plus PASS</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/mie/spot14/images/spot14_pic01.png" alt=""></figure>
+							<div class="c-lead">
+								<p>이세시마에 있는 요코야마 전망대에서는 진주로 유명한 아고 만의 절경을 조망할 수 있습니다. 아고 만에 위치한 60개의 작은 섬과 반도를 바라보면, 진주 보트가 점점이 늘어서 있는 멋진 경치도 볼 수 있을 것입니다.</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">포토 갤러리</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot14/images/spot14_pic01.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot14/images/spot14_pic02.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot14/images/spot14_pic03.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot14/images/spot14_pic04.png" alt=""></figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/mie/spot14/images/spot14_pic05.png" alt=""></figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">데이터</p>
+							<h3 class="c-title_sM">요코야마 전망대</h3>
+							<p class="area">미에（이세시마）</p>
+							<table class="p-table">
+								<tr>
+									<th>접속</th>
+									<td>긴테쓰 &lsquo;<strong>우가타 역(M91)</strong>&apos;에서 택시로 약 10분, 또는 도보로 약 40분</td>
+								</tr>
+								<tr>
+									<th>주소</th>
+									<td>미에 현 시마 시 아고초 우가타</td>
+								</tr>
+								<tr>
+									<th>WEB</th>
+									<td class="p-linkWrap"><a href="https://www.kankomie.or.jp/ko/spot/detail_2307.html" target="_blank" class="link">https://www.kankomie.or.jp/ko/spot/detail_2307.html</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_spot_fom_mie.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/">홈</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/">관광 스폿</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/korean/sightseeing/mie/">미에（이세시마）</a></li>
+				<li>요코야마 전망대</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-ko.html'); ?>
+</body>
+</html>

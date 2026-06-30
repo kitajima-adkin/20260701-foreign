@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Map of Station | Yamato-Saidaiji Station | Station facilities and services | Travel by Train | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="This page contains information about テンプレ for foreign travelers. This is the Kintetsu Railway's official website.">
+	<meta name="keywords" content="Unlimited Ride Tickets,Kintetsu,Kintetsu Railway">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="en typeBasic -other station-yard">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">Map of Station</h1>
+				</div>
+			</section>
+			<main>
+				<article>
+					<section>
+						<div class="innerWrap">
+							<div class="cardBox">
+								<p class="c-alR">Current as of 14 March 2026</p>
+								<figure class="p-boxWrapLine c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/yard/images/english/yamato_saidaiji.png" alt="map">
+								</figure>
+							<!--<div class="mapIframeBox">
+									<p>[ Google Street View ]</p>
+									<iframe src="https://www.google.com/maps/embed?pb=!1m0!4v1503973091142!6m8!1m7!1stBLvGbinnPyUC-v1UWKQng!2m2!1d34.69378208368876!2d135.7823968622488!3f35.981787759549256!4f-5.140483178625246!5f0.7820865974627469" frameborder="0" style="border:0" allowfullscreen></iframe>
+								</div>-->
+								<figure class="p-boxWrapLine c-picBox">
+									<img src="<?php echo $pathStr; ?>foreign/assets/about/station/yard/images/english/img_legend.png" alt="map">
+								</figure>
+								<p class="p-linkWrap -center"><a href="/station/station_info/en_station03021.html" class="link -btn -line -sizeM">Station facilities and services</a></p>
+							</div>
+
+						</div>
+					</section>
+
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/english/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/english/about/">Travel by Train</a></li>
+				<li><a href="/station/en_index.html">Station facilities and services</a></li>
+				<li><a href="/station/station_info/en_station03021.html">Yamato-Saidaiji Station</a></li>
+				<li>Map of Station</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

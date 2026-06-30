@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>Sample itinerary | Kintetsu Railway Co.,Ltd.</title>
+    <meta name="description" content="Sample itinerary Explore Ise & Beyond">
+    <meta name="keywords" content="">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+<link rel="stylesheet" href="<?php echo $pathStr; ?>foreign/assets/planyourtrip/css/planyourtrip.css">
+</head>
+<body class="en typeBasic -other planyourtrip">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/en/en_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+
+			<section class="kvArea -min" style="display: block;">
+				<ul class="kvSlide">
+					<li><img src="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/planyourtrip_kv_pic01.jpg" alt=""></li>
+				</ul>
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">Sample itinerary</h1>
+				</div>
+			</section>
+
+			<main style="margin-top: 0;">
+				<article class="innerWrap">
+					<section class="planArea">
+
+					<h2 class="c-title_sL -left">
+						A ready-to-enjoy course available through tour reservation
+					</h2>
+					<div class="panel-group">
+						<div class="p-linkWrap">
+							<div class="subMenuSlider">
+								<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/english/planyourtrip/club_t_01.html">
+										<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/club_t_01.jpg" alt=""></figure>
+										<div class="dayLabel">
+											<p><span class="num">3</span><br>day</p>
+										</div>
+										<div class="inner">
+											<h5 class="cardBox-title">Explore Ise & Beyond: From Sacred Paths to Seaside Delights - 3days</h5>
+										</div>
+									</a>
+								</div>
+								<div class="cardBox"><a class="comingsoon">
+										<figure class="cardBox-figure ">
+											<img src="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/club_t_02.jpg" alt="">
+											<span class="coming-soon-text">coming soon</span>
+										</figure>
+										<div class="dayLabel">
+											<p><span class="num">4</span><br>day</p>
+										</div>
+										<div class="inner">
+											<h5 class="cardBox-title">Spiritual Trails and Starry Nights : Discovering Japan’s Hidden Gems in Mie - 4days</h5>
+										</div>
+									</a>
+								</div>
+								<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/english/planyourtrip/club_t_03.html">
+										<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/club_t_03.jpg" alt=""></figure>
+										<div class="dayLabel">
+											<p><span class="num">4</span><br>day</p>
+										</div>
+										<div class="inner">
+											<h5 class="cardBox-title">Sacred Routes and Scenic Wonders : Japan's Historic Heartland - 4 Days</h5>
+										</div>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<h2 class="c-title_sL -left">
+						A fulfilling course with Kintetsu Rail Pass
+					</h2>
+
+<section class="p-subMenuArea">
+					<div class="p-tabArea">
+						<ul class="tab-group -hulf">
+							<li class="tab is-active">1DAY</li>
+							<li class="tab">2DAY</li>
+							<li class="tab">4DAY</li>
+							<li class="tab">5DAY</li>
+						</ul>
+						<!--タブを切り替えて表示するコンテンツ-->
+						<div class="panel-group p-linkWrap">
+							<div class="panel is-show">
+								<div class="subMenuSlider">
+									<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/english/planyourtrip/1day_plan01.html">
+											<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot20/images/spot20_pic01.png"></figure>
+											<div class="dayLabel">
+												<p><span class="num">1</span><br>day</p>
+											</div>
+											<div class="inner">
+												<h5 class="cardBox-title">Nara’s History and Culture ~Beginners Course~</h5>
+											</div>
+										</a>
+									</div>
+									<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/english/planyourtrip/1day_plan02.html">
+											<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot27/images/spot27_pic01.png"></figure>
+											<div class="dayLabel">
+												<p><span class="num">1</span><br>day</p>
+											</div>
+											<div class="inner">
+												<h5 class="cardBox-title">Nature and City of Nara Course</h5>
+											</div>
+										</a>
+									</div>
+								</div>
+							</div>
+							<div class="panel">
+								<div class="subMenuSlider">
+									<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/english/planyourtrip/2day_plan01.html">
+											<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot01/images/spot01_pic01.png"></figure>
+											<div class="dayLabel">
+												<p><span class="num">2</span><br>day</p>
+											</div>
+											<div class="inner">
+												<h5 class="cardBox-title">Everything Nara! Course</h5>
+											</div>
+										</a>
+									</div>
+									<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/english/planyourtrip/2day_plan02.html">
+											<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/nara/spot07/images/spot07_pic03.png"></figure>
+											<div class="dayLabel">
+												<p><span class="num">2</span><br>day</p>
+											</div>
+											<div class="inner">
+												<h5 class="cardBox-title">Osaka/Nara/Kyoto ~Historical Course~</h5>
+											</div>
+										</a>
+									</div>
+								</div>
+							</div>
+							<div class="panel">
+								<div class="subMenuSlider">
+									<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/english/planyourtrip/4day_plan01.html">
+											<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/osaka/spot01/images/spot01_pic09.png"></figure>
+											<div class="dayLabel">
+												<p><span class="num">4</span><br>day</p>
+											</div>
+											<div class="inner">
+												<h5 class="cardBox-title">Starting from Osaka ~The Golden Course~</h5>
+											</div>
+										</a>
+									</div>
+								</div>
+							</div>
+							<div class="panel">
+								<div class="subMenuSlider">
+									<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/english/planyourtrip/5day_plan01.html">
+											<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/mie/spot08/images/spot08_pic05.png"></figure>
+											<div class="dayLabel">
+												<p><span class="num">5</span><br>day</p>
+											</div>
+											<div class="inner">
+												<h5 class="cardBox-title">From Nagoya To Mie(Ise-shima) ~Amusement Course~</h5>
+											</div>
+										</a>
+									</div>
+									<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/english/planyourtrip/5day_plan02.html">
+											<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/5day_plan02_mainphoto.jpg"></figure>
+											<div class="dayLabel">
+												<p><span class="num">5</span><br>day</p>
+											</div>
+											<div class="inner">
+												<h5 class="cardBox-title">Osaka/Nara/Kyoto/Mie(Ise-shima)/Nagoya ~Have a taste of Everything Course~</h5>
+											</div>
+										</a>
+									</div>
+									<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/english/planyourtrip/5day_plan03.html">
+											<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/mie/spot16/images/spot16_pic01.png"></figure>
+											<div class="dayLabel">
+												<p><span class="num">5</span><br>day</p>
+											</div>
+											<div class="inner">
+												<h5 class="cardBox-title">Osaka/Mie(Ise-shima)/Nagoya ~Take-your-time Course~</h5>
+											</div>
+										</a>
+									</div>
+									<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/english/planyourtrip/5day_plan04.html">
+											<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/kyoto/spot12/images/spot12_pic01.png"></figure>
+											<div class="dayLabel">
+												<p><span class="num">5</span><br>day</p>
+											</div>
+											<div class="inner">
+												<h5 class="cardBox-title">Experience the Best of Kinki Area Course</h5>
+											</div>
+										</a>
+									</div>
+									<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/english/planyourtrip/5day_plan05.html">
+											<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/sightseeing/mie/spot10/images/spot10_pic01.png"></figure>
+											<div class="dayLabel">
+												<p><span class="num">5</span><br>day</p>
+											</div>
+											<div class="inner">
+												<h5 class="cardBox-title">Osaka/Nara/Kyoto/Mie(Ise-shima)/Nagoya　~Shopping and Street Strolling Course~</h5>
+											</div>
+										</a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+</section>
+
+
+					<h2 class="c-title_sL -left">
+						Hiking courses along the Kintetsu line
+					</h2>
+
+					<div class="panel-group mgt30 hiking_course">
+						<div class="">
+							<div class="subMenuSlider p-linkWrap">
+								<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/hiking_course_01.pdf" target="_blank">
+										<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/hiking_course_01.jpg" alt=""></figure>
+										<div class="inner">
+											<h5 class="cardBox-title link -txt -pdf">Asuka ① Hiking Course</a></h5>
+										</div>
+									</a>
+								</div>
+								<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/hiking_course_02.pdf" target="_blank">
+										<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/hiking_course_02.jpg" alt=""></figure>
+										<div class="inner">
+											<h5 class="cardBox-title link -txt -pdf">Asuka ② Hiking Course</a></h5>
+										</div>
+									</a>
+								</div>
+								<div class="cardBox"><a href="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/hiking_course_03.pdf" target="_blank">
+										<figure class="cardBox-figure"><img src="<?php echo $pathStr; ?>foreign/assets/planyourtrip/images/hiking_course_03.jpg" alt=""></figure>
+										<div class="inner">
+											<h5 class="cardBox-title link -txt -pdf">Yamanobe no Michi Hiking Course</a></h5>
+										</div>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+				</article>
+			</main>
+			<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/en/en_rail-pass.html'); ?>
+			</section>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="../index.html">HOME</a></li>
+				<li>Sample itinerary</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/en/en_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html> 

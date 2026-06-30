@@ -1,0 +1,981 @@
+@charset "utf-8";
+@import url("../../common/css/railway_main_sp.css"); /* common stylesheet */
+
+/*-------------------------------
+	駅の情報 Info　共通指定 SP
+--------------------------------*/
+body {	/*2015.12.22追加*/
+	100%;
+}
+
+#wrapper {
+	margin: 0 auto;
+}
+#bread {
+	display: none;
+}
+
+#tetsudo_menu_sp p.title{
+	background:url(../image/station/station_info/station_info_title_background.jpg) repeat-x;
+	width:100%;
+	height:42px;
+}
+
+
+#tetsudo_menu_sp div.station_info_01{
+	border-top:#38241b 2px solid;
+	border-left:#38241b 2px solid;
+	border-right:#38241b 2px solid;
+	padding:9px 0 0 0;
+	margin:0 50px;
+	display: block;
+}
+
+#tetsudo_menu_sp div.station_info_01 p.text_01{
+	text-align:center;
+	font-size:2.0em;
+	overflow:hidden;
+	color:#38241b;
+}
+
+#tetsudo_menu_sp div.station_info_01 p.text_02{
+	text-align:center;
+	font-size:0.9em;
+	color:#38241b;
+	padding:0 0 3px 0;
+}
+
+#tetsudo_menu_sp div.station_info_01 p.text_03{
+	text-align:center;
+	background:url(../image/station/station_info/station_info_text_03.jpg) no-repeat center bottom #38241b;
+	padding:3px 0 8px 0;
+	font-size:1.1em;
+	color:#FFFFFF;
+}
+
+
+#tetsudo_menu_sp table.station_info_arrow{
+	margin:0 50px;
+	width:540px;
+	border-left:#38241b 2px solid;
+	border-right:#38241b 2px solid;
+}
+
+#tetsudo_menu_sp table.station_info_arrow th a{
+	font-size:1.3em;
+	width:50%;
+	color:#38241b;
+	text-decoration:underline;
+	margin:0 0 0 0;
+	padding:5px 0 5px 0;
+}
+
+#tetsudo_menu_sp table.station_info_arrow td a{
+	font-size:1.3em;
+	width:50%;
+	color:#38241b;
+	text-decoration:underline;
+	margin:0 0 0 0;
+	padding:5px 0 5px 0;
+}
+
+#tetsudo_menu_sp p.station_info_border{
+	margin:0 50px;
+	display: block;
+}
+
+#tetsudo_menu_sp ul.station_info_02{
+	padding:0 23px 10px 23px;
+}
+
+#tetsudo_menu_sp ul.station_info_02 li{
+	font-size:0.9em;
+	color:#000000;
+	padding:0 0 15px 0;
+}
+
+#tetsudo_menu_sp ul.station_info_02 li.dot{
+	font-size:0.9em;
+	background:url(../image/station/station_info/dot_line.gif) repeat-x left top;
+	padding:7px 0 0 0;
+	color:#000000;
+}
+
+/*-- frame --*/
+
+#tetsudo_menu_sp ul.station_info_03_sp{
+	font-size:0.9em;
+	background:url(../image/station/station_info/station_info_barrierfree_sp.jpg) no-repeat left top;
+	padding:0 0 0 0;
+	margin:10px 0 15px 0;
+	color:#000000;
+	float:left;
+}
+
+
+#tetsudo_menu_sp ul.station_info_03_sp li.middle{
+	background:url(../image/station/station_info/station_info_frame_middle_sp.jpg) repeat-y left top;
+	padding:22px 0 20px 0;
+	width:640px;
+	float:left;
+}
+
+#tetsudo_menu_sp ul.station_info_03_sp li.bottom{
+	background:url(../image/station/station_info/station_info_frame_bottom_sp.jpg) no-repeat left bottom;
+	width:640px;
+	height:29px;
+	float:left;
+}
+
+/*-- table --*/
+
+#tetsudo_menu_sp table.station_info_04{
+	border-left:#bbbbbb 1px solid;
+	border-right:#bbbbbb 1px solid;
+	border-bottom:#bbbbbb 1px solid;
+	color:#000000;
+	height:100px;
+	margin:0 0 9px 0;
+	float:left;
+}
+
+
+#tetsudo_menu_sp table.station_info_05_sp{
+	border-bottom:#bbbbbb 1px solid;
+	border-right:#bbbbbb 1px solid;
+	text-align:center;
+	width:360px;
+	height:156px;
+	float:right;
+}
+
+#tetsudo_menu_sp table.station_info_05_sp td{
+	border-top:#bbbbbb 1px solid;
+	border-left:#bbbbbb 1px solid;
+	font-size:0.9em;
+	color:#000000;
+	padding:4px;
+	text-align:center;
+}
+
+
+#tetsudo_menu_sp table.station_info_peripheral td{
+	font-size:0.9em;
+	color:#000000;
+}
+
+
+/*-- navi --*/
+
+#tetsudo_menu_sp ul.station_info_06{
+	background:url(../image/station/station_info/station_info_navi_sp.jpg) no-repeat left top;
+	width:100%;
+	padding:0 0 0 0;
+	margin:10px 0 20px 0;
+	color:#000000;
+	float:left;
+}
+
+#tetsudo_menu_sp ul.station_info_06 li{
+	padding:0 0 0 0;
+	float:left;
+}
+
+#tetsudo_menu_sp p.station_info_zikoku{
+	padding:0 0 0 0;
+	margin:0 0 13px 0;
+	float:left;
+}
+
+
+
+/*-------------------------------
+	詳細指定　tetsudo_menu_sp for PC
+--------------------------------*/
+
+.left{
+	float:left;
+}
+
+.right{
+	float:right;
+}
+
+
+.mt10{
+	margin-top:10px;
+}
+
+.ml32{
+	margin-left:32px;
+}
+
+.ml10{
+	margin-left:10px;
+}
+
+.ml20{
+	margin-left:20px;
+}
+
+.ml15{
+	margin-left:15px;
+}
+
+.mr05{
+	margin-right:5px;
+}
+
+.bg_color_01{
+	background-color:#b2d4eb;
+}
+
+.bg_color_02{
+	background-color:#d9eaf5;
+}
+
+
+/*-------------------------------
+	駅の情報リニューアル 2015.12
+--------------------------------*/
+
+#sinfoRE_sp {
+	margin-top: 20px;
+	width: 100%;
+	-webkit-text-size-adjust: 100%;
+}
+
+#sinfoRE_sp p.wh {
+	color: #fff !important;
+	font-weight: 700 !important;
+}
+
+/*-- 駅名 --*/
+#sinfoRE_sp h2.h2_ja span.h2text {
+	display: inline-block;
+	font-size: 2.7em;
+	font-weight: 700;
+	padding-left: 5px;
+	text-shadow: 2px 2px 2px #c2c2c2;
+	vertical-align: middle;
+}
+#sinfoRE_sp h2.h2_ja span.h2bk {
+	display: inline-block;
+	background: url(../image/station/station_info2/sinfo_h2.jpg) repeat-x;
+	line-height: 2.7em;
+	margin-left: 10px;
+	height: 26px;
+	width: 75%;
+	vertical-align: middle;
+}
+
+#tetsudo_menu_sp #sinfoRE_sp .station_info_01 {	/* 駅名看板（station_info_01） */
+	background-color: #ccc;
+	border: none;
+	padding: 1px;
+	margin: 0 auto 15px;
+	width: 99%;
+}
+#sinfoRE_sp .signboard {
+	background-color: #fff;
+	border: #808080 1px solid;
+	margin: 5px auto;
+	width: 98%;
+}
+
+#sinfoRE_sp .signboard .stationNumber {
+	position: relative;
+	left: 48%;
+	top: 10px;
+	width: 320px;
+	z-index: 10;
+}
+
+#sinfoRE_sp .signboard p.stationName_ja {	/*駅名：日本語*/
+	font-size: 4em;
+	line-height: 100%;
+	text-align: center;
+	margin: 35px 0 15px;
+}
+#sinfoRE_sp .signboard p.stationName_ja font{	/*駅名：日本語*/
+	font-size: 0.75em;
+}
+#sinfoRE_sp .signboard p.stationName_ja span.snMin,
+#sinfoRE_sp .signboard p.stationName_ja span.snRuby {	font-size: 0.45em;}
+#sinfoRE_sp .signboard p.stationName_ja span.snMin {	padding-right: 10px;}
+
+#sinfoRE_sp .signboard .centerLine {
+	background-color: #333;
+	border: #808080 1px solid;
+	display: table;
+	height: 55px;
+	width: 99.99%;
+	margin-top: 65px;
+}
+#sinfoRE_sp .signboard .centerLine p {
+	display: table-cell;
+	font-size: 2em;
+	line-height: 55px;
+	text-align: center;
+	margin: 0;
+	width: 80%;
+}
+#sinfoRE_sp .signboard .centerLine .next-left,
+#sinfoRE_sp .signboard .centerLine .next-right {
+	display: table-cell;
+	text-align: center;
+	vertical-align: middle;
+	width: 10%;
+}
+
+#sinfoRE_sp .signboard table {
+	border-collapse: collapse;
+	margin: 15px auto;
+	table-layout: fixed;
+	width: 100%;
+	max-width: 600px;
+}
+#sinfoRE_sp .signboard table td {
+	padding: 5px;
+	vertical-align: top;
+}
+#sinfoRE_sp .signboard table .nextStation {	padding-bottom: 15px; width: 40%;}
+#sinfoRE_sp .signboard table .lineName {	padding-top:5px; width: 20%;}
+
+#sinfoRE_sp .signboard .lineName p {	font-size: 1.5em; padding-top: 56px; text-align: center;}
+#sinfoRE_sp .signboard .lineName p.otherLine {	font-size: 1.25rem;}
+#sinfoRE_sp .signboard .nextStation p {	font-size: 2.1em; line-height: 125%;}
+#sinfoRE_sp .signboard .nextStation span.direction {	font-size: 0.5em; line-height: 150%;}
+#sinfoRE_sp .signboard .nextStation p a:link,#sinfoRE_sp .signboard .nextStation p a:visited {
+	color: #000;
+	text-decoration: none;}
+#sinfoRE_sp .signboard .nextStation span.nsRuby {	font-size: 0.7em;}
+
+p.update_sp {
+	font-size: 1.3rem;
+	margin-bottom: 25px;
+	text-align: right;
+	width: 100%;
+}
+
+/* ------------------------------ 各路線カラー */
+#sinfoRE_sp p.lineColor {
+	font-size: 2.7em;
+	line-height: 50px;
+	height: 50px;
+	width: 3em;
+	float: right;
+	margin-right: 0.3em;
+}
+
+#sinfoRE_sp p.lineColor_s {
+	font-size: 2em;
+	line-height: 35px;
+	margin: 0 !important;
+	padding: 4px;
+	height: 35px;
+	width: 3em;
+}
+
+#sinfoRE_sp p.hs41 {  /* 阪神線難波駅 ※当駅 */
+	background: url(../image/station/station_info2/sinfo_icoHS41_sp.gif) no-repeat;
+	margin-right: 0.75em;
+	height: 50px;
+	width: 50px;}
+#sinfoRE_sp p.hs42-left {  /* 阪神線桜川駅 ※次駅 */
+	background: url(../image/station/station_info2/sinfo_icoHS42_sp.gif) no-repeat;
+	float: left;
+	height: 40px;
+	width: 40px;}
+#sinfoRE_sp p.hs42-right {  /* 阪神線桜川駅 ※次駅 */
+	background: url(../image/station/station_info2/sinfo_icoHS42_sp.gif) no-repeat;
+	float: right;
+	height: 40px;
+	width: 40px;}
+	
+#sinfoRE_sp p.k15 {  /* 地下鉄烏丸線竹田駅 ※当駅 */
+	background: url(../image/station/station_info2/sinfo_icoK15_sp.gif) no-repeat;
+	margin-right: 0.75em;
+	height: 50px;
+	width: 50px;}
+#sinfoRE_sp p.k14-left {  /* 地下鉄烏丸線くいな橋駅 ※次駅 */
+	background: url(../image/station/station_info2/sinfo_icoK14_sp.gif) no-repeat;
+	float: left;
+	height: 40px;
+	width: 40px;}
+#sinfoRE_sp p.k14-right {  /* 地下鉄烏丸線くいな橋駅 ※次駅 */
+	background: url(../image/station/station_info2/sinfo_icoK14_sp.gif) no-repeat;
+	float: right;
+	height: 40px;
+	width: 40px;}
+
+#sinfoRE_sp p.c23 {  /* 地下鉄中央線長田駅 ※当駅 */
+	background: url(../image/station/station_info2/sinfo_icoC23_sp.gif) no-repeat;
+	margin-right: 0.75em;
+	height: 44px;
+	width: 105px;}
+#sinfoRE_sp p.c22-left {  /* 地下鉄中央線高井田駅 ※次駅 */
+	background: url(../image/station/station_info2/sinfo_icoC22_sp.gif) no-repeat;
+	float: left;
+	height: 36px;
+	width: 85px;}
+#sinfoRE_sp p.c22-right {  /* 地下鉄中央線高井田駅 ※次駅 */
+	background: url(../image/station/station_info2/sinfo_icoC22_sp.gif) no-repeat;
+	float: right;
+	height: 36px;
+	width: 85px;}
+
+/* ------------------------------ 各路線カラー */
+
+#sinfoRE_sp .station_info_03 {
+	margin: 0 auto 35px;
+	width: 100%;
+}
+#sinfoRE_sp h3 {
+	color: #fff;
+	font-size: 2em;
+	font-weight: 700;
+	margin-left: 14px;
+	letter-spacing : 5px;
+}
+
+/*-- 駅バリアフリー情報 --*/
+#sinfoRE_sp .barrierfreeInfo {	
+	background: url(../image/station/station_info2/sinfo_bk-barrierfree_sp2.gif) no-repeat;
+	float: left;
+	margin-bottom: 24px;
+	height: 300px;
+	width: 100%;
+	max-width: 430px;
+}
+
+#sinfoRE_sp .barrierfreeInfo .barrierfreeTitle {
+	margin-top: 4px;
+}
+#sinfoRE_sp .barrierfreeInfo h3 {
+	float: left;
+	font-size: 1.8em;
+	line-height: 30px;
+	width: 50%;
+}
+#sinfoRE_sp .barrierfreeInfo .stationDetail {
+	float:right;
+	margin: 5px 10px 0 0;
+}
+#sinfoRE_sp .barrierfreeInfo .stationDetail p {
+	display: inline-block;
+	font-size: 1.3em;
+	line-height: 18px;
+	vertical-align: middle;
+}
+#sinfoRE_sp .barrierfreeInfo .stationDetail a:link p,
+#sinfoRE_sp .barrierfreeInfo .stationDetail a:visited p {
+	color: #000;
+}
+#sinfoRE_sp .barrierfreeInfo .stationDetail img {
+	display: inline-block;
+	margin-top: -1px;
+	vertical-align: middle;
+}
+
+#sinfoRE_sp .barrierfreeInfo ul {
+	display: table;
+	margin: 3px 0 0 1.3em;
+	padding-top: 25px;
+	width: 98%;
+}
+#sinfoRE_sp .barrierfreeInfo ul li {
+	color: #2d68ad;
+	display: block;
+	font-size: 1.6em;
+	font-weight: 700;
+	list-style: none;
+	line-height: 50px;
+	padding-left: 0;
+	width: 100%;
+}
+
+/* ▼ バリアフリー：アイコン */
+/* ▲ バリアフリー：アイコン */
+
+#sinfoRE_sp .barrierfreeInfo .barrierfreeList{
+	background: url(../image/station/station_info2/sinfo_img-arrow_sp.gif) no-repeat;
+	font-size: 1.8em;
+	float: right;
+	line-height: 18px;
+	margin: 38px 2px 0;
+	padding-left: 1em;
+}
+
+/*-- 駅構内図 --*/
+#sinfoRE_sp .stationMap {
+	float: left;
+	margin-left: 20px;
+	width: 182px;
+}
+#sinfoRE_sp .stationMap img.thumbnailMap {
+	border: #2b66b5 1px solid !important;
+	margin-bottom: 5px;
+	height: 140px;
+	width: 180px;
+}
+
+#sinfoRE_sp .stationMap div {
+	background-color: #e6e6e6;
+	height: 40px;
+	width: 100%;
+}
+#sinfoRE_sp .stationMap div p {
+	font-size: 2em;
+	line-height: 40px;
+	text-align: center;
+}
+
+
+#sinfoRE_sp h3.stationService,
+#sinfoRE_sp h3.timeTable,
+#sinfoRE_sp h3.transferInfo,
+#sinfoRE_sp .location h3 {
+	background: url(../image/station/station_info2/sinfo_h3_sp.gif) no-repeat;
+	margin: 0;
+	padding: 7px 0 0 15px;
+	height: 60px;
+	width: 640px;
+}
+
+/*-- 駅施設・サービス、時刻表 --*/
+#sinfoRE_sp table.sinfoTable01,
+#sinfoRE_sp table.sinfoTable02 {
+	margin-top: -7px;
+	width: 100%;
+}
+#sinfoRE_sp table.sinfoTable01 th.heightTd {	height: 94px; !important}
+#sinfoRE_sp table.sinfoTable01 th.narrowTd {	height: 35px; !important}
+
+#sinfoRE_sp table.sinfoTable01 .ttStyling { /*tableレイアウト用*/
+	background: none;
+	border: none;
+	height: 1px;
+	table-layout: fixed;
+}
+#sinfoRE_sp table.sinfoTable01 th,
+#sinfoRE_sp table.sinfoTable02 th {
+	background-color: #e0e9f3;
+	font-size: 1.5em;
+	padding-left: 5px;
+	text-align: left;
+	vertical-align: middle;
+}
+/*#sinfoRE_sp table.sinfoTable01 th .atmList,*/
+#sinfoRE_sp table.sinfoTable01 th .coinlocker {
+	background: url(../image/station/station_info2/sinfo_img-arrow_sp.gif) no-repeat;
+	display: inline-block;
+	font-size: 1em;
+	line-height: 18px;
+	padding: 0 0 5px 1em;
+}
+/*#sinfoRE_sp table.sinfoTable01 th .atmList a:link,
+#sinfoRE_sp table.sinfoTable01 th .atmList a:visited,*/
+#sinfoRE_sp table.sinfoTable01 th .coinlocker a:link,
+#sinfoRE_sp table.sinfoTable01 th .coinlocker a:visited {
+	color: #000;
+}
+#sinfoRE_sp table.sinfoTable01 th,
+#sinfoRE_sp table.sinfoTable01 td {
+	border: #b3b3b3 1px solid;
+}
+#sinfoRE_sp table.sinfoTable01 td,
+#sinfoRE_sp table.sinfoTable02 td {
+	font-size: 1.35em;
+	padding: 5px 0;
+	text-align: left;
+	vertical-align: middle;
+}
+#sinfoRE_sp table.sinfoTable01 td.status,
+#sinfoRE_sp table.sinfoTable01 td.status {
+	border-right: #b3b3b3 1px dotted;
+	font-size: 1.3em;
+	padding-left: 0;
+	text-align: center;
+}
+#sinfoRE_sp table.sinfoTable01 td p {
+	line-height: 120%;
+	padding-left: 5px;
+}
+#sinfoRE_sp table.sinfoTable01 td ul {
+	padding-left: 5px;
+}
+#sinfoRE_sp table.sinfoTable01 td ul li {
+	float: left;
+	line-height: 135%;
+	list-style: none;
+	margin-right: 30px;
+}
+#sinfoRE_sp table.sinfoTable01 td.tbBorder-none_l {	border-left: none;}
+
+#sinfoRE_sp table.sinfoTable01 td p.ticket_sp {
+	margin-left: 3.85rem;
+	text-indent: -3.85rem;
+}
+#sinfoRE_sp table.sinfoTable01 td p.ticketnote {
+}
+
+#sinfoRE_sp table.sinfoTable02 th {
+	font-weight: 700;
+	width: 21.5%;
+}
+#sinfoRE_sp table.sinfoTable02 th,
+#sinfoRE_sp table.sinfoTable02 td {
+	border: #b3b3b3 1px solid;
+	height: 35px;
+}
+#sinfoRE_sp table.sinfoTable02 td {
+	border-bottom: #ccc 1px dotted;
+}
+#sinfoRE_sp table.sinfoTable02 td.lastbtm {
+	border-bottom: #b3b3b3 1px solid;
+}
+#sinfoRE_sp table.sinfoTable02 td.ttDistrict {
+	border-left: none;
+	border-right: none;
+	font-size: 1.5em;
+	padding-left: 5px;
+	width: 50%;
+}
+#sinfoRE_sp table.sinfoTable02 td.ttWeekday {
+	border-left: none;
+	border-right: none;
+	width: 90px;
+}
+#sinfoRE_sp table.sinfoTable02 td.ttHolyday {
+	border-left: none;
+	width: 90px;
+}
+
+#sinfoRE_sp table.sinfoTable02 td.ttWeekday .icoWeekday,
+#sinfoRE_sp table.sinfoTable02 td.ttHolyday .icoHoliday {
+	border-radius: 4px;
+	-webkit-border-radius: 4px;
+	-moz-border-radius: 4px;
+	font-size: 1.25em;
+	line-height: 45px;
+	padding-top: 1px;
+	text-align: center;
+	height: 45px;
+	width: 80px;
+}
+#sinfoRE_sp table.sinfoTable02 td.ttWeekday .icoWeekday a:link,
+#sinfoRE_sp table.sinfoTable02 td.ttWeekday .icoWeekday a:visited,
+#sinfoRE_sp table.sinfoTable02 td.ttHolyday .icoHoliday a:link,
+#sinfoRE_sp table.sinfoTable02 td.ttHolyday .icoHoliday a:visited {	color: #000; display: block;}
+#sinfoRE_sp table.sinfoTable02 td.ttWeekday .icoWeekday {	background-color: #98b5d7;}
+#sinfoRE_sp table.sinfoTable02 td.ttHolyday .icoHoliday {	background-color: #e6b3cf;}
+
+/*-- 乗換案内 --*/
+#sinfoRE_sp .tInfo-box {
+	border: #b3b3b3 1px solid;
+	margin-top: -7px;
+	width: 99.7%;
+}
+#sinfoRE_sp .tInfo-box p {
+	font-size: 1.15rem;
+	padding: 15px 20px;
+}
+
+/*-- 所在地 --*/
+#sinfoRE_sp .location-box {
+	border: #b3b3b3 1px solid;
+	margin: -7px 0 30px;
+	width: 99.7%;
+}
+#sinfoRE_sp .location .location-box table {
+	margin: 15px auto;
+	width: 95%;
+}
+#sinfoRE_sp .location .location-box table td {
+	font-size: 1.8rem;
+	-webkit-text-size-adjust: 100%;
+	text-align: left;
+}
+#sinfoRE_sp .transferInfo .entryArea,
+#sinfoRE_sp .location .entryArea {
+	border: #b3b3b3 1px solid;
+	padding-bottom: 15px;
+	padding-top: 15px;
+	width: 100%;
+}
+
+/*-- 駅店舗等のご案内 --*/
+#sinfoRE_sp a.shopetcInfo {
+	background: url(../image/station/station_info2/sinfo_link-shopetc_sp.gif) no-repeat;
+	display: block;
+	height: 82px;
+	width: 350px;
+}
+#sinfoRE_sp a.shopetcInfo p {
+	font-size: 2em;
+	font-weight: 700;
+	line-height: 80px;
+	padding-left: 40px;
+	text-align: center;
+	vertical-align: middle;
+}
+#sinfoRE_sp a.shopetcInfo:link p,
+#sinfoRE_sp a.shopetcInfo:visited p {	color: #000;}
+
+/*-- コメント --*/
+#sinfoRE_sp .station_info_02 {
+	font-size: 1.12rem;
+	margin: 0 auto 30px;
+	width: 635px;
+}
+
+/*-- 駅周辺情報 --*/
+#sinfoRE_sp h3.aroundTheStation {
+	border-left: #2b66b5 5px solid;
+	color: #000;
+	font-size: 2.3em;
+	line-height: 30px;
+	margin: 0 0 15px 1px;
+	padding-left: 10px;
+	height: 30px;
+	width: 100%;
+}
+#sinfoRE_sp h4 {
+	color: #fff;
+	font-size: 1.15em;
+	font-weight: 700;
+	line-height: 30px;
+	text-align: center;
+	height: 30px;
+	width: 202px;
+}
+#sinfoRE_sp h4.eventInfo {	background: url(../image/station/station_info2/sinfo_h4_g_sp.gif) no-repeat;}
+#sinfoRE_sp h4.spotInfo {	background: url(../image/station/station_info2/sinfo_h4_o_sp.gif) no-repeat;}
+#sinfoRE_sp h4.flowerInfo {	background: url(../image/station/station_info2/sinfo_h4_p_sp.gif) no-repeat;}
+
+#sinfoRE_sp table.station_info_peripheral table {
+	margin-top: 5px;
+}
+#sinfoRE_sp table.station_info_peripheral a {
+	font-size: 1.2em;
+}
+#sinfoRE_sp td.dot {
+	padding-top: 3px;
+	vertical-align: top;
+	width: 8px;
+}
+#sinfoRE_sp table td.more {
+	font-size: 1.25em;
+	padding-right: 5px;
+}
+
+/* ------------------------------
+   英語版 2016.02.08 追記
+------------------------------ */
+iframe.enheader_sp {
+	border: none;
+	height: 105px;
+	width: 100%;
+}
+iframe.enfooter_sp {
+	border: none;
+	height: 105px;
+	width: 100%;
+}
+
+#sinfoRE_sp h2.h2_en span.h2text {
+	display: inline-block;
+	font-size: 1.9rem;
+	font-weight: 700;
+	letter-spacing: 0;
+	padding-left: 5px;
+	text-shadow: 2px 2px 2px #c2c2c2;
+	vertical-align: middle;
+	width: 36%;
+}
+#sinfoRE_sp h2.h2_en span.h2bk {
+	display: inline-block;
+	background: url(../image/station/station_info2/sinfo_h2.jpg) repeat-x;
+	line-height: 1.9em;
+	margin-left: 10px;
+	height: 26px;
+	vertical-align: middle;
+	width: 60%;
+}
+#sinfoRE_sp table.sinfoTable01, #sinfoRE_sp table.sinfoTable02 {
+    margin-top: -19px;
+}
+
+/* 駅情報 */
+#sinfoRE_sp .signboard table.table_en {
+	width: auto;
+}
+#sinfoRE_sp .signboard p.stationName_en {
+	font-size: 2.7em;
+	font-weight: 700;
+	text-align: center;
+	margin: 0;
+	position: absolute;
+	margin-top: -20px;
+	width: 100%;
+}
+
+#sinfoRE_sp .signboard .lineName_en {
+	background-color: #f0f8ff;
+	padding-top: 10px;
+}
+#sinfoRE_sp .signboard .lineName_en p {
+	font-size: 1.9em;
+	line-height: 115%;
+	text-align: center;
+}
+#sinfoRE_sp .signboard .nextStation_en p {
+	font-size: 2.2em;
+	line-height: 1.3;
+}
+
+#sinfoRE_sp .signboard .nextStation_en span.direction {	font-size: 0.8em;}
+#sinfoRE_sp .signboard .nextStation_en p a:link,#sinfoRE_sp .signboard .nextStation_en p a:visited {
+	color: #000;
+	text-decoration: none;
+}
+
+/* 更新日 */
+#sinfoRE_sp p.update_en {
+	margin: 10px 0 20px;
+	text-align: right;
+	width: 100%;
+	font-size: 17px;
+}
+
+/* コメント */
+#sinfoRE_sp p.comment_en {
+	font-size: 0.855em;
+	line-height: 180%;
+	margin: 10px 0;
+	word-wrap: break-word;
+}
+
+/* バリアフリー情報 */
+#sinfoRE_sp .bfBK_en {	
+	background: url(../image/station/station_info2/sinfo_bk-barrierfree_sp2_en.gif) no-repeat;
+	float: left;
+	margin-bottom: 24px;
+	height: 355px;
+	width: 100%;
+	max-width: 430px;
+}
+#sinfoRE_sp .barrierfreeInfo ul.bfIcon_en li {
+	line-height: 125%;
+	width: 100%;
+	height: 60px;
+	font-weight: normal;
+}
+#sinfoRE_sp .barrierfreeInfo ul.bfIcon_en li.wheelchairToilet_off,
+#sinfoRE_sp .barrierfreeInfo ul.bfIcon_en li.wheelchairEsl_off
+#sinfoRE_sp .barrierfreeInfo ul.bfIcon_en li.slope_off,
+#sinfoRE_sp .barrierfreeInfo ul.bfIcon_en li.wheelchairEsl_off,
+#sinfoRE_sp .barrierfreeInfo ul.bfIcon_en li.escalator_off {	color:#6da5cf; }
+
+/* 駅案内図 */
+#sinfoRE_sp .stationMap div.map_en {
+	display: table;
+	height: 85px;
+}
+#sinfoRE_sp .stationMap div.map_en p {
+	display: table-cell;
+	vertical-align: middle;
+}
+
+/* 駅施設 */
+#sinfoRE_sp table.sinfoTable01 th.enTb01 {
+	border-left: none;
+	border-right:  #bbb 1px dotted;
+	font-size: 1.65em;
+}
+#sinfoRE_sp table.sinfoTable01 td.cellBK_bl {
+	background-color: #e0e9f3;
+	border-right: none;
+	padding: 0;
+}
+
+/*時刻表*/
+#sinfoRE_sp table.sinfoTable02_en {
+	margin-top: -7px;
+	width: 100%;
+}
+#sinfoRE_sp table.sinfoTable02_en th {
+	background-color: #e0e9f3;
+	font-size: 0.95em;
+	padding-left: 5px;
+	text-align: left;
+	vertical-align: middle;
+}
+#sinfoRE_sp table.sinfoTable02_en td {
+	font-size: 0.9em;
+	padding: 2px 0;
+	text-align: left;
+	vertical-align: middle;
+}
+#sinfoRE_sp table.sinfoTable02_en th {
+	font-size: 1.8em;
+	font-weight: 700;
+	vertical-align: middle;
+	width: 165px;
+}
+#sinfoRE_sp table.sinfoTable02_en th,
+#sinfoRE_sp table.sinfoTable02_en td {
+	border: #b3b3b3 1px solid;
+}
+#sinfoRE_sp table.sinfoTable02_en td.ttDistrict {
+	border-left: none;
+	border-right: none;
+	font-size: 1.6em;
+	padding: 0 5px 0 8px;
+	width: 370px;
+}
+#sinfoRE_sp table.sinfoTable02_en td.ttWeekday {
+	border-bottom: none;
+	border-left: none;
+	padding: 5px 5px 2px;
+}
+#sinfoRE_sp table.sinfoTable02_en td.ttHolyday {
+	border-left: none;
+	border-top: none;
+	padding: 2px 5px 5px;
+}
+#sinfoRE_sp table.sinfoTable02_en td.ttWeekday .icoWeekday,
+#sinfoRE_sp table.sinfoTable02_en td.ttHolyday .icoHoliday {
+	border-radius: 4px;
+	-webkit-border-radius: 4px;
+	-moz-border-radius: 4px;
+	font-size: 1.27em;
+	line-height: 1.05em;
+	text-align: center;
+	height: 100%;
+	width: 72px;
+}
+#sinfoRE_sp table.sinfoTable02_en td.ttWeekday .icoWeekday {	line-height: 40px; padding: 10px 5px;}
+#sinfoRE_sp table.sinfoTable02_en td.ttHolyday .icoHoliday {	height: 45px; padding: 6px 5px 5px;}
+#sinfoRE_sp table.sinfoTable02_en td.ttWeekday .icoWeekday a:link,
+#sinfoRE_sp table.sinfoTable02_en td.ttWeekday .icoWeekday a:visited,
+#sinfoRE_sp table.sinfoTable02_en td.ttHolyday .icoHoliday a:link,
+#sinfoRE_sp table.sinfoTable02_en td.ttHolyday .icoHoliday a:visited {	color: #000; display: block;}
+#sinfoRE_sp table.sinfoTable02_en td.ttWeekday .icoWeekday {	background-color: #98b5d7;}
+#sinfoRE_sp table.sinfoTable02_en td.ttHolyday .icoHoliday {	background-color: #e6b3cf;}
+
+/* 乗り換え */
+#sinfoRE_sp .tInfo-box p {
+	font-size: 1.15em;
+	line-height: 150%;
+}
+
+
+
+.cl {
+	clear:both;}
+
+#tetsudo_menu_sp span.romannxtSt{
+	font-size: 17px;
+}

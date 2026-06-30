@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>嵐山 | 觀光景點 京都 | 近鐵電車</title>
+	<meta name="description" content="嵐山位於京都市的西邊，是京都具代表性的觀光名勝之一。遊客在嵐山除了會看到無數的寺院和神社外，廣闊美麗的竹林也成為象徵嵐山的亮點。漫步在以渡月橋為中心的美麗街道上，興致一來可順路到店內用餐或喝杯飲料，否則也可以租一只小船，在平靜的大堰川上邊划船邊休閒也很不錯。">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,觀光,近鐵,近鐵電車">
+	<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+	<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+
+<body class="zh-TW sightseeing -spot">
+	<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">京都</p>
+								<p class="category">逛街與購物</p>
+								<h1 class="c-title_sXL">嵐山</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/kyoto/spot16/images/spot16_pic04.png" alt="&copy;Kyoto Media Support Center">
+								<figcaption class="caption ">
+									<p>&copy;Kyoto Media Support Center</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>嵐山位於京都市的西邊，是京都具代表性的觀光名勝之一。遊客在嵐山除了會看到無數的寺院和神社外，廣闊美麗的竹林也成為象徵嵐山的亮點。漫步在以渡月橋為中心的美麗街道上，興致一來可順路到店內用餐或喝杯飲料，否則也可以租一只小船，在平靜的大堰川上邊划船邊休閒也很不錯。</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">圖片庫</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot16/images/spot16_pic01.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot16/images/spot16_pic02.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot16/images/spot16_pic03.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot16/images/spot16_pic04.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot16/images/spot16_pic05.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/kyoto/spot16/images/spot16_pic06.png" alt="&copy;Kyoto Media Support Center">
+											<figcaption class="caption">&copy;Kyoto Media Support Center</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">資料</p>
+							<h3 class="c-title_sM">嵐山</h3>
+							<p class="area">京都</p>
+							<table class="p-table">
+								<tr>
+									<th>前往方法</th>
+									<td>請從近鐵「<strong>京都站(B01)</strong>」乘坐京都市營巴士至「嵐山」，下車就抵達目的地。</td>
+								</tr>
+								<tr>
+									<th>地址</th>
+									<td>京都府京都市右京區嵯峨</td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_rail-pass.html'); ?>
+					</section>
+					<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_spot_fom_kyoto.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/">首頁</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/">觀光景點</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/chinese-han/sightseeing/kyoto/">京都</a></li>
+				<li>嵐山</li>
+			</ul>
+		</div>
+	</div>
+	<?php include($systempath. '/foreign/assets/common/include/zh-tw/zh-tw_footer.html'); ?>
+	<?php include($systempath. '/foreign/assets/common/include/foot-zh-tw.html'); ?>
+</body>
+
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>从新干线站出发 | 前往近铁地区的交通方式 | 近铁电车</title>
+	<meta name="description" content="介绍前往主要观光地的交通方式，所需时间。近铁电车的官方网站。">
+	<meta name="keywords" content="观光地,所需时间,近铁,近铁电车">
+<?php
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="zh-CN typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+				<section class="kvArea -min -noPic">
+					<div class="c-titleArea">
+						<h1 class="c-title_sXL">从新干线站出发</h1>
+					</div>
+				</section>
+				<main>
+					<article class="innerWrap">
+						<section>
+						<!--<h2 class="c-title_sL -left">从新干线站出发</h2>-->
+
+							<figure class="c-picBox -wAuto -mapping"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-kan/super_map_fig01.png" alt="从新干线站出发" usemap="#map">
+                          <map name="map">
+                            <area shape="rect" coords="356,90,452,161" href="#acces_kyoto">
+                            <area shape="rect" coords="154,173,273,228" href="#acces_osaka-namba">
+                            <area shape="rect" coords="149,246,278,303" href="#acces_osaka-abenobashi">
+                            <area shape="rect" coords="312,216,421,286" href="#acces_kintetsu-tsuruhashi">
+                            <area shape="rect" coords="656,89,749,160" href="#acces_kintetsu-nagoya">
+                            <area shape="rect" coords="505,90,609,162" href="#acces_shinkansen">
+                          </map>
+							</figure>
+							<ul class="p-listWrap -asterisk">
+								<li>点击各近铁电车及新干线的车站可以浏览到各处交通信息。</li>
+							</ul>
+						</section>
+						<section id="acces_osaka-namba">
+							<h3 class="c-title_sM -bgGray">从新干线前往近铁大阪难波站</h3>
+							<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/station/yard/namba.html" class="link -txt">换乘方法</a></p>
+							<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-kan/super_flow_osaka-namba_fig01.png" alt="image"></figure>
+							<ul class="p-listWrap -asterisk">
+								<li>所需时间大约为37分钟</li>
+							</ul>
+						</section>
+						<section id="acces_kyoto">
+							<h3 class="c-title_sM -bgGray">从新干线前往近铁京都站</h3>
+							<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/station/yard/kyoto.html" class="link -txt">换乘方法</a></p>
+							<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-kan/super_flow_kyoto_fig01.png" alt="image"></figure>
+							<ul class="p-listWrap -asterisk">
+								<li>所需时间大约为10分钟</li>
+							</ul>
+						</section>
+						<section id="acces_kintetsu-nagoya">
+							<h3 class="c-title_sM -bgGray">从新干线前往近铁名古屋站</h3>
+							<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/station/yard/nagoya.html" class="link -txt">换乘方法</a>
+							</p>
+							<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-kan/super_flow_kintetsu-nagoya_fig01.png" alt="image"></figure>
+							<ul class="p-listWrap -asterisk">
+								<li>所需时间大约为15分钟</li>
+							</ul>
+						</section>
+						<section id="acces_osaka-abenobashi">
+							<h3 class="c-title_sM -bgGray">从新干线前往大阪阿部野桥站</h3>
+							<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/station/yard/abenobashi.html" class="link -txt">换乘方法</a></p>
+							<div class="elem">
+								<h5>【乘坐地铁御堂筋线】</h5>
+								<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-kan/super_flow_osaka-abenobashi_fig01.png" alt="image"></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>所需时间大约为43分钟</li>
+								</ul>
+							</div>
+							<div class="elem">
+								<h5>【乘坐JR线】</h5>
+								<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-kan/super_flow_osaka-abenobashi_fig02.png" alt="image"></figure>
+								<ul class="p-listWrap -asterisk">
+									<li>所需时间大约为49分钟</li>
+								</ul>
+							</div>
+						</section>
+						<section id="acces_kintetsu-tsuruhashi">
+							<h3 class="c-title_sM -bgGray">从新干线前往近铁鹤桥站</h3>
+							<p class="p-linkWrap -sizeVariable"><a href="<?php echo $pathStr; ?>foreign/chinese-kan/about/station/yard/tsuruhashi.html" class="link -txt">换乘方法</a></p>
+							<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-kan/super_flow_tsuruhashi_fig01.png" alt="image"></figure>
+							<ul class="p-listWrap -asterisk">
+								<li>所需时间大约为39分钟</li>
+							</ul>
+						</section>
+						<section id="acces_shinkansen">
+							<h3 class="c-title_sM -bgGray">从近铁大阪难波站换乘新干线</h3>
+							<div class="p-indListWrap">
+								<div class="elem">
+									<h5>【近铁 大阪难波站→JR新大阪】</h5>
+									<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-kan/super_flow_osaka-namba02_fig01.png" alt="image"></figure>
+									<ul class="p-listWrap -asterisk">
+										<li>所需时间大约为37分钟</li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h5>【京都站→JR京都站】</h5>
+									<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-kan/super_flow_kyoto02_fig01.png" alt="image"></figure>
+									<ul class="p-listWrap -asterisk">
+										<li>所需时间大约为10分钟</li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h5>【近铁名古屋站→JR名古屋站】</h5>
+									<figure class="c-picBox -wAuto"><img src="<?php echo $pathStr; ?>foreign/assets/access/superexpress/images/chinese-kan/super_flow_kintetsu-nagoya02_fig01.png" alt="image"></figure>
+									<ul class="p-listWrap -asterisk">
+										<li>所需时间大约为15分钟</li>
+									</ul>
+								</div>
+							</div>
+						</section>
+					</article>
+				</main>
+			</div>
+		</div>
+		<div class="breadCrumbs" itemscope itemtype="">
+			<div class="innerWrap">
+				<ul class="links">
+					<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/" class="link -txt">首页</a></li>
+					<li><a href="<?php echo $pathStr; ?>foreign/chinese-kan/access/">前往近铁地区的交通方式</a></li>
+					<li>从新干线站出发</li>
+				</ul>
+			</div>
+		</div>
+			<?php include($systempath. '/foreign/assets/common/include/zh-cn/zh-cn_footer.html'); ?>
+				<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	</body>
+</html>

@@ -1,0 +1,66 @@
+@charset "utf-8";
+
+
+/*-----------------------------
+	大枠設定
+------------------------------*/
+
+body{
+	background:url(../../images/bg.jpg) no-repeat center top #629BD9;
+	text-align:center;
+}
+
+
+
+/*-----------------------------
+	wrapper_top
+------------------------------*/
+
+#wrapper_top{
+	width:970px;
+	margin:0 auto;
+	text-align:left;
+	overflow:hidden;
+	position:relative;
+}
+/* h1 */
+#wrapper_top h1{
+	float:left;
+	margin-bottom:71px;
+}
+/* japanese */
+#wrapper_top #japanese{
+	float:right;
+	padding-top:8px;
+	margin-right:5px;
+}
+/* read */
+#wrapper_top #read{
+	margin-bottom:145px;
+}
+/* bnrkyoto */
+#wrapper_top .bnrkyoto{
+	margin-bottom:51px;
+}
+/* ul */
+#wrapper_top ul{
+	padding-top:14px;
+	overflow:hidden;
+}
+#wrapper_top ul li{
+	float:left;
+	margin-bottom:10px;
+}
+
+
+
+/*-----------------------------
+	footer
+------------------------------*/
+
+#footer{
+	height:172px;
+	background:url(../../images/footer_bg.jpg) no-repeat center top;
+}
+
+

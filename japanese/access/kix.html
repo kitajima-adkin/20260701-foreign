@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>関西国際空港から | 近鉄線へのアクセス | 近畿日本鉄道</title>
+	<meta name="description" content="関西国際空港から近鉄線へのアクセスを紹介します。近畿日本鉄道の公式サイトです。">
+	<meta name="keywords" content="関西国際空港,アクセス,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+			 <section class="kvArea -min -noPic">
+				<div class="c-titleArea">
+					<h1 class="c-title_sXL">関西国際空港から</h1>
+				</div>
+			</section>
+			<main>
+				<article class="innerWrap  ">
+					<div class="p-indListWrap">
+						<section>
+							<h2 class="c-title_sL -left">関西国際空港から、大阪難波駅への行き方</h2>
+							<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/kix_flow01_fig.png" alt="Access to Osaka-Namba Sta. on the KINTETSU Line from Kansai International Airport"></figure>
+							<ul class="p-listWrap -asterisk">
+								<li>特急ラピートの場合、関西国際空港駅～なんば駅まで約40分</li>
+								<li>特急ラピートにご乗車の場合は、乗車券とは別途特別急行料金が必要です</li>
+							</ul>
+						</section>
+<style>
+.video-container {
+  width: 100%;             /* 親要素の幅いっぱいに広げる */
+  max-width: 640px;        /* 好みに応じて動画の最大幅を制限（任意） */
+  margin: 20px auto;       /* 動画同士の間の余白 */
+}
+
+.video-container iframe {
+  width: 100%;             /* 横幅をコンテナに合わせる */
+  aspect-ratio: 16 / 9;    /* 横16:縦9の比率を維持 */
+  height: auto;            /* 高さを自動計算 */
+  border-radius: 12px;     /* （おまけ）角を少し丸くするとモダンに見えます */
+}
+</style>
+<div class="video-container">
+  <iframe src="https://www.youtube.com/embed/dzQ5icSkNY0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="Complete Access Guide: How to travel from Kansai Airport to Kintetsu Namba!"></iframe>
+</div>
+					</div>
+					<div class="p-indListWrap">
+						<section class="elem -wide">
+							<h3 class="c-title_sM -bgGray">&#9312; 空港到着ロビーから南海「関西空港駅」へ</h3>
+							<h4 class="c-title_sM -left">空港到着ロビー(１階) から２階「関西空港駅」方面にお進みください。</h4>
+							<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_rootMap01.png" alt="map"></figure>
+							<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_rooticon01.png" alt="icon"></figure>
+							<div class="l-gridWrap -col03">
+								<div class="cardBox elem -bgGray01">
+									<div class="inner">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root01-1.jpg" alt="image">
+										</figure>
+										<h2 class="c-title_sS -left">関西ツーリストインフォメーションセンター関西国際空港</h2>
+										<p>こまったことがあればここで。</p>
+									</div>
+								</div>
+								<div class="cardBox elem -bgGray01">
+									<div class="inner">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root01-2.jpg" alt="">
+										</figure>
+										<h2 class="c-title_sS -left">テレホンセンターへの電話</h2>
+									</div>
+								</div>
+								<div class="cardBox elem -bgGray01">
+									<div class="inner">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root01-3.jpg" alt="">
+										</figure>
+										<h2 class="c-title_sS -left">エスカレーターで２階へ</h2>
+										<p>空港到着ロビー（1階）から<br />２階「関西空港駅」方面に<br />お進みください</p>
+									</div>
+								</div>
+							</div>
+						</section>
+						<section class="elem -wide">
+							<h4 class="c-title_sM -left">南海電車「なんば駅」行きの電車にお乗りください。</h4>
+							<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_rootMap02.png" alt="map"></figure>
+							<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_rooticon02.png" alt="icon"></figure>
+							<div class="l-gridWrap -col03">
+								<div class="cardBox elem -bgGray01">
+									<div class="inner">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root02-1.jpg" alt="image">
+										</figure>
+										<h2 class="c-title_sS -left">南海電車改札口</h2>
+										<p>JR 西日本の改札と並んでるので<br />気を付けて。</p>
+									</div>
+								</div>
+								<div class="cardBox elem -bgGray01">
+									<div class="inner">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root02-2.jpg" alt="image">
+										</figure>
+										<h2 class="c-title_sS -left">南海電車切符売り場</h2>
+										<p>南海電車の乗車券を購入しよう。</p>
+									</div>
+								</div>
+							</div>
+						</section>
+					</div>
+					<div class="p-indListWrap">
+						<h3 class="c-title_sM -bgGray">&#9313; 南海「なんば駅」から近鉄「大阪難波駅」へ</h3>
+						<section class="elem -wide">
+							<h4 class="c-title_sM -left">南海電車「なんば駅」３階北改札口を出て、エレベータで地下１階へ。</h4>
+							<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_rootMap03.png" alt="map"></figure>
+							<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_rooticon03.png" alt="icon"></figure>
+							<div class="l-gridWrap -col03">
+								<div class="cardBox elem -bgGray01">
+									<div class="inner">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root03-1.jpg" alt="image">
+										</figure>
+										<h2 class="c-title_sS -left">北改札口</h2>
+										<p>向かって一番左側( 西側) の<br />改札の利用が便利。</p>
+									</div>
+								</div>
+								<div class="cardBox elem -bgGray01">
+									<div class="inner">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root03-2.jpg" alt="image">
+										</figure>
+										<h2 class="c-title_sS -left">西エスカレーター</h2>
+										<p>改札を出て左に行こう。<br />一番端にある長いエスカレーターに<br />乗ろう。</p>
+									</div>
+								</div>
+								<div class="cardBox elem -bgGray01">
+									<div class="inner">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root03-3.jpg" alt="image">
+										</figure>
+										<h2 class="c-title_sS -left">至地下通道</h2>
+										<p>３階からのエスカレーターは<br />１階に着くから、そのまま直進して<br />地下１階行きエスカレーターへ</p>
+									</div>
+								</div>
+							</div>
+						</section>
+						<section class="elem -wide">
+							<h4 class="c-title_sM -left">地下1階から地下連絡通路を通って近鉄電車　「大阪難波駅」へ。</h4>
+							<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_rootMap04.png" alt="map"></figure>
+							<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_rooticon04.png" alt="icon"></figure>
+							<div class="l-gridWrap -col03">
+								<div class="cardBox elem -bgGray01">
+									<div class="inner">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root04-1.jpg" alt="image">
+										</figure>
+										<h2 class="c-title_sS -left">地下１階</h2>
+										<p>看板を見て直進しよう。</p>
+									</div>
+								</div>
+								<div class="cardBox elem -bgGray01">
+									<div class="inner">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root04-2.jpg" alt="image">
+										</figure>
+										<h2 class="c-title_sS -left">地下通路</h2>
+										<p>まっすぐ進んでください。<br>人が多いので注意してください。</p>
+									</div>
+								</div>
+								<div class="cardBox elem -bgGray01">
+									<div class="inner">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root04-3.jpg" alt="image">
+										</figure>
+										<h2 class="c-title_sS -left">地下通路</h2>
+										<p>エスカレーターで近鉄電車<br />「大阪難波駅」に降りよう。</p>
+									</div>
+								</div>
+							</div>
+						</section>
+						<section class="elem -wide">
+							<h4 class="c-title_sM -left">近鉄電車改札口を通って、駅構内へ。</h4>
+							<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_rootMap05new.png" alt="map"></figure>
+							<div class="l-gridWrap -col03">
+								<div class="cardBox elem -bgGray01">
+									<div class="inner">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root05-1.jpg" alt="">
+										</figure>
+										<h2 class="c-title_sS -left">特急券売り場</h2>
+										<p>
+											近鉄特急を利用する場合は、ここで特急券を購入。
+										</p>
+									</div>
+								</div>
+								<div class="cardBox elem -bgGray01">
+									<div class="inner">
+										<figure class="c-picBox">
+											<img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root05-2.jpg" alt="">
+										</figure>
+										<h2 class="c-title_sS -left">改札口</h2>
+									</div>
+								</div>
+							</div>
+							<p class="p-linkWrap -sizeVariable -center"><a href="<?php echo $pathStr; ?>foreign/japanese/ticket/index.html" class="link -btn -line -sizeM">KINTETSU RAIL PASSについて</a></p>
+							<div class="l-gridWrap -grow_2t1 mgt50">
+								<div class="elem -grow2">
+									<p>大阪難波駅には駅コンシェルジュがおります。<br>
+										お気軽にお声掛け下さい。<br>
+										<span>業務内容：</span>切符の買い方、沿線観光などのご案内<br>
+										<span>配置時間：</span>駅、平日・休日により異なります</p>
+									<ul class="p-listWrap -asterisk">
+										<li>他にも近鉄奈良駅、京都駅、近鉄名古屋駅におります。</li>
+										<li>コンシェルジュ配置駅は季節などにより変更される可能性もありますのでご注意ください。。</li>
+									</ul>
+								</div>
+								<div class="elem -grow1">
+									<figure class="c-picBox"><img src="<?php echo $pathStr; ?>foreign/assets/access/kix/images/japanese/img_root06.jpg" alt=""></figure>
+								</div>
+							</div>
+						</section>
+						<section class="elem -wide">
+							<h4 class="c-title_sM -left">上記のほか、近鉄電車の最寄り駅まで行く方法もあります。</h4>
+							<p>大阪上本町駅へ</p>
+							<ul class="p-listWrap -dot">
+								<li>リムジンバス乗り場に向かい７番乗り場「近鉄上本町（心斎橋・OBP）行き」を利用</li>
+							</ul>
+							<p>大阪阿部野橋駅へ</p>
+							<ul class="p-listWrap -dot">
+								<li>リムジンバス乗り場に向かい７番乗り場「あべのハルカス行き」を利用、または関西空港駅に向かいJR西日本「関空特急はるか」および「関空快速」を利用し天王寺駅で下車</li>
+								<li>KINTETSU RAIL PASS 2day （大阪 - 奈良 - 京都） は大阪阿部野橋駅からもご利用いただけます。</li>
+							</ul>
+						</section>
+					</div>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/" class="link -txt">トップ</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/access/">近鉄エリアへのアクセス</a></li>
+				<li>関西国際空港から</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

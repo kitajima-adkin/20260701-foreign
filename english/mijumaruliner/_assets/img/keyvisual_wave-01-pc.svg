@@ -1,0 +1,21 @@
+<svg id="グループ_915" data-name="グループ 915" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2500" height="46.417" viewBox="0 0 2500 46.417">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="パス_9674" data-name="パス 9674" d="M2544.537,20.387c-127.171.013-127.168,33.036-254.339,33.05-63.586.007-95.38-8.245-127.173-16.5s-63.588-16.505-127.174-16.5c-127.172.014-127.17,33.035-254.341,33.05-63.586.007-95.381-8.245-127.174-16.5s-63.588-16.5-127.174-16.5c-127.172.015-127.169,33.036-254.341,33.051-63.586.007-95.379-8.245-127.172-16.5s-63.586-16.5-127.171-16.5c-127.173.014-127.17,33.036-254.342,33.049-63.586.008-95.379-8.244-127.173-16.5s-63.586-16.5-127.171-16.5c-127.178.013-127.175,33.036-254.351,33.05-2.775,0-5.5-.035-8.166-.1V66.007h2500V37.375C2697,22.262,2672.139,19.59,2631.554,19.59c-22.116,0-48.9.792-87.017.8" transform="translate(-247.275 -19.59)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="-0.099" y1="25.268" x2="-0.099" y2="25.268" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#7cdaff"/>
+      <stop offset="0.106" stop-color="#88e0fc"/>
+      <stop offset="0.342" stop-color="#9dedf6"/>
+      <stop offset="0.494" stop-color="#a6f2f5"/>
+      <stop offset="0.688" stop-color="#a8f1f4"/>
+      <stop offset="0.808" stop-color="#b1f1f3"/>
+      <stop offset="0.908" stop-color="#bff1f0"/>
+      <stop offset="0.99" stop-color="#d2f1ee"/>
+      <stop offset="1" stop-color="#d2f1ee"/>
+    </linearGradient>
+  </defs>
+  <g id="グループ_914" data-name="グループ 914" clip-path="url(#clip-path)">
+    <rect id="長方形_709" data-name="長方形 709" width="2500" height="46.417" transform="translate(0 0)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

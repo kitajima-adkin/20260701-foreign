@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" charset="utf-8">
+	<meta http-equiv="Content-Style-Type" content="text/css" charset="utf-8">
+	<meta http-equiv="Content-Script-Type" content="text/javascript" charset="utf-8">
+	<meta name="viewport" content="width=device-width, maximum-scale=1.0, user-scalable=yes">
+	<title>산주산겐도 | 관광 명소 교토 | 긴테쓰 전차</title>
+	<meta name="description" content="Most famous for its 1,001 life-size wooden statues of Kannon—the Buddhist god of mercy—Sanjusangendo is one of Kyoto's most impressive temples and a trove of Buddhist art. All National Treasures, the centerpiece of the statues is a towering 3-meter tall thousand-handed Kannon. Visit in January (on the Sunday closest to the 15th) to admire a traditional archery competition held on the temple grounds.">
+	<meta name="keywords" content="Osaka,Nara,Kyoto,Mie,Ise-Shima,Nagoya,Sightseeing,Kintetsu,Kintetsu Railway">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="ko sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+									<li class="elem -twoDay">2day PASS</li>
+									<li class="elem -fiveDay">5day PASS</li>
+									<li class="elem -fiveDayPlus">5day plus PASS</li>
+								</ul>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/images/spot_noimage01.png" alt="noimage"></figure>
+							<div class="c-lead">
+								<p>1,001체의 천수관음상(* 관음 = 불교에서의 자비신)으로 유명한 산주산겐도는 교토를 대표하는 아름답고 감동적인 사찰로, 그야말로 불교 예술의 보물상자입니다. 천체 관음은 모두 국보로 지정되어 있으며, 무엇보다 그 중심에 선 3미터 이상의 천수 관음이 압도적입니다. 1월(15일에 가까운 일요일)에 방문하면, 에도 시대로부터 이어지는 유서 깊은 궁도 대회 등도 감상할 수 있습니다.</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap data">
+						<div class="p-dataArea">
+							<p class="c-title_sS -discreet">DATA</p>
+							<h3 class="c-title_sM">산주산겐도</h3>
+							<p class="area">교토</p>
+							<table class="p-table">
+								<tr>
+									<th>Access</th>
+									<td>긴테츠 &lsquo;<strong>단바바시 역(B07)&rsquo;</strong>에서 게이한 선으로 환승하여, 게이한 본선 &lsquo;<strong>시치조 역(KH37)</strong>&apos;에서 하차 후 도보 7분</td>
+								</tr>
+								<tr>
+									<th>Adress</th>
+									<td>교토 부 교토 시 히가시야마 구 산주산겐도 마와리초 657</td>
+								</tr>
+								<tr>
+									<th>WEB</th>
+									<td class="p-linkWrap"><a href="http://www.sanjusangendo.jp/" target="_blank" class="link -pdf">http://www.sanjusangendo.jp/ (일본어)</a></td>
+								</tr>
+							</table>
+						</div>
+					</section>
+					<section class="innerWrap">
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_rail-pass.html'); ?>
+					</section>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_spot_fom_kyoto.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="/">HOME</a></li>
+				<li><a href="/">Sightseeing Spot</a></li>
+				<li><a href="/">교토</a></li>
+				<li>산주산겐도</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/ko/ko_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot-ko.html'); ?>
+</body>
+</html>

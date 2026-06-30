@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, user-scalable=yes">
+	<title>お好み焼・たこ焼き・串カツ | 観光スポット 大阪 | Kintetsu Railway Co.,Ltd.</title>
+	<meta name="description" content="大阪に来たら、その代表的なストリートフードを食べないと損です。「お好み」の具とトッピングをふんだんに入れたパンケーキのような「お好み焼き」、歯ごたえのあるタコを、丸くて一口サイズの揚げ物にした「たこ焼き」。そしてカリッと金色に揚げた、様々な肉や野菜が入った「串カツ」をご賞味ください！">
+	<meta name="keywords" content="大阪,奈良,京都,三重（伊勢志摩）,名古屋,観光,近鉄,近鉄電車">
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="jp sightseeing -spot">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<main>
+				<article>
+					<section class="kvArea innerWrap">
+						<div class=" cf">
+							<div class="c-titleArea">
+								<p class="area">大阪</p>
+								<p class="category">グルメ</p>
+								<h1 class="c-title_sXL">お好み焼・たこ焼き・串カツ</h1>
+							</div>
+							<figure class="kv"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic01.png" alt="&copy;大阪観光局">
+								<figcaption class="caption ">
+									<p>&copy;大阪観光局</p>
+								</figcaption>
+							</figure>
+							<div class="c-lead">
+								<p>大阪に来たら、その代表的なストリートフードを食べないと損です。「お好み」の具とトッピングをふんだんに入れたパンケーキのような「お好み焼き」、歯ごたえのあるタコを、丸くて一口サイズの揚げ物にした「たこ焼き」。そしてカリッと金色に揚げた、様々な肉や野菜が入った「串カツ」をご賞味ください！</p>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<div class="p-accordionArea01 open">
+							<div class="accoTitle">Photo gallery</div>
+							<div class="accoCont">
+								<ul class="l-gridWrap -col04" id="spotGallery">
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic01.png" alt="&copy;大阪観光局">
+											<figcaption class="caption">&copy;大阪観光局</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic02.png" alt="&copy;大阪観光局">
+											<figcaption class="caption">&copy;大阪観光局</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic03.png" alt="&copy;大阪観光局">
+											<figcaption class="caption">&copy;大阪観光局</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic04.png" alt="&copy;大阪観光局">
+											<figcaption class="caption">&copy;大阪観光局</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic05.png" alt="&copy;大阪観光局">
+											<figcaption class="caption">&copy;大阪観光局</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic06.png" alt="&copy;大阪観光局">
+											<figcaption class="caption">&copy;大阪観光局</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic07.png" alt="&copy;大阪観光局">
+											<figcaption class="caption">&copy;大阪観光局</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic08.png" alt="&copy;大阪観光局">
+											<figcaption class="caption">&copy;大阪観光局</figcaption>
+										</figure>
+									</li>
+									<li class="elem">
+										<figure class="c-picBox"><img src="../../../assets/sightseeing/osaka/spot05/images/spot05_pic09.png" alt="&copy;大阪観光局">
+											<figcaption class="caption">&copy;大阪観光局</figcaption>
+										</figure>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section class="innerWrap">
+						<?php include($systempath. '/foreign/assets/common/include/jp/jp_rail-pass.html'); ?>
+					</section>
+					<!--include
+					Find out more / osaka
+					-->
+					<?php include($systempath. '/foreign/assets/common/include/jp/jp_spot_fom_osaka.html'); ?>
+				</article>
+			</main>
+		</div>
+	</div>
+	<div class="breadCrumbs" itemscope itemtype="">
+		<div class="innerWrap">
+			<ul class="links">
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/">HOME</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/">観光スポット</a></li>
+				<li><a href="<?php echo $pathStr; ?>foreign/japanese/sightseeing/osaka/">大阪</a></li>
+				<li>お好み焼・たこ焼き・串カツ</li>
+			</ul>
+		</div>
+	</div>
+<?php include($systempath. '/foreign/assets/common/include/jp/jp_footer.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+</body>
+</html>

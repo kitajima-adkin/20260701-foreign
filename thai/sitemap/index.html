@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Style-Type" content="text/css">
+	<meta http-equiv="Content-Script-Type" content="text/javascript">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+	<title>แผนผังเว็บไซต์ | รถไฟฟ้าคินเท็ตสึ</title>
+<?php 
+	$_url = $_SERVER["REQUEST_URI"];
+	$_array = explode("/",$_url);
+	$result = array_search('foreign', $_array);
+	$pathNum = (count($_array)-$result-2);
+	$systempath = '';
+	for($i=0;$i<=$pathNum;$i++){$systempath = $systempath. '../';}
+?>
+<?php 
+	include($systempath. '/foreign/assets/common/include/head.html');
+?>
+</head>
+<body class="th typeBasic -other">
+<?php include($systempath. '/foreign/assets/common/include/body_top.html'); ?>
+<?php include($systempath. '/foreign/assets/common/include/th/th_header.html'); ?>
+	<div class="container">
+		<div class="contents">
+			<div class="contents">
+				<section class="kvArea -min -noPic">
+					<div class="c-titleArea">
+						<h1 class="c-title_sXL">แผนผังเว็บไซต์</h1>
+					</div>
+				</section>
+				<main>
+					<article>
+						<section>
+							<div class="innerWrap l-gridWrap -col02">
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../about/" class="link -txt">ท่องเที่ยวด้วยรถไฟฟ้า</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="<?php echo $pathStr; ?>foreign/english/about/modal.html" class="link -txt" rel="shadowbox">ตรวจสอบเส้นทางรถไฟฟ้า/ราคาค่าโดยสาร（*ภาษาอังกฤษเท่านั้น）</a></li>
+										<li><a href="https://eki.kintetsu.co.jp/english/T1" class="link -txt">ตารางเวลาการเดินรถ（*ภาษาอังกฤษเท่านั้น）</a></li>
+										<li><a href="/station/en_index.html" class="link -txt">บริการและสิ่งอำนวย สะดวกในสถานีรถไฟ（*ภาษาอังกฤษเท่านั้น）</a></li>
+										<li><a href="../about/station/route_map/" class="link -txt">แผนที่เส้นทางรถไฟ</a></li>
+										<li><a href="<?php echo $pathStr; ?>foreign/english/about/howto/" class="link -txt">วิธีขึ้นรถไฟฟ้า（*ภาษาอังกฤษเท่านั้น）</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../about/limited_express/" class="link -txt">คู่มือรถไฟฟ้าด่วนพิเศษ</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../about/limited_express/ticket.html" class="link -txt">ข้อมูลเกี่ยวกับตั๋วรถด่วนพิเศษ</a></li>
+										<li><a href="../about/limited_express/type.html" class="link -txt">ประเภทของรถด่วนพิเศษ</a></li>
+										<li><a href="../about/limited_express/network.html" class="link -txt">แผนที่เส้นทางรถไฟฟ้าด่วนพิเศษ</a></li>
+										<li><a href="../about/limited_express/ticket.html#ticket01" class="link -txt">การซื้อตั๋วขบวนด่วนพิเศษทางออนไลน์</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../ticket/" class="link -txt">ตั๋วราคาพิเศษ</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../ticket/krp_1day.html" class="link -txt">KINTETSU RAIL PASS 1day</a></li>
+										<li><a href="../ticket/krp_2day.html" class="link -txt">KINTETSU RAIL PASS 2day</a></li>
+										<li><a href="../ticket/krp_5day.html" class="link -txt">KINTETSU RAIL PASS 5day</a></li>
+										<li><a href="../ticket/krp_5dayplus.html" class="link -txt">KINTETSU RAIL PASS 5day plus</a></li>
+									<!--<li><a href="https://www.nankai.co.jp/contents/3-3-sun/en/index.html" class="link -txt" target="_blank">Osaka-Nagoya Rail Pass</a></li>-->
+										<li><a href="../ticket/get.html" class="link -txt">ข้อแนะนำเกี่ยวกับการซื้อ</a></li>
+										<li><a href="../ticket/conditions.html" class="link -txt">เงื่อนไขในการซื้อและการใช้บริการ</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../sightseeing/index.html" class="link -txt">สถานที่ท่องเที่ยว<!--ข้อมูลสถานที่ท่องเที่ยว--></a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../planyourtrip/index.html"  class="link -txt">รายการเส้นทางตัวอย่าง</a></li>
+										<li><a href="../sightseeing/osaka/index.html"  class="link -txt">ข้อมูลบริเวณโอซาก้า</a></li>
+										<li><a href="../sightseeing/nara/index.html"   class="link -txt">ข้อมูลบริเวณนารา</a></li>
+										<li><a href="../sightseeing/kyoto/index.html"  class="link -txt">ข้อมูลบริเวณเกียวโต</a></li>
+										<li><a href="../sightseeing/mie/index.html"    class="link -txt">ข้อมูลบริเวณมิเอะ(อิเซะชิมะ)</a></li>
+										<li><a href="../sightseeing/nagoya/index.html" class="link -txt">ข้อมูลบริเวณนาโกย่า</a></li>
+										<li><a href="../movie/index.html" class="link -txt">รวมคลิปวิดีโอ</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../access/index.html" class="link -txt">การเดินทางมายังพื้นที่ให้บริการของรถไฟฟ้าคินเท็ตสึ</a></h2>
+									<ul class="p-linkWrapList p-linkWrap">
+										<li><a href="../access/kix.html" class="link -txt">จากท่าอากาศยานนานาชาติคันไซ</a></li>
+										<li><a href="../access/ngo.html" class="link -txt">จากสนามบินนานาชาติชูบุเซ็นแทร์ (นาโกย่า)</a></li>
+										<li><a href="../access/superexpress.html" class="link -txt">การเดินทางจากรถไฟชินคันเซ็น</a></li>
+										<li><a href="../access/major_sightseeing_spots.html" class="link -txt">การเดินทางไปพื้นที่ท่องเที่ยวที่สำคัญ</a></li>
+									</ul>
+								</div>
+								<div class="elem">
+									<h2 class="c-title_sM -bgGray"><a href="../wifi/index.html" class="link -txt">ข้อมูลแนะนำเกี่ยวกับไวไฟฟรี (Free Wi-Fi)</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../service/index.html" class="link -txt">บริการแนะนำรถไฟคินเท็ตสึ</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../faq/index.html" class="link -txt">สามารถดูคำถามที่พบบ่อยและคำตอบได้ที่นี่</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../links/index.html" class="link -txt">ลิงค์</a></h2>
+									<h2 class="c-title_sM -bgGray"><a href="../terms/index.html" class="link -txt">ข้อตกลงการใช้งานเว็บไซต์</a></h2>
+								</div>
+							</div>
+						</section>
+					</article>
+				</main>
+			</div>
+		</div>
+		<div class="breadCrumbs" itemscope itemtype="">
+			<div class="innerWrap">
+				<ul class="links">
+					<li><a href="<?php echo $pathStr; ?>foreign/thai/" class="link -txt">หน้าหลัก</a></li>
+					<li>แผนผังเว็บไซต์</li>
+				</ul>
+			</div>
+		</div>
+			<?php include($systempath. '/foreign/assets/common/include/th/th_footer.html'); ?>
+				<?php include($systempath. '/foreign/assets/common/include/foot.html'); ?>
+	</body>
+</html> 
